@@ -5,6 +5,9 @@ Christmas Edition auf ausdrücklichen Wunsch des Kanalbetreibers (Informationste
 
 **Recherchestand: 28.11.2026, 18:45 Uhr** (MEZ; Abrufe 18:20–18:45 Uhr). Stand im Bild: `content.ts → STAND`.
 
+**Nachkontrolle vor dem Render: 28.11.2026, 19:15 Uhr** (MEZ) – Vereinsring Höchst, Goetheturm, CityAlm, main terrasse, Klassikstadt (29.11.), Hanfverband,
+Gönn Dir Frankfurt (Beleuchtung), visitfrankfurt (Hauptmarkt): alle erreichbar, Termine unverändert, keine Absage/Verschiebung → **keine Änderung**.
+
 > **Ergebnis der Aktualitätsprüfung (27./28.11.2026):** Alle Termine des Auftrags sind für 2026 belegt (keine Vorjahresdaten übernommen).
 > **Neu bzw. korrigiert gegenüber der Recherchegrundlage des Auftrags:**
 > 1. **Weihnachtsbeleuchtung startet gestaffelt:** laut Stabsstelle Stadtmarketing (Kampagnenseite „Gönn Dir Frankfurt“) auf **Zeil und Freßgass ab 25.11.**,
