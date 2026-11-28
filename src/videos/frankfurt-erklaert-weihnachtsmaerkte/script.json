@@ -1,0 +1,33 @@
+{
+	"videoId": "frankfurt-erklaert-weihnachtsmaerkte",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {"mode": "letters", "maxInnerGapMs": 280},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache; Outro-Segment (Kommentarfrage + Abo-Aufruf FrankfurtRedNews) neu. Christmas Edition zum 1. Advent (produziert 28.11.2026) auf ausdrücklichen Wunsch des Kanalbetreibers: Informationsteil 65–70 s nach der Begrüßung, danach Outro-Segment cta mit Kommentarfrage + Abo-Aufruf (nicht Teil des Informationsteils). Recherchestand 28.11.2026, 18:45 Uhr."
+	},
+	"sampleText": "Ewa, Frankfurt! Zeil und Freßgass leuchten schon. Der große Weihnachtsmarkt reicht vom Roßmarkt bis zum Mainkai. Höchst hat nur dieses Wochenende Weihnachtsmarkt. Am Goetheturm geht's gemütlich zu. Hoch hinaus: Die CityAlm an der Konstablerwache. Am Eisernen Steg läuft der {main Weihnachtszauber|Main-Weihnachtszauber}. In Fechenheim mischt die Klassikstadt Weihnachtsbuden und Autoklassiker. Ein sogenannter {Highnachtsmarkt|Hai-Nachtsmarkt}.",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "l1", "text": "Frankfurt bekommt über {1.300|dreizehnhundert} Weihnachtssterne, {86|sechsundachtzig} davon an drei Mainbrücken.", "pauseAfterMs": 40},
+		{"id": "l2", "text": "Zeil und Freßgass leuchten schon, die Neue Altstadt ab dem {1. Dezember|ersten Dezember}.", "pauseAfterMs": 120},
+		{"id": "m1", "text": "Der große Weihnachtsmarkt reicht mit rund {250|zweihundertfünfzig} Ständen vom Roßmarkt bis zum Mainkai.", "pauseAfterMs": 40},
+		{"id": "m2", "text": "Auf dem Römerberg steht Nikolaus: eine {27|siebenundzwanzig} Meter hohe Fichte aus Österreich.", "pauseAfterMs": 120},
+		{"id": "k1", "text": "Der Kinder-Weihnachtsmarkt am Mainkai ist gewachsen: mit Riesenrad, Weihnachtsschiff und {100|hundert} von Kindern gestalteten Bäumchen.", "pauseAfterMs": 40},
+		{"id": "k2", "text": "Ab dem {1. Dezember|ersten Dezember} öffnet am Historischen Museum täglich ein Adventskalender-Türchen.", "pauseAfterMs": 120},
+		{"id": "h1", "text": "Höchst hat nur dieses Wochenende Weihnachtsmarkt – zwischen Fachwerk und Schloss, erstmals mit Kinderweihnachtsmarkt.", "pauseAfterMs": 120},
+		{"id": "g1", "text": "Am Goetheturm geht's bis zum {20. Dezember|zwanzigsten Dezember} gemütlich zu – direkt am Stadtwald.", "pauseAfterMs": 120},
+		{"id": "c1", "text": "Hoch hinaus: Die CityAlm an der Konstablerwache hat ihren Markt auf dem Parkhausdach – mit Skyline-Blick.", "pauseAfterMs": 120},
+		{"id": "e1", "text": "Am Eisernen Steg läuft der {main Weihnachtszauber|Main-Weihnachtszauber} sogar bis zum {6. Januar|sechsten Januar}.", "pauseAfterMs": 120},
+		{"id": "x1", "text": "In Fechenheim mischt die Klassikstadt nur dieses Wochenende Weihnachtsbuden und Autoklassiker.", "pauseAfterMs": 120},
+		{"id": "t1", "text": "Ungewöhnlich: Fürs zweite Adventswochenende ist ein sogenannter {Highnachtsmarkt|Hai-Nachtsmarkt} rund um Cannabis angekündigt.", "pauseAfterMs": 120},
+		{"id": "o1", "text": "Der große Markt öffnet montags bis samstags um zehn, sonntags um elf – und schließt um {21 Uhr|einundzwanzig Uhr}.", "pauseAfterMs": 120},
+		{"id": "cta", "text": "Welcher Weihnachtsmarkt in Frankfurt ist euer Favorit? Und für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

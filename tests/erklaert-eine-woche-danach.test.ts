@@ -181,7 +181,8 @@ test('Sonderausgabe: Informationsteil ≈ 70 s nach der Begrüßung (68–72 s),
 	assert.ok(String(cfg.sonderausgabe).length > 20 && String(cfg.ausnahme).length > 20);
 	assert.equal(FORMAT.editionMaxSeconds, 80);
 	assert.equal(FORMAT.editionInfoMaxSeconds, 73.5);
-	assert.deepEqual(Object.entries(videos).filter(([, v]) => (v as {sonderausgabe?: string}).sonderausgabe).map(([k]) => k), ['FrankfurtErklaertEineWocheDanach'], 'keine andere Folge verlängert');
+	// nur ausdrücklich beauftragte Sonderausgaben: #20 (27.11.) und die Christmas Edition #21 (28.11.)
+	assert.deepEqual(Object.entries(videos).filter(([, v]) => (v as {sonderausgabe?: string}).sonderausgabe).map(([k]) => k).sort(), ['FrankfurtErklaertEineWocheDanach', 'FrankfurtErklaertWeihnachtsmaerkte'], 'keine andere Folge verlängert');
 	assert.equal(FORMAT.maxSeconds, 60);
 	assert.equal(FORMAT.extendedMaxSeconds, 66);
 	const infoEnd = Math.max(...manifest.segments.filter((s) => s.id !== 'cta').map((s) => s.endMs));
