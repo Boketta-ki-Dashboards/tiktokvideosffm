@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Leipzig: Nach der Demo stellte die Polizei die Identität von über {200|zweihundert} Personen fest. Die Staatsanwaltschaft wertet das als schweren Fall des Landfriedensbruchs. Kinder unter vierzehn sind strafunmündig. Hamburg: Laut Polizei gab es mehrere Festnahmen und Gewahrsamnahmen.",
-	"sampleFrom": "frankfurt-erklaert-eine-woche-danach",
+	"text": "{Ewa|Eywa}, Frankfurt! Zeil und Freßgass leuchten schon. Der große Weihnachtsmarkt reicht vom Roßmarkt bis zum Mainkai. Höchst hat nur dieses Wochenende Weihnachtsmarkt. Am Goetheturm geht's gemütlich zu. Hoch hinaus: Die CityAlm an der Konstablerwache. Am Eisernen Steg läuft der {main Weihnachtszauber|Main-Weihnachtszauber}. In Fechenheim mischt die Klassikstadt Weihnachtsbuden und Autoklassiker. Ein sogenannter {Highnachtsmarkt|Hai-Nachtsmarkt}.",
+	"sampleFrom": "frankfurt-erklaert-weihnachtsmaerkte",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 296,
-	"cacheKey": "b7cb28de77e99c1a2d81",
-	"durationSeconds": 18
+	"characters": 403,
+	"cacheKey": "3e97cea7a510ac6adefc",
+	"durationSeconds": 21.264
 }
