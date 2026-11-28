@@ -16,3 +16,13 @@ Gemessen: Bett allein −23,7 LUFS; im fertigen Video liegt es deutlich unter de
 - **ElevenLabs Sound Effects** (`eleven_text_to_sound_v3`, erzeugt am 05.11.2026 im Workflow „Video produzieren“, Lauf 6, mit dem
   bezahlten Tarif des Kanalbetreibers): `public/sfx/premium/{boom,typewriter,notify,blip}.mp3`, Prompts in `config/sfx-elevenlabs.json`,
   Rohdateien + Metadaten in `voice-cache/elevenlabs-sfx/`. Ersetzen die gleichnamigen Synth-Effekte über `src/lib/sfx-premium.ts`.
+
+## Christmas Edition (#21, 28.11.2026)
+
+| Datei | Herkunft | Lizenz |
+|---|---|---|
+| `public/music/christmas-bed.mp3` | selbst komponiert und synthetisiert (`scripts/audio/generate-music-christmas.mjs`, reines Node + FFmpeg): D-Dur-Folge D – Hm – G – A (je 2 Takte), weiche Streicherfläche aus verstimmten Sinustönen, Celesta-/Glocken-Arpeggio (Sinus + Glockenteilton 2,76 × f), tiefe Glocke zum Akkordwechsel, leises Schellen-Rascheln (gefiltertes Rauschen) auf 2 und 4, 96 BPM, 40 s nahtloser Loop, Lautheit −23,9 LUFS (wie `ambient-bed`), 128 kbit/s | eigene Produktion, **keine Samples, keine fremde Melodie oder Aufnahme** → keine Rechtefragen |
+| `public/sfx/chime.wav`, `public/sfx/sparkle.wav` | reine FFmpeg-Synthese (`scripts/audio/generate-sfx.mjs`): Glockenspiel-„Ding“ (1568 + 2349 Hz mit Glockenteiltönen, Echo) und kurzer Funkel-Lauf (vier Sinus-Töne + hochpass-gefiltertes Rauschen) | eigene Produktion |
+
+Einsatz: nur in #21 über `ErklaertEpisode.musicSrc` (alle anderen Folgen behalten `ambient-bed.mp3`); `MusicBed` mischt wie bisher (0,3, unter der
+Stimme 0,09). `chime` beim Aufleuchten der Sterne/Kennzahlen, `sparkle` bei Kartenmarkern – Grundlautstärken 0,14 bzw. 0,10 (dezent unter der Stimme).

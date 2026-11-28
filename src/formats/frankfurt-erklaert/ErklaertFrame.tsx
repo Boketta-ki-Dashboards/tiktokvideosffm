@@ -58,6 +58,8 @@ export type ErklaertEpisode = {
 	 * Sprechersegment wechseln (`from` = Segment-ID). Szenen zeichnen dann KEINE eigene `SourceBar` mehr. Fertige Folgen ohne Feld bleiben unverändert.
 	 */
 	sourceLine?: SourceCue[];
+	/** Musikbett je Folge (ab #21 Christmas Edition `music/christmas-bed.mp3`); ohne Angabe das Serien-Musikbett – fertige Folgen unverändert. */
+	musicSrc?: string;
 };
 
 /** Timeline einer Kurzfolge – nie länger als 60 s (Formatgrenze, siehe ./timeline.ts). */
@@ -98,7 +100,7 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 				{subtitles ? <TikTokSubtitles captions={voiceover.captions} bottom={LAYOUT.subtitleBottomPad} /> : null}
 				{ep.sourceLine ? <SourceLine entries={resolveSourceLine(ep.sourceLine, voiceover, fps, {start: ep.badgeFrom ?? 0, end: tl.durationInFrames})} /> : null}
 				<Voiceover manifest={voiceover} volume={voiceVolume} />
-				{music ? <MusicBed src="music/ambient-bed.mp3" segments={voiceover.segments} volume={0.3} duckedVolume={0.09} /> : null}
+				{music ? <MusicBed src={ep.musicSrc ?? 'music/ambient-bed.mp3'} segments={voiceover.segments} volume={0.3} duckedVolume={0.09} /> : null}
 				{tl.scenes.slice(1).map((s) => (
 					<Sfx key={`cut-${s.id}`} name="whoosh" at={Math.max(0, s.cutFrame - 5)} volume={0.75} />
 				))}

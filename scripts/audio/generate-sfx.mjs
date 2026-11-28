@@ -120,6 +120,18 @@ const effects = {
 		'-f', 'lavfi', '-i', `anoisesrc=d=0.02:c=white:a=0.6:r=${R}:seed=17`,
 		'-filter_complex', `[1]bandpass=f=4200:w=3000,afade=t=out:st=0.002:d=0.016:curve=exp,volume=0.5[n];[0][n]amix=inputs=2:normalize=0,alimiter=limit=0.8,${mono2stereo}`,
 	],
+	// Glockenspiel-„Ding“ (Weihnachtssterne leuchten auf, Kennzahl rastet ein; ab #21 Christmas Edition)
+	'chime.wav': [
+		'-f', 'lavfi', '-i', `aevalsrc=exprs='0.5*sin(2*PI*1568*t)*exp(-t*4)+0.22*sin(2*PI*1568*2.76*t)*exp(-t*9)+0.1*sin(2*PI*1568*5.4*t)*exp(-t*15)':d=1.4:s=${R}`,
+		'-f', 'lavfi', '-i', `aevalsrc=exprs='0.35*sin(2*PI*2349*t)*exp(-t*5)+0.12*sin(2*PI*2349*2.76*t)*exp(-t*11)':d=1.2:s=${R}`,
+		'-filter_complex', `[1]adelay=70|70[b];[0][b]amix=inputs=2:normalize=0,afade=t=in:d=0.003,aecho=0.7:0.4:90|180:0.25|0.12,afade=t=out:st=1.1:d=0.3,alimiter=limit=0.8,${mono2stereo}`,
+	],
+	// Funkeln (kurzer Glitzerlauf, Kartenmarker/Sterne; ab #21)
+	'sparkle.wav': [
+		'-f', 'lavfi', '-i', `aevalsrc=exprs='0.3*sin(2*PI*2637*t)*exp(-t*18)+0.3*sin(2*PI*3136*(t-0.05))*exp(-(t-0.05)*18)*gte(t,0.05)+0.3*sin(2*PI*3951*(t-0.1))*exp(-(t-0.1)*16)*gte(t,0.1)+0.25*sin(2*PI*5274*(t-0.15))*exp(-(t-0.15)*14)*gte(t,0.15)':d=0.7:s=${R}`,
+		'-f', 'lavfi', '-i', `anoisesrc=d=0.5:c=white:a=0.4:r=${R}:seed=29`,
+		'-filter_complex', `[1]highpass=f=6500,tremolo=f=30:d=0.7,afade=t=in:d=0.05,afade=t=out:st=0.1:d=0.38:curve=exp,volume=0.22[n];[0][n]amix=inputs=2:normalize=0,aecho=0.6:0.35:60:0.2,alimiter=limit=0.8,${mono2stereo}`,
+	],
 	// Stempel (Faktencheck „Falsch“)
 	'stamp.wav': [
 		'-f', 'lavfi', '-i', `aevalsrc=exprs='0.8*sin(2*PI*(150*t-60*t*t))*exp(-t*22)':d=0.3:s=${R}`,

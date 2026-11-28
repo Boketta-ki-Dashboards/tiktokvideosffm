@@ -23,7 +23,9 @@ export type SfxName =
 	| 'riser'
 	| 'stamp'
 	| 'cash'
-	| 'tick';
+	| 'tick'
+	| 'chime'
+	| 'sparkle';
 
 export type SfxDefinition = {
 	file: string;
@@ -48,6 +50,8 @@ export const SFX_LIBRARY: Record<SfxName, SfxDefinition> = {
 	stamp: {file: 'sfx/stamp.wav', volume: 0.22, use: 'Faktencheck-Stempel'},
 	tick: {file: 'sfx/tick.wav', volume: 0.14, use: 'Uhr-Ticken: Timeline-Markierung, Uhrzeit erscheint'},
 	cash: {file: 'sfx/cash.wav', volume: 0.18, use: 'humorvoller Kassen-Akzent (Pointe)'},
+	chime: {file: 'sfx/chime.wav', volume: 0.14, use: 'Glockenspiel: Weihnachtssterne/Kennzahl (Christmas Edition, ab #21)'},
+	sparkle: {file: 'sfx/sparkle.wav', volume: 0.1, use: 'Funkeln: Kartenmarker, Sterne (Christmas Edition, ab #21)'},
 };
 
 type PremiumEntry = {file: string; gain?: number};

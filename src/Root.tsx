@@ -245,12 +245,43 @@ import {
 	FrankfurtErklaertEineWocheDanachOverlayCheck,
 	FrankfurtErklaertEineWocheDanachSourceCheck,
 } from './videos/frankfurt-erklaert-eine-woche-danach/FrankfurtErklaertEineWocheDanachOverlayCheck';
+import {
+	calculateErklaertXmasMetadata,
+	erklaertXmasDefaultProps,
+	erklaertXmasSchema,
+	FrankfurtErklaertWeihnachtsmaerkte,
+} from './videos/frankfurt-erklaert-weihnachtsmaerkte/FrankfurtErklaertWeihnachtsmaerkte';
+import {FrankfurtErklaertWeihnachtsmaerkteCover} from './videos/frankfurt-erklaert-weihnachtsmaerkte/FrankfurtErklaertWeihnachtsmaerkteCover';
+import {FrankfurtErklaertWeihnachtsmaerkteCoverVorschau} from './videos/frankfurt-erklaert-weihnachtsmaerkte/FrankfurtErklaertWeihnachtsmaerkteCoverVorschau';
+import {
+	FrankfurtErklaertWeihnachtsmaerkteOverlayCheck,
+	FrankfurtErklaertWeihnachtsmaerkteSourceCheck,
+	FrankfurtErklaertWeihnachtsmaerkteSzenenbilder,
+	SZENENBILDER as XMAS_SZENENBILDER,
+} from './videos/frankfurt-erklaert-weihnachtsmaerkte/FrankfurtErklaertWeihnachtsmaerkteOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #21 – Christmas Edition: Frankfurts Weihnachtsmärkte 2026 (Recherchestand 28.11.2026), FrankfurtRedNews; Sonderausgabe ≤ 80 s */}
+				<Composition
+					id="FrankfurtErklaertWeihnachtsmaerkte"
+					component={FrankfurtErklaertWeihnachtsmaerkte}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2400}
+					schema={erklaertXmasSchema}
+					defaultProps={erklaertXmasDefaultProps}
+					calculateMetadata={calculateErklaertXmasMetadata}
+				/>
+				<Still id="FrankfurtErklaertWeihnachtsmaerkte-Cover" component={FrankfurtErklaertWeihnachtsmaerkteCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertWeihnachtsmaerkte-CoverVorschau" component={FrankfurtErklaertWeihnachtsmaerkteCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWeihnachtsmaerkte-OverlayCheck" component={FrankfurtErklaertWeihnachtsmaerkteOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWeihnachtsmaerkte-QuellenCheck" component={FrankfurtErklaertWeihnachtsmaerkteSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWeihnachtsmaerkte-Szenenbilder" component={FrankfurtErklaertWeihnachtsmaerkteSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={XMAS_SZENENBILDER.length} />
 				{/* Format B #20 – Eine Woche nach den Gen-Z-Protesten: Ermittlungen in sechs Städten + bundesweites Dashboard (Recherchestand 27.11.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s */}
 				<Composition
 					id="FrankfurtErklaertEineWocheDanach"

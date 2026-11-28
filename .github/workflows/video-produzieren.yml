@@ -293,6 +293,18 @@ jobs:
             npx remotion still src/index.ts "${{ steps.job.outputs.video }}-Infografik" "output/$INFO.png"
             echo "file=$INFO.png" >> "$GITHUB_OUTPUT"
           fi
+          # Optionale Szenenbilder (ab #21): repräsentative Videoframes als einzelne PNGs zur Qualitätskontrolle
+          # (config/videos.json: szenenbilder = Namen in der Reihenfolge der Komposition <Video>-Szenenbilder, Frame i = Bild i)
+          SZ=$(jq -r --arg v "${{ steps.job.outputs.video }}" '.[$v].szenenbilder // [] | .[]' config/videos.json)
+          if [ -n "$SZ" ] && npx remotion compositions src/index.ts 2>/dev/null | grep -q "^${{ steps.job.outputs.video }}-Szenenbilder "; then
+            THUMB=$(jq -r --arg v "${{ steps.job.outputs.video }}" '.[$v].thumbnailName // empty' config/videos.json)
+            PRE="${THUMB%_THUMBNAIL}"; PRE="${PRE:-${{ steps.job.outputs.out }}}"
+            i=0
+            for n in $SZ; do
+              npx remotion still src/index.ts "${{ steps.job.outputs.video }}-Szenenbilder" "output/${PRE}_SZENE_${n}.png" --frame=$i
+              i=$((i+1))
+            done
+          fi
 
       - name: Technische Qualitätskontrolle
         if: steps.job.outputs.aktion == 'video'
@@ -344,6 +356,7 @@ jobs:
             output/*_COVER_VORSCHAU.png
             output/*_OVERLAY_PRUEFUNG.png
             output/*_QUELLEN_PRUEFUNG.png
+            output/*_SZENE_*.png
             ${{ steps.stills.outputs.file != '' && format('output/{0}', steps.stills.outputs.file) || 'output/__keine_infografik__' }}
             output/${{ steps.job.outputs.out }}.report.json
           if-no-files-found: error
