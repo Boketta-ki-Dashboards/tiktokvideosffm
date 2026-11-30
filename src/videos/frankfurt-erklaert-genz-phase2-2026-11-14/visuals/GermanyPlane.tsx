@@ -7,6 +7,7 @@ import world50m from 'world-atlas/countries-50m.json';
 import {random, useCurrentFrame} from 'remotion';
 import {type PlaneBillboard, type PlaneCamera, TiltedPlane} from '../../../components/map/TiltedPlane';
 import {withAlpha} from '../../../lib/color';
+import statesData from '../../../data/maps/deutschland-bundeslaender.json';
 
 /** Ebenengröße der Deutschlandkarte in px (Projektion passt Deutschland hinein). */
 export const DE_PLANE = {width: 1000, height: 1300} as const;
@@ -41,11 +42,31 @@ export const germanyGeo = (): Geo => {
 
 export type MapCity = {id: string; name: string; lon: number; lat: number};
 
+type StatesFile = {states: {name: string; iso: string; rings: [number, number][][]}[]};
+let statesCache: string[] | null = null;
+/** Bundesländergrenzen (Natural Earth Admin 1, gemeinfrei, vereinfacht) in derselben Projektion wie die Landmasse. */
+export const germanyStatePaths = (): string[] => {
+	if (statesCache) return statesCache;
+	const {project} = germanyGeo();
+	const file = statesData as unknown as StatesFile;
+	statesCache = file.states.map((s) =>
+		s.rings
+			.map((ring) => ring.map(([lon, lat], i) => {
+				const [x, y] = project([lon, lat]);
+				return `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`;
+			}).join('') + 'Z')
+			.join(''),
+	);
+	return statesCache;
+};
+
 /**
  * Deutschlandkarte als 2,5D-Landmasse: Nachbarländer als dunkle Grundfläche, Deutschland als extrudierte Platte
  * (gestapelte Schichten) mit leuchtender Kante, Raster und „Stadtlichtern“; Orte als aufrechte Marker (`markers`).
+ * Optional (ab #22, ältere Folgen unverändert): `stateBorders` = Deckkraft dezenter Bundesländergrenzen, `overlay` = SVG-Inhalt in
+ * Ebenenkoordinaten (z. B. Verbindungslinien), liegt flach auf der Landmasse.
  */
-export const GermanyPlane: React.FC<{camera: PlaneCamera; anchor?: [number, number]; markers?: PlaneBillboard[]; glow?: number; extrude?: number}> = ({camera, anchor = [540, 860], markers = [], glow = 1, extrude = 8}) => {
+export const GermanyPlane: React.FC<{camera: PlaneCamera; anchor?: [number, number]; markers?: PlaneBillboard[]; glow?: number; extrude?: number; stateBorders?: number; overlay?: React.ReactNode}> = ({camera, anchor = [540, 860], markers = [], glow = 1, extrude = 8, stateBorders = 0, overlay}) => {
 	const frame = useCurrentFrame();
 	const geo = germanyGeo();
 	const {width, height} = DE_PLANE;
@@ -117,8 +138,16 @@ export const GermanyPlane: React.FC<{camera: PlaneCamera; anchor?: [number, numb
 							<circle key={i} cx={l.x} cy={l.y} r={l.r} fill="#FFD9A0" opacity={0.25 + 0.2 * Math.sin(frame / 14 + l.p)} />
 						))}
 					</g>
+					{stateBorders > 0 ? (
+						<g clipPath="url(#de-clip)" opacity={stateBorders}>
+							{germanyStatePaths().map((d, i) => (
+								<path key={`st${i}`} d={d} fill="none" stroke="#B9CCFF" strokeWidth={1.6} strokeLinejoin="round" strokeDasharray="6 5" />
+							))}
+						</g>
+					) : null}
 					<path d={geo.germany} fill="none" stroke={withAlpha('#8FB4FF', 0.35 * glow)} strokeWidth={14} strokeLinejoin="round" />
 					<path d={geo.germany} fill="none" stroke="#9CC2FF" strokeWidth={3} strokeLinejoin="round" />
+					{overlay}
 				</>,
 			),
 		},

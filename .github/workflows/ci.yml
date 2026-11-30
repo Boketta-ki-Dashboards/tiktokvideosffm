@@ -55,6 +55,12 @@ jobs:
           node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil4 --frames 0,60,300,600,900,1200,1500,1800 --scale 0.5
           node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil4-Cover --scale 0.5
           node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil4-CoverVorschau --frames 0 --scale 0.5
+          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2030 --scale 0.5
+          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-Cover --scale 0.5
+          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-CoverVorschau --frames 0 --scale 0.5
+          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-OverlayCheck --frames 0 --scale 0.5
+          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-QuellenCheck --frames 0 --scale 0.5
+          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-Szenenbilder --frames 0,1,2,3,4,5 --scale 0.5
           node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2100,2240 --scale 0.5
           node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-Cover --scale 0.5
           node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-CoverVorschau --frames 0 --scale 0.5

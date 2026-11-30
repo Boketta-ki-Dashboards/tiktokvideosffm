@@ -3,14 +3,14 @@
  * Alle Zahlen kommen aus data/staedte.ts; Belege, Abrufzeiten und „Bewusst NICHT verwendet“ in
  * references/frankfurt-erklaert-34-statt-73/sources.md.
  */
-import {N_BEFORE, N_DIFF, N_NOW, PCT_LABEL, PLEDGES} from './data/staedte';
+import {N_BEFORE, N_DIFF, N_NOW, PCT_LABEL, PLEDGES} from './data/staedte.ts';
 
 export const STAND = {date: '30.11.2026', time: '15:20', label: 'Recherchestand 30.11.2026, 15:20 Uhr'} as const;
 
 export const COVER = {
 	kicker: 'GEN Z REGELT · PROTESTTAG 12.12.',
 	big: [`NUR NOCH ${N_NOW}`, 'STÄDTE?'],
-	tag: `LAUT WEBSITE · ${N_BEFORE} → ${N_NOW}`,
+	tag: 'LAUT WEBSITE · 26.11. → 30.11.',
 	thumb: `${N_BEFORE} STÄDTE – JETZT NUR NOCH ${N_NOW}?`,
 } as const;
 
@@ -60,8 +60,8 @@ export const ZUSAGEN = {
 } as const;
 
 export const FRANKFURT = {
-	bund: {title: 'BUNDESINITIATIVE', sub: 'genz-regelt.de · 30.11.', rows: [{ok: true, text: 'Frankfurt weiter aufgeführt'}, {ok: false, text: 'Treffpunkt: „Standort folgt“'}, {ok: false, text: 'Uhrzeit: „Uhrzeit folgt“'}]},
-	lokal: {title: 'FRANKFURTER GRUPPE', sub: 'TikTok-Beitrag · vor 24.11.', rows: [{ok: true, text: 'Treffpunkt + Uhrzeit genannt'}, {ok: true, text: 'Treffen 24.11. (Einladung)'}, {ok: false, text: 'Gilt das noch? offen'}]},
+	bund: {title: 'BUNDESINITIATIVE', sub: 'Website der Initiative · 30.11.', rows: [{ok: true, text: 'Frankfurt weiter aufgeführt'}, {ok: false, text: 'Treffpunkt: „Standort folgt“'}, {ok: false, text: 'Uhrzeit: „Uhrzeit folgt“'}]},
+	lokal: {title: 'FRANKFURTER GRUPPE', sub: 'TikTok-Beitrag · vor 24.11.', rows: [{ok: true, text: 'Treffpunkt + Uhrzeit genannt'}, {ok: true, text: 'Treffen 24.11. (Einladung)'}, {ok: false, text: 'Ergebnisse: nicht öffentlich'}, {ok: false, text: 'Gilt das noch? offen'}]},
 	behoerde: 'BEHÖRDEN: öffentliche Bestätigung nicht gefunden',
 	behoerdeSub: 'Polizei-Presseportal + Innenministerium 30.11.: nichts zum 12.12.',
 	meetingNote: 'Ergebnisse des Treffens: nicht öffentlich',
@@ -87,7 +87,7 @@ export const OUTRO = {
 
 /** Quellenzeile unter den Untertiteln (wechselt mit dem Sprechersegment, kurze Labels statt URLs). */
 export const SOURCE_LINE = [
-	{from: 'e1', text: 'Website „Gen Z regelt“: eigene Abrufe 26.11.2026, 14:40 Uhr und 30.11.2026, 14:59 Uhr · Telegram-Kanal 26.11.2026'},
+	{from: 'e1', text: 'Website „Gen Z regelt“, eigene Abrufe 26.11., 14:40 Uhr + 30.11.2026, 14:59 Uhr · Telegram 26.11.'},
 	{from: 'v1', text: `Eigene Rechnung: ${N_BEFORE} − ${N_NOW} = ${N_DIFF} (${PCT_LABEL}) · nur veröffentlichte Städtezahl`},
 	{from: 'v2', text: 'Website „Gen Z regelt“, eigene Abrufe 04.11., 16.11., 19.11., 26.11. und 30.11.2026'},
 	{from: 'v3', text: 'Presseportal + Telegram-Kanal der Initiative (Abruf 30.11.2026): keine Erklärung'},

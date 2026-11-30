@@ -259,12 +259,43 @@ import {
 	FrankfurtErklaertWeihnachtsmaerkteSzenenbilder,
 	SZENENBILDER as XMAS_SZENENBILDER,
 } from './videos/frankfurt-erklaert-weihnachtsmaerkte/FrankfurtErklaertWeihnachtsmaerkteOverlayCheck';
+import {
+	calculateErklaert34Metadata,
+	erklaert34DefaultProps,
+	erklaert34Schema,
+	FrankfurtErklaert34Staedte,
+} from './videos/frankfurt-erklaert-34-statt-73/FrankfurtErklaert34Staedte';
+import {FrankfurtErklaert34StaedteCover} from './videos/frankfurt-erklaert-34-statt-73/FrankfurtErklaert34StaedteCover';
+import {FrankfurtErklaert34StaedteCoverVorschau} from './videos/frankfurt-erklaert-34-statt-73/FrankfurtErklaert34StaedteCoverVorschau';
+import {
+	FrankfurtErklaert34StaedteOverlayCheck,
+	FrankfurtErklaert34StaedteSourceCheck,
+	FrankfurtErklaert34StaedteSzenenbilder,
+	SZENENBILDER as STAEDTE_SZENENBILDER,
+} from './videos/frankfurt-erklaert-34-statt-73/FrankfurtErklaert34StaedteOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #22 – Gen Z regelt: Nur noch 34 statt 73 Städte? (Recherchestand 30.11.2026), FrankfurtRedNews; Sonderausnahme: 60 s Information + Intro + Outro ≤ 75 s */}
+				<Composition
+					id="FrankfurtErklaert34Staedte"
+					component={FrankfurtErklaert34Staedte}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2250}
+					schema={erklaert34Schema}
+					defaultProps={erklaert34DefaultProps}
+					calculateMetadata={calculateErklaert34Metadata}
+				/>
+				<Still id="FrankfurtErklaert34Staedte-Cover" component={FrankfurtErklaert34StaedteCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaert34Staedte-CoverVorschau" component={FrankfurtErklaert34StaedteCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaert34Staedte-OverlayCheck" component={FrankfurtErklaert34StaedteOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaert34Staedte-QuellenCheck" component={FrankfurtErklaert34StaedteSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaert34Staedte-Szenenbilder" component={FrankfurtErklaert34StaedteSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={STAEDTE_SZENENBILDER.length} />
 				{/* Format B #21 – Christmas Edition: Frankfurts Weihnachtsmärkte 2026 (Recherchestand 28.11.2026), FrankfurtRedNews; Sonderausgabe ≤ 80 s */}
 				<Composition
 					id="FrankfurtErklaertWeihnachtsmaerkte"

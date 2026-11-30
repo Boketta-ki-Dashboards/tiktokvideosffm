@@ -3,21 +3,18 @@
  * Ton (script.json), Bild (Szenen, Titelbild) und Test (tests/erklaert-34-staedte.test.ts) lesen dieselben Werte:
  * - 73er-Liste: eigener Abruf der Website am 19.11.2026 (Folge #12, mit Kartenkoordinaten der Website); am 22., 25. und 26.11. dieselben
  *   73 Stadt-Kennungen in den Zählerdaten, am 26.11., 14:40 Uhr Text „in 73 Städten“ (Folge #19) → zuverlässig rekonstruierter Stand 26.11.
- * - 34er-Liste: eigener Abruf am 30.11.2026, 14:59 Uhr (javascript/script.js?v=181, `staedte-website-2026-11-30.json`).
+ * - 34er-Liste: eigener Abruf am 30.11.2026, 14:59 Uhr (javascript/script.js?v=181, `website-2026-11-30.ts`).
  * - Liste vom 04.11.2026 (Folge 3): dieselben 34 Namen wie am 30.11. (Test).
  * Differenz und Prozent sind EIGENE RECHNUNG und beziehen sich nur auf die veröffentlichte Städtezahl – nie auf Absagen oder Teilnehmende.
  */
-import list19 from '../../frankfurt-erklaert-20nov-bundesweit/data/staedte.json';
-import web30 from './staedte-website-2026-11-30.json';
+import {LIST73} from './liste-73-2026-11-19.ts';
+import {WEB30_CITIES} from './website-2026-11-30.ts';
 
 export type CityStatus = 'lead' | 'listed' | 'removed';
 export type MapCity = {id: string; name: string; lat: number; lon: number; status: CityStatus};
 
-type Web30City = {id: string; name: string; land: string; lat: number; lng: number; lead: boolean};
-type List19City = {id: string; name: string; lat: number; lon: number; central?: boolean};
-
-const current = web30.cities as Web30City[];
-const before = list19.cities as List19City[];
+const current = WEB30_CITIES;
+const before = LIST73;
 const currentIds = new Set(current.map((c) => c.id));
 
 /** Alle 73 Städte des Stands vom 26.11. mit ihrem Status am 30.11. (Koordinaten: Kartenpunkte der Website). */
