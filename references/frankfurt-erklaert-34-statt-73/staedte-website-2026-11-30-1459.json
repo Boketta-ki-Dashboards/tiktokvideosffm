@@ -1,0 +1,279 @@
+{
+ "$comment": "Städteliste der Website „Gen Z regelt“ für den 12.12.2026, abgerufen am 30.11.2026, 14:59 Uhr MEZ (Datei javascript/script.js?v=181, Felder id, name, land, lat, lng, lead). Reihenfolge wie in der Datenliste der Website. Koordinaten = Kartenpunkte der Website (Treffpunkte noch „Standort folgt“, unknown: true). lead = von der Initiative hauptverantwortlich betreut (orange auf der Website-Karte).",
+ "stand": "2026-11-30T14:59:00+01:00",
+ "count": 34,
+ "cities": [
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "land": "BE",
+   "lat": 52.5219,
+   "lng": 13.4132,
+   "lead": true
+  },
+  {
+   "id": "frankfurt",
+   "name": "Frankfurt am Main",
+   "land": "HE",
+   "lat": 50.1083,
+   "lng": 8.6975,
+   "lead": true
+  },
+  {
+   "id": "hamburg",
+   "name": "Hamburg",
+   "land": "HH",
+   "lat": 53.553,
+   "lng": 9.9928,
+   "lead": false
+  },
+  {
+   "id": "muenchen",
+   "name": "München",
+   "land": "BY",
+   "lat": 48.15065,
+   "lng": 11.58035,
+   "lead": true
+  },
+  {
+   "id": "koeln",
+   "name": "Köln",
+   "land": "NW",
+   "lat": 50.943,
+   "lng": 6.9644,
+   "lead": true
+  },
+  {
+   "id": "hannover",
+   "name": "Hannover",
+   "land": "NI",
+   "lat": 52.3731,
+   "lng": 9.74015,
+   "lead": false
+  },
+  {
+   "id": "dortmund",
+   "name": "Dortmund",
+   "land": "NW",
+   "lat": 51.51139,
+   "lng": 7.46639,
+   "lead": false
+  },
+  {
+   "id": "essen",
+   "name": "Essen",
+   "land": "NW",
+   "lat": 51.4565,
+   "lng": 7.01103,
+   "lead": false
+  },
+  {
+   "id": "stuttgart",
+   "name": "Stuttgart",
+   "land": "BW",
+   "lat": 48.77855,
+   "lng": 9.17991,
+   "lead": false
+  },
+  {
+   "id": "bremen",
+   "name": "Bremen",
+   "land": "HB",
+   "lat": 53.07556,
+   "lng": 8.80694,
+   "lead": false
+  },
+  {
+   "id": "nuernberg",
+   "name": "Nürnberg",
+   "land": "BY",
+   "lat": 49.4487,
+   "lng": 11.0768,
+   "lead": false
+  },
+  {
+   "id": "dresden",
+   "name": "Dresden",
+   "land": "SN",
+   "lat": 51.05403,
+   "lng": 13.73603,
+   "lead": false
+  },
+  {
+   "id": "leipzig",
+   "name": "Leipzig",
+   "land": "SN",
+   "lat": 51.33917,
+   "lng": 12.38083,
+   "lead": false
+  },
+  {
+   "id": "duesseldorf",
+   "name": "Düsseldorf",
+   "land": "NW",
+   "lat": 51.21972,
+   "lng": 6.79417,
+   "lead": false
+  },
+  {
+   "id": "bonn",
+   "name": "Bonn",
+   "land": "NW",
+   "lat": 50.73262,
+   "lng": 7.10453,
+   "lead": false
+  },
+  {
+   "id": "freiburg",
+   "name": "Freiburg",
+   "land": "BW",
+   "lat": 47.99523,
+   "lng": 7.8459,
+   "lead": false
+  },
+  {
+   "id": "mainz",
+   "name": "Mainz",
+   "land": "RP",
+   "lat": 49.99882,
+   "lng": 8.27163,
+   "lead": false
+  },
+  {
+   "id": "magdeburg",
+   "name": "Magdeburg",
+   "land": "ST",
+   "lat": 52.13,
+   "lng": 11.629,
+   "lead": false
+  },
+  {
+   "id": "erfurt",
+   "name": "Erfurt",
+   "land": "TH",
+   "lat": 50.97694,
+   "lng": 11.02389,
+   "lead": false
+  },
+  {
+   "id": "karlsruhe",
+   "name": "Karlsruhe",
+   "land": "BW",
+   "lat": 49.0113,
+   "lng": 8.3988,
+   "lead": false
+  },
+  {
+   "id": "ulm",
+   "name": "Ulm",
+   "land": "BW",
+   "lat": 48.39915,
+   "lng": 9.9884,
+   "lead": false
+  },
+  {
+   "id": "aachen",
+   "name": "Aachen",
+   "land": "NW",
+   "lat": 50.77445,
+   "lng": 6.08697,
+   "lead": false
+  },
+  {
+   "id": "mannheim",
+   "name": "Mannheim",
+   "land": "BW",
+   "lat": 49.4841,
+   "lng": 8.4757,
+   "lead": false
+  },
+  {
+   "id": "chemnitz",
+   "name": "Chemnitz",
+   "land": "SN",
+   "lat": 50.8386,
+   "lng": 12.9232,
+   "lead": false
+  },
+  {
+   "id": "loerrach",
+   "name": "Lörrach",
+   "land": "BW",
+   "lat": 47.615,
+   "lng": 7.663,
+   "lead": false
+  },
+  {
+   "id": "augsburg",
+   "name": "Augsburg",
+   "land": "BY",
+   "lat": 48.3668,
+   "lng": 10.8985,
+   "lead": false
+  },
+  {
+   "id": "goettingen",
+   "name": "Göttingen",
+   "land": "NI",
+   "lat": 51.5334,
+   "lng": 9.9356,
+   "lead": false
+  },
+  {
+   "id": "wuppertal",
+   "name": "Wuppertal",
+   "land": "NW",
+   "lat": 51.2562,
+   "lng": 7.1508,
+   "lead": false
+  },
+  {
+   "id": "duisburg",
+   "name": "Duisburg",
+   "land": "NW",
+   "lat": 51.4344,
+   "lng": 6.7623,
+   "lead": false
+  },
+  {
+   "id": "regensburg",
+   "name": "Regensburg",
+   "land": "BY",
+   "lat": 49.0197,
+   "lng": 12.0953,
+   "lead": false
+  },
+  {
+   "id": "gladbeck",
+   "name": "Gladbeck",
+   "land": "NW",
+   "lat": 51.5713,
+   "lng": 6.9877,
+   "lead": false
+  },
+  {
+   "id": "kiel",
+   "name": "Kiel",
+   "land": "SH",
+   "lat": 54.3205,
+   "lng": 10.13,
+   "lead": false
+  },
+  {
+   "id": "kassel",
+   "name": "Kassel",
+   "land": "HE",
+   "lat": 51.3132,
+   "lng": 9.493,
+   "lead": false
+  },
+  {
+   "id": "bielefeld",
+   "name": "Bielefeld",
+   "land": "NW",
+   "lat": 52.02325,
+   "lng": 8.53333,
+   "lead": false
+  }
+ ]
+}

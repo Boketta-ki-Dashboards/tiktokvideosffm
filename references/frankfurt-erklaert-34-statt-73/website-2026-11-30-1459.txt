@@ -1,0 +1,48 @@
+# Website „Gen Z regelt“ (https://genz-regelt.de/), Abruf 30.11.2026, 14:59 Uhr MEZ – HTTP 200, 139.729 Byte
+# Auszüge (HTML → Text, wörtlich), nur zur Dokumentation; Seite selbst nicht eingebettet.
+
+<title>: Gen Z regelt – Generation Z steht auf: Protest am 12.12. in 34 Städten
+Startbereich: „210.000 / Menschen waren schon auf der Straße“ (Angabe der Initiative zu früheren Protesten – nicht verwendet)
+Startbereich: „Samstag, 12. Dezember 2026 · 34 Städte / Am 12. Dezember.“
+Städte-Abschnitt (Eyebrow): „Live-Abstimmung · Samstag, 12.12.“
+Städte-Abschnitt (Überschrift): „Bisher 206.567 Zusagen auf der Website. Wie viele schaffen wir dieses Mal?“
+Städte-Abschnitt (Live-Zähler): „– / Zusagen bundesweit / Zahlen werden geladen“ (ohne geladenen Wert, siehe Zähler unten)
+Kartenlegende: „Karte mit allen Treffpunkten. Orange markiert sind die Städte, die Gen Z regelt hauptverantwortlich betreut.“
+Kartenlegende: „Orange: Städte, die wir als GenZ hauptverantwortlich betreuen.“
+Kartenlegende: „Weiß: Städte, die sich der Initiative Gen Z regelt angeschlossen haben (wir sind nicht für Inhalt und Organisation zuständig)“
+Kartenlegende: „Tickets: Die Zahl zeigt, wie viele zugesagt haben. Sie ist keine Garantie, dass genau so viele Menschen vor Ort teilnehmen.“
+Liste: „Unsere 4 Städte / Hier organisiert Gen Z regelt Inhalte und Ablauf.“ – Berlin, Frankfurt am Main, München, Köln
+Liste: „Weitere Städte / Der Initiative angeschlossen, sortiert nach Tickets.“ – 30 Einträge (siehe staedte-website-2026-11-30-1459.json)
+Jede Stadt (auch Frankfurt am Main): „Standort folgt“ · „Samstag, 12.12., Uhrzeit folgt“
+Liste (Ende): „Der Protest läuft in 34 Städten. Vielleicht ist eine in deiner Nähe dabei.“
+Förderpool: „Damit die Demos am 12. Dezember in allen 34 Städten laut werden, brauchen sie Material.“
+FAQ „Wo findet die Demo statt?“: „In 34 Städten in ganz Deutschland am selben Tag.“
+FAQ „Um wie viel Uhr geht es los?“: „Am Samstag, dem 12. Dezember 2026. Treffpunkte und Uhrzeiten stehen noch nicht fest. Sobald es sie gibt, stehen sie bei deiner Stadt, bis dahin steht dort „Standort folgt“.“
+FAQ „Wer organisiert den Protest?“: „In Berlin, Frankfurt am Main, München und Köln sind wir hauptverantwortlich für Inhalte und Organisation. Die weiteren Städte haben sich der Initiative angeschlossen und werden von anderen Gruppen vor Ort organisiert.“
+FAQ „Wofür brauche ich ein Ticket?“: „Das Ticket ist keine Pflicht für die Teilnahme an den Demos. Es hilft uns aber, besser einschätzen zu können, wie viele Menschen dabei sind“
+Einwilligung: „… dass wir deine Zusage für diese Stadt mit einer zufälligen Geräte-Kennung speichern, bis du sie zurückziehst, spätestens bis 26. Dezember 2026.“
+
+# Seitencode javascript/script.js?v=181 (Abruf 30.11.2026, 14:59 Uhr), Kommentar der Website-Betreiber zur Zahl „206.567“ (Element data-last-total):
+/* Startseite: Zusagen aller bisherigen Runden zusammen, einmal vom Server geholt. Ohne Antwort bleibt die Zahl aus dem HTML stehen. */
+→ 206.567 = Zusagen ALLER bisherigen Runden zusammen (nicht nur 12.12.); der Wert stammt aus dem HTML, solange der Server nicht antwortet.
+→ Der Zähler „Zusagen bundesweit“ (data-total) für den 12.12. wird separat über die Schnittstelle api/counts geladen.
+
+# Zähler-Schnittstelle https://genz-regelt.de/api/counts: Abruf 30.11.2026, 14:59 Uhr → HTTP 403 (auch Kopfabruf im Testbrowser: Seite 403).
+# Laut Datenschutzerklärung lehnt der Server „Anfragen, die erkennbar von Programmen statt von einem Browser kommen“, ab → NICHT umgangen.
+# Letzter eigener Wert: 26.11.2026, 14:40 Uhr: total 1.680 (Runde 12.12.), last 22.086 (vorige Runde), 73 Stadt-Kennungen in „views“
+#   (references/frankfurt-erklaert-gratis-nahverkehr/zusagen-zaehler-2026-11-26-1440.json).
+
+# Datenschutzerklärung https://genz-regelt.de/datenschutz.html (Abruf 30.11.2026, 15:01 Uhr), wörtlich:
+„Diese Website kommt ohne Konto und ohne Werbung aus. Gespeichert wird, was für Ihre Zusage „Ich bin dabei“ nötig ist.“
+„Wenn Sie bei einer Stadt auf „Ich bin dabei“ tippen, speichern wir Ihre Zusage. So sehen alle live, wie viele Menschen in jeder Stadt dabei sind. Jedes Gerät zählt nur einmal.“
+„Geräte-Kennung: eine zufällige, vom Server signierte Kennung, die Ihr Gerät mit der ersten Zusage bekommt. Sie verrät nicht, wer Sie sind.“
+„Ihre Zusage: die gewählte Stadt und Ihre Nummer in dieser Stadt. Kein Name, keine E-Mail-Adresse, keine Telefonnummer.“
+„Schutz vor Missbrauch: Damit niemand die Zahlen mit Skripten verfälscht, begrenzen wir, wie oft aus einem Netz abgestimmt werden kann.“
+„Vor jeder Zusage löst Ihr Browser im Hintergrund eine kurze Rechenaufgabe. Das bremst Skripte aus, die massenhaft Stimmen abgeben.“
+„Anfragen, die erkennbar von Programmen statt von einem Browser kommen (etwa ohne Browser-Kennung), lehnt der Server ab.“
+
+# Weitere Karten-Reiter (https://genz-regelt.de/karten.json, Abruf 30.11.2026, 15:00 Uhr): schulis, studis, treffen, chor, aktion, support – alle leer (0 Einträge).
+# → Die 39 nicht mehr aufgeführten Städte stehen auch nicht unter „Demos, die wir unterstützen“ (support).
+
+# Presseportal https://genz-regelt.de/presse/ (Abruf 30.11.2026, 15:00 Uhr): „3 Statements · Stand: 15.11.2026“ (30.10., 30.10., 26.10.) – keine Erklärung zur Städtezahl.
+#   „Auf einen Blick · Nächster Protest 12.12. · Samstag, Uhrzeit folgt · Bundesweit, Treffpunkte auf genz-regelt.de“

@@ -10,12 +10,12 @@
 		"engine": "elevenlabs",
 		"profile": "kurzformat-60",
 		"trim": {"mode": "letters", "maxInnerGapMs": 280},
-		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#21). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 30.11.2026: 60 s reine Informationszeit + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). „Gen Z regelt“ nur nach „von“ (geprüft in #08), nie nach „zwei“/„der“. Recherchestand 30.11.2026, 15:20 Uhr."
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#21). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 30.11.2026: 60 s reine Informationszeit + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). „Gen Z regelt“ am Satzanfang (Hörprobe #110: nach „von“ hörte Whisper „JNZ“; Satzanfang wie #19 sicher erkannt), nie nach „zwei“/„der“/Doppelpunkt. Recherchestand 30.11.2026, 15:20 Uhr."
 	},
 	"sampleText": "Ewa, Frankfurt! Am {26. November|sechsundzwanzigsten November} nannte die Website von {Gen Z regelt|Dschen Zett regelt} noch {73|dreiundsiebzig} Städte. Jetzt sind es nur noch {34|vierunddreißig}. Das sind {39|neununddreißig} Städte weniger. Berlin, Frankfurt, München und Köln. Über {200.000|zweihunderttausend} Zusagen. Der {12. Dezember|zwölfte Dezember} bleibt angekündigt. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
 	"segments": [
 		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
-		{"id": "e1", "text": "Am {26. November|sechsundzwanzigsten November} nannte die Website von {Gen Z regelt|Dschen Zett regelt} noch {73|dreiundsiebzig} Städte.", "pauseAfterMs": 60},
+		{"id": "e1", "text": "{Gen Z regelt|Dschen Zett regelt} nannte am {26. November|sechsundzwanzigsten November} auf der eigenen Website noch {73|dreiundsiebzig} Städte.", "pauseAfterMs": 60},
 		{"id": "e2", "text": "Jetzt sind es nur noch {34|vierunddreißig}.", "pauseAfterMs": 100},
 		{"id": "v1", "text": "Das sind {39|neununddreißig} Städte weniger – mehr als die Hälfte.", "pauseAfterMs": 50},
 		{"id": "v2", "text": "Übrig sind genau die {34|vierunddreißig} Städte, die schon Anfang November gelistet waren.", "pauseAfterMs": 50},
