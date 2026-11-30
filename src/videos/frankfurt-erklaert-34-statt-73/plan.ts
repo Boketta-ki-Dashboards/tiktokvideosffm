@@ -19,7 +19,7 @@ export const STAEDTE_SCENES: SceneSpec[] = [
 
 /** Schlüsselwörter für bildgenaue Einblendungen (Zahlen exakt wie angezeigt, Wörter per Wortanfang). */
 export const STAEDTE_KEYWORDS: Record<string, string[]> = {
-	einstieg: ['Ewa', 'Frankfurt', 'Gen', 'November', 'Website', '73', 'Städte', 'genannt', 'Jetzt', 'nur', '34'],
+	einstieg: ['Ewa', 'Frankfurt', 'November', 'anders', 'Gen', 'Website', '73', 'Städte', 'Jetzt', 'nur', '34'],
 	vergleich: ['39', 'Städte', 'weniger', 'Hälfte', 'Liste', 'Übrig', 'genau', '34', 'Anfang', 'November', 'gelistet', 'Warum', 'geklärt', 'Absagen', 'ableiten'],
 	organisation: ['Hauptverantwortlich', 'vier', 'Berlin', 'Frankfurt', 'München', 'Köln', 'übrigen', 'Gruppen', 'Ort', 'Aufteilung', '31', 'Oktober'],
 	zusagen: ['Seite', '200.000', 'Zusagen', 'allen', 'Runden', '12', 'Dezember', 'Zugesagt', 'Konto', 'Gerät', 'Initiative', 'Garantie', 'Teilnahme'],
