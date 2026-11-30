@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Zeil und Freßgass leuchten schon. Der große Weihnachtsmarkt reicht vom Roßmarkt bis zum Mainkai. Höchst hat nur dieses Wochenende Weihnachtsmarkt. Am Goetheturm geht's gemütlich zu. Hoch hinaus: Die CityAlm an der Konstablerwache. Am Eisernen Steg läuft der {main Weihnachtszauber|Main-Weihnachtszauber}. In Fechenheim mischt die Klassikstadt Weihnachtsbuden und Autoklassiker. Ein sogenannter {Highnachtsmarkt|Hai-Nachtsmarkt}.",
-	"sampleFrom": "frankfurt-erklaert-weihnachtsmaerkte",
+	"text": "{Ewa|Eywa}, Frankfurt! Am {26. November|sechsundzwanzigsten November} nannte die Website von {Gen Z regelt|Dschen Zett regelt} noch {73|dreiundsiebzig} Städte. Jetzt sind es nur noch {34|vierunddreißig}. Das sind {39|neununddreißig} Städte weniger. Berlin, Frankfurt, München und Köln. Über {200.000|zweihunderttausend} Zusagen. Der {12. Dezember|zwölfte Dezember} bleibt angekündigt. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-34-statt-73",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 403,
-	"cacheKey": "3e97cea7a510ac6adefc",
-	"durationSeconds": 21.264
+	"characters": 370,
+	"cacheKey": "97b4131f839da28dd89c",
+	"durationSeconds": 20.568
 }
