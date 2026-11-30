@@ -23,7 +23,7 @@ Zahlen im Ton und im Bild kommen aus EINER Datei: `src/videos/frankfurt-erklaert
 | 22.11.2026, 17:54 | 12.12. angekündigt, **73** Städte, namensgleich mit der Liste vom 19.11. | `references/frankfurt-erklaert-12dez-ausblick/sources.md`; Zählerdaten `…/zusagen-zaehler-2026-11-22-1754.json` (73 Stadt-Kennungen in `views`) |
 | 25.11.2026, 16:40 | Zählerdaten mit denselben **73** Stadt-Kennungen; Frankfurt „Standort folgt“ | `references/frankfurt-erklaert-genz-planungstreffen/zusagen-zaehler-2026-11-25-1640.json`, `website-2026-11-25-1640.txt` |
 | **26.11.2026, 14:40** | „Samstag, 12. Dezember 2026 · in **73** Städten“; Zählerdaten mit denselben 73 Kennungen | `references/frankfurt-erklaert-gratis-nahverkehr/sources.md` (GZ), `zusagen-zaehler-2026-11-26-1440.json` |
-| **30.11.2026, 14:59** | Titel „Protest am 12.12. in **34** Städten“, „34 Städte“, FAQ „In 34 Städten“, Förderpool „in allen 34 Städten“; Liste mit 34 Einträgen (4 + 30) | `references/frankfurt-erklaert-34-statt-73/website-2026-11-30-1459.txt`, `staedte-website-2026-11-30-1459.json` |
+| **30.11.2026, 14:59** | Titel „Protest am 12.12. in **34** Städten“, „34 Städte“, FAQ „In 34 Städten“, Förderpool „in allen 34 Städten“; Liste mit 34 Einträgen (4 + 30) | `references/frankfurt-erklaert-34-statt-73/website-2026-11-30-1459.txt`, `src/videos/frankfurt-erklaert-34-statt-73/data/staedte-website-2026-11-30.json` |
 
 **Ergebnis (eigener Abgleich, im Test geprüft):**
 - 73 − 34 = **39** weniger aufgeführte Städte; 39 ÷ 73 = 53,42 % → **−53,4 %** (eigene Rechnung, nur zur veröffentlichten Städtezahl).

@@ -12,7 +12,7 @@ Kartenlegende: „Orange: Städte, die wir als GenZ hauptverantwortlich betreuen
 Kartenlegende: „Weiß: Städte, die sich der Initiative Gen Z regelt angeschlossen haben (wir sind nicht für Inhalt und Organisation zuständig)“
 Kartenlegende: „Tickets: Die Zahl zeigt, wie viele zugesagt haben. Sie ist keine Garantie, dass genau so viele Menschen vor Ort teilnehmen.“
 Liste: „Unsere 4 Städte / Hier organisiert Gen Z regelt Inhalte und Ablauf.“ – Berlin, Frankfurt am Main, München, Köln
-Liste: „Weitere Städte / Der Initiative angeschlossen, sortiert nach Tickets.“ – 30 Einträge (siehe staedte-website-2026-11-30-1459.json)
+Liste: „Weitere Städte / Der Initiative angeschlossen, sortiert nach Tickets.“ – 30 Einträge (siehe src/videos/frankfurt-erklaert-34-statt-73/data/staedte-website-2026-11-30.json)
 Jede Stadt (auch Frankfurt am Main): „Standort folgt“ · „Samstag, 12.12., Uhrzeit folgt“
 Liste (Ende): „Der Protest läuft in 34 Städten. Vielleicht ist eine in deiner Nähe dabei.“
 Förderpool: „Damit die Demos am 12. Dezember in allen 34 Städten laut werden, brauchen sie Material.“
