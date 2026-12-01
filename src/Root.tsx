@@ -273,12 +273,43 @@ import {
 	FrankfurtErklaert34StaedteSzenenbilder,
 	SZENENBILDER as STAEDTE_SZENENBILDER,
 } from './videos/frankfurt-erklaert-34-statt-73/FrankfurtErklaert34StaedteOverlayCheck';
+import {
+	calculateErklaertSilvesterMetadata,
+	erklaertSilvesterDefaultProps,
+	erklaertSilvesterSchema,
+	FrankfurtErklaertSilvester,
+} from './videos/frankfurt-erklaert-silvester-2026/FrankfurtErklaertSilvester';
+import {FrankfurtErklaertSilvesterCover} from './videos/frankfurt-erklaert-silvester-2026/FrankfurtErklaertSilvesterCover';
+import {FrankfurtErklaertSilvesterCoverVorschau} from './videos/frankfurt-erklaert-silvester-2026/FrankfurtErklaertSilvesterCoverVorschau';
+import {
+	FrankfurtErklaertSilvesterOverlayCheck,
+	FrankfurtErklaertSilvesterSourceCheck,
+	FrankfurtErklaertSilvesterSzenenbilder,
+	SZENENBILDER as SILVESTER_SZENENBILDER,
+} from './videos/frankfurt-erklaert-silvester-2026/FrankfurtErklaertSilvesterOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #23 – Silvester zwei Monate nach Halloween: ausgeweitete Feuerwerksverbotszonen (Recherchestand 01.12.2026), FrankfurtRedNews; Sonderausnahme: 60 s Information + Intro + Outro ≤ 75 s */}
+				<Composition
+					id="FrankfurtErklaertSilvester"
+					component={FrankfurtErklaertSilvester}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2250}
+					schema={erklaertSilvesterSchema}
+					defaultProps={erklaertSilvesterDefaultProps}
+					calculateMetadata={calculateErklaertSilvesterMetadata}
+				/>
+				<Still id="FrankfurtErklaertSilvester-Cover" component={FrankfurtErklaertSilvesterCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertSilvester-CoverVorschau" component={FrankfurtErklaertSilvesterCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvester-OverlayCheck" component={FrankfurtErklaertSilvesterOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvester-QuellenCheck" component={FrankfurtErklaertSilvesterSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvester-Szenenbilder" component={FrankfurtErklaertSilvesterSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={SILVESTER_SZENENBILDER.length} />
 				{/* Format B #22 – Gen Z regelt: Nur noch 34 statt 73 Städte? (Recherchestand 30.11.2026), FrankfurtRedNews; Sonderausnahme: 60 s Information + Intro + Outro ≤ 75 s */}
 				<Composition
 					id="FrankfurtErklaert34Staedte"

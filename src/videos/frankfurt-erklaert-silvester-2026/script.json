@@ -10,7 +10,7 @@
 		"engine": "elevenlabs",
 		"profile": "kurzformat-60",
 		"trim": {"mode": "letters", "maxInnerGapMs": 280},
-		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#22). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 01.12.2026: 60 s reine Informationszeit + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). Recherchestand 01.12.2026, 13:15 Uhr."
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#22). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 01.12.2026: 60 s reine Informationszeit + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). Recherchestand 01.12.2026, 12:30 Uhr."
 	},
 	"sampleText": "Ewa, Frankfurt! Silvester kommt genau zwei Monate nach den Halloween-Ausschreitungen. Neu ist das Mainufer: beidseitig vom Holbeinsteg bis zur Alten Brücke, samt Eisernem Steg und Untermainbrücke. Dazu wie bisher Zeil, Hauptwache und Konstablerwache. Feuerwerk der Kategorie {F2|F zwei}. {73|Dreiundsiebzig} Festnahmen. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
 	"segments": [

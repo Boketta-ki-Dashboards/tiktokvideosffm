@@ -1,4 +1,4 @@
-# Wortlaute (einzeilig, für Tests) – #23 Silvester / Feuerwerksverbotszonen, Abrufe 01.12.2026, 12:30–13:15 Uhr
+# Wortlaute (einzeilig, für Tests) – #23 Silvester / Feuerwerksverbotszonen, Abrufe 01.12.2026 bis 12:30 Uhr
 
 ## STADT-PM – Pressemitteilung der Stadt Frankfurt „Sicherer Jahreswechsel in Frankfurt“ (29.09.2026), Wortlaut über frankfurt-live.com (30.09.2026, Kürzel „(ffm)“)
 - „Mit einer Allgemeinverfügung untersagt die Stadt Frankfurt in der Silvesternacht das Abbrennen und offene Bereithalten von Feuerwerk in bestimmten Bereichen des Mainufers sowie auf der Zeil, inklusive der Konstabler- und Hauptwache.“

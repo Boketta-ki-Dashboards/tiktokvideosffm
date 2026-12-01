@@ -1,6 +1,6 @@
 # Quellen – #23 „Silvester in Frankfurt – zwei Monate nach Halloween“ (FrankfurtRedNews · Frankfurt erklärt)
 
-Produziert Dienstag, 01.12.2026. **Recherchestand: 01.12.2026, 13:15 Uhr** (MEZ; Abrufe 12:30–13:15 Uhr). Stand im Bild: `content.ts → STAND`.
+Produziert Dienstag, 01.12.2026. **Recherchestand: 01.12.2026, 12:30 Uhr** (MEZ; Abrufe am 01.12.2026 bis 12:30 Uhr). **Nachkontrolle 13:05 Uhr ohne Änderung** (Websuche nach neuen Meldungen zu Feuerwerksverbot/Silvester 2026/27 in Frankfurt: nur Wiedergaben der Pressemitteilung vom 29.09.; keine neue Polizei-/Stadtmeldung). Korrektur: Eine frühere Fassung dieser Datei nannte irrtümlich 13:15 Uhr – die Abrufe lagen vor dem Commit um 12:35 Uhr. Stand im Bild: `content.ts → STAND`.
 Zahlen, Zonen und Zeiten für Ton und Bild kommen aus EINER Datei: `src/videos/frankfurt-erklaert-silvester-2026/data/silvester.ts`
 (Test `tests/erklaert-silvester.test.ts`). Wörtliche Auszüge: `wortlaute-2026-12-01.md`.
 
@@ -14,7 +14,7 @@ Zahlen, Zonen und Zeiten für Ton und Bild kommen aus EINER Datei: `src/videos/f
 - **Karte = schematisch nach der Beschreibung der Stadt** (amtliche Kartenanlagen nicht abrufbar, siehe unten); keine Freigabe-Flächen, kein „außerhalb erlaubt“.
 - Halloween-Rückblick kurz, ohne Tatabläufe, ohne Gen-Z-Bezug, ohne Gewaltbilder; Sicherheitsmaßnahmen nur allgemein (keine Positionen/Routen).
 
-## Quellen (Abruf 01.12.2026, 12:30–13:15 Uhr)
+## Quellen (Abruf 01.12.2026, bis 12:30 Uhr)
 
 | Kürzel | Quelle | URL | Veröffentlicht / Stand |
 |---|---|---|---|
