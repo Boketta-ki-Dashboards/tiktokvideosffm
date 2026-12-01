@@ -404,10 +404,13 @@ export const BilanzScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="sv-b" />
-			<div style={{position: 'absolute', left: -120, top: 260, opacity: 0.32, translate: `${-30 * camT}px 0`}}>
-				<FrankfurtSkyline width={1320} litRatio={0.35} />
+			<div style={{position: 'absolute', left: -120, top: 260, opacity: 0.6, translate: `${-30 * camT}px 0`}}>
+				<FrankfurtSkyline width={1320} litRatio={0.45} />
 			</div>
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.85) 0%, rgba(4,6,20,0.55) 30%, rgba(4,6,20,0.7) 70%, rgba(4,6,20,0.9) 100%)'}} />
+			<div style={{position: 'absolute', inset: 0, top: 380, opacity: 0.7}}>
+				<ZoneMap camera={{...CAM_OVERVIEW, zoom: 0.9 + 0.05 * camT, rotate: -18 + 4 * camT}} anchor={[540, 1000]} zones={{}} />
+			</div>
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.8) 0%, rgba(4,6,20,0.35) 26%, rgba(4,6,20,0.5) 60%, rgba(4,6,20,0.85) 100%)'}} />
 			<SceneTag text="BILANZ SILVESTER 2025/26" color={CYAN} icon="shield" />
 			<In at={0} dy={-16} style={{left: LAYOUT.left, width: LAYOUT.width, top: 374, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 36, letterSpacing: 0.6, color: COLORS.text, whiteSpace: 'nowrap'}}>{BILANZ.title}</span>
@@ -632,27 +635,32 @@ export const UhrzeitScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="sv-u" />
-			<div style={{opacity: 0.35}}>
+			<NightBg seed="sv-u2" />
+			<div style={{position: 'absolute', left: -120, top: 250, opacity: 0.5, translate: `${-20 * camT}px 0`}}>
+				<FrankfurtSkyline width={1320} litRatio={0.4} />
+			</div>
+			<div style={{opacity: 0.9}}>
 				<ZoneMap camera={{...CAM_OVERVIEW, zoom: 0.92 + 0.05 * camT, rotate: -10 - 4 * camT}} anchor={[540, 1180]} zones={ALL_ZONES} squares={1} />
 			</div>
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.9) 0%, rgba(4,6,20,0.6) 40%, rgba(4,6,20,0.6) 70%, rgba(4,6,20,0.88) 100%)'}} />
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.82) 0%, rgba(4,6,20,0.35) 22%, rgba(4,6,20,0.55) 40%, rgba(4,6,20,0.45) 70%, rgba(4,6,20,0.85) 100%)'}} />
 			<SceneTag text="UHRZEIT + VERBOT" color={YELLOW} icon="clock" />
 			<div style={{position: 'absolute', left: LAYOUT.left, top: 380, opacity: Math.min(1, clock * 1.5), scale: String(0.8 + 0.2 * clock), transform: `perspective(1200px) rotateY(${12 - 8 * camT}deg)`}}>
 				<NightClock size={330} arc={arc} />
 			</div>
 			<div style={{position: 'absolute', left: LAYOUT.left + 360, width: 506, top: 392, display: 'flex', flexDirection: 'column', gap: 12}}>
-				<In at={at20} dx={30} dy={0} style={{position: 'relative'}}>
-					<div style={{display: 'flex', alignItems: 'baseline', gap: 12}}>
-						<Extruded text={REGEL.from} size={84} color={COLORS.text} side="#2C3470" depth={7} glow={0.1} />
-						<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 24, color: COLORS.textMuted}}>31.12.</span>
-					</div>
-				</In>
-				<In at={at6} dx={30} dy={0} style={{position: 'relative'}}>
-					<div style={{display: 'flex', alignItems: 'baseline', gap: 12}}>
-						<Extruded text={REGEL.to} size={84} color={COLORS.text} side="#2C3470" depth={7} glow={0.1} />
-						<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 24, color: COLORS.textMuted}}>01.01.</span>
-					</div>
-				</In>
+				{[
+					{t: REGEL.from, d: '31.12.', at: at20},
+					{t: REGEL.to, d: '01.01.', at: at6},
+				].map((r, i) => {
+					const lit = interpolate(frame, [r.at, r.at + 8], [0, 1], clamp);
+					const base = interpolate(frame, [i * 3, i * 3 + 8], [0, 1], clamp);
+					return (
+						<div key={r.t} style={{display: 'flex', alignItems: 'baseline', gap: 12, opacity: base * (0.45 + 0.55 * lit), translate: `${(1 - base) * 30}px 0`, scale: String(1 + 0.06 * lit * (1 - interpolate(frame, [r.at + 8, r.at + 20], [0, 1], clamp)))}}>
+							<Extruded text={r.t} size={84} color={lit > 0.5 ? COLORS.text : '#9FA8D8'} side="#2C3470" depth={7} glow={0.1 + 0.2 * lit} />
+							<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 24, color: COLORS.textMuted}}>{r.d}</span>
+						</div>
+					);
+				})}
 				<div style={{opacity: hoursOn, scale: String(0.8 + 0.2 * hoursOn), transformOrigin: '0% 50%'}}>
 					<Pill text={UHR.hoursLabel} color={ORANGE} icon="clock" size={30} solid />
 				</div>
@@ -808,10 +816,13 @@ export const AusblickScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="sv-a" />
-			<div style={{opacity: 0.4}}>
+			<div style={{position: 'absolute', left: -120, top: 240, opacity: 0.45}}>
+				<FrankfurtSkyline width={1320} litRatio={0.45} />
+			</div>
+			<div style={{opacity: 0.9}}>
 				<ZoneMap camera={{...CAM_OVERVIEW, zoom: 0.9 + 0.05 * camT, rotate: -16 + 3 * camT}} anchor={[540, 1180]} zones={ALL_ZONES} squares={1} />
 			</div>
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.9) 0%, rgba(4,6,20,0.65) 40%, rgba(4,6,20,0.65) 70%, rgba(4,6,20,0.88) 100%)'}} />
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.82) 0%, rgba(4,6,20,0.45) 26%, rgba(4,6,20,0.5) 60%, rgba(4,6,20,0.85) 100%)'}} />
 			<SceneTag text="AUSBLICK" color={YELLOW} icon="info" />
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 384, display: 'flex', gap: 18}}>
 				<StatusCol title="BESTÄTIGT" color={GREEN} rows={STATUS.bestaetigt} at={[2, 5, 8]} ok head={head} />
@@ -846,10 +857,13 @@ export const OutroScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="sv-o" />
-			<div style={{opacity: 0.6 - 0.3 * dim}}>
+			<div style={{position: 'absolute', left: -120, top: 240, opacity: 0.45}}>
+				<FrankfurtSkyline width={1320} litRatio={0.45} />
+			</div>
+			<div style={{opacity: 0.9 - 0.25 * dim}}>
 				<ZoneMap camera={{...CAM_OVERVIEW, zoom: 0.92, rotate: -14 + frame / 60}} anchor={[540, 1120]} zones={ALL_ZONES} squares={1} />
 			</div>
-			<AbsoluteFill style={{background: `linear-gradient(rgba(4,6,20,0.85) 0%, rgba(4,6,20,${0.3 + 0.4 * dim}) 45%, rgba(4,6,20,${0.4 + 0.4 * dim}) 75%, rgba(4,6,20,0.85) 100%)`}} />
+			<AbsoluteFill style={{background: `linear-gradient(rgba(4,6,20,0.8) 0%, rgba(4,6,20,0.3) 24%, rgba(4,6,20,${0.25 + 0.25 * dim}) 45%, rgba(4,6,20,${0.3 + 0.3 * dim}) 75%, rgba(4,6,20,0.85) 100%)`}} />
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 390, opacity: Math.min(1, q * 1.6) * (1 - 0.15 * dim), translate: `0 ${(1 - q) * 40}px`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 				<div style={{display: 'flex', alignItems: 'center', gap: 14, padding: '16px 24px', borderRadius: 26, background: 'rgba(8,10,28,0.94)', border: `3px solid ${YELLOW}`, boxShadow: '0 20px 50px rgba(0,0,0,0.55)'}}>
 					<P2Icon name="chat" size={52} color={YELLOW} />
