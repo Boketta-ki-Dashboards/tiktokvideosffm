@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Silvester kommt genau zwei Monate nach den Halloween-Ausschreitungen. Neu ist das Mainufer: beidseitig vom Holbeinsteg bis zur Alten Brücke, samt Eisernem Steg und Untermainbrücke. Dazu wie bisher Zeil, Hauptwache und Konstablerwache. Feuerwerk der Kategorie {F2|F zwei}. {73|Dreiundsiebzig} Festnahmen. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
-	"sampleFrom": "frankfurt-erklaert-silvester-2026",
+	"text": "{Ewa|Eywa}, Frankfurt! Gegen acht Beamte des ersten Frankfurter Polizeireviers auf der Zeil hat die Staatsanwaltschaft drei Anklagen erhoben. Strafvereitelung im Amt, Verfolgung Unschuldiger, Schöffengericht. Zwei Dienstgeschäftsverbote bleiben bestehen, acht Disziplinarverfahren laufen weiter. Eine Anklage ist noch keine Verurteilung. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-acht-polizisten-anklage",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 372,
-	"cacheKey": "c8b17077e0af3c9b78b5",
-	"durationSeconds": 21.36
+	"characters": 393,
+	"cacheKey": "c32cb16f5412424bfae4",
+	"durationSeconds": 22.008
 }
