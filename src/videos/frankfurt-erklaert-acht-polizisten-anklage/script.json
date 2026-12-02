@@ -21,7 +21,7 @@
 		{"id": "a1", "text": "Die erste Anklage betrifft fünf Beamte: Vier sollen einen kontrollierten Mann grundlos geschlagen haben.", "pauseAfterMs": 50},
 		{"id": "a2", "text": "Laut Staatsanwaltschaft sollen sie danach in Berichten eine Messerdrohung erfunden haben.", "pauseAfterMs": 100},
 		{"id": "b1", "text": "Zwei weiteren Beamten wird ein Faustschlag, dessen Verschweigen und eine falsche Beschuldigung vorgeworfen.", "pauseAfterMs": 100},
-		{"id": "c1", "text": "Im dritten Fall soll ein Beamter einen Festgenommenen im Streifenwagen geohrfeigt haben.", "pauseAfterMs": 100},
+		{"id": "c1", "text": "Im dritten Fall soll ein Beamter einen Festgenommenen im Streifenwagen geohrfeigt haben.", "pauseAfterMs": 300},
 		{"id": "d1", "text": "Ermittelt wurde gegen insgesamt {18|achtzehn} Polizeibedienstete.", "pauseAfterMs": 50},
 		{"id": "d2", "text": "Gegen zehn wurden die Verfahren eingestellt – unter anderem mangels hinreichenden Tatverdachts, bei einem wegen geringer Schuld.", "pauseAfterMs": 100},
 		{"id": "k1", "text": "Dienstrechtlich: Drei Probebeamte erhielten Entlassungsverfügungen – eine ist bestandskräftig, zwei sind angefochten.", "pauseAfterMs": 50},

@@ -1,6 +1,7 @@
 # Quellen – #24 „Acht Frankfurter Polizisten angeklagt – was wird ihnen vorgeworfen?“ (FrankfurtRedNews · Frankfurt erklärt)
 
 Produziert Mittwoch, 02.12.2026. **Recherchestand: 02.12.2026, 12:40 Uhr** (MEZ; Abrufe 12:35–12:40 Uhr). Stand im Bild: `data/anklagen.ts → STAND`.
+**Nachkontrolle 13:03 Uhr ohne Änderung** (Websuche: keine Entscheidung über die Eröffnung der Hauptverfahren, keine Gerichtstermine, keine Stellungnahme der Verteidigung, keine neue Mitteilung von StA/Polizeipräsidium).
 Zahlen, Gerichte, Vorwürfe und Maßnahmen für Ton und Bild kommen aus EINER Datei: `src/videos/frankfurt-erklaert-acht-polizisten-anklage/data/anklagen.ts`
 (Test `tests/erklaert-acht-polizisten.test.ts`). Wörtliche Auszüge: `wortlaute-2026-12-02.md` (Kürzel IM, TO, FR, OHN, VO, LKA, PP, HS, GDP, POL-STANDORT).
 

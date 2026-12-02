@@ -287,12 +287,43 @@ import {
 	FrankfurtErklaertSilvesterSzenenbilder,
 	SZENENBILDER as SILVESTER_SZENENBILDER,
 } from './videos/frankfurt-erklaert-silvester-2026/FrankfurtErklaertSilvesterOverlayCheck';
+import {
+	calculateErklaertAchtMetadata,
+	erklaertAchtDefaultProps,
+	erklaertAchtSchema,
+	FrankfurtErklaertAchtPolizisten,
+} from './videos/frankfurt-erklaert-acht-polizisten-anklage/FrankfurtErklaertAchtPolizisten';
+import {FrankfurtErklaertAchtPolizistenCover} from './videos/frankfurt-erklaert-acht-polizisten-anklage/FrankfurtErklaertAchtPolizistenCover';
+import {FrankfurtErklaertAchtPolizistenCoverVorschau} from './videos/frankfurt-erklaert-acht-polizisten-anklage/FrankfurtErklaertAchtPolizistenCoverVorschau';
+import {
+	FrankfurtErklaertAchtPolizistenOverlayCheck,
+	FrankfurtErklaertAchtPolizistenSourceCheck,
+	FrankfurtErklaertAchtPolizistenSzenenbilder,
+	SZENENBILDER as ACHT_SZENENBILDER,
+} from './videos/frankfurt-erklaert-acht-polizisten-anklage/FrankfurtErklaertAchtPolizistenOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #24 – Acht Frankfurter Polizisten angeklagt (Recherchestand 02.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s */}
+				<Composition
+					id="FrankfurtErklaertAchtPolizisten"
+					component={FrankfurtErklaertAchtPolizisten}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2400}
+					schema={erklaertAchtSchema}
+					defaultProps={erklaertAchtDefaultProps}
+					calculateMetadata={calculateErklaertAchtMetadata}
+				/>
+				<Still id="FrankfurtErklaertAchtPolizisten-Cover" component={FrankfurtErklaertAchtPolizistenCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertAchtPolizisten-CoverVorschau" component={FrankfurtErklaertAchtPolizistenCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAchtPolizisten-OverlayCheck" component={FrankfurtErklaertAchtPolizistenOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAchtPolizisten-QuellenCheck" component={FrankfurtErklaertAchtPolizistenSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAchtPolizisten-Szenenbilder" component={FrankfurtErklaertAchtPolizistenSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={ACHT_SZENENBILDER.length} />
 				{/* Format B #23 – Silvester zwei Monate nach Halloween: ausgeweitete Feuerwerksverbotszonen (Recherchestand 01.12.2026), FrankfurtRedNews; Sonderausnahme: 60 s Information + Intro + Outro ≤ 75 s */}
 				<Composition
 					id="FrankfurtErklaertSilvester"
