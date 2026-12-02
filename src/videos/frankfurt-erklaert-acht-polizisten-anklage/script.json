@@ -24,7 +24,7 @@
 		{"id": "c1", "text": "Im dritten Fall soll ein Beamter einen Festgenommenen im Streifenwagen geohrfeigt haben.", "pauseAfterMs": 100},
 		{"id": "d1", "text": "Ermittelt wurde gegen insgesamt {18|achtzehn} Polizeibedienstete.", "pauseAfterMs": 50},
 		{"id": "d2", "text": "Gegen zehn wurden die Verfahren eingestellt – unter anderem mangels hinreichenden Tatverdachts, bei einem wegen geringer Schuld.", "pauseAfterMs": 100},
-		{"id": "k1", "text": "Dienstrechtlich: Drei Beamte auf Probe erhielten Entlassungsverfügungen – eine ist bestandskräftig, zwei sind angefochten.", "pauseAfterMs": 50},
+		{"id": "k1", "text": "Dienstrechtlich: Drei Probebeamte erhielten Entlassungsverfügungen – eine ist bestandskräftig, zwei sind angefochten.", "pauseAfterMs": 50},
 		{"id": "k2", "text": "Zwei Dienstgeschäftsverbote bleiben bestehen, acht Disziplinarverfahren laufen nach eingestellten Strafverfahren weiter.", "pauseAfterMs": 100},
 		{"id": "k3", "text": "Leitung und Dienstgruppe des Reviers wurden neu aufgestellt, mehr erfahrene Kräfte sollen dort arbeiten.", "pauseAfterMs": 100},
 		{"id": "z1", "text": "Jetzt entscheiden die Gerichte, ob sie die Anklagen zulassen.", "pauseAfterMs": 50},
