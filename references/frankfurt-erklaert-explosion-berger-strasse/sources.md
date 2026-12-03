@@ -73,7 +73,7 @@ Kategorien im Bild: **BESTÄTIGTES EREIGNIS** · **OFFIZIELLER ERMITTLUNGSANSATZ
 
 - **Name des Lokals** (in der Polizeimeldung genannt) und Art des Geschäfts („Açai-Bar“ laut hessenschau-Sendezeile) – Schutz des Betriebs, keine exakte
   Tatort-Rekonstruktion; im Video nur „ein Lokal“ und eine abstrakte, als ILLUSTRATION gekennzeichnete Gastronomie-Fassade.
-- **Zeugenhinweis auf ein Fahrzeug** (heller SUV einer Marke) – keine Spekulation über Täter; Zeugentelefon nur in der TikTok-Beschreibung.
+- **Zeugenhinweis auf ein Fahrzeug** (heller SUV einer Marke) – keine Spekulation über Täter; Zeugentelefon auch in der TikTok-Beschreibung nicht genannt (Nummer nicht aus gesicherter Quelle geprüft) – dort Verweis auf die Polizeimeldung.
 - **Art des Sprengsatzes / technische Details** (hessenschau) – keine technischen Darstellungen, keine Tatmethoden.
 - Einzelheiten der September-Taten (Kiosk Sachsenhausen, Haustür Bockenheim, Bar/Café Offenbach, Shisha-Bar Zeil) und ihre genaue Zuordnung zu den
   „fünf“ – nur die Zahl laut Innenministerium und die Städte Frankfurt/Offenbach; nie als „fünf Anschläge einer Organisation“.
