@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertExplosionBerger
           - FrankfurtErklaertAchtPolizisten
           - FrankfurtErklaertSilvester
           - FrankfurtErklaert34Staedte
