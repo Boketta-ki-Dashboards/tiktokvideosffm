@@ -4,6 +4,11 @@ Format B „Frankfurt erklärt in 60 Sekunden“, verlängerte Sonderausgabe (In
 **Recherchestand 03.12.2026, 16:30 Uhr (MEZ).** Alle Zeiten MEZ. Abrufe über das Abruf-Werkzeug der Sitzung bzw. die Websuche; gesperrte
 Seiten wurden nicht umgangen (siehe „Nicht abrufbar“).
 
+**Nachkontrolle vor dem Render: 03.12.2026, ca. 16:50 Uhr** – Newsroom Polizeipräsidium Frankfurt (PP-NR) erneut abgerufen: neueste Meldung weiterhin
+„261203 - 1502“ (Vermisste Person Eschersheim, 15:41 Uhr); zur Explosion nur die Erstmeldung 1499 (10:15 Uhr) – **keine Folgemeldung, keine Festnahme,
+kein aktualisierter Zeugenaufruf**. Sprechertext und Bild bleiben unverändert. (Die Vorschau der Erstmeldung nennt den Namen des Lokals – weiterhin
+bewusst nicht verwendet, siehe unten.)
+
 Kategorien im Bild: **BESTÄTIGTES EREIGNIS** · **OFFIZIELLER ERMITTLUNGSANSATZ** · **HISTORISCHER ERMITTLUNGSFORTSCHRITT** · **BESTEHENDE MASSNAHME** ·
 **POLITISCHER VORSCHLAG** · **OFFENE FRAGE**.
 

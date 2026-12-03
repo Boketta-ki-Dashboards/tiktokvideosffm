@@ -26,9 +26,18 @@ export const enforceMaxFrames = (tl: Timeline, manifest: VoiceoverManifest, fps:
  * Timeline einer Kurzfolge – nie länger als 60 s (1.800 Frames bei 30 fps). Nur Folgen mit begründeter Ausnahme
  * (Informationsteil + Abo-Aufruf, siehe FORMAT.extendedMaxSeconds) übergeben `maxSeconds` bis 66, mit ausdrücklicher
  * Sonderausnahme des Kanalbetreibers (FORMAT.specialMaxSeconds) bis 75 – geprüft in tests/erklaert-format.test.ts.
+ * Verlängerte Sonderausgaben mit `edition` (ErklaertEpisode.edition, erstmals #25) bis FORMAT.editionMaxSeconds (80 s).
  */
-export const erklaertTimelineFor = (scenes: SceneSpec[], script: {tailMs: number; maxDurationMs?: number}, manifest: VoiceoverManifest, fps: number, maxSeconds: number = FORMAT.maxSeconds) => {
-	const max = Math.min(maxSeconds, FORMAT.specialMaxSeconds);
+export const erklaertTimelineFor = (
+	scenes: SceneSpec[],
+	script: {tailMs: number; maxDurationMs?: number},
+	manifest: VoiceoverManifest,
+	fps: number,
+	maxSeconds: number = FORMAT.maxSeconds,
+	/** Nur verlängerte Sonderausgaben, die es ausdrücklich setzen (ab #25): Obergrenze `FORMAT.editionMaxSeconds` statt 75 s – fertige Folgen unverändert. */
+	edition = false,
+) => {
+	const max = Math.min(maxSeconds, edition ? FORMAT.editionMaxSeconds : FORMAT.specialMaxSeconds);
 	return enforceMaxFrames(
 		buildTimeline({scenes, manifest, fps, tailMs: script.tailMs, maxDurationMs: Math.min(script.maxDurationMs ?? max * 1000, max * 1000)}),
 		manifest,

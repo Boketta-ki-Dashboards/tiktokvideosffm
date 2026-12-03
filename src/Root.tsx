@@ -301,12 +301,43 @@ import {
 	FrankfurtErklaertAchtPolizistenSzenenbilder,
 	SZENENBILDER as ACHT_SZENENBILDER,
 } from './videos/frankfurt-erklaert-acht-polizisten-anklage/FrankfurtErklaertAchtPolizistenOverlayCheck';
+import {
+	calculateErklaertExplosionMetadata,
+	erklaertExplosionDefaultProps,
+	erklaertExplosionSchema,
+	FrankfurtErklaertExplosionBerger,
+} from './videos/frankfurt-erklaert-explosion-berger-strasse/FrankfurtErklaertExplosionBerger';
+import {FrankfurtErklaertExplosionBergerCover} from './videos/frankfurt-erklaert-explosion-berger-strasse/FrankfurtErklaertExplosionBergerCover';
+import {FrankfurtErklaertExplosionBergerCoverVorschau} from './videos/frankfurt-erklaert-explosion-berger-strasse/FrankfurtErklaertExplosionBergerCoverVorschau';
+import {
+	FrankfurtErklaertExplosionBergerOverlayCheck,
+	FrankfurtErklaertExplosionBergerSourceCheck,
+	FrankfurtErklaertExplosionBergerSzenenbilder,
+	SZENENBILDER as EXPLOSION_SZENENBILDER,
+} from './videos/frankfurt-erklaert-explosion-berger-strasse/FrankfurtErklaertExplosionBergerOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #25 – Erneute Explosion Berger Straße / Violence as a Service (Recherchestand 03.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (edition) */}
+				<Composition
+					id="FrankfurtErklaertExplosionBerger"
+					component={FrankfurtErklaertExplosionBerger}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2400}
+					schema={erklaertExplosionSchema}
+					defaultProps={erklaertExplosionDefaultProps}
+					calculateMetadata={calculateErklaertExplosionMetadata}
+				/>
+				<Still id="FrankfurtErklaertExplosionBerger-Cover" component={FrankfurtErklaertExplosionBergerCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertExplosionBerger-CoverVorschau" component={FrankfurtErklaertExplosionBergerCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertExplosionBerger-OverlayCheck" component={FrankfurtErklaertExplosionBergerOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertExplosionBerger-QuellenCheck" component={FrankfurtErklaertExplosionBergerSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertExplosionBerger-Szenenbilder" component={FrankfurtErklaertExplosionBergerSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={EXPLOSION_SZENENBILDER.length} />
 				{/* Format B #24 – Acht Frankfurter Polizisten angeklagt (Recherchestand 02.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s */}
 				<Composition
 					id="FrankfurtErklaertAchtPolizisten"

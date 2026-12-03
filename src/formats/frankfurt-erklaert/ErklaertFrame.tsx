@@ -54,6 +54,11 @@ export type ErklaertEpisode = {
 	/** Nur mit begründeter Ausnahme in config/videos.json (Informationsteil + Abo-Aufruf): Gesamtgrenze bis 66 s. */
 	maxSeconds?: number;
 	/**
+	 * Verlängerte Sonderausgabe (`sonderausgabe` in config/videos.json): Timeline-Obergrenze FORMAT.editionMaxSeconds (80 s) statt 75 s.
+	 * Erstmals #25 (Info 70 s nach der Begrüßung + Intro + Kommentarfrage/Abo-Aufruf). Fertige Folgen ohne Feld bleiben unverändert.
+	 */
+	edition?: boolean;
+	/**
 	 * Quellenzeile UNTER den Untertiteln (dauerhaft ab #12 für alle NEUEN Folgen): kurze Quellen-Labels, die jeweils mit dem genannten
 	 * Sprechersegment wechseln (`from` = Segment-ID). Szenen zeichnen dann KEINE eigene `SourceBar` mehr. Fertige Folgen ohne Feld bleiben unverändert.
 	 */
@@ -63,7 +68,7 @@ export type ErklaertEpisode = {
 };
 
 /** Timeline einer Kurzfolge – nie länger als 60 s (Formatgrenze, siehe ./timeline.ts). */
-export const erklaertTimeline = (ep: ErklaertEpisode, manifest: VoiceoverManifest, fps: number) => erklaertTimelineFor(ep.scenes, ep.script, manifest, fps, ep.maxSeconds);
+export const erklaertTimeline = (ep: ErklaertEpisode, manifest: VoiceoverManifest, fps: number) => erklaertTimelineFor(ep.scenes, ep.script, manifest, fps, ep.maxSeconds, ep.edition ?? false);
 
 /**
  * Rahmen jeder „Frankfurt erklärt“-Folge: Szenen mit Übergängen an den Stimm-Schnitten, Format-Badge mit 60-s-Ring,

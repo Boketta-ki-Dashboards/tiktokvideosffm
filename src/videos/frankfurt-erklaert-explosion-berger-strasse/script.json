@@ -16,20 +16,20 @@
 	"segments": [
 		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
 		{"id": "e1", "text": "Schon wieder eine Explosion auf der Berger Straße: Nachts traf es ein Lokal im Nordend.", "pauseAfterMs": 50},
-		{"id": "e2", "text": "Laut Polizei: keine Verletzten, Scheibe und Mauersockel beschädigt, noch keine Festnahme.", "pauseAfterMs": 120},
+		{"id": "e2", "text": "Laut Polizei: keine Verletzten, Scheibe und Mauersockel beschädigt, noch keine Festnahme.", "pauseAfterMs": 70},
 		{"id": "s1", "text": "Dasselbe Lokal war schon im September Ziel einer ähnlichen Tat.", "pauseAfterMs": 50},
 		{"id": "s2", "text": "Laut Innenministerium gab es damals fünf Sprengstoffexplosionen im Rhein-Main-Gebiet.", "pauseAfterMs": 50},
-		{"id": "s3", "text": "Zwei Jugendliche wurden als Tatverdächtige festgenommen.", "pauseAfterMs": 120},
+		{"id": "s3", "text": "Zwei Jugendliche wurden als Tatverdächtige festgenommen.", "pauseAfterMs": 70},
 		{"id": "n1", "text": "Im November verhinderte die Polizei nach eigenen Angaben eine weitere Tat am selben Lokal.", "pauseAfterMs": 50},
-		{"id": "n2", "text": "Zwei Tatverdächtige, {17|siebzehn} und {20|zwanzig} Jahre alt, kamen in U-Haft.", "pauseAfterMs": 120},
+		{"id": "n2", "text": "Zwei Tatverdächtige, {17|siebzehn} und {20|zwanzig} Jahre alt, kamen in U-Haft.", "pauseAfterMs": 70},
 		{"id": "v1", "text": "Die Ermittler ordnen die Tat derzeit dem Phänomen Violence as a Service zu – Gewalt als Dienstleistung.", "pauseAfterMs": 50},
 		{"id": "v2", "text": "Kriminelle Auftraggeber werben dafür häufig gezielt junge Menschen an.", "pauseAfterMs": 50},
 		{"id": "v3", "text": "Den Angeworbenen drohen Verletzungen, Strafverfahren und eine verbaute Zukunft.", "pauseAfterMs": 50},
-		{"id": "v4", "text": "Hilfe gibt es bei Vertrauenspersonen, Beratungsstellen und der Polizei.", "pauseAfterMs": 120},
+		{"id": "v4", "text": "Hilfe gibt es bei Vertrauenspersonen, Beratungsstellen und der Polizei.", "pauseAfterMs": 70},
 		{"id": "m1", "text": "Laut Innenministerium gibt es in Hessen seit {2024|zweitausendvierundzwanzig} {117|hundertsiebzehn} Sachverhalte mit möglichem Bezug.", "pauseAfterMs": 50},
-		{"id": "m2", "text": "Stand Anfang Oktober: {31|einunddreißig} Taten bestätigt, {65|fünfundsechzig} noch in Prüfung.", "pauseAfterMs": 100},
-		{"id": "m3", "text": "Bei der Innenministerkonferenz in Hamburg fordert Hessen eine gemeinsame Strategie – Ergebnisse stehen aus.", "pauseAfterMs": 120},
-		{"id": "o1", "text": "Ob hinter der heutigen Explosion dieselben Auftraggeber stehen wie bei früheren Taten, müssen die Ermittlungen zeigen.", "pauseAfterMs": 300},
+		{"id": "m2", "text": "Stand Anfang Oktober: {31|einunddreißig} Taten bestätigt, {65|fünfundsechzig} noch in Prüfung.", "pauseAfterMs": 70},
+		{"id": "m3", "text": "Bei der Innenministerkonferenz in Hamburg fordert Hessen eine gemeinsame Strategie – Ergebnisse stehen aus.", "pauseAfterMs": 80},
+		{"id": "o1", "text": "Ob hinter der heutigen Explosion dieselben Auftraggeber stehen wie bei früheren Taten, müssen die Ermittlungen zeigen.", "pauseAfterMs": 40},
 		{"id": "cta", "text": "Habt ihr vorher schon einmal von Violence as a Service gehört? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
 	]
 }

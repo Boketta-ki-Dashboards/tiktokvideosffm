@@ -67,7 +67,7 @@ export const NOVEMBER = {
 export type TLItem = {date: string; title: string; sub: string; kind: Kategorie};
 /** Zeitleiste (Abschnitt 3): 17.09. → 17.11. → 19.11. → heute. */
 export const TIMELINE: TLItem[] = [
-	{date: '17.09.2026', title: 'Tat am selben Lokal', sub: 'eine von fünf Explosionen im September', kind: 'historisch'},
+	{date: '17.09.2026', title: 'Tat am selben Lokal', sub: 'eine von fünf im September', kind: 'historisch'},
 	{date: '17.11.2026', title: 'Tat laut Polizei verhindert', sub: 'Festnahme zweier Tatverdächtiger', kind: 'historisch'},
 	{date: '19.11.2026', title: 'U-Haft seit 18.11.', sub: 'Pressemitteilung der Polizei', kind: 'historisch'},
 	{date: '03.12.2026', title: 'Erneute Explosion', sub: 'bislang keine Festnahme', kind: 'ereignis'},
