@@ -711,6 +711,8 @@ export const StatistikScene: React.FC<SceneProps> = ({cues}) => {
 	const at65 = wordFrame(cues, '65', m2.from + 50);
 	const atPr = Math.max(at65 + 4, wordFrame(cues, 'Prüfung', at65 + 14) - 2);
 	const on = (a: number) => interpolate(frame, [a, a + 9], [0, 1], clamp);
+	// 117-Karte steht zuerst groß in der Bildmitte und rückt mit „Stand Anfang Oktober“ nach oben (kein leerer unterer Bildteil)
+	const lift = interpolate(frame, [atStand - 8, atStand + 8], [0, 1], {...clamp, easing: EASE_IN_OUT});
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<DocWorld seed="ex-st" tint="#1E2A70" />
@@ -722,7 +724,7 @@ export const StatistikScene: React.FC<SceneProps> = ({cues}) => {
 				</div>
 				<div style={{height: 4, borderRadius: 2, marginTop: 8, background: `linear-gradient(90deg, ${LG.amber}, ${withAlpha(LG.amber, 0)})`, width: `${100 * interpolate(frame, [0, 24], [0.1, 1], clamp)}%`}} />
 			</In>
-			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 470}}>
+			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 470 + 190 * (1 - lift)}}>
 				<StatCard value={STATISTIK.sachverhalte} label={STATISTIK.sachverhalteLabel.toUpperCase()} color={LG.amber} size={150} at={Math.max(2, Math.min(atSach - 16, 8))} to={at117 + 4} width={LAYOUT.width} note="Bekannt gewordene Fälle, Erfassung seit 2024" />
 			</div>
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 790, display: 'flex', justifyContent: 'space-between'}}>
@@ -785,7 +787,7 @@ export const ImkScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse 110% 60% at 50% 40%, #252A70 0%, #111444 52%, #060920 100%)'}} />
 			<Stars seed="ex-imk" n={30} height={400} />
 			<GermanyPlane camera={cam} anchor={DE_ANCHOR} markers={markers} glow={1} stateBorders={0.3} overlay={<HessenHamburgOverlay hessen={on(0)} arc={interpolate(frame, [atHam - 6, atHam + 14], [0, 1], {...clamp, easing: EASE_OUT})} hamburg={on(atHam)} />} />
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.75) 0%, rgba(6,8,24,0.15) 22%, rgba(6,8,24,0.1) 40%, rgba(6,8,24,0.75) 52%, rgba(6,8,24,0.9) 100%)'}} />
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.75) 0%, rgba(6,8,24,0.15) 22%, rgba(6,8,24,0.1) 40%, rgba(6,8,24,0.6) 52%, rgba(6,8,24,0.72) 100%)'}} />
 			<SceneTag text="INNENMINISTERKONFERENZ" color={LG.frankfurt} icon="users" />
 			<In at={atImk} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
 				<div style={{padding: '8px 18px', borderRadius: 16, background: 'rgba(8,10,28,0.94)', border: `3px solid ${LG.frankfurt}`, textAlign: 'center'}}>
@@ -800,11 +802,11 @@ export const ImkScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 				</div>
 			</In>
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 906, display: 'flex', gap: 12}}>
-				<In at={Math.max(atFord + 2, atStrat - 10)} dy={20} style={{position: 'relative', width: 390}}>
+				<In at={8} dy={20} style={{position: 'relative', width: 390}}>
 					<Panel color={KAT_COLOR.massnahme} style={{padding: '10px 12px', display: 'flex', flexDirection: 'column', gap: 6}}>
 						<KatChip kind="massnahme" text="BESTEHT BEREITS" size={18} />
 						{MASSNAHMEN.map((m, i) => (
-							<MeasureRow key={m.title} title={m.title} sub={m.sub} color={KAT_COLOR.massnahme} on={on(Math.max(atFord + 2, atStrat - 10) + 4 + i * 4)} icon="shield" />
+							<MeasureRow key={m.title} title={m.title} sub={m.sub} color={KAT_COLOR.massnahme} on={on(12 + i * 5)} icon="shield" />
 						))}
 					</Panel>
 				</In>
