@@ -147,7 +147,14 @@ Vergangene Einträge gefüllt, künftige gestrichelt mit „ANGEKÜNDIGT“ – 
 - **tagesschau.de, fr.de, FFH, WELT:** für automatisierte Abrufe gesperrt (wie in #23–#25).
 - **demokrateam.org:** nur als Suchtreffer gesehen, nicht als Beleg verwendet.
 
-## Nachkontrolle
+## Nachkontrolle (04.12.2026, 21:32–21:34 Uhr, vor dem finalen Render)
 
-- Vor dem finalen Render: erneuter Abruf von genz-regelt.de (Städtezahl, Frankfurt-Eintrag, FAQ), gen-aufbruch.de (Frankfurt-Eintrag), Polizei-Newsroom und
-  Innenministerium. Ergebnis wird hier mit Uhrzeit nachgetragen.
+- **genz-regelt.de:** HTTP 403 (Bot-Schutz) beim erneuten Abruf um 21:32 Uhr – **nicht umgangen**, keine weiteren Unterseiten abgefragt. Maßgeblich bleibt der
+  eigene Abruf von 20:47/20:48 Uhr (35 Städte, Frankfurt ohne Treffpunkt/Uhrzeit, Hinweis „hauptverantwortlich“ nicht mehr vorhanden). Eine spätere Änderung
+  der Website kann deshalb nicht ausgeschlossen werden; im Video steht „Stand: 04.12.2026“.
+- **gen-aufbruch.de:** 21:33 Uhr, HTTP 200, Seite **byte-identisch** mit dem Abruf von 20:49 Uhr (keine neue Pressemitteilung, Frankfurt-Eintrag unverändert).
+- **Polizei Frankfurt (Presseportal, Newsroom 4970):** 21:33 Uhr, neueste Meldung weiterhin 261204-1505 (12:58 Uhr, Kiosk Sachsenhausen); keine Meldung zur
+  Konferenz am 05.12. oder zum 12.12.
+- **Hessisches Innenministerium (Presse):** 21:33 Uhr, neueste Meldung „IMK fordert volle Finanzierung neuer Aufgaben“ (04.12.2026); keine Mitteilung zur
+  Konferenz oder zum 12.12.
+- **Ergebnis:** keine inhaltliche Änderung gegenüber dem Recherchestand 20:50 Uhr; Ton, Bild und Caption bleiben unverändert.

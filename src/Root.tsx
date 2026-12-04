@@ -315,12 +315,43 @@ import {
 	FrankfurtErklaertExplosionBergerSzenenbilder,
 	SZENENBILDER as EXPLOSION_SZENENBILDER,
 } from './videos/frankfurt-erklaert-explosion-berger-strasse/FrankfurtErklaertExplosionBergerOverlayCheck';
+import {
+	calculateErklaertKonferenzMetadata,
+	erklaertKonferenzDefaultProps,
+	erklaertKonferenzSchema,
+	FrankfurtErklaertGenZKonferenz,
+} from './videos/frankfurt-erklaert-genz-konferenz/FrankfurtErklaertGenZKonferenz';
+import {FrankfurtErklaertGenZKonferenzCover} from './videos/frankfurt-erklaert-genz-konferenz/FrankfurtErklaertGenZKonferenzCover';
+import {FrankfurtErklaertGenZKonferenzCoverVorschau} from './videos/frankfurt-erklaert-genz-konferenz/FrankfurtErklaertGenZKonferenzCoverVorschau';
+import {
+	FrankfurtErklaertGenZKonferenzOverlayCheck,
+	FrankfurtErklaertGenZKonferenzSourceCheck,
+	FrankfurtErklaertGenZKonferenzSzenenbilder,
+	SZENENBILDER as KONFERENZ_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-konferenz/FrankfurtErklaertGenZKonferenzOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #26 – Gen Z regelt: Bundesweite Konferenz in Frankfurt / Generation Aufbruch (Recherchestand 04.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (edition) */}
+				<Composition
+					id="FrankfurtErklaertGenZKonferenz"
+					component={FrankfurtErklaertGenZKonferenz}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2400}
+					schema={erklaertKonferenzSchema}
+					defaultProps={erklaertKonferenzDefaultProps}
+					calculateMetadata={calculateErklaertKonferenzMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZKonferenz-Cover" component={FrankfurtErklaertGenZKonferenzCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZKonferenz-CoverVorschau" component={FrankfurtErklaertGenZKonferenzCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZKonferenz-OverlayCheck" component={FrankfurtErklaertGenZKonferenzOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZKonferenz-QuellenCheck" component={FrankfurtErklaertGenZKonferenzSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZKonferenz-Szenenbilder" component={FrankfurtErklaertGenZKonferenzSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={KONFERENZ_SZENENBILDER.length} />
 				{/* Format B #25 – Erneute Explosion Berger Straße / Violence as a Service (Recherchestand 03.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (edition) */}
 				<Composition
 					id="FrankfurtErklaertExplosionBerger"
