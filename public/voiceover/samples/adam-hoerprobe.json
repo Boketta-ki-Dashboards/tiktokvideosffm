@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Schon wieder eine Explosion auf der Berger Straße im Nordend. Die Ermittler ordnen die Tat derzeit dem Phänomen Violence as a Service zu – Gewalt als Dienstleistung. Laut Innenministerium gibt es in Hessen seit {2024|zweitausendvierundzwanzig} {117|hundertsiebzehn} Sachverhalte mit möglichem Bezug. Habt ihr vorher schon einmal von Violence as a Service gehört? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
-	"sampleFrom": "frankfurt-erklaert-explosion-berger-strasse",
+	"text": "{Ewa|Eywa}, Frankfurt! {Gen Z regelt|Dschen Zett regelt} kündigt für morgen eine bundesweite Konferenz in Frankfurt-Bockenheim an. Auch Erfahrungen, die die Initiative als Repression bezeichnet, sollen Thema sein. Dazu kommt Generation Aufbruch. Bundesweit nennt die Website inzwischen {35|fünfunddreißig} Städte, zuletzt waren es {34|vierunddreißig}, ursprünglich {73|dreiundsiebzig}. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-genz-konferenz",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 428,
-	"cacheKey": "f9e2de5a1a57c80235e6",
-	"durationSeconds": 22.608
+	"characters": 411,
+	"cacheKey": "e987aed16b0acda5f6d0",
+	"durationSeconds": 22.704
 }
