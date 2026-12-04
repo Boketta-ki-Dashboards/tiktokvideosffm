@@ -295,6 +295,11 @@ Cloudbasiertes Produktionssystem für animierte TikTok-Erklärvideos (Nachrichte
     Daten aus EINER Datei je Folge (z. B. `data/staedte.ts`), die auch die Stadtszenen lesen. Aufbau ≤ 1,7 s, danach ≥ 4 s völlig ruhig (Pausierbild).
     Optionaler Export als Infografik-PNG: Komposition `<Name>-Infografik` (exakt ein Videoframe) + `infografikName` in `config/videos.json` →
     Workflow legt `<infografikName>.png` ins Artefakt.
+  - **Symbolischer Konferenz-/Workshop-Saal (ab #26, wiederverwendbar):** `src/formats/frankfurt-erklaert/visuals/ConferenceRoom.tsx` – vollflächiges SVG
+    (1080 × 1920) in echter Perspektive (`CONF_ROOM`, `conferenceProject`), vier Themeninseln `CONF_STATIONS` mit Flipchart, Tisch, Stühlen und gesichtslosen
+    Figuren, Projektionsfläche, Fensterband mit Skyline; Kamera `cam {x, z}` (Dolly), `focus` hebt eine Insel hervor, `people` steuert die Belegung (keine
+    Teilnehmerzahl!). `conferencePoint(cam, i)` liefert den Bildpunkt einer Insel für Leitlinien von 2D-Karten. Nahbereich wird ausgeblendet (`NEAR_CULL`).
+    Immer als „SYMBOLISCHE DARSTELLUNG“ kennzeichnen – kein echter Raum, keine realen Personen.
   - **60-s-Grenze vierfach geprüft:**
     1. `enforceMaxFrames` (`src/formats/frankfurt-erklaert/timeline.ts`) kürzt automatisch den stummen Nachlauf bzw. bricht ab, wenn schon die Stimme
        zu lang ist (mit Angabe, um wie viel gekürzt werden muss).

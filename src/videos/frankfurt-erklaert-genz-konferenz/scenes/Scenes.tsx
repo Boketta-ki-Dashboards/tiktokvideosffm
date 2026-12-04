@@ -213,7 +213,7 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 	const morphAt = k1.from - 4;
 	const morph = interpolate(frame, [morphAt, morphAt + 14], [0, 1], clamp);
 	const meta = interpolate(frame, [k1.from - 10, k1.from], [1, 0], clamp);
-	const after = frame >= morphAt + 10;
+	const after = frame >= morphAt + 8;
 	const atMorgen = Math.max(morphAt + 10, wordFrame(cues, 'morgen', k1.from + 40) - 6);
 	const atBund = Math.max(atMorgen + 6, wordFrame(cues, 'bundesweite', k1.from + 54) - 4);
 	const atBock = Math.max(atBund + 8, wordFrame(cues, 'Frankfurt-Bockenheim', k1.from + 84) - 4);
@@ -244,7 +244,7 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 			{after ? (
 				<>
 					<SceneTag text="ANGEKÜNDIGT · 05.12." color={KAT_COLOR.ankuendigung} icon="megaphone" />
-					<In at={morphAt + 10} dy={20} style={{left: 0, width: 1080, top: 376, display: 'flex', justifyContent: 'center'}}>
+					<In at={morphAt + 8} dy={20} style={{left: 0, width: 1080, top: 376, display: 'flex', justifyContent: 'center'}}>
 						<div style={{display: 'flex', alignItems: 'center', gap: 12, padding: '8px 22px', borderRadius: 18, background: 'rgba(8,10,28,0.92)', border: `3px solid ${YELLOW}`}}>
 							<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 40, color: YELLOW, letterSpacing: 1}}>GEN Z REGELT</span>
 						</div>
@@ -533,7 +533,7 @@ export const VergleichScene: React.FC<SceneProps> = ({cues}) => {
 	const nR = R.tatsaechlich / RUECKBLICK.proSymbol;
 	const shownL = interpolate(frame, [atKund + 4, at30 + 2], [0, nL], clamp);
 	const shownR = interpolate(frame, [atZug + 2, at1000 + 4], [0, nR], {...clamp, easing: EASE_OUT});
-	const Side: React.FC<{wer: string; was: string; ort: string; value: number; prefix: string; at: number; to: number; shown: number; n: number; children?: React.ReactNode}> = ({wer, was, ort, value, prefix, at, to, shown, n, children}) => (
+	const Side: React.FC<{wer: string; was: string; ort: string; value: number; prefix: string; at: number; to: number; shown: number; n: number; slots?: number; children?: React.ReactNode}> = ({wer, was, ort, value, prefix, at, to, shown, n, slots = 0, children}) => (
 		<Panel color={col} style={{width: 421, height: 700, boxSizing: 'border-box', padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 10}}>
 			<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 27, lineHeight: 1.05, color: COLORS.text}}>{wer}</span>
 			<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: COLORS.textMuted}}>{`${was} · ${ort}`}</span>
@@ -541,7 +541,7 @@ export const VergleichScene: React.FC<SceneProps> = ({cues}) => {
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 32, color: COLORS.textMuted}}>{prefix}</span>
 				<Extruded text={de(count(frame, value, at, to))} size={104} color="#FFFFFF" side="#3A3478" depth={9} glow={0.2} />
 			</div>
-			<PersonGrid n={n} shown={shown} cols={10} size={30} color={withAlpha('#DCD3FF', 0.92)} gap={8} />
+			<PersonGrid n={n} shown={shown} cols={10} size={30} color={withAlpha('#DCD3FF', 0.92)} gap={8} slots={slots} />
 			{children}
 		</Panel>
 	);
@@ -568,7 +568,7 @@ export const VergleichScene: React.FC<SceneProps> = ({cues}) => {
 					</Side>
 				</In>
 				<In at={4} dx={30} dy={0} style={{position: 'relative'}}>
-					<Side wer={R.wer} was={R.was} ort={R.ort} value={R.tatsaechlich} prefix="rund" at={atZug} to={at1000 + 4} shown={shownR} n={nR} />
+					<Side wer={R.wer} was={R.was} ort={R.ort} value={R.tatsaechlich} prefix="rund" at={atZug} to={at1000 + 4} shown={shownR} n={nR} slots={0.35 * interpolate(frame, [4, 18], [0, 1], clamp)} />
 				</In>
 			</div>
 			<SmallNote text={`1 Symbol ≈ ${RUECKBLICK.proSymbol} Personen (symbolisch)`} top={1096} />
@@ -836,8 +836,8 @@ export const FrankfurtScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 	const on = (a: number) => interpolate(frame, [a, a + 9], [0, 1], clamp);
 	// Linkes Fenster zuerst mittig, rückt mit Generation Aufbruch nach links (kein leerer Bildteil)
 	const shift = interpolate(frame, [atGen - 6, atGen + 12], [0, 1], {...clamp, easing: EASE_IN_OUT});
-	const leftX = interpolate(shift, [0, 1], [(1080 - 520) / 2, LAYOUT.left]);
-	const leftW = 520 - 100 * shift;
+	const leftX = interpolate(shift, [0, 1], [(1080 - 600) / 2, LAYOUT.left]);
+	const leftW = 600 - 180 * shift;
 	const strike = interpolate(frame, [atNicht - 2, atNicht + 10], [0, 1], {...clamp, easing: EASE_OUT});
 	const drift = interpolate(frame, [0, durationInFrames], [0, -40], clamp);
 	const G = FRANKFURT_1212.genz;
@@ -845,10 +845,10 @@ export const FrankfurtScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="kf-ff" />
-			<div style={{position: 'absolute', left: -150 + drift, top: 760, opacity: 0.45}}>
+			<div style={{position: 'absolute', left: -150 + drift, top: 560, opacity: 0.85}}>
 				<FrankfurtSkyline width={1400} litRatio={0.45} />
 			</div>
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.8) 0%, rgba(6,8,24,0.45) 40%, rgba(6,8,24,0.9) 100%)'}} />
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 30% at 50% 40%, rgba(255,200,87,0.12) 0%, rgba(0,0,0,0) 70%), linear-gradient(rgba(6,8,24,0.72) 0%, rgba(6,8,24,0.2) 28%, rgba(6,8,24,0.3) 58%, rgba(6,8,24,0.85) 100%)'}} />
 			<SceneTag text={FRANKFURT_1212.stand} color={YELLOW} icon="info" />
 			<In at={0} dy={14} style={{left: LAYOUT.left, width: LAYOUT.width, top: 368, display: 'flex', justifyContent: 'center'}}>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 44, color: COLORS.text, letterSpacing: 0.5, textShadow: '0 6px 20px rgba(0,0,0,0.9)'}}>{FRANKFURT_1212.titel}</span>

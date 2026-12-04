@@ -200,13 +200,16 @@ export const PersonDot: React.FC<{size: number; color: string; o?: number}> = ({
 );
 
 /** Raster aus `n` Personensymbolen, `shown` (0…n) erscheinen nacheinander. */
-export const PersonGrid: React.FC<{n: number; shown: number; cols: number; size: number; color: string; gap?: number}> = ({n, shown, cols, size, color, gap = 4}) => (
+export const PersonGrid: React.FC<{n: number; shown: number; cols: number; size: number; color: string; gap?: number; slots?: number}> = ({n, shown, cols, size, color, gap = 4, slots = 0}) => (
 	<div style={{display: 'grid', gridTemplateColumns: `repeat(${cols}, ${size}px)`, gap}}>
 		{new Array(n).fill(0).map((_, i) => {
 			const o = Math.max(0, Math.min(1, shown - i));
 			return (
-				<div key={i} style={{opacity: o, scale: String(0.4 + 0.6 * o)}}>
-					<PersonDot size={size} color={color} />
+				<div key={i} style={{position: 'relative', width: size, height: size}}>
+					{slots > 0 && o < 1 ? <div style={{position: 'absolute', inset: size * 0.12, borderRadius: size, border: `1.5px dashed ${color}`, opacity: slots * (1 - o)}} /> : null}
+					<div style={{position: 'absolute', inset: 0, opacity: o, scale: String(0.4 + 0.6 * o)}}>
+						<PersonDot size={size} color={color} />
+					</div>
 				</div>
 			);
 		})}
