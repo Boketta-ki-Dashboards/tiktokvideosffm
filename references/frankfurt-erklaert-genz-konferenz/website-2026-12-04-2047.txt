@@ -1,0 +1,59 @@
+# Website „Gen Z regelt“ (https://genz-regelt.de/), Abruf 04.12.2026, 20:47 Uhr MEZ – HTTP 200, 187511 Byte; Seitencode javascript/script.js?v=193 (HTTP 200, 150.883 Byte, 20:47 Uhr); karten.json (HTTP 200, 4.088 Byte, 20:48 Uhr)
+# Auszüge (HTML → Text, wörtlich), nur zur Dokumentation; Seite selbst nicht eingebettet. Links (Telegram, Spenden, Petition, Tickets) bewusst nicht wiedergegeben.
+
+<title>: Gen Z regelt – Generation Z steht auf: Protest am 12.12. in 35 Städten
+„Menschen waren schon auf der Straße“
+„Samstag, 12. Dezember 2026“
+„Live-Abstimmung · Samstag, 12.12.“
+„Zusagen auf der Website.“
+„Der Protest läuft in 35 Städten. Vielleicht ist eine in deiner Nähe dabei.“
+„Die Demos organisieren Menschen und Gruppen vor Ort selbst, wir unterstützen sie dabei. Tipp auf das „i“ neben einem Filter, dann siehst du, wer dahintersteht und was die Gruppe macht.“
+„Städte, die sich der Initiative Gen Z regelt angeschlossen haben. Wir unterstützen die Demos, für Inhalt und Organisation vor Ort sind wir nicht zuständig.“
+„Wer organisiert den Protest?“
+„Gen Z regelt (auch GenZregelt oder #genzregelt), eine überparteiliche Initiative der Generation Z. Die Städte haben sich der Initiative angeschlossen, die Demos dort organisieren Menschen und Gruppen vor Ort selbst. Wir unterstützen sie dabei, für Inhalt und Organisation vor Ort sind wir nicht zuständig. Wer diese Seite betreibt, steht im Impressum.“
+„Am Samstag, dem 12. Dezember 2026. Treffpunkte und Uhrzeiten stehen noch nicht fest. Sobald es sie gibt, stehen sie bei deiner Stadt, bis dahin steht dort „Standort folgt“. Sag trotzdem schon jetzt, in welcher Stadt du dabei bist.“
+„Karte von Deutschland nach Bundesländern. Die Zahl im Kreis zeigt, wie viele Einträge es im Bundesland gibt. Tipp auf ein Bundesland, dann siehst du die Städte.“
+Telegram-Gruppen (nur Namen): Telegram-Gruppe Berlin, Telegram-Gruppe Frankfurt, Telegram-Gruppe Köln, Telegram-Gruppe München
+NICHT mehr vorhanden (Vergleich 30.11.2026, 14:59 Uhr): Legende „Orange: Städte, die wir als GenZ hauptverantwortlich betreuen“, Liste „Unsere 4 Städte / Hier organisiert Gen Z regelt Inhalte und Ablauf“, FAQ-Satz „In Berlin, Frankfurt am Main, München und Köln sind wir hauptverantwortlich für Inhalte und Organisation“; im Seitencode kein Feld lead mehr bei den Städten.
+
+# Städteliste für den 12.12.2026 (script.js?v=193, CITIES, Reihenfolge wie im Code): 35 Einträge
+berlin | Berlin | BE | Standort folgt | 52.5219,13.4132
+frankfurt | Frankfurt am Main | HE | Standort folgt | 50.1083,8.6975
+hamburg | Hamburg | HH | Standort folgt | 53.553,9.9928
+muenchen | München | BY | Standort folgt | 48.15065,11.58035
+koeln | Köln | NW | Standort folgt | 50.943,6.9644
+hannover | Hannover | NI | Standort folgt | 52.3731,9.74015
+dortmund | Dortmund | NW | Platz der Alten Synagoge | 51.5119,7.4629 | ab 15 Uhr
+essen | Essen | NW | Standort folgt | 51.4565,7.01103
+stuttgart | Stuttgart | BW | Standort folgt | 48.77855,9.17991
+bremen | Bremen | HB | Standort folgt | 53.07556,8.80694
+nuernberg | Nürnberg | BY | Standort folgt | 49.4487,11.0768
+dresden | Dresden | SN | Standort folgt | 51.05403,13.73603
+leipzig | Leipzig | SN | Standort folgt | 51.33917,12.38083
+duesseldorf | Düsseldorf | NW | Standort folgt | 51.21972,6.79417
+bonn | Bonn | NW | Standort folgt | 50.73262,7.10453
+freiburg | Freiburg | BW | Standort folgt | 47.99523,7.8459
+mainz | Mainz | RP | Standort folgt | 49.99882,8.27163
+magdeburg | Magdeburg | ST | Standort folgt | 52.13,11.629
+erfurt | Erfurt | TH | Standort folgt | 50.97694,11.02389
+karlsruhe | Karlsruhe | BW | Standort folgt | 49.0113,8.3988
+ulm | Ulm | BW | Standort folgt | 48.39915,9.9884
+aachen | Aachen | NW | Standort folgt | 50.77445,6.08697
+mannheim | Mannheim | BW | Standort folgt | 49.4841,8.4757
+chemnitz | Chemnitz | SN | Standort folgt | 50.8386,12.9232
+loerrach | Lörrach | BW | Standort folgt | 47.615,7.663
+augsburg | Augsburg | BY | Standort folgt | 48.3668,10.8985
+goettingen | Göttingen | NI | Standort folgt | 51.5334,9.9356
+wuppertal | Wuppertal | NW | Standort folgt | 51.2562,7.1508
+duisburg | Duisburg | NW | Standort folgt | 51.4344,6.7623
+regensburg | Regensburg | BY | Standort folgt | 49.0197,12.0953
+gladbeck | Gladbeck | NW | Standort folgt | 51.5713,6.9877
+kiel | Kiel | SH | Standort folgt | 54.3205,10.13
+kassel | Kassel | HE | Standort folgt | 51.3132,9.493
+bielefeld | Bielefeld | NW | Standort folgt | 52.02325,8.53333
+wuerzburg | Würzburg | BY | Hauptbahnhof | 49.80177,9.93573 | ab 15 Uhr
+
+# karten.json, Liste „treffen“ (Kartenfilter „Offene Treffen“; Kategorie-Text im Seitencode: „Treffen, zu denen alle kommen können: reden, planen, Leute kennenlernen.“)
+{"stadt": "frankfurt", "name": "Offenes Treffen Frankfurt", "info": "Samstag, 5.12., 8 bis 17:30 Uhr · Hinterhof, Leipziger Straße 91", "name_en": "Open meeting Frankfurt", "info_en": "Saturday, 5 Dec, 8 am to 5:30 pm · backyard, Leipziger Straße 91", "name_fr": "Réunion ouverte à Francfort", "info_fr": "Samedi 5 déc., de 8 h à 17 h 30 · arrière-cour, Leipziger Straße 91", "name_es": "Reunión abierta en Fráncfort", "info_es": "Sábado, 5 dic., de 8:00 a 17:30 · patio trasero, Leipziger Straße 91"}
+Weitere Listen: schulis 0, studis 0, punkt12 1 (Berlin, anderes Bündnis), widersetzen 1 (Magdeburg, anderes Bündnis), chor 0, support 0.
+Keine Erwähnung von „Generation Aufbruch“/„gen-aufbruch“, „Konferenz“, „Café Exzess“ oder „Bockenheim“ in Seite, script.js oder karten.json.

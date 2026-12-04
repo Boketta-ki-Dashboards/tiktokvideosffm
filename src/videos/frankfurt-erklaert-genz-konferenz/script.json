@@ -9,7 +9,10 @@
 	"voice": {
 		"engine": "elevenlabs",
 		"profile": "kurzformat-60",
-		"trim": {"mode": "letters", "maxInnerGapMs": 280},
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
 		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#25). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. „Gen Z regelt“ nur am Satzanfang gesprochen (#16/#19: sicher erkannt; #22: mitten im Satz nicht erkannt). Auftrag 04.12.2026: Informationsteil bis 70 s (verlängerte Sonderausgabe) + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). Recherchestand 04.12.2026."
 	},
 	"sampleText": "Ewa, Frankfurt! {Gen Z regelt|Dschen Zett regelt} kündigt für morgen eine bundesweite Konferenz in Frankfurt-Bockenheim an. Auch Erfahrungen, die die Initiative als Repression bezeichnet, sollen Thema sein. Dazu kommt Generation Aufbruch. Bundesweit nennt die Website inzwischen {35|fünfunddreißig} Städte, zuletzt waren es {34|vierunddreißig}, ursprünglich {73|dreiundsiebzig}. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
@@ -25,10 +28,10 @@
 		{"id": "a1", "text": "Dazu kommt Generation Aufbruch: Am {18. November|achtzehnten November} erklärte sie ihren Anschluss an die Bundesbewegung.", "pauseAfterMs": 50},
 		{"id": "a2", "text": "Eine Bestätigung der Bundesinitiative fanden wir auf deren Website nicht.", "pauseAfterMs": 50},
 		{"id": "a3", "text": "Generation Aufbruch tritt weiter mit eigener Website auf.", "pauseAfterMs": 80},
-		{"id": "z1", "text": "Bundesweit nennt die Website inzwischen {35|fünfunddreißig} Städte, zuletzt waren es {34|vierunddreißig}, ursprünglich {73|dreiundsiebzig}.", "pauseAfterMs": 50},
-		{"id": "z2", "text": "Für Frankfurt nennt sich die Initiative dort nicht mehr hauptverantwortlich.", "pauseAfterMs": 50},
-		{"id": "f1", "text": "Treffpunkt und Uhrzeit fehlen weiterhin.", "pauseAfterMs": 50},
-		{"id": "f2", "text": "Generation Aufbruch kündigt dagegen bereits eine Laufdemo mit Treffpunkt und Uhrzeit an.", "pauseAfterMs": 80},
+		{"id": "z1", "text": "Bundesweit nennt die Website inzwischen {35|fünfunddreißig} Städte, zuvor waren es {34|vierunddreißig}, davor {73|dreiundsiebzig}.", "pauseAfterMs": 50},
+		{"id": "f1", "text": "Für Frankfurt fehlen dort weiterhin Treffpunkt und Uhrzeit.", "pauseAfterMs": 50},
+		{"id": "f2", "text": "Dass die Initiative Frankfurt selbst organisiert, steht dort nicht mehr.", "pauseAfterMs": 50},
+		{"id": "f3", "text": "Generation Aufbruch kündigt dagegen bereits eine Laufdemo mit Treffpunkt und Uhrzeit an.", "pauseAfterMs": 80},
 		{"id": "o1", "text": "Ob beide dieselbe Demo planen, ist offen. Eine öffentliche Bestätigung von Behörden fanden wir bisher nicht.", "pauseAfterMs": 40},
 		{"id": "cta", "text": "Welche Fragen sind für euch vor dem {12. Dezember|zwölften Dezember} noch offen? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
 	]
