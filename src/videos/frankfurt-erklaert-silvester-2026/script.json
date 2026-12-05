@@ -1,0 +1,33 @@
+{
+	"videoId": "frankfurt-erklaert-silvester-2026",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 75000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {"mode": "letters", "maxInnerGapMs": 280},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#22). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 01.12.2026: 60 s reine Informationszeit + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). Recherchestand 01.12.2026, 12:30 Uhr."
+	},
+	"sampleText": "Ewa, Frankfurt! Silvester kommt genau zwei Monate nach den Halloween-Ausschreitungen. Neu ist das Mainufer: beidseitig vom Holbeinsteg bis zur Alten Brücke, samt Eisernem Steg und Untermainbrücke. Dazu wie bisher Zeil, Hauptwache und Konstablerwache. Feuerwerk der Kategorie {F2|F zwei}. {73|Dreiundsiebzig} Festnahmen. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "e1", "text": "Silvester kommt genau zwei Monate nach den Halloween-Ausschreitungen – und Frankfurt weitet seine Feuerwerksverbotszonen aus.", "pauseAfterMs": 100},
+		{"id": "h1", "text": "An Halloween wurden laut Innenminister {181|hunderteinundachtzig} Polizisten verletzt, Geschäfte beschädigt, einige geplündert.", "pauseAfterMs": 50},
+		{"id": "h2", "text": "Die Polizei ermittelte fast hundert Tatverdächtige.", "pauseAfterMs": 100},
+		{"id": "b1", "text": "Schon letztes Silvester waren laut Polizei über {700|siebenhundert} Kräfte im Einsatz.", "pauseAfterMs": 50},
+		{"id": "b2", "text": "Vorläufige Bilanz: rund {700|siebenhundert} Kontrollen, {200|zweihundert} Platzverweise, {73|dreiundsiebzig} Festnahmen.", "pauseAfterMs": 100},
+		{"id": "v1", "text": "Die neuen Zonen stehen allerdings schon seit September fest – also vor Halloween.", "pauseAfterMs": 50},
+		{"id": "v2", "text": "Grund laut Stadt: große Menschenmengen und Angriffe mit Pyrotechnik auf Einsatzkräfte.", "pauseAfterMs": 50},
+		{"id": "v3", "text": "Neu ist das Mainufer: beidseitig vom Holbeinsteg bis zur Alten Brücke, samt Eisernem Steg und Untermainbrücke.", "pauseAfterMs": 50},
+		{"id": "v4", "text": "Dazu wie bisher Zeil, Hauptwache und Konstablerwache.", "pauseAfterMs": 50},
+		{"id": "v5", "text": "Von {20|zwanzig} bis {6 Uhr|sechs Uhr} ist dort Feuerwerk der Kategorie {F2|F zwei} verboten – auch offen bereithalten.", "pauseAfterMs": 100},
+		{"id": "m1", "text": "Die Polizei will verstärkt kontrollieren, das Innenministerium kündigt erneut einen Großeinsatz an.", "pauseAfterMs": 50},
+		{"id": "m2", "text": "Wegen Sperrungen am Main rät die Stadt zu Bus und Bahn.", "pauseAfterMs": 100},
+		{"id": "a1", "text": "Wie voll es wird und wie die Nacht verläuft, bleibt abzuwarten.", "pauseAfterMs": 100},
+		{"id": "cta", "text": "Findet ihr die erweiterten Verbotszonen sinnvoll? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

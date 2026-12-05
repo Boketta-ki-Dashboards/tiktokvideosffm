@@ -1,0 +1,20 @@
+{
+	"text": "{Ewa|Eywa}, Frankfurt! Ein Fanzine aus der Fankurve. Das Spiel gegen {PAOK|Pa-Ok} Saloniki. Das Spiel gegen {PAOK|Paók} Saloniki. Das Spiel gegen {PAOK|Pa ock} Saloniki.",
+	"sampleFrom": "frankfurt-erklaert-eintracht-fanzine",
+	"provider": "elevenlabs",
+	"name": "Adam - Dominant, Firm",
+	"voiceId": "pNInz6obpgDQGcFmaJgB",
+	"category": "premade",
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"characters": 142,
+	"cacheKey": "f3bc27f7e0701d40c007",
+	"durationSeconds": 9.288
+}
