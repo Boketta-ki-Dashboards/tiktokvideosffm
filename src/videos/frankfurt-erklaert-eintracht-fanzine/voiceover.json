@@ -1,0 +1,1276 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-eintracht-fanzine",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-eintracht-fanzine/voiceover-adam.mp3",
+	"durationMs": 66218,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "e1",
+			"startMs": 1302,
+			"endMs": 4686,
+			"hash": "c31994422ff7b8ec4244"
+		},
+		{
+			"id": "e2",
+			"startMs": 4736,
+			"endMs": 8225,
+			"hash": "99ce747bbc79d6aed8f9"
+		},
+		{
+			"id": "s1",
+			"startMs": 8305,
+			"endMs": 17158,
+			"hash": "9f06359b729ed3979226"
+		},
+		{
+			"id": "f1",
+			"startMs": 17238,
+			"endMs": 24550,
+			"hash": "1d096f8233b694df7507"
+		},
+		{
+			"id": "f2",
+			"startMs": 24600,
+			"endMs": 29691,
+			"hash": "fd981e1c0129af129b65"
+		},
+		{
+			"id": "v1",
+			"startMs": 29771,
+			"endMs": 36419,
+			"hash": "0e7cc18f836ebd221fee"
+		},
+		{
+			"id": "v2",
+			"startMs": 36469,
+			"endMs": 40178,
+			"hash": "b372ac60bcaa20fbaef8"
+		},
+		{
+			"id": "a1",
+			"startMs": 40258,
+			"endMs": 44838,
+			"hash": "bf1d82de6ee03ff19271"
+		},
+		{
+			"id": "a2",
+			"startMs": 44888,
+			"endMs": 47402,
+			"hash": "eb272a3745a8cc8f3f90"
+		},
+		{
+			"id": "g1",
+			"startMs": 47482,
+			"endMs": 52910,
+			"hash": "828710e3f51fe60418a5"
+		},
+		{
+			"id": "g2",
+			"startMs": 52960,
+			"endMs": 58167,
+			"hash": "d53d1c01ae979b0700cd"
+		},
+		{
+			"id": "g3",
+			"startMs": 58247,
+			"endMs": 61608,
+			"hash": "a7e7f7b71e8bb23ee2c9"
+		},
+		{
+			"id": "cta",
+			"startMs": 61648,
+			"endMs": 66218,
+			"hash": "912843d083cb1d78eaf1"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa,",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Ein",
+			"startMs": 1302,
+			"endMs": 1569,
+			"timestampMs": 1436,
+			"confidence": 1
+		},
+		{
+			"text": " Heft",
+			"startMs": 1615,
+			"endMs": 1766,
+			"timestampMs": 1691,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 1801,
+			"endMs": 1882,
+			"timestampMs": 1842,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 1917,
+			"endMs": 1987,
+			"timestampMs": 1952,
+			"confidence": 1
+		},
+		{
+			"text": " Eintracht-Fankurve",
+			"startMs": 2033,
+			"endMs": 2893,
+			"timestampMs": 2463,
+			"confidence": 1
+		},
+		{
+			"text": " beschäftigt",
+			"startMs": 2927,
+			"endMs": 3380,
+			"timestampMs": 3154,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 3403,
+			"endMs": 3485,
+			"timestampMs": 3444,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurter",
+			"startMs": 3531,
+			"endMs": 3961,
+			"timestampMs": 3746,
+			"confidence": 1
+		},
+		{
+			"text": " Justiz.",
+			"startMs": 4007,
+			"endMs": 4686,
+			"timestampMs": 4512,
+			"confidence": 1
+		},
+		{
+			"text": " Warum",
+			"startMs": 4736,
+			"endMs": 5096,
+			"timestampMs": 4916,
+			"confidence": 1
+		},
+		{
+			"text": " geht",
+			"startMs": 5131,
+			"endMs": 5258,
+			"timestampMs": 5195,
+			"confidence": 1
+		},
+		{
+			"text": " es",
+			"startMs": 5293,
+			"endMs": 5340,
+			"timestampMs": 5317,
+			"confidence": 1
+		},
+		{
+			"text": " dabei",
+			"startMs": 5375,
+			"endMs": 5607,
+			"timestampMs": 5491,
+			"confidence": 1
+		},
+		{
+			"text": " um",
+			"startMs": 5653,
+			"endMs": 5734,
+			"timestampMs": 5694,
+			"confidence": 1
+		},
+		{
+			"text": " einen",
+			"startMs": 5804,
+			"endMs": 6025,
+			"timestampMs": 5915,
+			"confidence": 1
+		},
+		{
+			"text": " Text",
+			"startMs": 6083,
+			"endMs": 6327,
+			"timestampMs": 6205,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 6373,
+			"endMs": 6466,
+			"timestampMs": 6420,
+			"confidence": 1
+		},
+		{
+			"text": " dem",
+			"startMs": 6501,
+			"endMs": 6594,
+			"timestampMs": 6548,
+			"confidence": 1
+		},
+		{
+			"text": " Jahr",
+			"startMs": 6640,
+			"endMs": 6733,
+			"timestampMs": 6687,
+			"confidence": 1
+		},
+		{
+			"text": " 2023?",
+			"startMs": 6791,
+			"endMs": 8225,
+			"timestampMs": 7598,
+			"confidence": 1
+		},
+		{
+			"text": " Anlass",
+			"startMs": 8305,
+			"endMs": 8758,
+			"timestampMs": 8532,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 8804,
+			"endMs": 8944,
+			"timestampMs": 8874,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 8967,
+			"endMs": 9083,
+			"timestampMs": 9025,
+			"confidence": 1
+		},
+		{
+			"text": " Text",
+			"startMs": 9141,
+			"endMs": 9454,
+			"timestampMs": 9298,
+			"confidence": 1
+		},
+		{
+			"text": " waren",
+			"startMs": 9594,
+			"endMs": 9884,
+			"timestampMs": 9739,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 9907,
+			"endMs": 9977,
+			"timestampMs": 9942,
+			"confidence": 1
+		},
+		{
+			"text": " Ausschreitungen",
+			"startMs": 10023,
+			"endMs": 10650,
+			"timestampMs": 10337,
+			"confidence": 1
+		},
+		{
+			"text": " beim",
+			"startMs": 10697,
+			"endMs": 10824,
+			"timestampMs": 10761,
+			"confidence": 1
+		},
+		{
+			"text": " Bundesligaspiel",
+			"startMs": 10859,
+			"endMs": 11695,
+			"timestampMs": 11277,
+			"confidence": 1
+		},
+		{
+			"text": " gegen",
+			"startMs": 11765,
+			"endMs": 11974,
+			"timestampMs": 11870,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 11997,
+			"endMs": 12171,
+			"timestampMs": 12084,
+			"confidence": 1
+		},
+		{
+			"text": " VfB",
+			"startMs": 12241,
+			"endMs": 12984,
+			"timestampMs": 12613,
+			"confidence": 1
+		},
+		{
+			"text": " Stuttgart",
+			"startMs": 13007,
+			"endMs": 13588,
+			"timestampMs": 13298,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 13762,
+			"endMs": 13878,
+			"timestampMs": 13820,
+			"confidence": 1
+		},
+		{
+			"text": " 25.",
+			"startMs": 13924,
+			"endMs": 14749,
+			"timestampMs": 14337,
+			"confidence": 1
+		},
+		{
+			"text": " November",
+			"startMs": 14783,
+			"endMs": 15283,
+			"timestampMs": 15033,
+			"confidence": 1
+		},
+		{
+			"text": " 2023.",
+			"startMs": 15492,
+			"endMs": 17158,
+			"timestampMs": 16380,
+			"confidence": 1
+		},
+		{
+			"text": " Fünf",
+			"startMs": 17238,
+			"endMs": 17493,
+			"timestampMs": 17366,
+			"confidence": 1
+		},
+		{
+			"text": " Tage",
+			"startMs": 17540,
+			"endMs": 17784,
+			"timestampMs": 17662,
+			"confidence": 1
+		},
+		{
+			"text": " später",
+			"startMs": 17807,
+			"endMs": 18144,
+			"timestampMs": 17976,
+			"confidence": 1
+		},
+		{
+			"text": " wurde",
+			"startMs": 18178,
+			"endMs": 18364,
+			"timestampMs": 18271,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 18399,
+			"endMs": 18469,
+			"timestampMs": 18434,
+			"confidence": 1
+		},
+		{
+			"text": " Ausgabe",
+			"startMs": 18515,
+			"endMs": 18945,
+			"timestampMs": 18730,
+			"confidence": 1
+		},
+		{
+			"text": " des",
+			"startMs": 18979,
+			"endMs": 19084,
+			"timestampMs": 19032,
+			"confidence": 1
+		},
+		{
+			"text": " Fanzines",
+			"startMs": 19142,
+			"endMs": 19769,
+			"timestampMs": 19456,
+			"confidence": 1
+		},
+		{
+			"text": " „Schwarz",
+			"startMs": 19908,
+			"endMs": 20397,
+			"timestampMs": 20153,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 20444,
+			"endMs": 20525,
+			"timestampMs": 20485,
+			"confidence": 1
+		},
+		{
+			"text": " Weiß“",
+			"startMs": 20606,
+			"endMs": 21129,
+			"timestampMs": 20868,
+			"confidence": 1
+		},
+		{
+			"text": " vor",
+			"startMs": 21270,
+			"endMs": 21386,
+			"timestampMs": 21328,
+			"confidence": 1
+		},
+		{
+			"text": " dem",
+			"startMs": 21409,
+			"endMs": 21502,
+			"timestampMs": 21456,
+			"confidence": 1
+		},
+		{
+			"text": " Europapokalspiel",
+			"startMs": 21560,
+			"endMs": 22489,
+			"timestampMs": 22025,
+			"confidence": 1
+		},
+		{
+			"text": " gegen",
+			"startMs": 22535,
+			"endMs": 22733,
+			"timestampMs": 22634,
+			"confidence": 1
+		},
+		{
+			"text": " PAOK",
+			"startMs": 22779,
+			"endMs": 23104,
+			"timestampMs": 22942,
+			"confidence": 1
+		},
+		{
+			"text": " Saloniki",
+			"startMs": 23174,
+			"endMs": 23662,
+			"timestampMs": 23418,
+			"confidence": 1
+		},
+		{
+			"text": " verbreitet.",
+			"startMs": 23720,
+			"endMs": 24550,
+			"timestampMs": 24335,
+			"confidence": 1
+		},
+		{
+			"text": " Laut",
+			"startMs": 24600,
+			"endMs": 24763,
+			"timestampMs": 24682,
+			"confidence": 1
+		},
+		{
+			"text": " Staatsanwaltschaft",
+			"startMs": 24786,
+			"endMs": 25552,
+			"timestampMs": 25169,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 25587,
+			"endMs": 25633,
+			"timestampMs": 25610,
+			"confidence": 1
+		},
+		{
+			"text": " einer",
+			"startMs": 25680,
+			"endMs": 25831,
+			"timestampMs": 25756,
+			"confidence": 1
+		},
+		{
+			"text": " Auflage",
+			"startMs": 25854,
+			"endMs": 26283,
+			"timestampMs": 26069,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 26307,
+			"endMs": 26423,
+			"timestampMs": 26365,
+			"confidence": 1
+		},
+		{
+			"text": " 3.500",
+			"startMs": 26446,
+			"endMs": 27375,
+			"timestampMs": 26911,
+			"confidence": 1
+		},
+		{
+			"text": " Exemplaren –",
+			"startMs": 27421,
+			"endMs": 28269,
+			"timestampMs": 27845,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 28373,
+			"endMs": 28489,
+			"timestampMs": 28431,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 28547,
+			"endMs": 28617,
+			"timestampMs": 28582,
+			"confidence": 1
+		},
+		{
+			"text": " keine",
+			"startMs": 28652,
+			"endMs": 28838,
+			"timestampMs": 28745,
+			"confidence": 1
+		},
+		{
+			"text": " Leserzahl.",
+			"startMs": 28884,
+			"endMs": 29691,
+			"timestampMs": 29413,
+			"confidence": 1
+		},
+		{
+			"text": " Ein",
+			"startMs": 29771,
+			"endMs": 29934,
+			"timestampMs": 29853,
+			"confidence": 1
+		},
+		{
+			"text": " 42-jähriger",
+			"startMs": 29968,
+			"endMs": 30932,
+			"timestampMs": 30450,
+			"confidence": 1
+		},
+		{
+			"text": " Mann",
+			"startMs": 30967,
+			"endMs": 31129,
+			"timestampMs": 31048,
+			"confidence": 1
+		},
+		{
+			"text": " soll",
+			"startMs": 31164,
+			"endMs": 31292,
+			"timestampMs": 31228,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 31315,
+			"endMs": 31408,
+			"timestampMs": 31362,
+			"confidence": 1
+		},
+		{
+			"text": " Text",
+			"startMs": 31454,
+			"endMs": 31652,
+			"timestampMs": 31553,
+			"confidence": 1
+		},
+		{
+			"text": " verfasst",
+			"startMs": 31687,
+			"endMs": 32128,
+			"timestampMs": 31908,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 32186,
+			"endMs": 32267,
+			"timestampMs": 32227,
+			"confidence": 1
+		},
+		{
+			"text": " darin",
+			"startMs": 32302,
+			"endMs": 32592,
+			"timestampMs": 32447,
+			"confidence": 1
+		},
+		{
+			"text": " Gewalt",
+			"startMs": 32639,
+			"endMs": 32952,
+			"timestampMs": 32796,
+			"confidence": 1
+		},
+		{
+			"text": " gegen",
+			"startMs": 32999,
+			"endMs": 33184,
+			"timestampMs": 33092,
+			"confidence": 1
+		},
+		{
+			"text": " Polizisten",
+			"startMs": 33208,
+			"endMs": 33695,
+			"timestampMs": 33452,
+			"confidence": 1
+		},
+		{
+			"text": " gerechtfertigt",
+			"startMs": 33730,
+			"endMs": 34357,
+			"timestampMs": 34044,
+			"confidence": 1
+		},
+		{
+			"text": " haben,",
+			"startMs": 34415,
+			"endMs": 34810,
+			"timestampMs": 34613,
+			"confidence": 1
+		},
+		{
+			"text": " so",
+			"startMs": 34997,
+			"endMs": 35136,
+			"timestampMs": 35067,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 35182,
+			"endMs": 35252,
+			"timestampMs": 35217,
+			"confidence": 1
+		},
+		{
+			"text": " Staatsanwaltschaft.",
+			"startMs": 35287,
+			"endMs": 36419,
+			"timestampMs": 35955,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 36469,
+			"endMs": 36632,
+			"timestampMs": 36551,
+			"confidence": 1
+		},
+		{
+			"text": " Vorwürfe",
+			"startMs": 36666,
+			"endMs": 37235,
+			"timestampMs": 36951,
+			"confidence": 1
+		},
+		{
+			"text": " lauten",
+			"startMs": 37293,
+			"endMs": 37572,
+			"timestampMs": 37433,
+			"confidence": 1
+		},
+		{
+			"text": " Volksverhetzung",
+			"startMs": 37618,
+			"endMs": 38338,
+			"timestampMs": 37978,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 38443,
+			"endMs": 38605,
+			"timestampMs": 38524,
+			"confidence": 1
+		},
+		{
+			"text": " Billigung",
+			"startMs": 38663,
+			"endMs": 39046,
+			"timestampMs": 38855,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 39093,
+			"endMs": 39232,
+			"timestampMs": 39163,
+			"confidence": 1
+		},
+		{
+			"text": " Straftaten.",
+			"startMs": 39255,
+			"endMs": 40178,
+			"timestampMs": 39859,
+			"confidence": 1
+		},
+		{
+			"text": " Nach",
+			"startMs": 40258,
+			"endMs": 40455,
+			"timestampMs": 40357,
+			"confidence": 1
+		},
+		{
+			"text": " mehrjährigen",
+			"startMs": 40513,
+			"endMs": 41164,
+			"timestampMs": 40839,
+			"confidence": 1
+		},
+		{
+			"text": " Ermittlungen",
+			"startMs": 41233,
+			"endMs": 41732,
+			"timestampMs": 41483,
+			"confidence": 1
+		},
+		{
+			"text": " wurde",
+			"startMs": 41767,
+			"endMs": 41918,
+			"timestampMs": 41843,
+			"confidence": 1
+		},
+		{
+			"text": " schon",
+			"startMs": 41941,
+			"endMs": 42092,
+			"timestampMs": 42017,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 42116,
+			"endMs": 42162,
+			"timestampMs": 42139,
+			"confidence": 1
+		},
+		{
+			"text": " August",
+			"startMs": 42208,
+			"endMs": 42499,
+			"timestampMs": 42354,
+			"confidence": 1
+		},
+		{
+			"text": " Anklage",
+			"startMs": 42568,
+			"endMs": 43091,
+			"timestampMs": 42830,
+			"confidence": 1
+		},
+		{
+			"text": " beim",
+			"startMs": 43126,
+			"endMs": 43265,
+			"timestampMs": 43196,
+			"confidence": 1
+		},
+		{
+			"text": " Amtsgericht",
+			"startMs": 43323,
+			"endMs": 43741,
+			"timestampMs": 43532,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 43776,
+			"endMs": 44182,
+			"timestampMs": 43979,
+			"confidence": 1
+		},
+		{
+			"text": " erhoben.",
+			"startMs": 44229,
+			"endMs": 44838,
+			"timestampMs": 44682,
+			"confidence": 1
+		},
+		{
+			"text": " Öffentlich",
+			"startMs": 44888,
+			"endMs": 45318,
+			"timestampMs": 45103,
+			"confidence": 1
+		},
+		{
+			"text": " berichtet",
+			"startMs": 45352,
+			"endMs": 45666,
+			"timestampMs": 45509,
+			"confidence": 1
+		},
+		{
+			"text": " wurde",
+			"startMs": 45689,
+			"endMs": 45863,
+			"timestampMs": 45776,
+			"confidence": 1
+		},
+		{
+			"text": " darüber",
+			"startMs": 45898,
+			"endMs": 46258,
+			"timestampMs": 46078,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 46293,
+			"endMs": 46386,
+			"timestampMs": 46340,
+			"confidence": 1
+		},
+		{
+			"text": " 3.",
+			"startMs": 46432,
+			"endMs": 46676,
+			"timestampMs": 46554,
+			"confidence": 1
+		},
+		{
+			"text": " Dezember.",
+			"startMs": 46722,
+			"endMs": 47402,
+			"timestampMs": 47245,
+			"confidence": 1
+		},
+		{
+			"text": " Nach",
+			"startMs": 47482,
+			"endMs": 47703,
+			"timestampMs": 47593,
+			"confidence": 1
+		},
+		{
+			"text": " dem",
+			"startMs": 47737,
+			"endMs": 47912,
+			"timestampMs": 47825,
+			"confidence": 1
+		},
+		{
+			"text": " zuletzt",
+			"startMs": 48004,
+			"endMs": 48364,
+			"timestampMs": 48184,
+			"confidence": 1
+		},
+		{
+			"text": " bekannten",
+			"startMs": 48411,
+			"endMs": 48817,
+			"timestampMs": 48614,
+			"confidence": 1
+		},
+		{
+			"text": " Stand",
+			"startMs": 48852,
+			"endMs": 49212,
+			"timestampMs": 49032,
+			"confidence": 1
+		},
+		{
+			"text": " muss",
+			"startMs": 49421,
+			"endMs": 49607,
+			"timestampMs": 49514,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 49630,
+			"endMs": 49734,
+			"timestampMs": 49682,
+			"confidence": 1
+		},
+		{
+			"text": " Gericht",
+			"startMs": 49781,
+			"endMs": 50036,
+			"timestampMs": 49909,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 50071,
+			"endMs": 50187,
+			"timestampMs": 50129,
+			"confidence": 1
+		},
+		{
+			"text": " entscheiden,",
+			"startMs": 50245,
+			"endMs": 50884,
+			"timestampMs": 50565,
+			"confidence": 1
+		},
+		{
+			"text": " ob",
+			"startMs": 51023,
+			"endMs": 51151,
+			"timestampMs": 51087,
+			"confidence": 1
+		},
+		{
+			"text": " es",
+			"startMs": 51186,
+			"endMs": 51232,
+			"timestampMs": 51209,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 51255,
+			"endMs": 51360,
+			"timestampMs": 51308,
+			"confidence": 1
+		},
+		{
+			"text": " Hauptverfahren",
+			"startMs": 51406,
+			"endMs": 52103,
+			"timestampMs": 51755,
+			"confidence": 1
+		},
+		{
+			"text": " eröffnet.",
+			"startMs": 52161,
+			"endMs": 52910,
+			"timestampMs": 52608,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 52960,
+			"endMs": 53111,
+			"timestampMs": 53036,
+			"confidence": 1
+		},
+		{
+			"text": " Hessische",
+			"startMs": 53134,
+			"endMs": 53413,
+			"timestampMs": 53274,
+			"confidence": 1
+		},
+		{
+			"text": " Rundfunk",
+			"startMs": 53459,
+			"endMs": 54028,
+			"timestampMs": 53744,
+			"confidence": 1
+		},
+		{
+			"text": " hatte",
+			"startMs": 54098,
+			"endMs": 54237,
+			"timestampMs": 54168,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 54272,
+			"endMs": 54353,
+			"timestampMs": 54313,
+			"confidence": 1
+		},
+		{
+			"text": " Redaktion",
+			"startMs": 54400,
+			"endMs": 54864,
+			"timestampMs": 54632,
+			"confidence": 1
+		},
+		{
+			"text": " des",
+			"startMs": 54899,
+			"endMs": 55003,
+			"timestampMs": 54951,
+			"confidence": 1
+		},
+		{
+			"text": " Hefts",
+			"startMs": 55050,
+			"endMs": 55259,
+			"timestampMs": 55155,
+			"confidence": 1
+		},
+		{
+			"text": " um",
+			"startMs": 55294,
+			"endMs": 55352,
+			"timestampMs": 55323,
+			"confidence": 1
+		},
+		{
+			"text": " eine",
+			"startMs": 55410,
+			"endMs": 55537,
+			"timestampMs": 55474,
+			"confidence": 1
+		},
+		{
+			"text": " Stellungnahme",
+			"startMs": 55572,
+			"endMs": 56176,
+			"timestampMs": 55874,
+			"confidence": 1
+		},
+		{
+			"text": " gebeten,",
+			"startMs": 56211,
+			"endMs": 56756,
+			"timestampMs": 56484,
+			"confidence": 1
+		},
+		{
+			"text": " zunächst",
+			"startMs": 56861,
+			"endMs": 57198,
+			"timestampMs": 57030,
+			"confidence": 1
+		},
+		{
+			"text": " ohne",
+			"startMs": 57267,
+			"endMs": 57476,
+			"timestampMs": 57372,
+			"confidence": 1
+		},
+		{
+			"text": " Antwort.",
+			"startMs": 57523,
+			"endMs": 58167,
+			"timestampMs": 58075,
+			"confidence": 1
+		},
+		{
+			"text": " Eine",
+			"startMs": 58247,
+			"endMs": 58468,
+			"timestampMs": 58358,
+			"confidence": 1
+		},
+		{
+			"text": " Anklage",
+			"startMs": 58514,
+			"endMs": 58932,
+			"timestampMs": 58723,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 58955,
+			"endMs": 59048,
+			"timestampMs": 59002,
+			"confidence": 1
+		},
+		{
+			"text": " kein",
+			"startMs": 59095,
+			"endMs": 59222,
+			"timestampMs": 59159,
+			"confidence": 1
+		},
+		{
+			"text": " Schuldspruch.",
+			"startMs": 59257,
+			"endMs": 59791,
+			"timestampMs": 59524,
+			"confidence": 1
+		},
+		{
+			"text": " Es",
+			"startMs": 59884,
+			"endMs": 60035,
+			"timestampMs": 59960,
+			"confidence": 1
+		},
+		{
+			"text": " gilt",
+			"startMs": 60081,
+			"endMs": 60267,
+			"timestampMs": 60174,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 60290,
+			"endMs": 60372,
+			"timestampMs": 60331,
+			"confidence": 1
+		},
+		{
+			"text": " Unschuldsvermutung.",
+			"startMs": 60465,
+			"endMs": 61608,
+			"timestampMs": 61051,
+			"confidence": 1
+		},
+		{
+			"text": " Habt",
+			"startMs": 61648,
+			"endMs": 61834,
+			"timestampMs": 61741,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 61869,
+			"endMs": 61938,
+			"timestampMs": 61904,
+			"confidence": 1
+		},
+		{
+			"text": " schon",
+			"startMs": 61961,
+			"endMs": 62159,
+			"timestampMs": 62060,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 62194,
+			"endMs": 62287,
+			"timestampMs": 62241,
+			"confidence": 1
+		},
+		{
+			"text": " diesem",
+			"startMs": 62310,
+			"endMs": 62472,
+			"timestampMs": 62391,
+			"confidence": 1
+		},
+		{
+			"text": " Verfahren",
+			"startMs": 62519,
+			"endMs": 62879,
+			"timestampMs": 62699,
+			"confidence": 1
+		},
+		{
+			"text": " gehört?",
+			"startMs": 62902,
+			"endMs": 63366,
+			"timestampMs": 63134,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 63553,
+			"endMs": 63681,
+			"timestampMs": 63617,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 63704,
+			"endMs": 63832,
+			"timestampMs": 63768,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 63878,
+			"endMs": 64285,
+			"timestampMs": 64082,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 64331,
+			"endMs": 64424,
+			"timestampMs": 64378,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 64471,
+			"endMs": 64807,
+			"timestampMs": 64639,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 64842,
+			"endMs": 65016,
+			"timestampMs": 64929,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 65051,
+			"endMs": 66218,
+			"timestampMs": 65649,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-05T21:11:33.669Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 1276
+	},
+	"measuredLufsBeforeMaster": -14.06
+}
