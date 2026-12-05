@@ -15,7 +15,7 @@
 		},
 		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#26). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#26). Auftrag 05.12.2026: exakt 60 s Informationsteil nach der Begrüßung + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta), keine Verlängerung. „PAOK“ als Wort gesprochen ({PAOK|Paok}), „Fanzine“ englisch ({Fanzine|Fänsien}), „VfB“ buchstabiert. Recherchestand 05.12.2026."
 	},
-	"sampleText": "Ewa, Frankfurt! Ein {Fanzine|Fänsien} aus der Eintracht-Fankurve beschäftigt die Justiz. Fünf Tage nach dem Spiel gegen den {VfB|Vau Eff Be} Stuttgart wurde Schwarz auf Weiß vor dem Europapokalspiel gegen {PAOK|Paok} Saloniki verbreitet. Die Vorwürfe lauten Volksverhetzung und Billigung von Straftaten. Das Amtsgericht muss noch über das Hauptverfahren entscheiden. Es gilt die Unschuldsvermutung. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleText": "Ewa, Frankfurt! Ein Fanzine aus der Fankurve. Das Spiel gegen {PAOK|Pa-Ok} Saloniki. Das Spiel gegen {PAOK|Paók} Saloniki. Das Spiel gegen {PAOK|Pa ock} Saloniki.",
 	"segments": [
 		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
 		{"id": "e1", "text": "Ein Heft aus der Eintracht-Fankurve beschäftigt die Frankfurter Justiz.", "pauseAfterMs": 50},
