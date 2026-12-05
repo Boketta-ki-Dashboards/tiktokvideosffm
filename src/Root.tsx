@@ -329,12 +329,43 @@ import {
 	FrankfurtErklaertGenZKonferenzSzenenbilder,
 	SZENENBILDER as KONFERENZ_SZENENBILDER,
 } from './videos/frankfurt-erklaert-genz-konferenz/FrankfurtErklaertGenZKonferenzOverlayCheck';
+import {
+	calculateErklaertFanzineMetadata,
+	erklaertFanzineDefaultProps,
+	erklaertFanzineSchema,
+	FrankfurtErklaertEintrachtFanzine,
+} from './videos/frankfurt-erklaert-eintracht-fanzine/FrankfurtErklaertEintrachtFanzine';
+import {FrankfurtErklaertEintrachtFanzineCover} from './videos/frankfurt-erklaert-eintracht-fanzine/FrankfurtErklaertEintrachtFanzineCover';
+import {FrankfurtErklaertEintrachtFanzineCoverVorschau} from './videos/frankfurt-erklaert-eintracht-fanzine/FrankfurtErklaertEintrachtFanzineCoverVorschau';
+import {
+	FrankfurtErklaertEintrachtFanzineOverlayCheck,
+	FrankfurtErklaertEintrachtFanzineSourceCheck,
+	FrankfurtErklaertEintrachtFanzineSzenenbilder,
+	SZENENBILDER as FANZINE_SZENENBILDER,
+} from './videos/frankfurt-erklaert-eintracht-fanzine/FrankfurtErklaertEintrachtFanzineOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #27 – Eintracht-Fanzine wird zum Fall für die Justiz (Recherchestand 05.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Informationsteil 60 s nach der Begrüßung) */}
+				<Composition
+					id="FrankfurtErklaertEintrachtFanzine"
+					component={FrankfurtErklaertEintrachtFanzine}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2250}
+					schema={erklaertFanzineSchema}
+					defaultProps={erklaertFanzineDefaultProps}
+					calculateMetadata={calculateErklaertFanzineMetadata}
+				/>
+				<Still id="FrankfurtErklaertEintrachtFanzine-Cover" component={FrankfurtErklaertEintrachtFanzineCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertEintrachtFanzine-CoverVorschau" component={FrankfurtErklaertEintrachtFanzineCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertEintrachtFanzine-OverlayCheck" component={FrankfurtErklaertEintrachtFanzineOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertEintrachtFanzine-QuellenCheck" component={FrankfurtErklaertEintrachtFanzineSourceCheck} width={SOURCE_CHECK_SIZE.width} height={SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertEintrachtFanzine-Szenenbilder" component={FrankfurtErklaertEintrachtFanzineSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={FANZINE_SZENENBILDER.length} />
 				{/* Format B #26 – Gen Z regelt: Bundesweite Konferenz in Frankfurt / Generation Aufbruch (Recherchestand 04.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (edition) */}
 				<Composition
 					id="FrankfurtErklaertGenZKonferenz"
