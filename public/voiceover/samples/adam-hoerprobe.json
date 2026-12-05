@@ -1,5 +1,5 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Ein {Fanzine|Fänsien} aus der Eintracht-Fankurve beschäftigt die Justiz. Fünf Tage nach dem Spiel gegen den {VfB|Vau Eff Be} Stuttgart wurde Schwarz auf Weiß vor dem Europapokalspiel gegen {PAOK|Paok} Saloniki verbreitet. Die Vorwürfe lauten Volksverhetzung und Billigung von Straftaten. Das Amtsgericht muss noch über das Hauptverfahren entscheiden. Es gilt die Unschuldsvermutung. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"text": "{Ewa|Eywa}, Frankfurt! Ein Fanzine aus der Fankurve. Das Spiel gegen {PAOK|Pa-Ok} Saloniki. Das Spiel gegen {PAOK|Paók} Saloniki. Das Spiel gegen {PAOK|Pa ock} Saloniki.",
 	"sampleFrom": "frankfurt-erklaert-eintracht-fanzine",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 438,
-	"cacheKey": "c4ff3dfa741b77474014",
-	"durationSeconds": 23.496
+	"characters": 142,
+	"cacheKey": "f3bc27f7e0701d40c007",
+	"durationSeconds": 9.288
 }
