@@ -13,7 +13,7 @@
 			"mode": "letters",
 			"maxInnerGapMs": 280
 		},
-		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#26). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#26). Auftrag 05.12.2026: exakt 60 s Informationsteil nach der Begrüßung + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta), keine Verlängerung. „PAOK“ als Wort gesprochen ({PAOK|Paok}), „Fanzine“ englisch ({Fanzine|Fänsien}), „VfB“ buchstabiert. Recherchestand 05.12.2026."
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#26). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#26). Auftrag 05.12.2026: exakt 60 s Informationsteil nach der Begrüßung + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta), keine Verlängerung. „PAOK“ zweisilbig mit griechischer Betonung ({PAOK|Paók}; Hörprobe #132: „Paok“ klang wie „Pauk“, Ausspracheprobe #133: „Pa-Ok“/„Paók“/„Pa ock“ alle zweisilbig erkannt), „Fanzine“ englisch ({Fanzines|Fänsiens}; ohne Lautschrift „Fanziner“), „VfB“ buchstabiert. Recherchestand 05.12.2026."
 	},
 	"sampleText": "Ewa, Frankfurt! Ein Fanzine aus der Fankurve. Das Spiel gegen {PAOK|Pa-Ok} Saloniki. Das Spiel gegen {PAOK|Paók} Saloniki. Das Spiel gegen {PAOK|Pa ock} Saloniki.",
 	"segments": [
@@ -21,7 +21,7 @@
 		{"id": "e1", "text": "Ein Heft aus der Eintracht-Fankurve beschäftigt die Frankfurter Justiz.", "pauseAfterMs": 50},
 		{"id": "e2", "text": "Warum geht es dabei um einen Text aus dem Jahr {2023|zweitausenddreiundzwanzig}?", "pauseAfterMs": 80},
 		{"id": "s1", "text": "Anlass für den Text waren die Ausschreitungen beim Bundesligaspiel gegen den {VfB|Vau Eff Be} Stuttgart am {25. November 2023|fünfundzwanzigsten November zweitausenddreiundzwanzig}.", "pauseAfterMs": 80},
-		{"id": "f1", "text": "Fünf Tage später wurde das {Fanzine|Fänsien} „Schwarz auf Weiß“ vor dem Europapokalspiel gegen {PAOK|Paok} Saloniki verbreitet.", "pauseAfterMs": 50},
+		{"id": "f1", "text": "Fünf Tage später wurde die Ausgabe des {Fanzines|Fänsiens} „Schwarz auf Weiß“ vor dem Europapokalspiel gegen {PAOK|Paók} Saloniki verbreitet.", "pauseAfterMs": 50},
 		{"id": "f2", "text": "Laut Staatsanwaltschaft in einer Auflage von {3.500|dreitausendfünfhundert} Exemplaren – das ist keine Leserzahl.", "pauseAfterMs": 80},
 		{"id": "v1", "text": "Ein {42-jähriger|zweiundvierzigjähriger} Mann soll den Text verfasst und darin Gewalt gegen Polizisten gerechtfertigt haben, so die Staatsanwaltschaft.", "pauseAfterMs": 50},
 		{"id": "v2", "text": "Die Vorwürfe lauten Volksverhetzung und Billigung von Straftaten.", "pauseAfterMs": 80},
