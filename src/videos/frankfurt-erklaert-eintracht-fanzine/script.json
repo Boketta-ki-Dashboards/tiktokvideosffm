@@ -1,0 +1,35 @@
+{
+	"videoId": "frankfurt-erklaert-eintracht-fanzine",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 75000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#26). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#26). Auftrag 05.12.2026: exakt 60 s Informationsteil nach der Begrüßung + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta), keine Verlängerung. „PAOK“ als Wort gesprochen ({PAOK|Paok}), „Fanzine“ englisch ({Fanzine|Fänsien}), „VfB“ buchstabiert. Recherchestand 05.12.2026."
+	},
+	"sampleText": "Ewa, Frankfurt! Ein {Fanzine|Fänsien} aus der Eintracht-Fankurve beschäftigt die Justiz. Fünf Tage nach dem Spiel gegen den {VfB|Vau Eff Be} Stuttgart wurde Schwarz auf Weiß vor dem Europapokalspiel gegen {PAOK|Paok} Saloniki verbreitet. Die Vorwürfe lauten Volksverhetzung und Billigung von Straftaten. Das Amtsgericht muss noch über das Hauptverfahren entscheiden. Es gilt die Unschuldsvermutung. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "e1", "text": "Ein Heft aus der Eintracht-Fankurve beschäftigt die Frankfurter Justiz.", "pauseAfterMs": 50},
+		{"id": "e2", "text": "Warum geht es dabei um einen Text aus dem Jahr {2023|zweitausenddreiundzwanzig}?", "pauseAfterMs": 80},
+		{"id": "s1", "text": "Anlass für den Text waren die Ausschreitungen beim Bundesligaspiel gegen den {VfB|Vau Eff Be} Stuttgart am {25. November 2023|fünfundzwanzigsten November zweitausenddreiundzwanzig}.", "pauseAfterMs": 80},
+		{"id": "f1", "text": "Fünf Tage später wurde das {Fanzine|Fänsien} „Schwarz auf Weiß“ vor dem Europapokalspiel gegen {PAOK|Paok} Saloniki verbreitet.", "pauseAfterMs": 50},
+		{"id": "f2", "text": "Laut Staatsanwaltschaft in einer Auflage von {3.500|dreitausendfünfhundert} Exemplaren – das ist keine Leserzahl.", "pauseAfterMs": 80},
+		{"id": "v1", "text": "Ein {42-jähriger|zweiundvierzigjähriger} Mann soll den Text verfasst und darin Gewalt gegen Polizisten gerechtfertigt haben, so die Staatsanwaltschaft.", "pauseAfterMs": 50},
+		{"id": "v2", "text": "Die Vorwürfe lauten Volksverhetzung und Billigung von Straftaten.", "pauseAfterMs": 80},
+		{"id": "a1", "text": "Nach mehrjährigen Ermittlungen wurde schon im August Anklage beim Amtsgericht Frankfurt erhoben.", "pauseAfterMs": 50},
+		{"id": "a2", "text": "Öffentlich berichtet wurde darüber am {3. Dezember|dritten Dezember}.", "pauseAfterMs": 80},
+		{"id": "g1", "text": "Nach dem zuletzt bekannten Stand muss das Gericht noch entscheiden, ob es das Hauptverfahren eröffnet.", "pauseAfterMs": 50},
+		{"id": "g2", "text": "Der Hessische Rundfunk hatte die Redaktion des Hefts um eine Stellungnahme gebeten, zunächst ohne Antwort.", "pauseAfterMs": 80},
+		{"id": "g3", "text": "Eine Anklage ist kein Schuldspruch. Es gilt die Unschuldsvermutung.", "pauseAfterMs": 40},
+		{"id": "cta", "text": "Habt ihr schon von diesem Verfahren gehört? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

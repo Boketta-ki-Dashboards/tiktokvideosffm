@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertEintrachtFanzine
           - FrankfurtErklaertGenZKonferenz
           - FrankfurtErklaertExplosionBerger
           - FrankfurtErklaertAchtPolizisten
