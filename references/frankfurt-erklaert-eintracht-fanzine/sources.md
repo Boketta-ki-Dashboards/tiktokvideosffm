@@ -87,6 +87,9 @@ Rohabrufe (HTML/Text der Abrufe) nur lokal in der Arbeitsumgebung, nicht im Repo
 - **Stellungnahme:** HR-1203: „Der hr hat die Redaktion per E-Mail um Stellungnahme gebeten, allerdings liegt noch keine Antwort vor.“ Eigene Suche
   05.12., 21:48–21:50 Uhr: keine Stellungnahme der Redaktion oder der Verteidigung gefunden. Fehlende Antwort wird **nicht** gedeutet.
 - **Nachkontrolle 05.12.:** STA-1205 und OG-1205 ohne Meldung; HS-TICKER-1204 ohne neuen Stand → im Bild „Nach zuletzt bekanntem Stand offen“.
+- **Nachkontrolle vor dem finalen Render (05.12.2026, 22:30 Uhr MEZ):** erneute Websuche – weiterhin nur die Berichte vom 03.12. (hessenschau, Radio Frankfurt,
+  Übernahmen auf Aggregatoren); keine Entscheidung über die Eröffnung des Hauptverfahrens, keine Stellungnahme der Redaktion, kein Gerichtstermin
+  gemeldet → keine Änderung an Ton oder Bild.
 - **Kategorie:** OFFENER VERFAHRENSSTAND.
 
 ## Abweichungen zwischen den Quellen

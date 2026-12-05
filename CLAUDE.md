@@ -301,6 +301,14 @@ Cloudbasiertes Produktionssystem für animierte TikTok-Erklärvideos (Nachrichte
     Figuren, Projektionsfläche, Fensterband mit Skyline; Kamera `cam {x, z}` (Dolly), `focus` hebt eine Insel hervor, `people` steuert die Belegung (keine
     Teilnehmerzahl!). `conferencePoint(cam, i)` liefert den Bildpunkt einer Insel für Leitlinien von 2D-Karten. Nahbereich wird ausgeblendet (`NEAR_CULL`).
     Immer als „SYMBOLISCHE DARSTELLUNG“ kennzeichnen – kein echter Raum, keine realen Personen.
+  - **Stadion-Welt und 3D-Heft (ab #27, wiederverwendbar):** `src/formats/frankfurt-erklaert/visuals/Waldstadion.tsx` – vollflächiges SVG mit echter
+    Perspektivprojektion (`WorldCam {x, y, z, pitch, yaw, f, cy}`, `projectWorld`, `interpolateWorldCam` für Kamerafahrten): generische Hochhäuser (`TOWERS`)
+    → Main → Sachsenhausen-Lichter → Stadtwald (≈ 1.900 Bäume) → stilisiertes Stadion (`STADIUM`: Oval, weißes Dach mit radialen Segmenten, Fassade,
+    Videowürfel, Rasen), `mode` `world` (Flug) · `stadium` (Außenansicht, z. B. Orbit) · `interior` (Innenraum ohne Publikum). Kein Nachbau, keine Logos,
+    keine Fans/Pyrotechnik – als ILLUSTRATION · STILISIERT kennzeichnen. Ortsmarken per `projectWorld` als 2D-Ebene darüber.
+    `src/formats/frankfurt-erklaert/visuals/Magazine3D.tsx` – Heftmodell (CSS-3D: Vorder-/Rückseite, Papierkanten, Rücken mit zwei Heftklammern,
+    `open` 0–1 klappt das Cover auf, `rotX/rotY/rotZ`, Schatten), neutrale Schwarz-Weiß-Fläche ohne Text (`MagazineCoverFace`), `MagazineStacks` für
+    Auflagen-Stapel (symbolisch, Legende „1 Stapel = …“). Nie ein echtes Cover, Überschriften oder Zitate nachbauen; Heftname nur als Beschriftung daneben.
   - **60-s-Grenze vierfach geprüft:**
     1. `enforceMaxFrames` (`src/formats/frankfurt-erklaert/timeline.ts`) kürzt automatisch den stummen Nachlauf bzw. bricht ab, wenn schon die Stimme
        zu lang ist (mit Angabe, um wie viel gekürzt werden muss).
