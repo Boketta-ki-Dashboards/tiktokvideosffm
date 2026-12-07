@@ -104,7 +104,9 @@ weil die Schnitte nie gegen die Stimme verschoben werden.
 Dunkelprüfung fand 20 Frames (5 fps) mit ≥ 85 % dunklen Pixeln – alle in der Bilanz-Szene (66,4–70,2 s; mittlere Helligkeit 26/255), die zugleich das
 Statistik-PNG liefert. Korrektur: Skyline 2002 | 2026 unter der Tabelle sichtbar (leichteres Overlay, Ebene tiefer), langsamer Zoom als Bewegung;
 Unterzeile „Täglich geraucht“ (wiederholte die Überschrift) → „2002: alle Tabakprodukte“. Standbild-Messung danach: ≈ 65 % dunkle Pixel, Helligkeit ≈ 37/255.
-Finaler Render: Lauf #140 (`stimme: vorhanden`, 0 Credits).
+Außerdem lagen zwei Szenenbilder ungünstig („Abstinenz_100_Personen“ schon in der Überblendung, „Skyline_2026“ mit herunterzählender Jahreszahl
+„2020“) → Ende der Zeitreise (2026, 28 %) bzw. Abstinenz bei 0,82. Lauf #140 kurz nach dem Start abgebrochen (enthielt nur die Bilanz-Korrektur).
+Finaler Render: Lauf #141 (`stimme: vorhanden`, 0 Credits).
 
 ## 6. Tests
 

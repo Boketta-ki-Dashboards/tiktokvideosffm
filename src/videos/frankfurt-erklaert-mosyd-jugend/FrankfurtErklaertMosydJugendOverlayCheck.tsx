@@ -30,13 +30,15 @@ export const GENERATION_FRAME = sceneAt('bilanz', 0.86);
 
 /**
  * Repräsentative Videoframes (Qualitätskontrolle, Export *_SZENE_<Name>.png) – Reihenfolge = `szenenbilder` in config/videos.json.
+ * Jeder Frame liegt vor der Überblendung in die nächste Szene (Lauf #139: Abstinenz bei 0,95 schon in der Überblendung; „Skyline_2026“ zeigte die
+ * herunterzählende Jahreszahl „2020“ → jetzt Ende der Zeitreise mit 2026 und 28 %).
  */
 export const SZENENBILDER: {name: string; frame: number}[] = [
-	{name: 'Skyline_2026', frame: sceneAt('zeitreise', 0.17)},
+	{name: 'Skyline_2026', frame: sceneAt('zeitreise', 0.93)},
 	{name: 'Zeitreise', frame: sceneAt('zeitreise', 0.24)},
 	{name: 'Skyline_2002_Abstinenz', frame: sceneAt('zeitreise', 0.66)},
 	{name: 'Schulwelt_Stichprobe', frame: sceneAt('studie', 0.95)},
-	{name: 'Abstinenz_100_Personen', frame: sceneAt('abstinenz', 0.95)},
+	{name: 'Abstinenz_100_Personen', frame: sceneAt('abstinenz', 0.82)},
 	{name: 'Alkohol_Vergleich', frame: sceneAt('alkohol', 0.97)},
 	{name: 'Cannabis_Vergleich', frame: sceneAt('cannabis', 0.97)},
 	{name: 'Zigaretten_EProdukte', frame: sceneAt('nikotin', 0.97)},
