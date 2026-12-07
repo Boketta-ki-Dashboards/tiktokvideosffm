@@ -24,9 +24,9 @@
 		{"id": "c1", "text": "Cannabis haben vier von fünf noch nie probiert, so viele wie nie zuvor.", "pauseAfterMs": 40},
 		{"id": "c2", "text": "Der Monatskonsum stieg seit {2024|zweitausendvierundzwanzig} aber leicht, von neun auf zehn Prozent.", "pauseAfterMs": 80},
 		{"id": "z1", "text": "Täglich geraucht haben damals {36|sechsunddreißig} Prozent, heute acht.", "pauseAfterMs": 40},
-		{"id": "z2", "text": "E-Produkte wie Vapes nutzen inzwischen zehn Prozent täglich, etwas mehr als Zigaretten.", "pauseAfterMs": 80},
+		{"id": "z2", "text": "E-Produkte wie Vapes nutzen zehn Prozent täglich, etwas mehr als Zigaretten.", "pauseAfterMs": 80},
 		{"id": "w1", "text": "Mögliche Gründe laut Studienleiter Bernd Werse: verändertes Freizeitverhalten, mehr Akzeptanz für Abstinenz und mehr Gesundheitsbewusstsein.", "pauseAfterMs": 80},
-		{"id": "d1", "text": "Viel Zeit geht in Medien: Im Schnitt schauen die Befragten über {24|vierundzwanzig} Stunden pro Woche Videos, Serien und Fernsehen.", "pauseAfterMs": 60},
+		{"id": "d1", "text": "Im Schnitt schauen die Befragten über {24|vierundzwanzig} Stunden pro Woche Videos, Serien und Fernsehen.", "pauseAfterMs": 60},
 		{"id": "p1", "text": "Und {21|einundzwanzig} Prozent berichten von psychischen Problemen in den letzten zwölf Monaten, nach {19|neunzehn} Prozent {2024|zweitausendvierundzwanzig}.", "pauseAfterMs": 40},
 		{"id": "p2", "text": "Weniger Rauschmittel heißt also nicht automatisch weniger Herausforderungen.", "pauseAfterMs": 20},
 		{"id": "cta", "text": "Was glaubt ihr: Warum hat sich so viel verändert? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
