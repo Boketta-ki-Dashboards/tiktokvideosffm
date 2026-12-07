@@ -1,0 +1,1428 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-mosyd-jugend",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-mosyd-jugend/voiceover-adam.mp3",
+	"durationMs": 79224,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "j1",
+			"startMs": 1302,
+			"endMs": 8018,
+			"hash": "1c169c8b79823fb00aa4"
+		},
+		{
+			"id": "j2",
+			"startMs": 8058,
+			"endMs": 9979,
+			"hash": "10f5c2db490c05f636a4"
+		},
+		{
+			"id": "m1",
+			"startMs": 10059,
+			"endMs": 18412,
+			"hash": "5bde5584bfc5b8c88e26"
+		},
+		{
+			"id": "a1",
+			"startMs": 18492,
+			"endMs": 20669,
+			"hash": "35cfc1f378a8af4d2884"
+		},
+		{
+			"id": "a2",
+			"startMs": 20719,
+			"endMs": 25289,
+			"hash": "7bbb86f6eb99beb40a44"
+		},
+		{
+			"id": "a3",
+			"startMs": 25329,
+			"endMs": 29818,
+			"hash": "a0e65571a7a8fdf62b92"
+		},
+		{
+			"id": "c1",
+			"startMs": 29898,
+			"endMs": 33747,
+			"hash": "676c23ae7cfd0df82cb2"
+		},
+		{
+			"id": "c2",
+			"startMs": 33787,
+			"endMs": 38913,
+			"hash": "60aabc96a369f49bfdbc"
+		},
+		{
+			"id": "z1",
+			"startMs": 38993,
+			"endMs": 42203,
+			"hash": "4c4332666c7fe60075e4"
+		},
+		{
+			"id": "z2",
+			"startMs": 42243,
+			"endMs": 47009,
+			"hash": "a134d82ae7c37858a9c7"
+		},
+		{
+			"id": "w1",
+			"startMs": 47089,
+			"endMs": 55013,
+			"hash": "77cf950eda84e3a25108"
+		},
+		{
+			"id": "d1",
+			"startMs": 55093,
+			"endMs": 62147,
+			"hash": "34dab048adaec151025f"
+		},
+		{
+			"id": "p1",
+			"startMs": 62207,
+			"endMs": 69434,
+			"hash": "eee0903a0af038ee75a7"
+		},
+		{
+			"id": "p2",
+			"startMs": 69474,
+			"endMs": 73450,
+			"hash": "5a6d3af8df23bab4943f"
+		},
+		{
+			"id": "cta",
+			"startMs": 73470,
+			"endMs": 79224,
+			"hash": "6b5ffdb4e7e1b19d6d25"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa,",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " 2002",
+			"startMs": 1302,
+			"endMs": 2161,
+			"timestampMs": 1732,
+			"confidence": 1
+		},
+		{
+			"text": " hatten",
+			"startMs": 2231,
+			"endMs": 2393,
+			"timestampMs": 2312,
+			"confidence": 1
+		},
+		{
+			"text": " nur",
+			"startMs": 2417,
+			"endMs": 2521,
+			"timestampMs": 2469,
+			"confidence": 1
+		},
+		{
+			"text": " vier",
+			"startMs": 2544,
+			"endMs": 2684,
+			"timestampMs": 2614,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent",
+			"startMs": 2730,
+			"endMs": 3090,
+			"timestampMs": 2910,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 3113,
+			"endMs": 3183,
+			"timestampMs": 3148,
+			"confidence": 1
+		},
+		{
+			"text": " befragten",
+			"startMs": 3229,
+			"endMs": 3647,
+			"timestampMs": 3438,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurter",
+			"startMs": 3694,
+			"endMs": 4100,
+			"timestampMs": 3897,
+			"confidence": 1
+		},
+		{
+			"text": " Jugendlichen",
+			"startMs": 4123,
+			"endMs": 4622,
+			"timestampMs": 4373,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 4855,
+			"endMs": 5017,
+			"timestampMs": 4936,
+			"confidence": 1
+		},
+		{
+			"text": " nie",
+			"startMs": 5087,
+			"endMs": 5261,
+			"timestampMs": 5174,
+			"confidence": 1
+		},
+		{
+			"text": " Alkohol,",
+			"startMs": 5354,
+			"endMs": 5992,
+			"timestampMs": 5673,
+			"confidence": 1
+		},
+		{
+			"text": " Tabak",
+			"startMs": 6016,
+			"endMs": 6318,
+			"timestampMs": 6167,
+			"confidence": 1
+		},
+		{
+			"text": " oder",
+			"startMs": 6376,
+			"endMs": 6538,
+			"timestampMs": 6457,
+			"confidence": 1
+		},
+		{
+			"text": " andere",
+			"startMs": 6585,
+			"endMs": 6863,
+			"timestampMs": 6724,
+			"confidence": 1
+		},
+		{
+			"text": " Drogen",
+			"startMs": 6898,
+			"endMs": 7211,
+			"timestampMs": 7055,
+			"confidence": 1
+		},
+		{
+			"text": " konsumiert.",
+			"startMs": 7246,
+			"endMs": 8018,
+			"timestampMs": 7711,
+			"confidence": 1
+		},
+		{
+			"text": " Heute",
+			"startMs": 8058,
+			"endMs": 8313,
+			"timestampMs": 8186,
+			"confidence": 1
+		},
+		{
+			"text": " sind",
+			"startMs": 8348,
+			"endMs": 8476,
+			"timestampMs": 8412,
+			"confidence": 1
+		},
+		{
+			"text": " es",
+			"startMs": 8522,
+			"endMs": 8580,
+			"timestampMs": 8551,
+			"confidence": 1
+		},
+		{
+			"text": " 28",
+			"startMs": 8673,
+			"endMs": 9335,
+			"timestampMs": 9004,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent.",
+			"startMs": 9358,
+			"endMs": 9979,
+			"timestampMs": 9823,
+			"confidence": 1
+		},
+		{
+			"text": " Das",
+			"startMs": 10059,
+			"endMs": 10256,
+			"timestampMs": 10158,
+			"confidence": 1
+		},
+		{
+			"text": " zeigt",
+			"startMs": 10303,
+			"endMs": 10489,
+			"timestampMs": 10396,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 10512,
+			"endMs": 10581,
+			"timestampMs": 10547,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurter",
+			"startMs": 10628,
+			"endMs": 11081,
+			"timestampMs": 10855,
+			"confidence": 1
+		},
+		{
+			"text": " Drogentrendstudie",
+			"startMs": 11127,
+			"endMs": 12300,
+			"timestampMs": 11714,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 12369,
+			"endMs": 12474,
+			"timestampMs": 12422,
+			"confidence": 1
+		},
+		{
+			"text": " 1.144",
+			"startMs": 12544,
+			"endMs": 14331,
+			"timestampMs": 13438,
+			"confidence": 1
+		},
+		{
+			"text": " ausgewerteten",
+			"startMs": 14378,
+			"endMs": 15063,
+			"timestampMs": 14721,
+			"confidence": 1
+		},
+		{
+			"text": " Schülern",
+			"startMs": 15098,
+			"endMs": 15516,
+			"timestampMs": 15307,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 15725,
+			"endMs": 15910,
+			"timestampMs": 15818,
+			"confidence": 1
+		},
+		{
+			"text": " 15",
+			"startMs": 15968,
+			"endMs": 16503,
+			"timestampMs": 16236,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 16561,
+			"endMs": 16677,
+			"timestampMs": 16619,
+			"confidence": 1
+		},
+		{
+			"text": " 18",
+			"startMs": 16770,
+			"endMs": 17269,
+			"timestampMs": 17020,
+			"confidence": 1
+		},
+		{
+			"text": " an",
+			"startMs": 17338,
+			"endMs": 17431,
+			"timestampMs": 17385,
+			"confidence": 1
+		},
+		{
+			"text": " 16",
+			"startMs": 17478,
+			"endMs": 17838,
+			"timestampMs": 17658,
+			"confidence": 1
+		},
+		{
+			"text": " Schulen.",
+			"startMs": 17884,
+			"endMs": 18412,
+			"timestampMs": 18267,
+			"confidence": 1
+		},
+		{
+			"text": " Rechnerisch",
+			"startMs": 18492,
+			"endMs": 19026,
+			"timestampMs": 18759,
+			"confidence": 1
+		},
+		{
+			"text": " sind",
+			"startMs": 19131,
+			"endMs": 19305,
+			"timestampMs": 19218,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 19328,
+			"endMs": 19444,
+			"timestampMs": 19386,
+			"confidence": 1
+		},
+		{
+			"text": " siebenmal",
+			"startMs": 19467,
+			"endMs": 20013,
+			"timestampMs": 19740,
+			"confidence": 1
+		},
+		{
+			"text": " so",
+			"startMs": 20048,
+			"endMs": 20129,
+			"timestampMs": 20089,
+			"confidence": 1
+		},
+		{
+			"text": " viele.",
+			"startMs": 20175,
+			"endMs": 20669,
+			"timestampMs": 20541,
+			"confidence": 1
+		},
+		{
+			"text": " Auch",
+			"startMs": 20719,
+			"endMs": 20893,
+			"timestampMs": 20806,
+			"confidence": 1
+		},
+		{
+			"text": " beim",
+			"startMs": 20916,
+			"endMs": 21032,
+			"timestampMs": 20974,
+			"confidence": 1
+		},
+		{
+			"text": " Alkohol:",
+			"startMs": 21114,
+			"endMs": 21741,
+			"timestampMs": 21428,
+			"confidence": 1
+		},
+		{
+			"text": " Im",
+			"startMs": 21928,
+			"endMs": 22032,
+			"timestampMs": 21980,
+			"confidence": 1
+		},
+		{
+			"text": " letzten",
+			"startMs": 22067,
+			"endMs": 22299,
+			"timestampMs": 22183,
+			"confidence": 1
+		},
+		{
+			"text": " Monat",
+			"startMs": 22322,
+			"endMs": 22589,
+			"timestampMs": 22456,
+			"confidence": 1
+		},
+		{
+			"text": " tranken",
+			"startMs": 22613,
+			"endMs": 22949,
+			"timestampMs": 22781,
+			"confidence": 1
+		},
+		{
+			"text": " damals",
+			"startMs": 22984,
+			"endMs": 23344,
+			"timestampMs": 23164,
+			"confidence": 1
+		},
+		{
+			"text": " 78",
+			"startMs": 23414,
+			"endMs": 23959,
+			"timestampMs": 23687,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent,",
+			"startMs": 23983,
+			"endMs": 24354,
+			"timestampMs": 24169,
+			"confidence": 1
+		},
+		{
+			"text": " heute",
+			"startMs": 24401,
+			"endMs": 24621,
+			"timestampMs": 24511,
+			"confidence": 1
+		},
+		{
+			"text": " 40.",
+			"startMs": 24668,
+			"endMs": 25289,
+			"timestampMs": 25028,
+			"confidence": 1
+		},
+		{
+			"text": " Mindestens",
+			"startMs": 25329,
+			"endMs": 25840,
+			"timestampMs": 25585,
+			"confidence": 1
+		},
+		{
+			"text": " zehnmal",
+			"startMs": 25886,
+			"endMs": 26455,
+			"timestampMs": 26171,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 26502,
+			"endMs": 26548,
+			"timestampMs": 26525,
+			"confidence": 1
+		},
+		{
+			"text": " Monat:",
+			"startMs": 26571,
+			"endMs": 27198,
+			"timestampMs": 26885,
+			"confidence": 1
+		},
+		{
+			"text": " früher",
+			"startMs": 27385,
+			"endMs": 27699,
+			"timestampMs": 27542,
+			"confidence": 1
+		},
+		{
+			"text": " 18,",
+			"startMs": 27768,
+			"endMs": 28349,
+			"timestampMs": 28059,
+			"confidence": 1
+		},
+		{
+			"text": " heute",
+			"startMs": 28488,
+			"endMs": 28790,
+			"timestampMs": 28639,
+			"confidence": 1
+		},
+		{
+			"text": " drei",
+			"startMs": 28825,
+			"endMs": 29034,
+			"timestampMs": 28930,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent.",
+			"startMs": 29092,
+			"endMs": 29818,
+			"timestampMs": 29609,
+			"confidence": 1
+		},
+		{
+			"text": " Cannabis",
+			"startMs": 29898,
+			"endMs": 30281,
+			"timestampMs": 30090,
+			"confidence": 1
+		},
+		{
+			"text": " haben",
+			"startMs": 30328,
+			"endMs": 30537,
+			"timestampMs": 30433,
+			"confidence": 1
+		},
+		{
+			"text": " vier",
+			"startMs": 30595,
+			"endMs": 30827,
+			"timestampMs": 30711,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 30873,
+			"endMs": 31001,
+			"timestampMs": 30937,
+			"confidence": 1
+		},
+		{
+			"text": " fünf",
+			"startMs": 31059,
+			"endMs": 31280,
+			"timestampMs": 31170,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 31349,
+			"endMs": 31465,
+			"timestampMs": 31407,
+			"confidence": 1
+		},
+		{
+			"text": " nie",
+			"startMs": 31500,
+			"endMs": 31605,
+			"timestampMs": 31553,
+			"confidence": 1
+		},
+		{
+			"text": " probiert,",
+			"startMs": 31651,
+			"endMs": 32150,
+			"timestampMs": 31901,
+			"confidence": 1
+		},
+		{
+			"text": " so",
+			"startMs": 32324,
+			"endMs": 32441,
+			"timestampMs": 32383,
+			"confidence": 1
+		},
+		{
+			"text": " viele",
+			"startMs": 32499,
+			"endMs": 32731,
+			"timestampMs": 32615,
+			"confidence": 1
+		},
+		{
+			"text": " wie",
+			"startMs": 32766,
+			"endMs": 32847,
+			"timestampMs": 32807,
+			"confidence": 1
+		},
+		{
+			"text": " nie",
+			"startMs": 32905,
+			"endMs": 33033,
+			"timestampMs": 32969,
+			"confidence": 1
+		},
+		{
+			"text": " zuvor.",
+			"startMs": 33102,
+			"endMs": 33747,
+			"timestampMs": 33520,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 33787,
+			"endMs": 33950,
+			"timestampMs": 33869,
+			"confidence": 1
+		},
+		{
+			"text": " Monatskonsum",
+			"startMs": 33984,
+			"endMs": 34844,
+			"timestampMs": 34414,
+			"confidence": 1
+		},
+		{
+			"text": " stieg",
+			"startMs": 34890,
+			"endMs": 35087,
+			"timestampMs": 34989,
+			"confidence": 1
+		},
+		{
+			"text": " seit",
+			"startMs": 35134,
+			"endMs": 35296,
+			"timestampMs": 35215,
+			"confidence": 1
+		},
+		{
+			"text": " 2024",
+			"startMs": 35331,
+			"endMs": 36481,
+			"timestampMs": 35906,
+			"confidence": 1
+		},
+		{
+			"text": " aber",
+			"startMs": 36527,
+			"endMs": 36655,
+			"timestampMs": 36591,
+			"confidence": 1
+		},
+		{
+			"text": " leicht,",
+			"startMs": 36689,
+			"endMs": 37177,
+			"timestampMs": 36933,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 37316,
+			"endMs": 37456,
+			"timestampMs": 37386,
+			"confidence": 1
+		},
+		{
+			"text": " neun",
+			"startMs": 37525,
+			"endMs": 37781,
+			"timestampMs": 37653,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 37850,
+			"endMs": 37943,
+			"timestampMs": 37897,
+			"confidence": 1
+		},
+		{
+			"text": " zehn",
+			"startMs": 38001,
+			"endMs": 38187,
+			"timestampMs": 38094,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent.",
+			"startMs": 38257,
+			"endMs": 38913,
+			"timestampMs": 38646,
+			"confidence": 1
+		},
+		{
+			"text": " Täglich",
+			"startMs": 38993,
+			"endMs": 39365,
+			"timestampMs": 39179,
+			"confidence": 1
+		},
+		{
+			"text": " geraucht",
+			"startMs": 39388,
+			"endMs": 39678,
+			"timestampMs": 39533,
+			"confidence": 1
+		},
+		{
+			"text": " haben",
+			"startMs": 39724,
+			"endMs": 39875,
+			"timestampMs": 39800,
+			"confidence": 1
+		},
+		{
+			"text": " damals",
+			"startMs": 39899,
+			"endMs": 40224,
+			"timestampMs": 40062,
+			"confidence": 1
+		},
+		{
+			"text": " 36",
+			"startMs": 40247,
+			"endMs": 40909,
+			"timestampMs": 40578,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent,",
+			"startMs": 40932,
+			"endMs": 41361,
+			"timestampMs": 41147,
+			"confidence": 1
+		},
+		{
+			"text": " heute",
+			"startMs": 41396,
+			"endMs": 41652,
+			"timestampMs": 41524,
+			"confidence": 1
+		},
+		{
+			"text": " acht.",
+			"startMs": 41721,
+			"endMs": 42203,
+			"timestampMs": 42099,
+			"confidence": 1
+		},
+		{
+			"text": " E-Produkte",
+			"startMs": 42243,
+			"endMs": 42823,
+			"timestampMs": 42533,
+			"confidence": 1
+		},
+		{
+			"text": " wie",
+			"startMs": 42858,
+			"endMs": 42940,
+			"timestampMs": 42899,
+			"confidence": 1
+		},
+		{
+			"text": " Vapes",
+			"startMs": 42974,
+			"endMs": 43300,
+			"timestampMs": 43137,
+			"confidence": 1
+		},
+		{
+			"text": " nutzen",
+			"startMs": 43392,
+			"endMs": 43671,
+			"timestampMs": 43532,
+			"confidence": 1
+		},
+		{
+			"text": " inzwischen",
+			"startMs": 43717,
+			"endMs": 44066,
+			"timestampMs": 43892,
+			"confidence": 1
+		},
+		{
+			"text": " zehn",
+			"startMs": 44124,
+			"endMs": 44333,
+			"timestampMs": 44229,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent",
+			"startMs": 44379,
+			"endMs": 44774,
+			"timestampMs": 44577,
+			"confidence": 1
+		},
+		{
+			"text": " täglich,",
+			"startMs": 44809,
+			"endMs": 45389,
+			"timestampMs": 45099,
+			"confidence": 1
+		},
+		{
+			"text": " etwas",
+			"startMs": 45529,
+			"endMs": 45772,
+			"timestampMs": 45651,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 45830,
+			"endMs": 45981,
+			"timestampMs": 45906,
+			"confidence": 1
+		},
+		{
+			"text": " als",
+			"startMs": 46016,
+			"endMs": 46179,
+			"timestampMs": 46098,
+			"confidence": 1
+		},
+		{
+			"text": " Zigaretten.",
+			"startMs": 46272,
+			"endMs": 47009,
+			"timestampMs": 46789,
+			"confidence": 1
+		},
+		{
+			"text": " Mögliche",
+			"startMs": 47089,
+			"endMs": 47495,
+			"timestampMs": 47292,
+			"confidence": 1
+		},
+		{
+			"text": " Gründe",
+			"startMs": 47530,
+			"endMs": 47809,
+			"timestampMs": 47670,
+			"confidence": 1
+		},
+		{
+			"text": " laut",
+			"startMs": 47855,
+			"endMs": 48018,
+			"timestampMs": 47937,
+			"confidence": 1
+		},
+		{
+			"text": " Studienleiter",
+			"startMs": 48041,
+			"endMs": 48691,
+			"timestampMs": 48366,
+			"confidence": 1
+		},
+		{
+			"text": " Bernd",
+			"startMs": 48738,
+			"endMs": 48947,
+			"timestampMs": 48843,
+			"confidence": 1
+		},
+		{
+			"text": " Werse:",
+			"startMs": 49005,
+			"endMs": 49504,
+			"timestampMs": 49255,
+			"confidence": 1
+		},
+		{
+			"text": " verändertes",
+			"startMs": 49678,
+			"endMs": 50177,
+			"timestampMs": 49928,
+			"confidence": 1
+		},
+		{
+			"text": " Freizeitverhalten,",
+			"startMs": 50224,
+			"endMs": 51350,
+			"timestampMs": 50787,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 51524,
+			"endMs": 51721,
+			"timestampMs": 51623,
+			"confidence": 1
+		},
+		{
+			"text": " Akzeptanz",
+			"startMs": 51756,
+			"endMs": 52290,
+			"timestampMs": 52023,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 52325,
+			"endMs": 52418,
+			"timestampMs": 52372,
+			"confidence": 1
+		},
+		{
+			"text": " Abstinenz",
+			"startMs": 52453,
+			"endMs": 53080,
+			"timestampMs": 52767,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 53254,
+			"endMs": 53405,
+			"timestampMs": 53330,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 53486,
+			"endMs": 53614,
+			"timestampMs": 53550,
+			"confidence": 1
+		},
+		{
+			"text": " Gesundheitsbewusstsein.",
+			"startMs": 53649,
+			"endMs": 55013,
+			"timestampMs": 54526,
+			"confidence": 1
+		},
+		{
+			"text": " Viel",
+			"startMs": 55093,
+			"endMs": 55348,
+			"timestampMs": 55221,
+			"confidence": 1
+		},
+		{
+			"text": " Zeit",
+			"startMs": 55406,
+			"endMs": 55673,
+			"timestampMs": 55540,
+			"confidence": 1
+		},
+		{
+			"text": " geht",
+			"startMs": 55732,
+			"endMs": 55882,
+			"timestampMs": 55807,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 55941,
+			"endMs": 55987,
+			"timestampMs": 55964,
+			"confidence": 1
+		},
+		{
+			"text": " Medien:",
+			"startMs": 56045,
+			"endMs": 56649,
+			"timestampMs": 56347,
+			"confidence": 1
+		},
+		{
+			"text": " Im",
+			"startMs": 56789,
+			"endMs": 56916,
+			"timestampMs": 56853,
+			"confidence": 1
+		},
+		{
+			"text": " Schnitt",
+			"startMs": 56963,
+			"endMs": 57288,
+			"timestampMs": 57126,
+			"confidence": 1
+		},
+		{
+			"text": " schauen",
+			"startMs": 57462,
+			"endMs": 57729,
+			"timestampMs": 57596,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 57752,
+			"endMs": 57822,
+			"timestampMs": 57787,
+			"confidence": 1
+		},
+		{
+			"text": " Befragten",
+			"startMs": 57857,
+			"endMs": 58472,
+			"timestampMs": 58165,
+			"confidence": 1
+		},
+		{
+			"text": " über",
+			"startMs": 58565,
+			"endMs": 58751,
+			"timestampMs": 58658,
+			"confidence": 1
+		},
+		{
+			"text": " 24",
+			"startMs": 58786,
+			"endMs": 59308,
+			"timestampMs": 59047,
+			"confidence": 1
+		},
+		{
+			"text": " Stunden",
+			"startMs": 59331,
+			"endMs": 59633,
+			"timestampMs": 59482,
+			"confidence": 1
+		},
+		{
+			"text": " pro",
+			"startMs": 59680,
+			"endMs": 59784,
+			"timestampMs": 59732,
+			"confidence": 1
+		},
+		{
+			"text": " Woche",
+			"startMs": 59842,
+			"endMs": 60063,
+			"timestampMs": 59953,
+			"confidence": 1
+		},
+		{
+			"text": " Videos,",
+			"startMs": 60121,
+			"endMs": 60678,
+			"timestampMs": 60400,
+			"confidence": 1
+		},
+		{
+			"text": " Serien",
+			"startMs": 60713,
+			"endMs": 61224,
+			"timestampMs": 60969,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 61293,
+			"endMs": 61386,
+			"timestampMs": 61340,
+			"confidence": 1
+		},
+		{
+			"text": " Fernsehen.",
+			"startMs": 61433,
+			"endMs": 62147,
+			"timestampMs": 61944,
+			"confidence": 1
+		},
+		{
+			"text": " Und",
+			"startMs": 62207,
+			"endMs": 62404,
+			"timestampMs": 62306,
+			"confidence": 1
+		},
+		{
+			"text": " 21",
+			"startMs": 62462,
+			"endMs": 62985,
+			"timestampMs": 62724,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent",
+			"startMs": 63008,
+			"endMs": 63322,
+			"timestampMs": 63165,
+			"confidence": 1
+		},
+		{
+			"text": " berichten",
+			"startMs": 63356,
+			"endMs": 63693,
+			"timestampMs": 63525,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 63740,
+			"endMs": 63856,
+			"timestampMs": 63798,
+			"confidence": 1
+		},
+		{
+			"text": " psychischen",
+			"startMs": 63890,
+			"endMs": 64308,
+			"timestampMs": 64099,
+			"confidence": 1
+		},
+		{
+			"text": " Problemen",
+			"startMs": 64355,
+			"endMs": 64854,
+			"timestampMs": 64605,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 64912,
+			"endMs": 64970,
+			"timestampMs": 64941,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 65005,
+			"endMs": 65109,
+			"timestampMs": 65057,
+			"confidence": 1
+		},
+		{
+			"text": " letzten",
+			"startMs": 65156,
+			"endMs": 65458,
+			"timestampMs": 65307,
+			"confidence": 1
+		},
+		{
+			"text": " zwölf",
+			"startMs": 65493,
+			"endMs": 65713,
+			"timestampMs": 65603,
+			"confidence": 1
+		},
+		{
+			"text": " Monaten,",
+			"startMs": 65771,
+			"endMs": 66363,
+			"timestampMs": 66067,
+			"confidence": 1
+		},
+		{
+			"text": " nach",
+			"startMs": 66503,
+			"endMs": 66654,
+			"timestampMs": 66579,
+			"confidence": 1
+		},
+		{
+			"text": " 19",
+			"startMs": 66700,
+			"endMs": 67048,
+			"timestampMs": 66874,
+			"confidence": 1
+		},
+		{
+			"text": " Prozent",
+			"startMs": 67095,
+			"endMs": 67466,
+			"timestampMs": 67281,
+			"confidence": 1
+		},
+		{
+			"text": " 2024.",
+			"startMs": 67733,
+			"endMs": 69434,
+			"timestampMs": 68848,
+			"confidence": 1
+		},
+		{
+			"text": " Weniger",
+			"startMs": 69474,
+			"endMs": 69799,
+			"timestampMs": 69637,
+			"confidence": 1
+		},
+		{
+			"text": " Rauschmittel",
+			"startMs": 69834,
+			"endMs": 70252,
+			"timestampMs": 70043,
+			"confidence": 1
+		},
+		{
+			"text": " heißt",
+			"startMs": 70275,
+			"endMs": 70461,
+			"timestampMs": 70368,
+			"confidence": 1
+		},
+		{
+			"text": " also",
+			"startMs": 70531,
+			"endMs": 70739,
+			"timestampMs": 70635,
+			"confidence": 1
+		},
+		{
+			"text": " nicht",
+			"startMs": 70774,
+			"endMs": 70937,
+			"timestampMs": 70856,
+			"confidence": 1
+		},
+		{
+			"text": " automatisch",
+			"startMs": 70983,
+			"endMs": 71645,
+			"timestampMs": 71314,
+			"confidence": 1
+		},
+		{
+			"text": " weniger",
+			"startMs": 71912,
+			"endMs": 72284,
+			"timestampMs": 72098,
+			"confidence": 1
+		},
+		{
+			"text": " Herausforderungen.",
+			"startMs": 72318,
+			"endMs": 73450,
+			"timestampMs": 72986,
+			"confidence": 1
+		},
+		{
+			"text": " Was",
+			"startMs": 73470,
+			"endMs": 73667,
+			"timestampMs": 73569,
+			"confidence": 1
+		},
+		{
+			"text": " glaubt",
+			"startMs": 73714,
+			"endMs": 73969,
+			"timestampMs": 73842,
+			"confidence": 1
+		},
+		{
+			"text": " ihr:",
+			"startMs": 74016,
+			"endMs": 74259,
+			"timestampMs": 74138,
+			"confidence": 1
+		},
+		{
+			"text": " Warum",
+			"startMs": 74399,
+			"endMs": 74701,
+			"timestampMs": 74550,
+			"confidence": 1
+		},
+		{
+			"text": " hat",
+			"startMs": 74747,
+			"endMs": 74840,
+			"timestampMs": 74794,
+			"confidence": 1
+		},
+		{
+			"text": " sich",
+			"startMs": 74886,
+			"endMs": 75003,
+			"timestampMs": 74945,
+			"confidence": 1
+		},
+		{
+			"text": " so",
+			"startMs": 75026,
+			"endMs": 75177,
+			"timestampMs": 75102,
+			"confidence": 1
+		},
+		{
+			"text": " viel",
+			"startMs": 75223,
+			"endMs": 75374,
+			"timestampMs": 75299,
+			"confidence": 1
+		},
+		{
+			"text": " verändert?",
+			"startMs": 75420,
+			"endMs": 76024,
+			"timestampMs": 75722,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 76211,
+			"endMs": 76351,
+			"timestampMs": 76281,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 76374,
+			"endMs": 76490,
+			"timestampMs": 76432,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 76536,
+			"endMs": 76966,
+			"timestampMs": 76751,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 77012,
+			"endMs": 77105,
+			"timestampMs": 77059,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 77163,
+			"endMs": 77581,
+			"timestampMs": 77372,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 77616,
+			"endMs": 77837,
+			"timestampMs": 77727,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 77883,
+			"endMs": 79224,
+			"timestampMs": 78586,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-07T07:58:18.933Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 1442
+	},
+	"measuredLufsBeforeMaster": -14.16
+}
