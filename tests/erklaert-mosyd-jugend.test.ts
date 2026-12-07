@@ -295,3 +295,21 @@ test('Fertige Folgen unverändert: Änderungen nur in #28, neue Bausteine als ne
 	assert.equal(videos.FrankfurtErklaertEintrachtFanzine.outputName, 'FrankfurtRedNews_Eintracht_Fanzine_SchwarzAufWeiss_Anklage_05Dez2026');
 	assert.doesNotMatch(read('../src/videos/frankfurt-erklaert-eintracht-fanzine/scenes/Scenes.tsx'), /EraSkyline|Stats'|PersonGrid100|CompareBars3D/);
 });
+
+test('Untertitel: überlange Wörter (z. B. „Gesundheitsbewusstsein“) werden nur in #28 verkleinert, kurze Wörter bleiben gleich groß', async () => {
+	const {fitSubtitleFontSize} = await import('../src/components/subtitles/subtitle-fit.ts');
+	const maxWidth = 1080 - 64 - 150;
+	assert.ok(fitSubtitleFontSize(['Gesundheitsbewusstsein.'], 74, maxWidth) < 74);
+	assert.ok(fitSubtitleFontSize(['Gesundheitsbewusstsein.'], 74, maxWidth) >= 52, 'nicht zu klein (Lesbarkeit)');
+	assert.equal(fitSubtitleFontSize(['Drogentrendstudie'], 74, maxWidth), 74);
+	assert.equal(fitSubtitleFontSize(['im', 'letzten', 'Monat'], 74, maxWidth), 74);
+	// jedes Wort des Sprechertexts passt nach der Anpassung geschätzt in die Untertitelbreite
+	for (const w of all.split(/\s+/)) {
+		const size = fitSubtitleFontSize([w], 74, maxWidth);
+		assert.ok(w.length * size * 0.64 + size * 0.26 <= maxWidth, w);
+	}
+	assert.match(compSrc, /subtitleFit: true/);
+	// fertige Folgen ohne Opt-in
+	assert.doesNotMatch(read('../src/videos/frankfurt-erklaert-eintracht-fanzine/FrankfurtErklaertEintrachtFanzine.tsx'), /subtitleFit/);
+	assert.match(read('../src/formats/frankfurt-erklaert/ErklaertFrame.tsx'), /fitLongWords=\{ep\.subtitleFit \?\? false\}/);
+});

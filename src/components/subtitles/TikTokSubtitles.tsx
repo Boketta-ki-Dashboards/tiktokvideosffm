@@ -3,6 +3,7 @@ import {AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig} fr
 import {type Caption, createTikTokStyleCaptions, type TikTokPage} from '@remotion/captions';
 import {clamp} from '../../lib/animation';
 import {COLORS, FONTS, SAFE_AREA} from '../../theme/tokens';
+import {fitSubtitleFontSize} from './subtitle-fit';
 
 export type TikTokSubtitlesProps = {
 	captions: Caption[];
@@ -16,14 +17,22 @@ export type TikTokSubtitlesProps = {
 	highlightColor?: string;
 	/** Seiten mit mehr Zeichen werden umbrochen (max. 2 Zeilen). */
 	maxWidth?: number;
+	/**
+	 * Optional (ab #28): Seiten, deren längstes Wort breiter als `maxWidth` wäre (z. B. „Gesundheitsbewusstsein“), werden verkleinert,
+	 * damit nichts über den Bildrand läuft. Standard aus – fertige Folgen rendern unverändert.
+	 */
+	fitLongWords?: boolean;
 };
 
-const Page: React.FC<{page: TikTokPage; fontSize: number; highlightColor: string; maxWidth: number}> = ({
+
+const Page: React.FC<{page: TikTokPage; fontSize: number; highlightColor: string; maxWidth: number; fitLongWords?: boolean}> = ({
 	page,
-	fontSize,
+	fontSize: baseSize,
 	highlightColor,
 	maxWidth,
+	fitLongWords = false,
 }) => {
+	const fontSize = fitLongWords ? fitSubtitleFontSize(page.tokens.map((t) => t.text), baseSize, maxWidth) : baseSize;
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const timeMs = (frame / fps) * 1000 + page.startMs;
@@ -81,6 +90,7 @@ export const TikTokSubtitles: React.FC<TikTokSubtitlesProps> = ({
 	fontSize = 74,
 	highlightColor = COLORS.signal,
 	maxWidth = 1080 - SAFE_AREA.left - SAFE_AREA.right,
+	fitLongWords = false,
 }) => {
 	const {fps} = useVideoConfig();
 	const {pages} = useMemo(
@@ -114,7 +124,7 @@ export const TikTokSubtitles: React.FC<TikTokSubtitlesProps> = ({
 								paddingRight: SAFE_AREA.right,
 							}}
 						>
-							<Page page={page} fontSize={fontSize} highlightColor={highlightColor} maxWidth={maxWidth} />
+							<Page page={page} fontSize={fontSize} highlightColor={highlightColor} maxWidth={maxWidth} fitLongWords={fitLongWords} />
 						</AbsoluteFill>
 					</Sequence>
 				);

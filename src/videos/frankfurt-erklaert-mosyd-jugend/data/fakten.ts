@@ -53,7 +53,7 @@ export const STUDIE = {
 	ausgewertet: 1144,
 	schulen: 16,
 	alter: [15, 18] as const,
-	gewichtet: 'gewichtet nach Klassenstufe, Alter, Geschlecht (JB24 S. 47)',
+	gewichtet: 'gewichtet nach Geschlecht, Schulform und Altersjahrgang (Verfahren laut JB24 S. 47; HR-1203: Daten gewichtet)',
 	tablet: 'auf Tablets während einer Schulstunde (HR-1203)',
 } as const;
 

@@ -65,6 +65,8 @@ export type ErklaertEpisode = {
 	sourceLine?: SourceCue[];
 	/** Musikbett je Folge (ab #21 Christmas Edition `music/christmas-bed.mp3`); ohne Angabe das Serien-Musikbett – fertige Folgen unverändert. */
 	musicSrc?: string;
+	/** Ab #28: überlange Wörter in den Untertiteln automatisch verkleinern (`TikTokSubtitles.fitLongWords`); ohne Angabe wie bisher – fertige Folgen unverändert. */
+	subtitleFit?: boolean;
 };
 
 /** Timeline einer Kurzfolge – nie länger als 60 s (Formatgrenze, siehe ./timeline.ts). */
@@ -102,7 +104,7 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 
 				<FormatBadge episode={ep.episode} totalFrames={tl.durationInFrames} hideFrom={outro ? outro.cutFrame - 4 : undefined} showFrom={ep.badgeFrom} placement={ep.badgePlacement} />
 				<GrainOverlay opacity={0.04} vignette={0.38} />
-				{subtitles ? <TikTokSubtitles captions={voiceover.captions} bottom={LAYOUT.subtitleBottomPad} /> : null}
+				{subtitles ? <TikTokSubtitles captions={voiceover.captions} bottom={LAYOUT.subtitleBottomPad} fitLongWords={ep.subtitleFit ?? false} /> : null}
 				{ep.sourceLine ? <SourceLine entries={resolveSourceLine(ep.sourceLine, voiceover, fps, {start: ep.badgeFrom ?? 0, end: tl.durationInFrames})} /> : null}
 				<Voiceover manifest={voiceover} volume={voiceVolume} />
 				{music ? <MusicBed src={ep.musicSrc ?? 'music/ambient-bed.mp3'} segments={voiceover.segments} volume={0.3} duckedVolume={0.09} /> : null}

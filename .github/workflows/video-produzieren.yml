@@ -351,6 +351,21 @@ jobs:
             --plan "${{ steps.job.outputs.vergleich_plan }}" --export "${{ steps.job.outputs.vergleich_export }}" \
             --a "${{ steps.job.outputs.vergleich }}" --b "${{ steps.job.outputs.video }}" --out output/vergleich
 
+      # Ab #28 (additiv): Quellenbericht, Produktionsbericht (+ FFprobe-Bericht dieses Laufs) und TikTok-Text ins Video-Artefakt,
+      # nur wenn references/<video-id>/ die Dateien enthält – ältere Folgen ohne Dateien bleiben unverändert.
+      - name: Quellen- und Produktionsbericht für das Artefakt
+        if: steps.job.outputs.aktion == 'video'
+        run: |
+          REF="references/${{ steps.job.outputs.video_id }}"
+          OUT="output/${{ steps.job.outputs.out }}"
+          if [ -f "$REF/sources.md" ]; then cp "$REF/sources.md" "${OUT}_QUELLENBERICHT.md"; fi
+          if [ -f "$REF/tiktok-text.md" ]; then cp "$REF/tiktok-text.md" "${OUT}_TIKTOK_TEXT.md"; fi
+          if [ -f "$REF/produktionsbericht.md" ]; then
+            { cat "$REF/produktionsbericht.md"; echo; echo "---"; echo; echo "## Technischer Prüfbericht dieses Laufs (Lauf ${{ github.run_number }})"; echo;
+              cat "output/${{ steps.job.outputs.out }}.technik.md" 2>/dev/null || echo "(nicht vorhanden)"; } > "${OUT}_PRODUKTIONSBERICHT.md"
+          fi
+          ls -la output/*_QUELLENBERICHT.md output/*_PRODUKTIONSBERICHT.md output/*_TIKTOK_TEXT.md 2>/dev/null || echo "Keine Berichte in $REF."
+
       - name: Video als Artefakt bereitstellen
         if: steps.job.outputs.aktion == 'video'
         uses: actions/upload-artifact@v4
@@ -364,6 +379,9 @@ jobs:
             output/*_OVERLAY_PRUEFUNG.png
             output/*_QUELLEN_PRUEFUNG.png
             output/*_SZENE_*.png
+            output/*_QUELLENBERICHT.md
+            output/*_PRODUKTIONSBERICHT.md
+            output/*_TIKTOK_TEXT.md
             ${{ steps.stills.outputs.file != '' && format('output/{0}', steps.stills.outputs.file) || 'output/__keine_infografik__' }}
             output/${{ steps.job.outputs.out }}.report.json
           if-no-files-found: error

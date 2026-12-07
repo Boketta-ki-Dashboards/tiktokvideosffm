@@ -294,7 +294,7 @@ export const ZeitreiseScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 						</div>
 					) : null}
 					{frame >= at28 - 1 ? (
-						<In at={at28} dy={30} style={{left: 480, width: 520, top: 520, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+						<In at={at28} dy={30} style={{left: 480, width: 520, top: 546, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 							<Extruded text={`${ABSTINENZ.lebenszeit['2025/26']} %`} size={200} color={COOL} side={COOL_SIDE} />
 							<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 46, color: COOL, textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>2025/26</span>
 						</In>
@@ -338,6 +338,42 @@ export const ZeitreiseScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 
 /* ------------------------------------------------------------------ Szene 2: Die Studie (Schulwelt + Stichprobe) */
 
+/** 16 Schul-Piktogramme auf einer perspektivischen Bodenplatte (zwei Reihen à 8): ab Szenenbeginn als graue Stellflächen, bei „16“ leuchten sie nacheinander auf. */
+const SCHOOL_ROWS = [
+	{y: 1146, size: 40, gap: 24},
+	{y: 1192, size: 50, gap: 30},
+] as const;
+
+const SchoolPlate: React.FC<{at: number}> = ({at}) => {
+	const frame = useCurrentFrame();
+	return (
+		<>
+			<svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', left: 0, top: 0}}>
+				<polygon points="210,1132 870,1132 1036,1248 44,1248" fill={withAlpha(COOL, 0.07)} stroke={withAlpha(COOL, 0.32)} strokeWidth={2} />
+				{[0.35, 0.7].map((f) => (
+					<line key={f} x1={210 - 166 * f} x2={870 + 166 * f} y1={1132 + 116 * f} y2={1132 + 116 * f} stroke={withAlpha(COOL, 0.16)} strokeWidth={2} strokeDasharray="8 10" />
+				))}
+			</svg>
+			{SCHOOL_ROWS.map((row, r) => {
+				const w = 8 * row.size + 7 * row.gap;
+				return (
+					<div key={row.y} style={{position: 'absolute', left: 540 - w / 2, top: row.y, display: 'flex', gap: row.gap}}>
+						{new Array(8).fill(true).map((_, i) => {
+							const k = r * 8 + i;
+							const on = interpolate(frame, [at + k * 0.9, at + k * 0.9 + 6], [0, 1], clamp);
+							return (
+								<div key={k} style={{opacity: 0.3 + 0.7 * on, translate: `0 ${-6 * on}px`}}>
+									<SchoolIcon size={row.size} on={on} color={on > 0 ? KAT_COLOR.befund : withAlpha('#FFFFFF', 0.45)} />
+								</div>
+							);
+						})}
+					</div>
+				);
+			})}
+		</>
+	);
+};
+
 export const StudieScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const m1 = cue(cues, 'm1', 0);
@@ -347,66 +383,69 @@ export const StudieScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const at15 = Math.max(atSchueler + 4, wordFrame(cues, '15', at1144 + 70) - 3);
 	const at16 = Math.max(at15 + 8, wordFrame(cues, '16', at15 + 40) - 3);
 	const atSchulen = Math.max(at16 + 6, wordFrame(cues, 'Schulen', at16 + 16));
-	const drift = interpolate(frame, [0, durationInFrames], [0, -40]);
+	const counterFrom = Math.max(6, atStudie);
+	const recede = interpolate(frame, [at16 - 2, at16 + 14], [0, 1], {...clamp, easing: EASE_IN_OUT});
+	const cam = interpolate(frame, [0, durationInFrames], [1, 1.05]);
+	const lineStyle: React.CSSProperties = {fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: withAlpha('#FFFFFF', 0.8), whiteSpace: 'nowrap', textShadow: '0 2px 8px rgba(0,0,0,0.9)'};
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="mj-studie" />
-			<div style={{position: 'absolute', left: 90, top: 860 + drift * 0.4, scale: String(interpolate(frame, [0, durationInFrames], [1, 1.05]))}}>
-				<SchoolBuilding width={900} lit={0.55} />
+			{/* Schulwelt (ILLUSTRATION): Bodenplatte mit 16 Schul-Stellflächen, Schulgebäude, Tablet – langsame Kamerafahrt */}
+			<div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, scale: String(cam), transformOrigin: '540px 1150px'}}>
+				<SchoolPlate at={at16} />
+				<div style={{position: 'absolute', left: 270, top: 864 - 22 * recede, scale: String(1 - 0.14 * recede), opacity: 1 - 0.35 * recede, transformOrigin: '270px 270px'}}>
+					<SchoolBuilding width={540} lit={0.55} />
+				</div>
+				<In at={atStudie + 6} dx={40} dy={0} style={{left: 784, top: 968, rotate: '-6deg'}}>
+					<SurveyTablet width={226} progress={interpolate(frame, [atStudie + 6, durationInFrames - 20], [0.15, 1], clamp)} />
+				</In>
 			</div>
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.55) 0%, rgba(6,8,24,0.2) 40%, rgba(6,8,24,0.1) 60%, rgba(6,8,24,0.8) 100%)'}} />
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.6) 0%, rgba(6,8,24,0.35) 40%, rgba(6,8,24,0.05) 56%, rgba(6,8,24,0.05) 66%, rgba(6,8,24,0.75) 100%)'}} />
 			<SceneTag text="DIE STUDIE" color={KAT_COLOR.befund} icon="school" />
-			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
+			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 364, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="befund" />
 			</In>
-			<In at={atStudie} dy={22} style={{left: LAYOUT.left, width: LAYOUT.width, top: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
+			<In at={2} dy={22} style={{left: LAYOUT.left - 10, width: LAYOUT.width + 20, top: 412, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 44, color: COLORS.text, whiteSpace: 'nowrap', textShadow: '0 6px 20px rgba(0,0,0,0.9)'}}>FRANKFURTER DROGENTRENDSTUDIE</span>
-				<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 27, color: KAT_COLOR.befund, whiteSpace: 'nowrap'}}>{`${STUDIE.name} · ${STUDIE.langname.toUpperCase()} · SEIT ${STUDIE.seit}`}</span>
+				<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 26, color: KAT_COLOR.befund, whiteSpace: 'nowrap'}}>{`${STUDIE.name} · ${STUDIE.langname.toUpperCase()} · SEIT ${STUDIE.seit}`}</span>
+				<span style={{...lineStyle, marginTop: 6}}>{`${STUDIE.institut} · Leitung: ${STUDIE.leitung}`}</span>
+				<span style={lineStyle}>{`${STUDIE.foerderung[0].toUpperCase()}${STUDIE.foerderung.slice(1)}`}</span>
 			</In>
-			{frame >= at1144 - 1 ? (
-				<In at={at1144} dy={26} style={{left: LAYOUT.left, width: LAYOUT.width, top: 540, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-					<Extruded text={de(count(frame, STUDIE.ausgewertet, at1144, atSchueler))} size={150} color={YELLOW} />
-					<span style={{marginTop: 8, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, color: COLORS.text, textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>SCHÜLERINNEN UND SCHÜLER AUSGEWERTET</span>
+			{frame >= counterFrom - 1 ? (
+				<In at={counterFrom} dy={26} style={{left: LAYOUT.left, width: LAYOUT.width, top: 600, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+					<Extruded text={de(count(frame, STUDIE.ausgewertet, counterFrom, at1144 + 4))} size={140} color={YELLOW} />
+					<span style={{marginTop: 8, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, color: COLORS.text, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>SCHÜLERINNEN UND SCHÜLER AUSGEWERTET</span>
 				</In>
 			) : null}
-			<In at={at15} dy={16} style={{left: LAYOUT.left, width: LAYOUT.width, top: 768, display: 'flex', justifyContent: 'center', gap: 14}}>
+			<In at={at15} dy={16} style={{left: LAYOUT.left, width: LAYOUT.width / 2 - 8, top: 808, display: 'flex', justifyContent: 'flex-end'}}>
 				<div style={{display: 'flex', alignItems: 'center', gap: 10, padding: '8px 18px', borderRadius: 22, background: 'rgba(8,10,28,0.92)', border: `2.5px solid ${KAT_COLOR.befund}`}}>
 					<P2Icon name="users" size={30} color={KAT_COLOR.befund} />
-					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: COLORS.text}}>{`${STUDIE.alter[0]}–${STUDIE.alter[1]} JAHRE`}</span>
+					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 27, color: COLORS.text, whiteSpace: 'nowrap'}}>{`${STUDIE.alter[0]}–${STUDIE.alter[1]} JAHRE`}</span>
 				</div>
+			</In>
+			<In at={at1144 + 12} dy={16} style={{left: 540 + 8, width: LAYOUT.width / 2, top: 808, display: 'flex', justifyContent: 'flex-start'}}>
 				<div style={{display: 'flex', alignItems: 'center', gap: 10, padding: '8px 18px', borderRadius: 22, background: 'rgba(8,10,28,0.92)', border: `2.5px solid ${withAlpha('#FFFFFF', 0.5)}`}}>
 					<P2Icon name="clock" size={30} color={withAlpha('#FFFFFF', 0.85)} />
-					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 26, color: COLORS.text}}>OKT. 2025 – MÄRZ 2026</span>
+					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 25, color: COLORS.text, whiteSpace: 'nowrap'}}>OKT. 2025 – MÄRZ 2026</span>
 				</div>
 			</In>
-			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 840, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 6}}>
-				{new Array(STUDIE.schulen).fill(true).map((_, i) => {
-					const on = interpolate(frame, [at16 + i * 1.2, at16 + i * 1.2 + 6], [0, 1], clamp);
-					return (
-						<div key={i} style={{opacity: Math.max(0.0001, on), translate: `0 ${(1 - on) * 12}px`}}>
-							<SchoolIcon size={48} on={on} />
-						</div>
-					);
-				})}
-			</div>
-			<In at={at16 + 10} dy={10} style={{left: LAYOUT.left, width: LAYOUT.width, top: 900, display: 'flex', justifyContent: 'center'}}>
-				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: KAT_COLOR.befund, textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>{`${STUDIE.schulen} FRANKFURTER SCHULEN`}</span>
+			{frame >= at16 - 1 ? (
+				<In at={at16} dx={-30} dy={0} style={{left: LAYOUT.left, top: 920, width: 200, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+					<Extruded text={String(STUDIE.schulen)} size={104} color={KAT_COLOR.befund} side={COOL_SIDE} depth={8} />
+					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: COLORS.text, textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>SCHULEN</span>
+					<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: withAlpha('#FFFFFF', 0.78)}}>in Frankfurt</span>
+				</In>
+			) : null}
+			<In at={atStudie + 14} dy={10} style={{left: 800, width: 230, top: 1136, display: 'flex', justifyContent: 'center'}}>
+				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, lineHeight: 1.2, color: withAlpha('#FFFFFF', 0.78), textAlign: 'center', textShadow: '0 2px 8px rgba(0,0,0,0.9)'}}>Tablet-Befragung im Unterricht · Daten gewichtet</span>
 			</In>
-			<In at={atStudie + 10} dx={40} dy={0} style={{left: 690, top: 990, rotate: '-6deg'}}>
-				<SurveyTablet width={290} progress={interpolate(frame, [atStudie + 10, durationInFrames - 20], [0.15, 1], clamp)} />
-			</In>
-			<In at={atSchulen + 2} dy={14} style={{left: LAYOUT.left, width: 610, top: 1000, display: 'flex', flexDirection: 'column', gap: 6, padding: '12px 16px', borderRadius: 16, background: 'rgba(8,10,28,0.9)', border: `1.5px solid ${withAlpha('#FFFFFF', 0.25)}`}}>
-				<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 21, color: COLORS.text}}>{STUDIE.institut}</span>
-				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: withAlpha('#FFFFFF', 0.8)}}>{`Leitung: ${STUDIE.leitung} · ${STUDIE.foerderung}`}</span>
-				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: withAlpha('#FFFFFF', 0.7)}}>Befragung auf Tablets im Unterricht · gewichtet</span>
-			</In>
-			<Illu text="SCHULE UND TABLET: ILLUSTRATION" top={1240} />
-			<Sfx name="paper" at={atStudie} volume={0.4} />
+			<Illu text="SCHULE UND TABLET: ILLUSTRATION" top={1252} />
+			<Sfx name="paper" at={2} volume={0.35} />
 			<Sfx name="softImpact" at={at1144} volume={0.45} />
 			<Sfx name="click" at={at15} volume={0.35} />
 			<Sfx name="blip" at={at16} volume={0.4} />
 			<Sfx name="blip" at={at16 + 8} volume={0.3} />
-			<Sfx name="typewriter" at={atSchulen + 2} volume={0.3} />
+			<Sfx name="typewriter" at={Math.min(durationInFrames - 12, atSchulen)} volume={0.25} />
 		</AbsoluteFill>
 	);
 };
@@ -458,14 +497,36 @@ export const AbstinenzScene: React.FC<SceneProps> = ({cues}) => {
 
 /* ------------------------------------------------------------------ Szene 4: Alkohol – zwei Vergleiche auf gleicher Skala */
 
-const ChartTitle: React.FC<{text: string; sub: string; color?: string}> = ({text, sub, color = COLORS.text}) => (
+const ChartTitle: React.FC<{text: string; sub: string; color?: string; size?: number}> = ({text, sub, color = COLORS.text, size = 29}) => (
 	<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2}}>
-		<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 29, color, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>{text}</span>
+		<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: size, color, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>{text}</span>
 		<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: withAlpha('#FFFFFF', 0.72), whiteSpace: 'nowrap'}}>{sub}</span>
 	</div>
 );
 
-export const AlkoholScene: React.FC<SceneProps> = ({cues}) => {
+/** Diagramm-Tafel: Rahmen, Titel und leere Stellflächen stehen ab Szenenbeginn; die gerade besprochene Tafel leuchtet, die andere ist gedimmt. */
+const ChartPanel: React.FC<{active: number; color: string; width: number; children: React.ReactNode}> = ({active, color, width, children}) => (
+	<div
+		style={{
+			position: 'relative',
+			width,
+			padding: '16px 0 8px',
+			borderRadius: 26,
+			background: 'rgba(8,10,28,0.8)',
+			border: `2.5px solid ${withAlpha(color, 0.25 + 0.6 * active)}`,
+			boxShadow: `0 18px 44px rgba(0,0,0,0.45), 0 0 ${Math.round(34 * active)}px ${withAlpha(color, 0.24 * active)}`,
+			opacity: 0.5 + 0.5 * active,
+			display: 'flex',
+			flexDirection: 'column',
+			alignItems: 'center',
+			gap: 8,
+		}}
+	>
+		{children}
+	</div>
+);
+
+export const AlkoholScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const a2 = cue(cues, 'a2', 0);
 	const a3 = cue(cues, 'a3', 137);
@@ -475,46 +536,44 @@ export const AlkoholScene: React.FC<SceneProps> = ({cues}) => {
 	const atMind = Math.max(at40 + 8, wordFrame(cues, 'Mindestens', a3.from) - 4);
 	const at18 = Math.max(atMind + 8, wordFrame(cues, '18', a3.from + 60) - 4);
 	const atDrei = Math.max(at18 + 8, wordFrame(cues, 'drei', a3.from + 100) - 4);
-	const drift = interpolate(frame, [0, 300], [0, -18]);
+	const focus = interpolate(frame, [atMind - 6, atMind + 6], [0, 1], clamp);
+	const cam = interpolate(frame, [0, durationInFrames], [1, 1.035]);
+	const bars = {max: 100, height: 400, barWidth: 116, gap: 54, valueSize: 54, labelSize: 27, ghostFrom: 2, floor: true} as const;
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="mj-alk" warm={0.25} />
 			<SceneTag text="ALKOHOL" color={KAT_COLOR.vergleich} icon="clock" />
-			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
+			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 364, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="vergleich" />
 			</In>
-			<div style={{position: 'absolute', left: 40, top: 450 + drift, display: 'flex', gap: 6}}>
-				<In at={atMonat} dy={20} style={{position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
-					<ChartTitle text="IM LETZTEN MONAT" sub="Alkohol getrunken (30 Tage)" />
-					<CompareBars3D
-						items={[
-							{key: 'a02', label: '2002', value: ALKOHOL.monat['2002'], color: WARM, from: at78},
-							{key: 'a26', label: '2025/26', value: ALKOHOL.monat['2025/26'], color: COOL, from: at40},
-						]}
-						height={440}
-						barWidth={124}
-						gap={56}
-						valueSize={56}
-					/>
+			<div style={{position: 'absolute', left: 0, width: 1080, top: 424, display: 'flex', justifyContent: 'center', gap: 18, scale: String(cam), transformOrigin: '540px 340px'}}>
+				<In at={2} dy={20} style={{position: 'relative'}}>
+					<ChartPanel active={1 - 0.6 * focus} color={WARM} width={440}>
+						<ChartTitle text="IM LETZTEN MONAT" sub="Alkohol getrunken (30 Tage)" size={28} />
+						<CompareBars3D
+							items={[
+								{key: 'a02', label: '2002', value: ALKOHOL.monat['2002'], color: WARM, from: at78},
+								{key: 'a26', label: '2025/26', value: ALKOHOL.monat['2025/26'], color: COOL, from: at40},
+							]}
+							{...bars}
+						/>
+					</ChartPanel>
 				</In>
-				<In at={atMind} dy={20} style={{position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, opacity: 1}}>
-					<ChartTitle text="MIND. 10-MAL IM MONAT" sub={`Alkohol ${ALKOHOL.haeufigLabel}`} />
-					<CompareBars3D
-						items={[
-							{key: 'h02', label: '2002', value: ALKOHOL.haeufig['2002'], color: WARM, from: at18},
-							{key: 'h26', label: '2025/26', value: ALKOHOL.haeufig['2025/26'], color: COOL, from: atDrei},
-						]}
-						height={440}
-						barWidth={124}
-						gap={56}
-						valueSize={56}
-					/>
+				<In at={4} dy={20} style={{position: 'relative'}}>
+					<ChartPanel active={0.4 + 0.6 * focus} color={COOL} width={440}>
+						<ChartTitle text="MIND. 10-MAL IM MONAT" sub="Alkohol mindestens 10-mal in 30 Tagen" size={26} />
+						<CompareBars3D
+							items={[
+								{key: 'h02', label: '2002', value: ALKOHOL.haeufig['2002'], color: WARM, from: at18},
+								{key: 'h26', label: '2025/26', value: ALKOHOL.haeufig['2025/26'], color: COOL, from: atDrei},
+							]}
+							{...bars}
+						/>
+					</ChartPanel>
 				</In>
 			</div>
-			{frame < atMind - 1 ? (
-				<div style={{position: 'absolute', left: 520, top: 760, width: 400, textAlign: 'center', opacity: interpolate(frame, [4, 12], [0, 0.6], clamp), fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: withAlpha('#FFFFFF', 0.6)}}>zweiter Vergleich folgt</div>
-			) : null}
-			<SmallNote text="Gleiche Skala 0–100 % · Anteil der befragten 15- bis 18-Jährigen · verschiedene Jahrgänge" top={1200} />
+			<SmallNote text="Gleiche Skala 0–100 % · Anteil der befragten 15- bis 18-Jährigen" top={1112} size={22} />
+			<SmallNote text="Verschiedene Jahrgänge – nicht dieselben Personen" top={1146} size={21} color={withAlpha('#FFFFFF', 0.62)} />
 			<Sfx name="click" at={atMonat} volume={0.35} />
 			<Sfx name="softImpact" at={at78} volume={0.4} />
 			<Sfx name="softImpact" at={at40} volume={0.4} />
@@ -545,7 +604,7 @@ const FigureRow: React.FC<{lit: number; total: number; color: string; at: number
 	);
 };
 
-export const CannabisScene: React.FC<SceneProps> = ({cues}) => {
+export const CannabisScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const c1 = cue(cues, 'c1', 0);
 	const c2 = cue(cues, 'c2', 116);
@@ -556,57 +615,76 @@ export const CannabisScene: React.FC<SceneProps> = ({cues}) => {
 	const at2024 = Math.max(atMonat + 6, wordFrame(cues, '2024', c2.from + 40) - 4);
 	const atNeun = Math.max(at2024 + 6, wordFrame(cues, 'neun', c2.from + 110) - 4);
 	const atZehn = Math.max(atNeun + 6, wordFrame(cues, 'zehn', c2.from + 130) - 4);
+	const chartOn = interpolate(frame, [atMonat - 6, atMonat + 6], [0, 1], clamp);
+	const vier = useSpring(atVier, 12, 170);
+	const cam = interpolate(frame, [0, durationInFrames], [1, 1.03]);
+	const [markerDate, markerText] = CANNABIS.teillegalisierung.split(': ');
+	// Diagramm-Geometrie (CompareBars3D): Säule i beginnt bei x = 60 + i · (barWidth + gap); Marker mittig zwischen 2002 und 2024
+	const bw = 120;
+	const gp = 86;
+	const markerX = Math.round((60 + bw + 26 + 60 + bw + gp) / 2);
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="mj-can" />
 			<SceneTag text="CANNABIS" color={KAT_COLOR.vergleich} icon="clock" />
-			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
+			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 364, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="befund" />
 			</In>
-			<In at={atVier} dy={20} style={{left: LAYOUT.left, width: LAYOUT.width, top: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}>
-				<FigureRow lit={CANNABIS.vierVonFuenf[0]} total={CANNABIS.vierVonFuenf[1]} color={MINT} at={atVier} />
-				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 38, color: COLORS.text, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>4 VON 5 HABEN NOCH NIE PROBIERT</span>
-			</In>
-			<In at={atNie + 4} dy={14} style={{left: LAYOUT.left, width: LAYOUT.width, top: 610, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14}}>
-				<div style={{padding: '6px 16px', borderRadius: 16, background: 'rgba(8,10,28,0.9)', border: `2.5px solid ${WARM}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: WARM}}>{`2002: ${CANNABIS.nieProbiert['2002']} %`}</div>
-				<div style={{padding: '6px 16px', borderRadius: 16, background: 'rgba(8,10,28,0.9)', border: `2.5px solid ${COOL}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: COOL}}>{`2025/26: ${CANNABIS.nieProbiert['2025/26']} %`}</div>
-			</In>
-			<In at={atZuvor} dy={10} style={{left: LAYOUT.left, width: LAYOUT.width, top: 668, display: 'flex', justifyContent: 'center'}}>
-				<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 23, letterSpacing: 1, color: MINT}}>HÖCHSTER ANTEIL SEIT ERHEBUNGSBEGINN 2002</span>
-			</In>
-			<In at={atMonat} dy={24} style={{left: 60, width: 900, top: 720, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}>
-				<ChartTitle text="IN DEN LETZTEN 30 TAGEN KONSUMIERT" sub="Skala 0–50 % · gleiche Skala für alle drei Jahre" />
-				<div style={{position: 'relative'}}>
-					<CompareBars3D
-						items={[
-							{key: 'c02', label: '2002', value: CANNABIS.monat['2002'], color: WARM, from: atMonat + 4},
-							{key: 'c24', label: '2024', sub: 'Okt. 24 – März 25', value: CANNABIS.monat['2024'], color: withAlpha(COOL, 0.75), from: atNeun},
-							{key: 'c26', label: '2025/26', value: CANNABIS.monat['2025/26'], color: COOL, from: atZehn},
-						]}
-						max={50}
-						ticks={[0, 25, 50]}
-						height={250}
-						barWidth={120}
-						gap={86}
-						valueSize={48}
-						labelSize={27}
-					/>
-					{frame >= at2024 - 1 ? (
-						<div style={{position: 'absolute', left: 312, top: 40, height: 300, opacity: interpolate(frame, [at2024, at2024 + 8], [0, 1], clamp), display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-							<div style={{width: 0, height: 300, borderLeft: `3px dashed ${withAlpha(KAT_COLOR.offen, 0.85)}`}} />
-						</div>
-					) : null}
+			<In at={2} dy={20} style={{left: LAYOUT.left - 10, width: LAYOUT.width + 20, top: 412, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
+				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 38, color: COLORS.text, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>NOCH NIE CANNABIS PROBIERT</span>
+				<div style={{display: 'flex', alignItems: 'center', gap: 28}}>
+					<FigureRow lit={CANNABIS.vierVonFuenf[0]} total={CANNABIS.vierVonFuenf[1]} color={MINT} at={atVier} />
+					<div style={{width: 300, opacity: Math.min(1, vier * 1.6), scale: String(0.85 + 0.15 * vier), display: 'flex', flexDirection: 'column', alignItems: 'flex-start'}}>
+						<Extruded text="4 VON 5" size={74} color={MINT} side="#0F5A3E" depth={7} />
+						<span style={{marginTop: 6, fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: withAlpha('#FFFFFF', 0.8)}}>der Befragten 2025/26</span>
+					</div>
 				</div>
 			</In>
-			{frame >= at2024 - 1 ? (
-				<In at={at2024} dy={12} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1128, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}>
-					<div style={{display: 'flex', alignItems: 'center', gap: 10, padding: '6px 14px', borderRadius: 14, background: 'rgba(8,10,28,0.92)', border: `2px solid ${withAlpha(KAT_COLOR.offen, 0.85)}`}}>
-						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 22, color: KAT_COLOR.offen, whiteSpace: 'nowrap'}}>┆ {CANNABIS.teillegalisierung.toUpperCase()}</span>
+			<In at={atNie + 4} dy={14} style={{left: LAYOUT.left, width: LAYOUT.width, top: 608, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14}}>
+				<div style={{padding: '6px 16px', borderRadius: 16, background: 'rgba(8,10,28,0.9)', border: `2.5px solid ${WARM}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: WARM}}>{`2002: ${CANNABIS.nieProbiert['2002']} %`}</div>
+				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, color: withAlpha('#FFFFFF', 0.7)}}>→</span>
+				<div style={{padding: '6px 16px', borderRadius: 16, background: 'rgba(8,10,28,0.9)', border: `2.5px solid ${COOL}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: COOL}}>{`2025/26: ${CANNABIS.nieProbiert['2025/26']} %`}</div>
+			</In>
+			<In at={atZuvor} dy={10} style={{left: LAYOUT.left, width: LAYOUT.width, top: 666, display: 'flex', justifyContent: 'center'}}>
+				<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 24, letterSpacing: 1, color: MINT, whiteSpace: 'nowrap'}}>HÖCHSTER ANTEIL SEIT ERHEBUNGSBEGINN 2002</span>
+			</In>
+			<In at={6} dy={24} style={{left: 0, width: 1080, top: 716, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}>
+				<div style={{opacity: 0.45 + 0.55 * chartOn, scale: String(cam), display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}>
+					<ChartTitle text="IN DEN LETZTEN 30 TAGEN KONSUMIERT" sub="Skala 0–50 % · gleiche Skala für alle drei Erhebungen" size={28} />
+					<div style={{position: 'relative'}}>
+						<CompareBars3D
+							items={[
+								{key: 'c02', label: '2002', value: CANNABIS.monat['2002'], color: WARM, from: atMonat + 4},
+								{key: 'c24', label: '2024', value: CANNABIS.monat['2024'], color: '#3E8FD8', from: atNeun},
+								{key: 'c26', label: '2025/26', value: CANNABIS.monat['2025/26'], color: COOL, from: atZehn},
+							]}
+							max={50}
+							ticks={[0, 25, 50]}
+							height={224}
+							barWidth={bw}
+							gap={gp}
+							valueSize={46}
+							labelSize={27}
+							grow={14}
+							ghostFrom={6}
+							floor
+						/>
+						{frame >= at2024 - 1 ? (
+							<div style={{position: 'absolute', left: markerX, top: 30, opacity: interpolate(frame, [at2024, at2024 + 8], [0, 1], clamp)}}>
+								<div style={{position: 'absolute', left: -1.5, top: 0, width: 0, height: 270, borderLeft: `3px dashed ${withAlpha(KAT_COLOR.offen, 0.9)}`}} />
+								<div style={{position: 'absolute', left: 14, top: -4, display: 'flex', flexDirection: 'column', gap: 2, padding: '6px 12px', borderRadius: 12, background: 'rgba(8,10,28,0.92)', border: `2px solid ${withAlpha(KAT_COLOR.offen, 0.85)}`, whiteSpace: 'nowrap'}}>
+									<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 23, color: KAT_COLOR.offen}}>{markerDate.toUpperCase()}</span>
+									<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: withAlpha('#FFFFFF', 0.85)}}>{markerText}</span>
+								</div>
+							</div>
+						) : null}
 					</div>
-					<div style={{display: 'flex', alignItems: 'center', gap: 10}}>
-						<KatChip kind="offen" size={17} />
-						<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 18, color: withAlpha('#FFFFFF', 0.78), whiteSpace: 'nowrap'}}>beide Befragungen danach · keine Ursache belegt</span>
-					</div>
+				</div>
+			</In>
+			{frame >= at2024 + 5 ? (
+				<In at={at2024 + 6} dy={12} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1170, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 10}}>
+					<KatChip kind="offen" size={18} />
+					<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 21, color: withAlpha('#FFFFFF', 0.82), whiteSpace: 'nowrap'}}>beide Befragungen danach · keine Ursache belegt</span>
 				</In>
 			) : null}
 			<Sfx name="pop" at={atVier} volume={0.4} />
@@ -621,7 +699,7 @@ export const CannabisScene: React.FC<SceneProps> = ({cues}) => {
 
 /* ------------------------------------------------------------------ Szene 6: Rauchen und E-Produkte (gleiche Skala, keine Produktbilder) */
 
-export const NikotinScene: React.FC<SceneProps> = ({cues}) => {
+export const NikotinScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const z1 = cue(cues, 'z1', 0);
 	const z2 = cue(cues, 'z2', 96);
@@ -630,50 +708,61 @@ export const NikotinScene: React.FC<SceneProps> = ({cues}) => {
 	const atE = Math.max(atAcht + 6, wordFrame(cues, 'E-Produkte', z2.from) - 4);
 	const atZehn = Math.max(atE + 8, wordFrame(cues, 'zehn', z2.from + 50) - 4);
 	const atZig = Math.max(atZehn + 6, wordFrame(cues, 'Zigaretten', z2.from + 100) - 4);
+	const focus = interpolate(frame, [atE - 6, atE + 6], [0, 1], clamp);
+	const cam = interpolate(frame, [0, durationInFrames], [1, 1.035]);
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="mj-nik" />
 			<SceneTag text="RAUCHEN & E-PRODUKTE" color={KAT_COLOR.vergleich} icon="clock" />
-			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
+			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 364, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="vergleich" />
 			</In>
-			<div style={{position: 'absolute', left: 36, top: 440, display: 'flex', gap: 18, scale: String(1 + Math.min(frame, 300) * 0.00012), transformOrigin: '540px 300px'}}>
-				<In at={2} dy={20} style={{position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
-					<ChartTitle text="TÄGLICH GERAUCHT" sub="2002 vs. 2025/26" />
-					<CompareBars3D
-						items={[
-							{key: 'r02', label: '2002', sub: 'alle Tabakprodukte', value: NIKOTIN.taeglichRauchen['2002'], color: WARM, from: at36},
-							{key: 'r26', label: '2025/26', value: NIKOTIN.taeglichRauchen['2025/26'], color: COOL, from: atAcht},
-						]}
-						max={50}
-						ticks={[0, 25, 50]}
-						height={400}
-						barWidth={112}
-						gap={48}
-						valueSize={52}
-						labelSize={27}
-					/>
+			<div style={{position: 'absolute', left: 0, width: 1080, top: 424, display: 'flex', justifyContent: 'center', gap: 18, scale: String(cam), transformOrigin: '540px 330px'}}>
+				<In at={2} dy={20} style={{position: 'relative'}}>
+					<ChartPanel active={1 - 0.6 * focus} color={WARM} width={440}>
+						<ChartTitle text="TÄGLICH GERAUCHT" sub="2002 vs. 2025/26" size={28} />
+						<CompareBars3D
+							items={[
+								{key: 'r02', label: '2002', sub: 'alle Tabakprodukte', value: NIKOTIN.taeglichRauchen['2002'], color: WARM, from: at36},
+								{key: 'r26', label: '2025/26', value: NIKOTIN.taeglichRauchen['2025/26'], color: COOL, from: atAcht},
+							]}
+							max={50}
+							ticks={[0, 25, 50]}
+							height={370}
+							barWidth={112}
+							gap={72}
+							valueSize={52}
+							labelSize={25}
+							ghostFrom={2}
+							floor
+						/>
+					</ChartPanel>
 				</In>
-				<In at={atE} dy={20} style={{position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
-					<ChartTitle text="TÄGLICH · 2025/26" sub="gleiche Skala" color={MINT} />
-					<CompareBars3D
-						items={[
-							{key: 'e26', label: 'E-PRODUKTE', value: NIKOTIN.eTaeglich['2025/26'], color: KAT_COLOR.vergleich, from: atZehn},
-							{key: 'z26', label: 'ZIGARETTEN', value: NIKOTIN.taeglichRauchen['2025/26'], color: COOL, from: atZig},
-						]}
-						max={50}
-						ticks={[0, 25, 50]}
-						height={400}
-						barWidth={112}
-						gap={48}
-						valueSize={52}
-						labelSize={24}
-					/>
+				<In at={4} dy={20} style={{position: 'relative'}}>
+					<ChartPanel active={0.4 + 0.6 * focus} color={KAT_COLOR.vergleich} width={440}>
+						<ChartTitle text="TÄGLICH · 2025/26" sub="E-Produkte und Zigaretten" color={MINT} size={28} />
+						<CompareBars3D
+							items={[
+								{key: 'e26', label: 'E-PRODUKTE', value: NIKOTIN.eTaeglich['2025/26'], color: KAT_COLOR.vergleich, from: atZehn},
+								{key: 'z26', label: 'ZIGARETTEN', value: NIKOTIN.taeglichRauchen['2025/26'], color: COOL, from: atZig},
+							]}
+							max={50}
+							ticks={[0, 25, 50]}
+							height={370}
+							barWidth={112}
+							gap={72}
+							valueSize={52}
+							labelSize={22}
+							ghostFrom={2}
+							floor
+						/>
+					</ChartPanel>
 				</In>
 			</div>
-			<In at={atE + 6} dy={10} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1130, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
-				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: withAlpha('#FFFFFF', 0.8), textAlign: 'center'}}>{`${NIKOTIN.eHinweis}`}</span>
-				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, color: withAlpha('#FFFFFF', 0.7), textAlign: 'center'}}>Gruppen können sich überschneiden · keine Produktdarstellung</span>
+			<SmallNote text="Gleiche Skala 0–50 % · Anteil der befragten 15- bis 18-Jährigen" top={1086} size={22} />
+			<In at={atE + 6} dy={10} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1122, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
+				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 21, color: withAlpha('#FFFFFF', 0.8), textAlign: 'center'}}>{NIKOTIN.eHinweis}</span>
+				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 21, color: withAlpha('#FFFFFF', 0.7), textAlign: 'center'}}>Gruppen können sich überschneiden · keine Produktdarstellung</span>
 			</In>
 			<Sfx name="softImpact" at={at36} volume={0.4} />
 			<Sfx name="softImpact" at={atAcht} volume={0.4} />
@@ -705,13 +794,17 @@ export const GruendeScene: React.FC<SceneProps> = ({cues}) => {
 			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="erklaerung" />
 			</In>
-			<In at={atWerse} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
+			<In at={2} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 34, color: COLORS.text, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>ERKLÄRUNGSANSÄTZE DES STUDIENLEITERS</span>
 				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: withAlpha('#FFFFFF', 0.75)}}>{`${STUDIE.leitung} laut dpa · Einschätzung, nicht bewiesen`}</span>
 			</In>
 			<div style={{position: 'absolute', left: 50, width: 980, top: 530, display: 'flex', justifyContent: 'space-between'}}>
 				{worlds.map((w, i) => (
-					<In key={w.g.key} at={w.at} dy={36} style={{position: 'relative'}}>
+					<div key={w.g.key} style={{position: 'relative', width: 310, height: 470}}>
+						<div style={{position: 'absolute', inset: 0, borderRadius: 26, border: `2.5px dashed ${withAlpha(w.c, 0.45)}`, background: withAlpha(w.c, 0.04), display: 'flex', alignItems: 'center', justifyContent: 'center', rotate: `${(i - 1) * 2}deg`, opacity: interpolate(frame, [4, 12, w.at, w.at + 6], [0, 1, 1, 0], clamp)}}>
+							<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 64, color: withAlpha(w.c, 0.5)}}>{i + 1}</span>
+						</div>
+					<In at={w.at} dy={36} style={{left: 0, top: 0}}>
 						<div style={{width: 310, height: 470, borderRadius: 26, background: 'rgba(8,10,28,0.9)', border: `3px solid ${withAlpha(w.c, 0.8)}`, boxShadow: `0 20px 50px rgba(0,0,0,0.5), 0 0 30px ${withAlpha(w.c, 0.18)}`, display: 'flex', flexDirection: 'column', alignItems: 'center', padding: '18px 14px', gap: 10, rotate: `${(i - 1) * 2}deg`, translate: `0 ${Math.sin((frame + i * 20) / 22) * 5}px`}}>
 							<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, color: w.c}}>{i + 1}</span>
 							{w.node}
@@ -719,6 +812,7 @@ export const GruendeScene: React.FC<SceneProps> = ({cues}) => {
 							<span style={{fontFamily: FONTS.body, fontWeight: 600, fontSize: 19, lineHeight: 1.25, color: withAlpha('#FFFFFF', 0.78), textAlign: 'center'}}>{w.g.text}</span>
 						</div>
 					</In>
+					</div>
 				))}
 			</div>
 			<In at={atGes + 12} dy={16} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1036, display: 'flex', justifyContent: 'center'}}>
@@ -745,56 +839,97 @@ export const GruendeScene: React.FC<SceneProps> = ({cues}) => {
 
 /* ------------------------------------------------------------------ Szene 8: Digitale Lebenswelt (Kacheln nicht addieren) */
 
+/** Generisches Gerät in 2,5D (kein Markenmodell, keine Oberfläche einer echten App): Rahmen mit Dicke, Bildschirm mit Play-Symbol und Fortschritt. */
+const Device3D: React.FC<{progress: number; tilt: number}> = ({progress, tilt}) => (
+	<div style={{width: 220, height: 380, perspective: 900}}>
+		<div style={{position: 'relative', width: 220, height: 380, transformStyle: 'preserve-3d', transform: `rotateY(${-22 + tilt}deg) rotateX(8deg)`}}>
+			{new Array(9).fill(true).map((_, i) => (
+				<div key={i} style={{position: 'absolute', inset: 0, borderRadius: 34, background: i === 8 ? '#05081A' : '#141A3E', transform: `translateZ(${-(i + 1) * 1.8}px)`}} />
+			))}
+			<div style={{position: 'absolute', inset: 0, borderRadius: 34, background: '#0B1030', border: `3px solid ${withAlpha(COOL, 0.6)}`, boxShadow: `0 0 40px ${withAlpha(COOL, 0.25)}`}}>
+				<div style={{position: 'absolute', left: 14, top: 18, right: 14, bottom: 18, borderRadius: 22, overflow: 'hidden', background: `linear-gradient(160deg, ${withAlpha(COOL, 0.55)} 0%, #24307A 55%, ${withAlpha(KAT_COLOR.vergleich, 0.55)} 100%)`}}>
+					<svg width={192} height={344} viewBox="0 0 192 344" style={{position: 'absolute', left: 0, top: 0}}>
+						<rect x={18} y={28} width={156} height={150} rx={14} fill="rgba(5,8,26,0.45)" />
+						<polygon points="80,76 80,130 124,103" fill="#FFFFFF" opacity={0.92} />
+						<rect x={18} y={192} width={156} height={8} rx={4} fill="rgba(255,255,255,0.25)" />
+						<rect x={18} y={192} width={156 * progress} height={8} rx={4} fill={YELLOW} />
+						{[0, 1, 2].map((r) => (
+							<g key={r}>
+								<rect x={18} y={222 + r * 38} width={44} height={28} rx={6} fill="rgba(255,255,255,0.28)" />
+								<rect x={72} y={226 + r * 38} width={92 - r * 14} height={8} rx={4} fill="rgba(255,255,255,0.4)" />
+								<rect x={72} y={240 + r * 38} width={60} height={6} rx={3} fill="rgba(255,255,255,0.22)" />
+							</g>
+						))}
+					</svg>
+				</div>
+			</div>
+		</div>
+	</div>
+);
+
 export const MedienScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const d1 = cue(cues, 'd1', 0);
 	const at24 = Math.max(4, wordFrame(cues, '24', d1.from + 40) - 4);
 	const atVideos = Math.max(at24 + 6, wordFrame(cues, 'Videos', d1.from + 80) - 4);
 	const atFern = Math.max(atVideos + 6, wordFrame(cues, 'Fernsehen', d1.from + 120) - 4);
+	const heroFrom = 4;
+	const hero = interpolate(frame, [heroFrom, Math.max(heroFrom + 6, at24 + 4)], [1, MEDIEN.video.wert], {...clamp, easing: EASE_OUT});
 	const tiles = [
-		{k: 'video' as const, v: MEDIEN.video.wert, u: MEDIEN.video.einheit, l: MEDIEN.video.label, at: at24, c: COOL, big: true, ca: false},
-		{k: 'internet' as const, v: MEDIEN.internet.wert, u: MEDIEN.internet.einheit, l: MEDIEN.internet.label, at: atVideos + 4, c: KAT_COLOR.vergleich, big: false, ca: true},
-		{k: 'spiele' as const, v: MEDIEN.spiele.wert, u: MEDIEN.spiele.einheit, l: MEDIEN.spiele.label, at: atFern, c: MINT, big: false, ca: false},
+		{k: 'internet' as const, v: MEDIEN.internet.wert, l: MEDIEN.internet.label, at: atVideos + 4, c: KAT_COLOR.vergleich, ca: true},
+		{k: 'spiele' as const, v: MEDIEN.spiele.wert, l: MEDIEN.spiele.label, at: atFern - 4, c: MINT, ca: false},
 	];
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<NightBg seed="mj-medien" />
-			{ERA_OBJECTS[2026].slice(0, 3).map((n, i) => (
-				<div key={n} style={{position: 'absolute', left: [70, 820, 760][i], top: [980, 400, 1080][i] + Math.sin((frame + i * 30) / 20) * 10, opacity: 0.22, rotate: `${[-12, 10, -6][i]}deg`}}>
-					<EraObject name={n} size={170} color="#9FD8FF" accent={COOL} />
-				</div>
-			))}
 			<SceneTag text="DIGITALE LEBENSWELT" color={KAT_COLOR.befund} icon="doc" />
-			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 370, display: 'flex', justifyContent: 'center'}}>
+			<In at={1} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 364, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="befund" />
 			</In>
-			<SmallNote text="Durchschnitt der befragten 15- bis 18-Jährigen · 2025/26" top={424} size={22} />
-			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 470, display: 'flex', flexDirection: 'column', gap: 18}}>
+			<SmallNote text="Durchschnitt der befragten 15- bis 18-Jährigen · 2025/26 · Stunden pro Woche" top={420} size={22} />
+			<In at={2} dx={-40} dy={0} style={{left: 84, top: 476}}>
+				<Device3D progress={interpolate(frame, [0, durationInFrames], [0.12, 0.86])} tilt={interpolate(frame, [0, durationInFrames], [0, 10])} />
+			</In>
+			<In at={heroFrom} dy={24} style={{left: 360, width: 650, top: 500, display: 'flex', flexDirection: 'column', alignItems: 'flex-start'}}>
+				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, letterSpacing: 1, color: COOL, whiteSpace: 'nowrap'}}>VIDEOS, SERIEN, FERNSEHEN</span>
+				<div style={{display: 'flex', alignItems: 'baseline', gap: 14, marginTop: 6}}>
+					<Extruded text={de(Math.round(hero * 10) / 10, 1)} size={170} color={COLORS.text} side={COOL_SIDE} depth={10} />
+					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 52, color: COOL}}>h</span>
+				</div>
+				<span style={{marginTop: 10, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 34, color: COLORS.text, whiteSpace: 'nowrap', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>PRO WOCHE IM SCHNITT</span>
+				<span style={{marginTop: 4, fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: withAlpha('#FFFFFF', 0.72)}}>Selbstauskunft der Befragten</span>
+			</In>
+			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 900, display: 'flex', gap: 22}}>
 				{tiles.map((t) => (
-					<In key={t.k} at={t.at} dx={-40} dy={0} style={{position: 'relative'}}>
-						<div style={{display: 'flex', alignItems: 'center', gap: 22, padding: t.big ? '22px 26px' : '14px 26px', borderRadius: 24, background: 'rgba(8,10,28,0.92)', border: `3px solid ${withAlpha(t.c, 0.85)}`, boxShadow: `0 16px 40px rgba(0,0,0,0.45), 0 0 26px ${withAlpha(t.c, 0.16)}`}}>
-							<MediaGlyph kind={t.k} size={t.big ? 96 : 70} color={t.c} />
-							<div style={{display: 'flex', flexDirection: 'column'}}>
-								<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: t.big ? 92 : 58, lineHeight: 1, color: COLORS.text, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap'}}>
-									{`${t.ca ? '≈ ' : ''}${de(t.v, Number.isInteger(t.v) ? 0 : 1)}`}
-									<span style={{fontSize: t.big ? 40 : 30, color: t.c}}>{` ${t.u}`}</span>
-								</span>
-								<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: t.big ? 26 : 22, color: withAlpha('#FFFFFF', 0.82)}}>{t.l}</span>
+					<div key={t.k} style={{position: 'relative', flex: 1, height: 176}}>
+						<div style={{position: 'absolute', inset: 0, borderRadius: 24, border: `2.5px dashed ${withAlpha('#FFFFFF', 0.22)}`, opacity: interpolate(frame, [2, 8, t.at, t.at + 6], [0, 1, 1, 0], clamp)}} />
+						<In at={t.at} dy={30} style={{left: 0, top: 0, right: 0}}>
+							<div style={{height: 176, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 6, padding: '14px 22px', borderRadius: 24, background: 'rgba(8,10,28,0.92)', border: `3px solid ${withAlpha(t.c, 0.85)}`, boxShadow: `0 16px 40px rgba(0,0,0,0.45), 0 0 26px ${withAlpha(t.c, 0.16)}`}}>
+								<div style={{display: 'flex', alignItems: 'center', gap: 16}}>
+									<MediaGlyph kind={t.k} size={62} color={t.c} />
+									<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 62, lineHeight: 1, color: COLORS.text, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap'}}>
+										{`${t.ca ? '≈ ' : ''}${de(t.v, Number.isInteger(t.v) ? 0 : 1)}`}
+										<span style={{fontSize: 32, color: t.c}}> h</span>
+									</span>
+								</div>
+								<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, lineHeight: 1.2, color: withAlpha('#FFFFFF', 0.82)}}>{t.l}</span>
 							</div>
-						</div>
-					</In>
+						</In>
+					</div>
 				))}
 			</div>
-			<In at={atFern + 6} dy={12} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1110, display: 'flex', justifyContent: 'center'}}>
+			<In at={atFern + 4} dy={12} style={{left: LAYOUT.left, width: LAYOUT.width, top: 1104, display: 'flex', justifyContent: 'center'}}>
 				<div style={{display: 'flex', alignItems: 'center', gap: 12, padding: '10px 18px', borderRadius: 16, background: 'rgba(8,10,28,0.92)', border: `2.5px solid ${KAT_COLOR.methode}`}}>
 					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 34, color: KAT_COLOR.methode, textDecoration: 'line-through'}}>Σ</span>
-					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 23, color: COLORS.text, whiteSpace: 'nowrap'}}>{MEDIEN.hinweis.toUpperCase()}</span>
+					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 21, color: COLORS.text, whiteSpace: 'nowrap'}}>{MEDIEN.hinweis.toUpperCase()}</span>
 				</div>
 			</In>
-			<Sfx name="notify" at={at24} volume={0.4} />
+			<Illu text="GERÄT: ILLUSTRATION" top={864} left={96} />
+			<Sfx name="notify" at={heroFrom} volume={0.35} />
+			<Sfx name="softImpact" at={at24} volume={0.4} />
 			<Sfx name="blip" at={atVideos + 4} volume={0.35} />
-			<Sfx name="blip" at={atFern} volume={0.35} />
-			<Sfx name="click" at={Math.min(durationInFrames - 6, atFern + 6)} volume={0.3} />
+			<Sfx name="blip" at={atFern - 4} volume={0.35} />
+			<Sfx name="click" at={Math.min(durationInFrames - 6, atFern + 4)} volume={0.3} />
 		</AbsoluteFill>
 	);
 };

@@ -55,6 +55,7 @@ export const JUGEND_EPISODE: ErklaertEpisode = {
 	badgePlacement: 'top-right',
 	maxSeconds: videos.FrankfurtErklaertMosydJugend.maxSeconds,
 	edition: true,
+	subtitleFit: true,
 	sourceLine: [...SOURCE_LINE],
 };
 
