@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-mosyd-jugend",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-mosyd-jugend/voiceover-adam.mp3",
-	"durationMs": 76346,
+	"durationMs": 76286,
 	"segments": [
 		{
 			"id": "hook1",
@@ -61,44 +61,44 @@
 		},
 		{
 			"id": "z1",
-			"startMs": 38993,
-			"endMs": 42203,
+			"startMs": 38933,
+			"endMs": 42143,
 			"hash": "4c4332666c7fe60075e4"
 		},
 		{
 			"id": "z2",
-			"startMs": 42243,
-			"endMs": 46349,
+			"startMs": 42183,
+			"endMs": 46289,
 			"hash": "000eeb4c1a0deffea52b"
 		},
 		{
 			"id": "w1",
-			"startMs": 46429,
-			"endMs": 54353,
+			"startMs": 46369,
+			"endMs": 54293,
 			"hash": "77cf950eda84e3a25108"
 		},
 		{
 			"id": "d1",
-			"startMs": 54433,
-			"endMs": 59269,
+			"startMs": 54373,
+			"endMs": 59209,
 			"hash": "9fe8e1037def01ca2e39"
 		},
 		{
 			"id": "p1",
-			"startMs": 59329,
-			"endMs": 66556,
+			"startMs": 59269,
+			"endMs": 66496,
 			"hash": "eee0903a0af038ee75a7"
 		},
 		{
 			"id": "p2",
-			"startMs": 66596,
-			"endMs": 70572,
+			"startMs": 66536,
+			"endMs": 70512,
 			"hash": "5a6d3af8df23bab4943f"
 		},
 		{
 			"id": "cta",
-			"startMs": 70592,
-			"endMs": 76346,
+			"startMs": 70532,
+			"endMs": 76286,
 			"hash": "6b5ffdb4e7e1b19d6d25"
 		}
 	],
@@ -749,623 +749,623 @@
 		},
 		{
 			"text": " Täglich",
-			"startMs": 38993,
-			"endMs": 39365,
-			"timestampMs": 39179,
+			"startMs": 38933,
+			"endMs": 39305,
+			"timestampMs": 39119,
 			"confidence": 1
 		},
 		{
 			"text": " geraucht",
-			"startMs": 39388,
-			"endMs": 39678,
-			"timestampMs": 39533,
+			"startMs": 39328,
+			"endMs": 39618,
+			"timestampMs": 39473,
 			"confidence": 1
 		},
 		{
 			"text": " haben",
-			"startMs": 39724,
-			"endMs": 39875,
-			"timestampMs": 39800,
+			"startMs": 39664,
+			"endMs": 39815,
+			"timestampMs": 39740,
 			"confidence": 1
 		},
 		{
 			"text": " damals",
-			"startMs": 39899,
-			"endMs": 40224,
-			"timestampMs": 40062,
+			"startMs": 39839,
+			"endMs": 40164,
+			"timestampMs": 40002,
 			"confidence": 1
 		},
 		{
 			"text": " 36",
-			"startMs": 40247,
-			"endMs": 40909,
-			"timestampMs": 40578,
+			"startMs": 40187,
+			"endMs": 40849,
+			"timestampMs": 40518,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent,",
-			"startMs": 40932,
-			"endMs": 41361,
-			"timestampMs": 41147,
+			"startMs": 40872,
+			"endMs": 41301,
+			"timestampMs": 41087,
 			"confidence": 1
 		},
 		{
 			"text": " heute",
-			"startMs": 41396,
-			"endMs": 41652,
-			"timestampMs": 41524,
+			"startMs": 41336,
+			"endMs": 41592,
+			"timestampMs": 41464,
 			"confidence": 1
 		},
 		{
 			"text": " acht.",
-			"startMs": 41721,
-			"endMs": 42203,
-			"timestampMs": 42099,
+			"startMs": 41661,
+			"endMs": 42143,
+			"timestampMs": 42039,
 			"confidence": 1
 		},
 		{
 			"text": " E-Produkte",
-			"startMs": 42243,
-			"endMs": 42823,
-			"timestampMs": 42533,
+			"startMs": 42183,
+			"endMs": 42763,
+			"timestampMs": 42473,
 			"confidence": 1
 		},
 		{
 			"text": " wie",
-			"startMs": 42847,
-			"endMs": 42928,
-			"timestampMs": 42888,
+			"startMs": 42787,
+			"endMs": 42868,
+			"timestampMs": 42828,
 			"confidence": 1
 		},
 		{
 			"text": " Vapes",
-			"startMs": 42986,
-			"endMs": 43241,
-			"timestampMs": 43114,
+			"startMs": 42926,
+			"endMs": 43181,
+			"timestampMs": 43054,
 			"confidence": 1
 		},
 		{
 			"text": " nutzen",
-			"startMs": 43381,
-			"endMs": 43659,
-			"timestampMs": 43520,
+			"startMs": 43321,
+			"endMs": 43599,
+			"timestampMs": 43460,
 			"confidence": 1
 		},
 		{
 			"text": " zehn",
-			"startMs": 43717,
-			"endMs": 43880,
-			"timestampMs": 43799,
+			"startMs": 43657,
+			"endMs": 43820,
+			"timestampMs": 43739,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent",
-			"startMs": 43926,
-			"endMs": 44240,
-			"timestampMs": 44083,
+			"startMs": 43866,
+			"endMs": 44180,
+			"timestampMs": 44023,
 			"confidence": 1
 		},
 		{
 			"text": " täglich,",
-			"startMs": 44263,
-			"endMs": 44820,
-			"timestampMs": 44542,
+			"startMs": 44203,
+			"endMs": 44760,
+			"timestampMs": 44482,
 			"confidence": 1
 		},
 		{
 			"text": " etwas",
-			"startMs": 45008,
-			"endMs": 45252,
-			"timestampMs": 45130,
+			"startMs": 44948,
+			"endMs": 45192,
+			"timestampMs": 45070,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 45310,
-			"endMs": 45450,
-			"timestampMs": 45380,
+			"startMs": 45250,
+			"endMs": 45390,
+			"timestampMs": 45320,
 			"confidence": 1
 		},
 		{
 			"text": " als",
-			"startMs": 45473,
-			"endMs": 45624,
-			"timestampMs": 45549,
+			"startMs": 45413,
+			"endMs": 45564,
+			"timestampMs": 45489,
 			"confidence": 1
 		},
 		{
 			"text": " Zigaretten.",
-			"startMs": 45682,
-			"endMs": 46349,
-			"timestampMs": 46205,
+			"startMs": 45622,
+			"endMs": 46289,
+			"timestampMs": 46145,
 			"confidence": 1
 		},
 		{
 			"text": " Mögliche",
-			"startMs": 46429,
-			"endMs": 46835,
-			"timestampMs": 46632,
+			"startMs": 46369,
+			"endMs": 46775,
+			"timestampMs": 46572,
 			"confidence": 1
 		},
 		{
 			"text": " Gründe",
-			"startMs": 46870,
-			"endMs": 47149,
-			"timestampMs": 47010,
+			"startMs": 46810,
+			"endMs": 47089,
+			"timestampMs": 46950,
 			"confidence": 1
 		},
 		{
 			"text": " laut",
-			"startMs": 47195,
-			"endMs": 47358,
-			"timestampMs": 47277,
+			"startMs": 47135,
+			"endMs": 47298,
+			"timestampMs": 47217,
 			"confidence": 1
 		},
 		{
 			"text": " Studienleiter",
-			"startMs": 47381,
-			"endMs": 48031,
-			"timestampMs": 47706,
+			"startMs": 47321,
+			"endMs": 47971,
+			"timestampMs": 47646,
 			"confidence": 1
 		},
 		{
 			"text": " Bernd",
-			"startMs": 48078,
-			"endMs": 48287,
-			"timestampMs": 48183,
+			"startMs": 48018,
+			"endMs": 48227,
+			"timestampMs": 48123,
 			"confidence": 1
 		},
 		{
 			"text": " Werse:",
-			"startMs": 48345,
-			"endMs": 48844,
-			"timestampMs": 48595,
+			"startMs": 48285,
+			"endMs": 48784,
+			"timestampMs": 48535,
 			"confidence": 1
 		},
 		{
 			"text": " verändertes",
-			"startMs": 49018,
-			"endMs": 49517,
-			"timestampMs": 49268,
+			"startMs": 48958,
+			"endMs": 49457,
+			"timestampMs": 49208,
 			"confidence": 1
 		},
 		{
 			"text": " Freizeitverhalten,",
-			"startMs": 49564,
-			"endMs": 50690,
-			"timestampMs": 50127,
+			"startMs": 49504,
+			"endMs": 50630,
+			"timestampMs": 50067,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 50864,
-			"endMs": 51061,
-			"timestampMs": 50963,
+			"startMs": 50804,
+			"endMs": 51001,
+			"timestampMs": 50903,
 			"confidence": 1
 		},
 		{
 			"text": " Akzeptanz",
-			"startMs": 51096,
-			"endMs": 51630,
-			"timestampMs": 51363,
+			"startMs": 51036,
+			"endMs": 51570,
+			"timestampMs": 51303,
 			"confidence": 1
 		},
 		{
 			"text": " für",
-			"startMs": 51665,
-			"endMs": 51758,
-			"timestampMs": 51712,
+			"startMs": 51605,
+			"endMs": 51698,
+			"timestampMs": 51652,
 			"confidence": 1
 		},
 		{
 			"text": " Abstinenz",
-			"startMs": 51793,
-			"endMs": 52420,
-			"timestampMs": 52107,
+			"startMs": 51733,
+			"endMs": 52360,
+			"timestampMs": 52047,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 52594,
-			"endMs": 52745,
-			"timestampMs": 52670,
+			"startMs": 52534,
+			"endMs": 52685,
+			"timestampMs": 52610,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 52826,
-			"endMs": 52954,
-			"timestampMs": 52890,
+			"startMs": 52766,
+			"endMs": 52894,
+			"timestampMs": 52830,
 			"confidence": 1
 		},
 		{
 			"text": " Gesundheitsbewusstsein.",
-			"startMs": 52989,
-			"endMs": 54353,
-			"timestampMs": 53866,
+			"startMs": 52929,
+			"endMs": 54293,
+			"timestampMs": 53806,
 			"confidence": 1
 		},
 		{
 			"text": " Im",
-			"startMs": 54433,
-			"endMs": 54596,
-			"timestampMs": 54515,
+			"startMs": 54373,
+			"endMs": 54536,
+			"timestampMs": 54455,
 			"confidence": 1
 		},
 		{
 			"text": " Schnitt",
-			"startMs": 54630,
-			"endMs": 54851,
-			"timestampMs": 54741,
+			"startMs": 54570,
+			"endMs": 54791,
+			"timestampMs": 54681,
 			"confidence": 1
 		},
 		{
 			"text": " schauen",
-			"startMs": 54874,
-			"endMs": 55130,
-			"timestampMs": 55002,
+			"startMs": 54814,
+			"endMs": 55070,
+			"timestampMs": 54942,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 55164,
-			"endMs": 55234,
-			"timestampMs": 55199,
+			"startMs": 55104,
+			"endMs": 55174,
+			"timestampMs": 55139,
 			"confidence": 1
 		},
 		{
 			"text": " Befragten",
-			"startMs": 55269,
-			"endMs": 55710,
-			"timestampMs": 55490,
+			"startMs": 55209,
+			"endMs": 55650,
+			"timestampMs": 55430,
 			"confidence": 1
 		},
 		{
 			"text": " über",
-			"startMs": 55757,
-			"endMs": 55884,
-			"timestampMs": 55821,
+			"startMs": 55697,
+			"endMs": 55824,
+			"timestampMs": 55761,
 			"confidence": 1
 		},
 		{
 			"text": " 24",
-			"startMs": 55931,
-			"endMs": 56488,
-			"timestampMs": 56210,
+			"startMs": 55871,
+			"endMs": 56428,
+			"timestampMs": 56150,
 			"confidence": 1
 		},
 		{
 			"text": " Stunden",
-			"startMs": 56511,
-			"endMs": 56813,
-			"timestampMs": 56662,
+			"startMs": 56451,
+			"endMs": 56753,
+			"timestampMs": 56602,
 			"confidence": 1
 		},
 		{
 			"text": " pro",
-			"startMs": 56859,
-			"endMs": 56976,
-			"timestampMs": 56918,
+			"startMs": 56799,
+			"endMs": 56916,
+			"timestampMs": 56858,
 			"confidence": 1
 		},
 		{
 			"text": " Woche",
-			"startMs": 57010,
-			"endMs": 57231,
-			"timestampMs": 57121,
+			"startMs": 56950,
+			"endMs": 57171,
+			"timestampMs": 57061,
 			"confidence": 1
 		},
 		{
 			"text": " Videos,",
-			"startMs": 57289,
-			"endMs": 57846,
-			"timestampMs": 57568,
+			"startMs": 57229,
+			"endMs": 57786,
+			"timestampMs": 57508,
 			"confidence": 1
 		},
 		{
 			"text": " Serien",
-			"startMs": 57904,
-			"endMs": 58369,
-			"timestampMs": 58137,
+			"startMs": 57844,
+			"endMs": 58309,
+			"timestampMs": 58077,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 58427,
-			"endMs": 58496,
-			"timestampMs": 58462,
+			"startMs": 58367,
+			"endMs": 58436,
+			"timestampMs": 58402,
 			"confidence": 1
 		},
 		{
 			"text": " Fernsehen.",
-			"startMs": 58555,
-			"endMs": 59269,
-			"timestampMs": 58979,
+			"startMs": 58495,
+			"endMs": 59209,
+			"timestampMs": 58919,
 			"confidence": 1
 		},
 		{
 			"text": " Und",
-			"startMs": 59329,
-			"endMs": 59526,
-			"timestampMs": 59428,
+			"startMs": 59269,
+			"endMs": 59466,
+			"timestampMs": 59368,
 			"confidence": 1
 		},
 		{
 			"text": " 21",
-			"startMs": 59584,
-			"endMs": 60107,
-			"timestampMs": 59846,
+			"startMs": 59524,
+			"endMs": 60047,
+			"timestampMs": 59786,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent",
-			"startMs": 60130,
-			"endMs": 60444,
-			"timestampMs": 60287,
+			"startMs": 60070,
+			"endMs": 60384,
+			"timestampMs": 60227,
 			"confidence": 1
 		},
 		{
 			"text": " berichten",
-			"startMs": 60478,
-			"endMs": 60815,
-			"timestampMs": 60647,
+			"startMs": 60418,
+			"endMs": 60755,
+			"timestampMs": 60587,
 			"confidence": 1
 		},
 		{
 			"text": " von",
-			"startMs": 60862,
-			"endMs": 60978,
-			"timestampMs": 60920,
+			"startMs": 60802,
+			"endMs": 60918,
+			"timestampMs": 60860,
 			"confidence": 1
 		},
 		{
 			"text": " psychischen",
-			"startMs": 61012,
-			"endMs": 61430,
-			"timestampMs": 61221,
+			"startMs": 60952,
+			"endMs": 61370,
+			"timestampMs": 61161,
 			"confidence": 1
 		},
 		{
 			"text": " Problemen",
-			"startMs": 61477,
-			"endMs": 61976,
-			"timestampMs": 61727,
+			"startMs": 61417,
+			"endMs": 61916,
+			"timestampMs": 61667,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 62034,
-			"endMs": 62092,
-			"timestampMs": 62063,
+			"startMs": 61974,
+			"endMs": 62032,
+			"timestampMs": 62003,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 62127,
-			"endMs": 62231,
-			"timestampMs": 62179,
+			"startMs": 62067,
+			"endMs": 62171,
+			"timestampMs": 62119,
 			"confidence": 1
 		},
 		{
 			"text": " letzten",
-			"startMs": 62278,
-			"endMs": 62580,
-			"timestampMs": 62429,
+			"startMs": 62218,
+			"endMs": 62520,
+			"timestampMs": 62369,
 			"confidence": 1
 		},
 		{
 			"text": " zwölf",
-			"startMs": 62615,
-			"endMs": 62835,
-			"timestampMs": 62725,
+			"startMs": 62555,
+			"endMs": 62775,
+			"timestampMs": 62665,
 			"confidence": 1
 		},
 		{
 			"text": " Monaten,",
-			"startMs": 62893,
-			"endMs": 63485,
-			"timestampMs": 63189,
+			"startMs": 62833,
+			"endMs": 63425,
+			"timestampMs": 63129,
 			"confidence": 1
 		},
 		{
 			"text": " nach",
-			"startMs": 63625,
-			"endMs": 63776,
-			"timestampMs": 63701,
+			"startMs": 63565,
+			"endMs": 63716,
+			"timestampMs": 63641,
 			"confidence": 1
 		},
 		{
 			"text": " 19",
-			"startMs": 63822,
-			"endMs": 64170,
-			"timestampMs": 63996,
+			"startMs": 63762,
+			"endMs": 64110,
+			"timestampMs": 63936,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent",
-			"startMs": 64217,
-			"endMs": 64588,
-			"timestampMs": 64403,
+			"startMs": 64157,
+			"endMs": 64528,
+			"timestampMs": 64343,
 			"confidence": 1
 		},
 		{
 			"text": " 2024.",
-			"startMs": 64855,
-			"endMs": 66556,
-			"timestampMs": 65970,
+			"startMs": 64795,
+			"endMs": 66496,
+			"timestampMs": 65910,
 			"confidence": 1
 		},
 		{
 			"text": " Weniger",
-			"startMs": 66596,
-			"endMs": 66921,
-			"timestampMs": 66759,
+			"startMs": 66536,
+			"endMs": 66861,
+			"timestampMs": 66699,
 			"confidence": 1
 		},
 		{
 			"text": " Rauschmittel",
-			"startMs": 66956,
-			"endMs": 67374,
-			"timestampMs": 67165,
+			"startMs": 66896,
+			"endMs": 67314,
+			"timestampMs": 67105,
 			"confidence": 1
 		},
 		{
 			"text": " heißt",
-			"startMs": 67397,
-			"endMs": 67583,
-			"timestampMs": 67490,
+			"startMs": 67337,
+			"endMs": 67523,
+			"timestampMs": 67430,
 			"confidence": 1
 		},
 		{
 			"text": " also",
-			"startMs": 67653,
-			"endMs": 67861,
-			"timestampMs": 67757,
+			"startMs": 67593,
+			"endMs": 67801,
+			"timestampMs": 67697,
 			"confidence": 1
 		},
 		{
 			"text": " nicht",
-			"startMs": 67896,
-			"endMs": 68059,
-			"timestampMs": 67978,
+			"startMs": 67836,
+			"endMs": 67999,
+			"timestampMs": 67918,
 			"confidence": 1
 		},
 		{
 			"text": " automatisch",
-			"startMs": 68105,
-			"endMs": 68767,
-			"timestampMs": 68436,
+			"startMs": 68045,
+			"endMs": 68707,
+			"timestampMs": 68376,
 			"confidence": 1
 		},
 		{
 			"text": " weniger",
-			"startMs": 69034,
-			"endMs": 69406,
-			"timestampMs": 69220,
+			"startMs": 68974,
+			"endMs": 69346,
+			"timestampMs": 69160,
 			"confidence": 1
 		},
 		{
 			"text": " Herausforderungen.",
-			"startMs": 69440,
-			"endMs": 70572,
-			"timestampMs": 70108,
+			"startMs": 69380,
+			"endMs": 70512,
+			"timestampMs": 70048,
 			"confidence": 1
 		},
 		{
 			"text": " Was",
-			"startMs": 70592,
-			"endMs": 70789,
-			"timestampMs": 70691,
+			"startMs": 70532,
+			"endMs": 70729,
+			"timestampMs": 70631,
 			"confidence": 1
 		},
 		{
 			"text": " glaubt",
-			"startMs": 70836,
-			"endMs": 71091,
-			"timestampMs": 70964,
+			"startMs": 70776,
+			"endMs": 71031,
+			"timestampMs": 70904,
 			"confidence": 1
 		},
 		{
 			"text": " ihr:",
-			"startMs": 71138,
-			"endMs": 71381,
-			"timestampMs": 71260,
+			"startMs": 71078,
+			"endMs": 71321,
+			"timestampMs": 71200,
 			"confidence": 1
 		},
 		{
 			"text": " Warum",
-			"startMs": 71521,
-			"endMs": 71823,
-			"timestampMs": 71672,
+			"startMs": 71461,
+			"endMs": 71763,
+			"timestampMs": 71612,
 			"confidence": 1
 		},
 		{
 			"text": " hat",
-			"startMs": 71869,
-			"endMs": 71962,
-			"timestampMs": 71916,
+			"startMs": 71809,
+			"endMs": 71902,
+			"timestampMs": 71856,
 			"confidence": 1
 		},
 		{
 			"text": " sich",
-			"startMs": 72008,
-			"endMs": 72125,
-			"timestampMs": 72067,
+			"startMs": 71948,
+			"endMs": 72065,
+			"timestampMs": 72007,
 			"confidence": 1
 		},
 		{
 			"text": " so",
-			"startMs": 72148,
-			"endMs": 72299,
-			"timestampMs": 72224,
+			"startMs": 72088,
+			"endMs": 72239,
+			"timestampMs": 72164,
 			"confidence": 1
 		},
 		{
 			"text": " viel",
-			"startMs": 72345,
-			"endMs": 72496,
-			"timestampMs": 72421,
+			"startMs": 72285,
+			"endMs": 72436,
+			"timestampMs": 72361,
 			"confidence": 1
 		},
 		{
 			"text": " verändert?",
-			"startMs": 72542,
-			"endMs": 73146,
-			"timestampMs": 72844,
+			"startMs": 72482,
+			"endMs": 73086,
+			"timestampMs": 72784,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 73333,
-			"endMs": 73473,
-			"timestampMs": 73403,
+			"startMs": 73273,
+			"endMs": 73413,
+			"timestampMs": 73343,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 73496,
-			"endMs": 73612,
-			"timestampMs": 73554,
+			"startMs": 73436,
+			"endMs": 73552,
+			"timestampMs": 73494,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 73658,
-			"endMs": 74088,
-			"timestampMs": 73873,
+			"startMs": 73598,
+			"endMs": 74028,
+			"timestampMs": 73813,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 74134,
-			"endMs": 74227,
-			"timestampMs": 74181,
+			"startMs": 74074,
+			"endMs": 74167,
+			"timestampMs": 74121,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 74285,
-			"endMs": 74703,
-			"timestampMs": 74494,
+			"startMs": 74225,
+			"endMs": 74643,
+			"timestampMs": 74434,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 74738,
-			"endMs": 74959,
-			"timestampMs": 74849,
+			"startMs": 74678,
+			"endMs": 74899,
+			"timestampMs": 74789,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 75005,
-			"endMs": 76346,
-			"timestampMs": 75708,
+			"startMs": 74945,
+			"endMs": 76286,
+			"timestampMs": 75648,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-07T08:02:02.006Z",
+	"generatedAt": "2026-12-07T08:03:23.234Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1382,5 +1382,5 @@
 		"seed": 20261104,
 		"characters": 1405
 	},
-	"measuredLufsBeforeMaster": -14.09
+	"measuredLufsBeforeMaster": -14.12
 }

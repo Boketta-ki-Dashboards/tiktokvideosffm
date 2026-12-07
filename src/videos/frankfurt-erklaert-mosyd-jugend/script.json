@@ -22,7 +22,7 @@
 		{"id": "a2", "text": "Auch beim Alkohol: Im letzten Monat tranken damals {78|achtundsiebzig} Prozent, heute {40|vierzig}.", "pauseAfterMs": 40},
 		{"id": "a3", "text": "Mindestens zehnmal im Monat: früher {18|achtzehn}, heute drei Prozent.", "pauseAfterMs": 80},
 		{"id": "c1", "text": "Cannabis haben vier von fünf noch nie probiert, so viele wie nie zuvor.", "pauseAfterMs": 40},
-		{"id": "c2", "text": "Der Monatskonsum stieg seit {2024|zweitausendvierundzwanzig} aber leicht, von neun auf zehn Prozent.", "pauseAfterMs": 80},
+		{"id": "c2", "text": "Der Monatskonsum stieg seit {2024|zweitausendvierundzwanzig} aber leicht, von neun auf zehn Prozent.", "pauseAfterMs": 20},
 		{"id": "z1", "text": "Täglich geraucht haben damals {36|sechsunddreißig} Prozent, heute acht.", "pauseAfterMs": 40},
 		{"id": "z2", "text": "E-Produkte wie Vapes nutzen zehn Prozent täglich, etwas mehr als Zigaretten.", "pauseAfterMs": 80},
 		{"id": "w1", "text": "Mögliche Gründe laut Studienleiter Bernd Werse: verändertes Freizeitverhalten, mehr Akzeptanz für Abstinenz und mehr Gesundheitsbewusstsein.", "pauseAfterMs": 80},
