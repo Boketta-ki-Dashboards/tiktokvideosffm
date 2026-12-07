@@ -115,15 +115,19 @@ export const GRUENDE = [
 /** Mediennutzung 2025/26 (FR-1203, HR-1203, RF-A/RF-B). Kategorien nicht addieren. */
 export const MEDIEN = {
 	video: {wert: 24.3, einheit: 'h / Woche', label: 'Videos, Serien, Fernsehen', vorjahr: 23.1},
-	internet: {wert: 3.3, einheit: 'h / Werktag', label: 'Internet (Infos, Social Media)'},
+	/** hessenschau: „rund 23 Stunden pro Woche“; FR-1203: 3,3 h pro Werktag (≈ 23 h/Woche) – im Bild die Wochenangabe, damit alle drei Kacheln dieselbe Einheit haben. */
+	internet: {wert: 23, einheit: 'h / Woche', label: 'Internet (Infos, Social Media)', ca: true, werktag: 3.3},
 	spiele: {wert: 6.5, einheit: 'h / Woche', label: 'Computerspiele'},
 	hinweis: 'Kategorien können sich überschneiden – nicht addieren',
 } as const;
 
 /** Selbst berichtete nennenswerte psychische Probleme in den letzten 12 Monaten (JB24 S. 102–103; 2025/26: FR-1203, FRIZZ). */
 export const PSYCHE = {
+	/**
+	 * Zeitreihe NUR mit echten Messpunkten. 2019 (in JB24 Abb. 33 enthalten) bewusst ausgelassen: JB24 S. 102 nennt die Abfrage mit Kategorien 2024
+	 * „zum fünften Mal“ (also seit 2020) – die Vergleichbarkeit mit 2019 ist nicht gesichert.
+	 */
 	reihe: [
-		{jahr: '2019', wert: 19},
 		{jahr: '2020', wert: 22},
 		{jahr: '2021', wert: 24},
 		{jahr: '2022', wert: 26},

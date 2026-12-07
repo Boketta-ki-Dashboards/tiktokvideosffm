@@ -343,12 +343,46 @@ import {
 	FrankfurtErklaertEintrachtFanzineSzenenbilder,
 	SZENENBILDER as FANZINE_SZENENBILDER,
 } from './videos/frankfurt-erklaert-eintracht-fanzine/FrankfurtErklaertEintrachtFanzineOverlayCheck';
+import {
+	calculateErklaertJugendMetadata,
+	erklaertJugendDefaultProps,
+	erklaertJugendSchema,
+	FrankfurtErklaertMosydJugend,
+} from './videos/frankfurt-erklaert-mosyd-jugend/FrankfurtErklaertMosydJugend';
+import {FrankfurtErklaertMosydJugendCover} from './videos/frankfurt-erklaert-mosyd-jugend/FrankfurtErklaertMosydJugendCover';
+import {FrankfurtErklaertMosydJugendCoverVorschau} from './videos/frankfurt-erklaert-mosyd-jugend/FrankfurtErklaertMosydJugendCoverVorschau';
+import {
+	FrankfurtErklaertMosydJugendInfografik,
+	FrankfurtErklaertMosydJugendOverlayCheck,
+	FrankfurtErklaertMosydJugendSourceCheck,
+	FrankfurtErklaertMosydJugendSzenenbilder,
+	SOURCE_CHECK_SIZE as JUGEND_SOURCE_CHECK_SIZE,
+	SZENENBILDER as JUGEND_SZENENBILDER,
+} from './videos/frankfurt-erklaert-mosyd-jugend/FrankfurtErklaertMosydJugendOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #28 – Frankfurts Jugend 2002 vs. 2026, MoSyD 2025/26 (Recherchestand 07.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information ≈ 69,5 s nach der Begrüßung) */}
+				<Composition
+					id="FrankfurtErklaertMosydJugend"
+					component={FrankfurtErklaertMosydJugend}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2400}
+					schema={erklaertJugendSchema}
+					defaultProps={erklaertJugendDefaultProps}
+					calculateMetadata={calculateErklaertJugendMetadata}
+				/>
+				<Still id="FrankfurtErklaertMosydJugend-Cover" component={FrankfurtErklaertMosydJugendCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertMosydJugend-CoverVorschau" component={FrankfurtErklaertMosydJugendCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertMosydJugend-OverlayCheck" component={FrankfurtErklaertMosydJugendOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertMosydJugend-QuellenCheck" component={FrankfurtErklaertMosydJugendSourceCheck} width={JUGEND_SOURCE_CHECK_SIZE.width} height={JUGEND_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertMosydJugend-Szenenbilder" component={FrankfurtErklaertMosydJugendSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={JUGEND_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertMosydJugend-Infografik" component={FrankfurtErklaertMosydJugendInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #27 – Eintracht-Fanzine wird zum Fall für die Justiz (Recherchestand 05.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Informationsteil 60 s nach der Begrüßung) */}
 				<Composition
 					id="FrankfurtErklaertEintrachtFanzine"
