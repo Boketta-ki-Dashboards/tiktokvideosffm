@@ -250,7 +250,7 @@ export const GenerationTable: React.FC<{t: number; width?: number}> = ({t, width
 			<div style={{display: 'flex', gap: 14, opacity: interpolate(t, [24, 34], [0, 1], clamp)}}>
 				{AKTUELL.map((x) => (
 					<div key={x.key} style={{flex: 1, display: 'flex', alignItems: 'center', gap: 14, padding: '12px 18px', borderRadius: 18, background: 'rgba(8,10,28,0.9)', border: `2.5px solid ${withAlpha(x.key === 'psyche' ? ACCENT.law : COOL, 0.8)}`}}>
-						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 48, color: x.key === 'psyche' ? ACCENT.law : COOL}}>{`${x.wert} %`}</span>
+						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 48, color: x.key === 'psyche' ? ACCENT.law : COOL, whiteSpace: 'nowrap', flexShrink: 0}}>{`${x.wert} %`}</span>
 						<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 20, lineHeight: 1.2, color: withAlpha('#FFFFFF', 0.85)}}>{x.label}</span>
 					</div>
 				))}

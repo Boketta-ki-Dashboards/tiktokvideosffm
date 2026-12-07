@@ -134,10 +134,10 @@ const SlicePlane: React.FC<{x: number; opacity?: number}> = ({x, opacity = 1}) =
  * Zwei Epochen nebeneinander: 2026 (kühl) liegt unten, 2002 (warm) darüber und ist links der Naht `seam` sichtbar.
  * `zoom`/`lift` = Kamerafahrt über den Main (gleiche Transformation für beide Ebenen, die Naht bleibt deckungsgleich).
  */
-export const EraStage: React.FC<{seam: number; zoom?: number; lift?: number; plane?: number}> = ({seam, zoom = 1, lift = 0, plane = 1}) => {
+export const EraStage: React.FC<{seam: number; zoom?: number; lift?: number; plane?: number; pan?: number}> = ({seam, zoom = 1, lift = 0, plane = 1, pan = 0}) => {
 	const city = (year: number, tone: 'warm' | 'cool') => (
 		<AbsoluteFill style={{backgroundColor: tone === 'warm' ? '#1E1430' : '#050820', overflow: 'hidden'}}>
-			<div style={{position: 'absolute', left: -330, top: 230 + lift, scale: String(zoom), transformOrigin: '870px 1000px'}}>
+			<div style={{position: 'absolute', left: -330 + pan, top: 230 + lift, scale: String(zoom), transformOrigin: '870px 1000px'}}>
 				<EraSkyline year={year} tone={tone} width={1740} litRatio={tone === 'warm' ? 0.38 : 0.42} />
 			</div>
 		</AbsoluteFill>
@@ -256,12 +256,14 @@ export const ZeitreiseScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 	const atDrogen = Math.max(atTabak + 5, wordFrame(cues, 'Drogen', atTabak + 22) - 3);
 	const atHeute = Math.max(atDrogen + 10, wordFrame(cues, 'Heute', j2.from) - 3);
 	const at28 = Math.max(atHeute + 10, wordFrame(cues, '28', j2.from + 16) - 3);
-	const toPast = interpolate(frame, [at2002, at2002 + 24], [0, 1], {...clamp, easing: EASE_IN_OUT});
+	const toPast = interpolate(frame, [at2002, at2002 + 36], [0, 1], {...clamp, easing: EASE_IN_OUT});
 	const toNow = interpolate(frame, [atHeute, atHeute + 16], [0, 1], {...clamp, easing: EASE_IN_OUT});
 	// Naht: Titelbild 540 → rechts hinaus (ganz 2002) → nach links hinaus (ganz 2026)
 	const seam = frame < atHeute ? interpolate(toPast, [0, 1], [540, 1100]) : interpolate(toNow, [0, 1], [1100, -20]);
 	const zoom = interpolate(frame, [morphAt, durationInFrames], [1, 1.16], clamp);
 	const lift = interpolate(frame, [morphAt, durationInFrames], [0, 50], clamp);
+	// Kamerafahrt am Main entlang (2002 nach Osten, 2026 zurück) – kein stehendes Bild
+	const pan = frame < atHeute ? interpolate(frame, [morphAt, atHeute], [60, -110], clamp) : interpolate(frame, [atHeute, durationInFrames], [-110, -40], clamp);
 	const past = frame < atHeute ? toPast : 1 - toNow;
 	const year = Math.round(frame < atHeute ? interpolate(toPast, [0, 1], [2026, 2002]) : interpolate(toNow, [0, 1], [2002, 2026]));
 	const after = frame >= morphAt + 6;
@@ -271,7 +273,7 @@ export const ZeitreiseScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 	const dim = interpolate(frame, [morphAt, morphAt + 12], [0, 1], clamp);
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
-			<EraStage seam={seam} zoom={zoom} lift={-lift} />
+			<EraStage seam={seam} zoom={zoom} lift={-lift} pan={pan} />
 			<AbsoluteFill style={{opacity: dim, background: 'linear-gradient(rgba(6,8,24,0.72) 0%, rgba(6,8,24,0.55) 30%, rgba(6,8,24,0.62) 50%, rgba(6,8,24,0.15) 64%, rgba(6,8,24,0.2) 80%, rgba(6,8,24,0.75) 100%)'}} />
 			{frame < morphAt + 14 ? <JugendCover morph={morph} meta={meta} stage={false} /> : null}
 			{after ? (
@@ -315,15 +317,15 @@ export const ZeitreiseScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 						))}
 					</div>
 					<EraObjects year={2002} opacity={interpolate(past, [0.6, 1], [0, 1], clamp)} top={990} />
-					<EraObjects year={2026} opacity={frame > atHeute ? interpolate(past, [0.4, 0], [0, 1], clamp) : 0} top={990} />
+					<EraObjects year={2026} opacity={frame > atHeute ? interpolate(past, [0, 0.4], [1, 0], clamp) : 0} top={990} />
 					<Illu text={past > 0.5 ? 'ILLUSTRATION · SKYLINE UM 2002, STILISIERT – KEINE ARCHIVAUFNAHME' : 'ILLUSTRATION · SKYLINE 2026, STILISIERT'} top={1240} />
 				</>
 			) : null}
 			<Sfx name="whoosh" at={morphAt + 2} volume={0.45} />
 			<Sfx name="riser" at={at2002} volume={0.35} />
-			<Sfx name="tick" at={at2002 + 6} volume={0.5} />
-			<Sfx name="tick" at={at2002 + 12} volume={0.5} />
+			<Sfx name="tick" at={at2002 + 8} volume={0.5} />
 			<Sfx name="tick" at={at2002 + 18} volume={0.5} />
+			<Sfx name="tick" at={at2002 + 28} volume={0.5} />
 			<Sfx name="softImpact" at={atVier} volume={0.5} />
 			<Sfx name="click" at={atAlk} volume={0.4} />
 			<Sfx name="click" at={atTabak} volume={0.4} />

@@ -94,7 +94,14 @@ export const CompareBars3D: React.FC<{
 	labelSize?: number;
 	/** Frames für das Wachsen einer Säule. */
 	grow?: number;
-}> = ({items, max = 100, height = 420, barWidth = 150, gap = 90, depth = 26, suffix = ' %', ticks = [0, 25, 50, 75, 100], valueSize = 64, labelSize = 30, grow = 20}) => {
+	/**
+	 * Optional: ab diesem Frame sind Skala, leere Stellflächen und Jahreslabels schon sichtbar (kein leerer Szenenanfang);
+	 * Säule und Wert erscheinen weiterhin erst bei `from` des jeweiligen Eintrags. Ohne Angabe wie bisher.
+	 */
+	ghostFrom?: number;
+	/** Optional: perspektivische Bodenplatte unter den Säulen. */
+	floor?: boolean;
+}> = ({items, max = 100, height = 420, barWidth = 150, gap = 90, depth = 26, suffix = ' %', ticks = [0, 25, 50, 75, 100], valueSize = 64, labelSize = 30, grow = 20, ghostFrom, floor = false}) => {
 	const frame = useCurrentFrame();
 	const gradId = useSvgId('bar-front');
 	const width = items.length * barWidth + (items.length - 1) * gap + depth + 80;
@@ -112,6 +119,7 @@ export const CompareBars3D: React.FC<{
 					</linearGradient>
 				))}
 			</defs>
+			{floor ? <polygon points={`40,${base} ${width - 10},${base} ${width - 10 + depth * 0.6},${base - depth * 0.6} ${40 + depth * 0.6},${base - depth * 0.6}`} fill={withAlpha('#FFFFFF', 0.07)} /> : null}
 			{/* gemeinsame Skala */}
 			{ticks.map((t) => {
 				const y = base - barHeight(t, max, height);
@@ -131,8 +139,23 @@ export const CompareBars3D: React.FC<{
 				const h = Math.max(2, barHeight(it.value, max, height) * g);
 				const y = base - h;
 				const shown = Math.max(1, Math.round(it.value * g));
+				const labelOpacity = ghostFrom === undefined ? appear : interpolate(frame, [ghostFrom, ghostFrom + 8], [0, 1], clamp);
 				return (
-					<g key={it.key} opacity={appear}>
+					<g key={it.key}>
+						{ghostFrom !== undefined ? (
+							<polygon points={`${x},${base} ${x + depth},${base - depth * 0.6} ${x + barWidth + depth},${base - depth * 0.6} ${x + barWidth},${base}`} opacity={labelOpacity * (1 - appear * 0.6)} fill={withAlpha(it.color, 0.22)} stroke={withAlpha(it.color, 0.7)} strokeWidth={2} strokeDasharray="6 6" />
+						) : null}
+						<g opacity={labelOpacity}>
+							<text x={x + barWidth / 2} y={base + labelSize + 12} textAnchor="middle" fontFamily={FONTS.heading} fontWeight={900} fontSize={labelSize} fill={it.color}>
+								{it.label}
+							</text>
+							{it.sub ? (
+								<text x={x + barWidth / 2} y={base + labelSize * 2 + 16} textAnchor="middle" fontFamily={FONTS.body} fontWeight={700} fontSize={labelSize * 0.66} fill={withAlpha('#FFFFFF', 0.7)}>
+									{it.sub}
+								</text>
+							) : null}
+						</g>
+						<g opacity={appear}>
 						<rect x={x} y={y} width={barWidth} height={h} fill={`url(#${gradId}-${it.key})`} />
 						<polygon points={`${x + barWidth},${y} ${x + barWidth + depth},${y - depth * 0.6} ${x + barWidth + depth},${base - depth * 0.6} ${x + barWidth},${base}`} fill={withAlpha('#000000', 0.35)} />
 						<polygon points={`${x + barWidth},${y} ${x + barWidth + depth},${y - depth * 0.6} ${x + barWidth + depth},${base - depth * 0.6} ${x + barWidth},${base}`} fill={withAlpha(it.color, 0.45)} />
@@ -142,14 +165,7 @@ export const CompareBars3D: React.FC<{
 						<text x={x + barWidth / 2 + depth / 2} y={y - depth * 0.6 - 16} textAnchor="middle" fontFamily={FONTS.heading} fontWeight={900} fontSize={valueSize} fill={COLORS.text} style={{fontVariantNumeric: 'tabular-nums'}} stroke="rgba(0,0,0,0.55)" strokeWidth={6} paintOrder="stroke">
 							{`${de(shown)}${suffix}`}
 						</text>
-						<text x={x + barWidth / 2} y={base + labelSize + 12} textAnchor="middle" fontFamily={FONTS.heading} fontWeight={900} fontSize={labelSize} fill={it.color}>
-							{it.label}
-						</text>
-						{it.sub ? (
-							<text x={x + barWidth / 2} y={base + labelSize * 2 + 16} textAnchor="middle" fontFamily={FONTS.body} fontWeight={700} fontSize={labelSize * 0.66} fill={withAlpha('#FFFFFF', 0.7)}>
-								{it.sub}
-							</text>
-						) : null}
+						</g>
 					</g>
 				);
 			})}
