@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Ein Fanzine aus der Fankurve. Das Spiel gegen {PAOK|Pa-Ok} Saloniki. Das Spiel gegen {PAOK|Paók} Saloniki. Das Spiel gegen {PAOK|Pa ock} Saloniki.",
-	"sampleFrom": "frankfurt-erklaert-eintracht-fanzine",
+	"text": "{Ewa|Eywa}, Frankfurt! Zweitausendzwei hatten nur vier Prozent noch nie Alkohol, Tabak oder andere Drogen konsumiert. Das zeigt die Frankfurter Drogentrendstudie mit eintausendeinhundertvierundvierzig ausgewerteten Schülern. Mögliche Gründe laut Studienleiter Bernd Werse: mehr Akzeptanz für Abstinenz. E-Produkte wie Vapes nutzen zehn Prozent täglich. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-mosyd-jugend",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 142,
-	"cacheKey": "f3bc27f7e0701d40c007",
-	"durationSeconds": 9.288
+	"characters": 408,
+	"cacheKey": "144f4b23509c75c2292b",
+	"durationSeconds": 22.224
 }
