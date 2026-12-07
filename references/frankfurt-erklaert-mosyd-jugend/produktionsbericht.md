@@ -100,6 +100,12 @@ erreicht 10 % vor dem Schnitt (`grow={14}`), Nikotin-Beschriftungen überlappten
 Zeitreise, Untertitel „Gesundheitsbewusstsein.“ lief über den rechten Rand (→ `subtitleFit`). Abstinenz (2,47 s) und Bilanz (4,27 s) bleiben kurz,
 weil die Schnitte nie gegen die Stimme verschoben werden.
 
+**Lauf #139 ersetzt:** technisch bestanden (2.333 Frames = 77,78 s, 18,06 MB, −14,5 LUFS / −1,6 dBTP, keine Stille, keine Schwarzbilder), aber die
+Dunkelprüfung fand 20 Frames (5 fps) mit ≥ 85 % dunklen Pixeln – alle in der Bilanz-Szene (66,4–70,2 s; mittlere Helligkeit 26/255), die zugleich das
+Statistik-PNG liefert. Korrektur: Skyline 2002 | 2026 unter der Tabelle sichtbar (leichteres Overlay, Ebene tiefer), langsamer Zoom als Bewegung;
+Unterzeile „Täglich geraucht“ (wiederholte die Überschrift) → „2002: alle Tabakprodukte“. Standbild-Messung danach: ≈ 65 % dunkle Pixel, Helligkeit ≈ 37/255.
+Finaler Render: Lauf #140 (`stimme: vorhanden`, 0 Credits).
+
 ## 6. Tests
 
 - `tests/erklaert-mosyd-jugend.test.ts` (10 Tests): Zahlen gegen `data/fakten.ts`, Ton ↔ Daten, Skyline 2002 ohne spätere Hochhäuser, Raster/Säulen-

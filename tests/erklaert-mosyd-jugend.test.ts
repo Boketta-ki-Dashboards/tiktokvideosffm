@@ -124,7 +124,7 @@ test('Statistik sauber: Prozent ≠ Prozentpunkte, Prävalenzen getrennt, Medien
 	assert.match(scenesSrc, /\(≠ Prozent\)|≠ Prozent/);
 	assert.doesNotMatch(all + caption, /um 24 Prozent|24 Prozent mehr|siebenmal mehr Jugendliche/);
 	// unterschiedliche Kennzahlen beschriftet
-	assert.deepEqual(VERGLEICH.map((v) => v.label), ['Noch nie Alkohol, Tabak oder Drogen', 'Alkohol in den letzten 30 Tagen', 'Cannabis mindestens einmal probiert', 'Täglich geraucht']);
+	assert.deepEqual(VERGLEICH.map((v) => v.label), ['Noch nie Alkohol, Tabak oder Drogen', 'Alkohol in den letzten 30 Tagen', 'Cannabis mindestens einmal probiert', '2002: alle Tabakprodukte']);
 	assert.match(NIKOTIN.fussnote2002, /2002: tägliches Rauchen irgendwelcher Tabakprodukte/);
 	assert.match(scenesSrc, /alle Tabakprodukte/);
 	assert.match(NIKOTIN.eHinweis, /auch ohne Nikotin/);

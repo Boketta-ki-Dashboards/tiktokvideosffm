@@ -990,12 +990,14 @@ export const PsycheScene: React.FC<SceneProps> = ({cues}) => {
 
 /* ------------------------------------------------------------------ Szene 10: Generationenvergleich (= Infografik) */
 
-export const BilanzScene: React.FC<SceneProps> = () => {
+export const BilanzScene: React.FC<SceneProps> = ({durationInFrames}) => {
 	const frame = useCurrentFrame();
+	// Skyline 2002 | 2026 sichtbar unter der Tabelle (Lauf #139: zu dunkel, 86 % dunkle Pixel), langsamer Zoom als Bewegung; Tabelle selbst bleibt ruhig
+	const zoom = interpolate(frame, [0, durationInFrames], [1.03, 1.08], clamp);
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
-			<EraStage seam={540} zoom={1.04} plane={0.5} />
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.85) 0%, rgba(6,8,24,0.82) 60%, rgba(6,8,24,0.9) 100%)'}} />
+			<EraStage seam={540} zoom={zoom} lift={150} plane={0.75} />
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(6,8,24,0.72) 0%, rgba(6,8,24,0.55) 22%, rgba(6,8,24,0.5) 56%, rgba(6,8,24,0.18) 66%, rgba(6,8,24,0.28) 78%, rgba(6,8,24,0.8) 100%)'}} />
 			<SceneTag text="GENERATIONENVERGLEICH" color={KAT_COLOR.vergleich} icon="clock" />
 			<div style={{position: 'absolute', left: 80, top: 380}}>
 				<GenerationTable t={frame} width={920} />

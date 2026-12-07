@@ -155,7 +155,7 @@ export const VERGLEICH = [
 	{key: 'abstinenz', label: 'Noch nie Alkohol, Tabak oder Drogen', kurz: 'LEBENSZEIT-ABSTINENZ', v2002: ABSTINENZ.lebenszeit['2002'], v2026: ABSTINENZ.lebenszeit['2025/26'], hoch: true},
 	{key: 'alkohol', label: 'Alkohol in den letzten 30 Tagen', kurz: 'ALKOHOL IM LETZTEN MONAT', v2002: ALKOHOL.monat['2002'], v2026: ALKOHOL.monat['2025/26'], hoch: false},
 	{key: 'cannabis', label: 'Cannabis mindestens einmal probiert', kurz: 'CANNABIS JEMALS', v2002: CANNABIS.lebenszeit['2002'], v2026: CANNABIS.lebenszeit['2025/26'], hoch: false},
-	{key: 'rauchen', label: 'Täglich geraucht', kurz: 'TÄGLICH GERAUCHT', v2002: NIKOTIN.taeglichRauchen['2002'], v2026: NIKOTIN.taeglichRauchen['2025/26'], hoch: false},
+	{key: 'rauchen', label: '2002: alle Tabakprodukte', kurz: 'TÄGLICH GERAUCHT', v2002: NIKOTIN.taeglichRauchen['2002'], v2026: NIKOTIN.taeglichRauchen['2025/26'], hoch: false},
 ] as const;
 
 export const AKTUELL = [
