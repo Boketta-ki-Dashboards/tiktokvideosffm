@@ -144,6 +144,14 @@ Finaler Render **Lauf #147** mit `stimme: vorhanden` (kein ElevenLabs-Aufruf, 0 
 dieser Produktionsbericht und die Nachkontrolle in `sources.md` noch nicht im Commit lagen. Er sollte nicht ohne Bericht im Artefakt enden.
 Technische Messwerte des finalen Laufs (Länge, Größe, Lautheit, Dunkelprüfung) hängt der Workflow unten automatisch an.
 
+Ergebnis Lauf #147 (FFprobe/ffmpeg am fertigen MP4):
+- 2.351 Frames = 78,379 s, 19,69 MB
+- H.264 High, 1080 × 1920, 30 fps, yuv420p, BT.709, AAC 48 kHz
+- −14,5 LUFS / −1,6 dBTP, Faststart
+- Versatz Stimme ↔ Video 0 ms, 186 Untertitelwörter innerhalb ihrer Sätze
+- kein Dekodierfehler, keine Stille, keine Schwarzbilder
+- 0 Frames mit ≥ 85 % dunklen Pixeln; Höchstwert 75 % im Titelbild bei 0 s
+
 - `FrankfurtRedNews_Alkoholvergiftungen_Hessen_Frankfurt_08Dez2026.mp4` (1080 × 1920, 30 fps, H.264 High, yuv420p, BT.709, AAC 48 kHz, Sprecher −14 LUFS)
 - `…_THUMBNAIL.png` (Titelbild „WENIGER ALKOHOL / MEHR KLINIKFÄLLE?“) · `…_COVER_VORSCHAU.png` · `…_OVERLAY_PRUEFUNG.png` · `…_QUELLEN_PRUEFUNG.png`
 - `FrankfurtRedNews_Alkoholvergiftungen_Hessen_Statistik_2025.png` (Statistik-Dashboard)
