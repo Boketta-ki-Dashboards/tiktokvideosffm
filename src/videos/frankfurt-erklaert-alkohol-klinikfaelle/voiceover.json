@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-alkohol-klinikfaelle",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-alkohol-klinikfaelle/voiceover-adam.mp3",
-	"durationMs": 75563,
+	"durationMs": 76390,
 	"segments": [
 		{
 			"id": "hook1",
@@ -25,86 +25,86 @@
 		},
 		{
 			"id": "h1",
-			"startMs": 6762,
-			"endMs": 18588,
-			"hash": "7774c74c3159e0f67479"
+			"startMs": 6802,
+			"endMs": 18906,
+			"hash": "758a91a1c798ff9684a3"
 		},
 		{
 			"id": "h2",
-			"startMs": 18628,
-			"endMs": 23291,
+			"startMs": 18946,
+			"endMs": 23609,
 			"hash": "bdb3b4f56eb80c69cd24"
 		},
 		{
 			"id": "g1",
-			"startMs": 23371,
-			"endMs": 29833,
+			"startMs": 23729,
+			"endMs": 30191,
 			"hash": "a7ec06a2ac5fa8f8b001"
 		},
 		{
 			"id": "g2",
-			"startMs": 29893,
-			"endMs": 35485,
+			"startMs": 30251,
+			"endMs": 35843,
 			"hash": "a387f06a79e6bdf739b2"
 		},
 		{
 			"id": "d1",
-			"startMs": 35565,
-			"endMs": 40726,
+			"startMs": 35963,
+			"endMs": 41124,
 			"hash": "c9b051141fb093b897cb"
 		},
 		{
 			"id": "d2",
-			"startMs": 40766,
-			"endMs": 43129,
+			"startMs": 41164,
+			"endMs": 43527,
 			"hash": "db1f72ddc5a9f3844864"
 		},
 		{
 			"id": "k1",
-			"startMs": 43209,
-			"endMs": 45177,
+			"startMs": 43647,
+			"endMs": 45615,
 			"hash": "b6600675a13c2a84d6fa"
 		},
 		{
 			"id": "k2",
-			"startMs": 45217,
-			"endMs": 48892,
+			"startMs": 45655,
+			"endMs": 49330,
 			"hash": "7e3e7fbf7cbbbcbcf6d9"
 		},
 		{
 			"id": "k3",
-			"startMs": 48932,
-			"endMs": 53268,
+			"startMs": 49370,
+			"endMs": 53706,
 			"hash": "ff205f2ca2855ce4cd89"
 		},
 		{
 			"id": "k4",
-			"startMs": 53308,
-			"endMs": 55264,
-			"hash": "dcfa6b045438d52836e8"
+			"startMs": 53746,
+			"endMs": 56051,
+			"hash": "ac61387a6caec2c40f65"
 		},
 		{
 			"id": "p1",
-			"startMs": 55344,
-			"endMs": 61284,
+			"startMs": 56171,
+			"endMs": 62111,
 			"hash": "d592a1ebd3363d2966c3"
 		},
 		{
 			"id": "p2",
-			"startMs": 61324,
-			"endMs": 65835,
+			"startMs": 62151,
+			"endMs": 66662,
 			"hash": "d3448e81df956b9908d9"
 		},
 		{
 			"id": "p3",
-			"startMs": 65895,
-			"endMs": 69604,
+			"startMs": 66722,
+			"endMs": 70431,
 			"hash": "01e746c0c88c519834df"
 		},
 		{
 			"id": "cta",
-			"startMs": 69624,
-			"endMs": 75563,
+			"startMs": 70451,
+			"endMs": 76390,
 			"hash": "e818fc958e7629063dbc"
 		}
 	],
@@ -237,1169 +237,1183 @@
 		},
 		{
 			"text": " Laut",
-			"startMs": 6762,
-			"endMs": 7006,
-			"timestampMs": 6884,
+			"startMs": 6802,
+			"endMs": 7046,
+			"timestampMs": 6924,
 			"confidence": 1
 		},
 		{
 			"text": " DAK",
-			"startMs": 7052,
-			"endMs": 7772,
-			"timestampMs": 7412,
+			"startMs": 7092,
+			"endMs": 7812,
+			"timestampMs": 7452,
 			"confidence": 1
 		},
 		{
 			"text": " gab",
-			"startMs": 7853,
-			"endMs": 8097,
-			"timestampMs": 7975,
+			"startMs": 7893,
+			"endMs": 8137,
+			"timestampMs": 8015,
 			"confidence": 1
 		},
 		{
 			"text": " es",
-			"startMs": 8167,
-			"endMs": 8225,
-			"timestampMs": 8196,
+			"startMs": 8207,
+			"endMs": 8265,
+			"timestampMs": 8236,
 			"confidence": 1
 		},
 		{
 			"text": " 2025",
-			"startMs": 8329,
-			"endMs": 9711,
-			"timestampMs": 9020,
+			"startMs": 8369,
+			"endMs": 9763,
+			"timestampMs": 9066,
+			"confidence": 1
+		},
+		{
+			"text": " insgesamt",
+			"startMs": 9821,
+			"endMs": 10343,
+			"timestampMs": 10082,
 			"confidence": 1
 		},
 		{
 			"text": " 586",
-			"startMs": 9746,
-			"endMs": 11000,
-			"timestampMs": 10373,
+			"startMs": 10366,
+			"endMs": 11539,
+			"timestampMs": 10953,
 			"confidence": 1
 		},
 		{
 			"text": " stationäre",
-			"startMs": 11023,
-			"endMs": 11569,
-			"timestampMs": 11296,
+			"startMs": 11562,
+			"endMs": 12212,
+			"timestampMs": 11887,
 			"confidence": 1
 		},
 		{
 			"text": " Behandlungsfälle",
-			"startMs": 11603,
-			"endMs": 12358,
-			"timestampMs": 11981,
+			"startMs": 12259,
+			"endMs": 13071,
+			"timestampMs": 12665,
 			"confidence": 1
 		},
 		{
 			"text": " wegen",
-			"startMs": 12532,
-			"endMs": 12788,
-			"timestampMs": 12660,
+			"startMs": 13338,
+			"endMs": 13605,
+			"timestampMs": 13472,
 			"confidence": 1
 		},
 		{
 			"text": " Alkoholvergiftung",
-			"startMs": 12857,
-			"endMs": 13879,
-			"timestampMs": 13368,
+			"startMs": 13675,
+			"endMs": 14581,
+			"timestampMs": 14128,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 14053,
-			"endMs": 14192,
-			"timestampMs": 14123,
+			"startMs": 14639,
+			"endMs": 14732,
+			"timestampMs": 14686,
 			"confidence": 1
 		},
 		{
 			"text": " 10-",
-			"startMs": 14239,
-			"endMs": 14483,
-			"timestampMs": 14361,
+			"startMs": 14790,
+			"endMs": 15080,
+			"timestampMs": 14935,
 			"confidence": 1
 		},
 		{
 			"text": " bis",
-			"startMs": 14506,
-			"endMs": 14622,
-			"timestampMs": 14564,
+			"startMs": 15103,
+			"endMs": 15231,
+			"timestampMs": 15167,
 			"confidence": 1
 		},
 		{
 			"text": " 19-Jährigen",
-			"startMs": 14715,
-			"endMs": 15551,
-			"timestampMs": 15133,
+			"startMs": 15300,
+			"endMs": 16020,
+			"timestampMs": 15660,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 15586,
-			"endMs": 15690,
-			"timestampMs": 15638,
+			"startMs": 16078,
+			"endMs": 16229,
+			"timestampMs": 16154,
 			"confidence": 1
 		},
 		{
 			"text": " Hessen,",
-			"startMs": 15748,
-			"endMs": 16120,
-			"timestampMs": 15934,
+			"startMs": 16287,
+			"endMs": 16694,
+			"timestampMs": 16491,
 			"confidence": 1
 		},
 		{
 			"text": " nach",
-			"startMs": 16318,
-			"endMs": 16469,
-			"timestampMs": 16394,
+			"startMs": 16868,
+			"endMs": 17042,
+			"timestampMs": 16955,
 			"confidence": 1
 		},
 		{
 			"text": " 529",
-			"startMs": 16504,
-			"endMs": 17723,
-			"timestampMs": 17114,
+			"startMs": 17065,
+			"endMs": 18192,
+			"timestampMs": 17629,
 			"confidence": 1
 		},
 		{
 			"text": " im",
-			"startMs": 17757,
-			"endMs": 17804,
-			"timestampMs": 17781,
+			"startMs": 18215,
+			"endMs": 18273,
+			"timestampMs": 18244,
 			"confidence": 1
 		},
 		{
 			"text": " Vorjahr.",
-			"startMs": 17862,
-			"endMs": 18588,
-			"timestampMs": 18286,
+			"startMs": 18343,
+			"endMs": 18906,
+			"timestampMs": 18680,
 			"confidence": 1
 		},
 		{
 			"text": " Das",
-			"startMs": 18628,
-			"endMs": 18802,
-			"timestampMs": 18715,
+			"startMs": 18946,
+			"endMs": 19120,
+			"timestampMs": 19033,
 			"confidence": 1
 		},
 		{
 			"text": " sind",
-			"startMs": 18825,
-			"endMs": 18953,
-			"timestampMs": 18889,
+			"startMs": 19143,
+			"endMs": 19271,
+			"timestampMs": 19207,
 			"confidence": 1
 		},
 		{
 			"text": " knapp",
-			"startMs": 18988,
-			"endMs": 19197,
-			"timestampMs": 19093,
+			"startMs": 19306,
+			"endMs": 19515,
+			"timestampMs": 19411,
 			"confidence": 1
 		},
 		{
 			"text": " elf",
-			"startMs": 19278,
-			"endMs": 19429,
-			"timestampMs": 19354,
+			"startMs": 19596,
+			"endMs": 19747,
+			"timestampMs": 19672,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent",
-			"startMs": 19476,
-			"endMs": 19835,
-			"timestampMs": 19656,
+			"startMs": 19794,
+			"endMs": 20153,
+			"timestampMs": 19974,
 			"confidence": 1
 		},
 		{
 			"text": " mehr,",
-			"startMs": 19882,
-			"endMs": 20323,
-			"timestampMs": 20103,
+			"startMs": 20200,
+			"endMs": 20641,
+			"timestampMs": 20421,
 			"confidence": 1
 		},
 		{
 			"text": " aber",
-			"startMs": 20464,
-			"endMs": 20650,
-			"timestampMs": 20557,
+			"startMs": 20782,
+			"endMs": 20968,
+			"timestampMs": 20875,
 			"confidence": 1
 		},
 		{
 			"text": " noch",
-			"startMs": 20685,
-			"endMs": 20836,
-			"timestampMs": 20761,
+			"startMs": 21003,
+			"endMs": 21154,
+			"timestampMs": 21079,
 			"confidence": 1
 		},
 		{
 			"text": " weniger",
-			"startMs": 20894,
-			"endMs": 21265,
-			"timestampMs": 21080,
+			"startMs": 21212,
+			"endMs": 21583,
+			"timestampMs": 21398,
 			"confidence": 1
 		},
 		{
 			"text": " als",
-			"startMs": 21312,
-			"endMs": 21486,
-			"timestampMs": 21399,
+			"startMs": 21630,
+			"endMs": 21804,
+			"timestampMs": 21717,
 			"confidence": 1
 		},
 		{
 			"text": " 2022.",
-			"startMs": 21579,
-			"endMs": 23291,
-			"timestampMs": 22520,
+			"startMs": 21897,
+			"endMs": 23609,
+			"timestampMs": 22838,
 			"confidence": 1
 		},
 		{
 			"text": " Besonders",
-			"startMs": 23371,
-			"endMs": 23812,
-			"timestampMs": 23592,
+			"startMs": 23729,
+			"endMs": 24170,
+			"timestampMs": 23950,
 			"confidence": 1
 		},
 		{
 			"text": " stark",
-			"startMs": 23835,
-			"endMs": 24172,
-			"timestampMs": 24004,
+			"startMs": 24193,
+			"endMs": 24530,
+			"timestampMs": 24362,
 			"confidence": 1
 		},
 		{
 			"text": " stiegen",
-			"startMs": 24219,
-			"endMs": 24486,
-			"timestampMs": 24353,
+			"startMs": 24577,
+			"endMs": 24844,
+			"timestampMs": 24711,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 24520,
-			"endMs": 24590,
-			"timestampMs": 24555,
+			"startMs": 24878,
+			"endMs": 24948,
+			"timestampMs": 24913,
 			"confidence": 1
 		},
 		{
 			"text": " Fälle",
-			"startMs": 24636,
-			"endMs": 24822,
-			"timestampMs": 24729,
+			"startMs": 24994,
+			"endMs": 25180,
+			"timestampMs": 25087,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 24857,
-			"endMs": 24950,
-			"timestampMs": 24904,
+			"startMs": 25215,
+			"endMs": 25308,
+			"timestampMs": 25262,
 			"confidence": 1
 		},
 		{
 			"text": " 15-",
-			"startMs": 24985,
-			"endMs": 25519,
-			"timestampMs": 25252,
+			"startMs": 25343,
+			"endMs": 25877,
+			"timestampMs": 25610,
 			"confidence": 1
 		},
 		{
 			"text": " bis",
-			"startMs": 25542,
-			"endMs": 25658,
-			"timestampMs": 25600,
+			"startMs": 25900,
+			"endMs": 26016,
+			"timestampMs": 25958,
 			"confidence": 1
 		},
 		{
 			"text": " 19-jährigen",
-			"startMs": 25716,
-			"endMs": 26494,
-			"timestampMs": 26105,
+			"startMs": 26074,
+			"endMs": 26852,
+			"timestampMs": 26463,
 			"confidence": 1
 		},
 		{
 			"text": " Jungen:",
-			"startMs": 26541,
-			"endMs": 26982,
-			"timestampMs": 26762,
+			"startMs": 26899,
+			"endMs": 27340,
+			"timestampMs": 27120,
 			"confidence": 1
 		},
 		{
 			"text": " um",
-			"startMs": 27157,
-			"endMs": 27226,
-			"timestampMs": 27192,
+			"startMs": 27515,
+			"endMs": 27584,
+			"timestampMs": 27550,
 			"confidence": 1
 		},
 		{
 			"text": " knapp",
-			"startMs": 27273,
-			"endMs": 27447,
-			"timestampMs": 27360,
+			"startMs": 27631,
+			"endMs": 27805,
+			"timestampMs": 27718,
 			"confidence": 1
 		},
 		{
 			"text": " 18",
-			"startMs": 27517,
-			"endMs": 27818,
-			"timestampMs": 27668,
+			"startMs": 27875,
+			"endMs": 28176,
+			"timestampMs": 28026,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent",
-			"startMs": 27865,
-			"endMs": 28236,
-			"timestampMs": 28051,
+			"startMs": 28223,
+			"endMs": 28594,
+			"timestampMs": 28409,
 			"confidence": 1
 		},
 		{
 			"text": " auf",
-			"startMs": 28283,
-			"endMs": 28376,
-			"timestampMs": 28330,
+			"startMs": 28641,
+			"endMs": 28734,
+			"timestampMs": 28688,
 			"confidence": 1
 		},
 		{
 			"text": " 273.",
-			"startMs": 28422,
-			"endMs": 29833,
-			"timestampMs": 29223,
+			"startMs": 28780,
+			"endMs": 30191,
+			"timestampMs": 29581,
 			"confidence": 1
 		},
 		{
 			"text": " Bei",
-			"startMs": 29893,
-			"endMs": 30056,
-			"timestampMs": 29975,
+			"startMs": 30251,
+			"endMs": 30414,
+			"timestampMs": 30333,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 30079,
-			"endMs": 30183,
-			"timestampMs": 30131,
+			"startMs": 30437,
+			"endMs": 30541,
+			"timestampMs": 30489,
 			"confidence": 1
 		},
 		{
 			"text": " 10-",
-			"startMs": 30241,
-			"endMs": 30520,
-			"timestampMs": 30381,
+			"startMs": 30599,
+			"endMs": 30878,
+			"timestampMs": 30739,
 			"confidence": 1
 		},
 		{
 			"text": " bis",
-			"startMs": 30543,
-			"endMs": 30659,
-			"timestampMs": 30601,
+			"startMs": 30901,
+			"endMs": 31017,
+			"timestampMs": 30959,
 			"confidence": 1
 		},
 		{
 			"text": " 14-Jährigen",
-			"startMs": 30706,
-			"endMs": 31402,
-			"timestampMs": 31054,
+			"startMs": 31064,
+			"endMs": 31760,
+			"timestampMs": 31412,
 			"confidence": 1
 		},
 		{
 			"text": " ist",
-			"startMs": 31449,
-			"endMs": 31530,
-			"timestampMs": 31490,
+			"startMs": 31807,
+			"endMs": 31888,
+			"timestampMs": 31848,
 			"confidence": 1
 		},
 		{
 			"text": " es",
-			"startMs": 31576,
-			"endMs": 31623,
-			"timestampMs": 31600,
+			"startMs": 31934,
+			"endMs": 31981,
+			"timestampMs": 31958,
 			"confidence": 1
 		},
 		{
 			"text": " umgekehrt:",
-			"startMs": 31693,
-			"endMs": 32343,
-			"timestampMs": 32018,
+			"startMs": 32051,
+			"endMs": 32701,
+			"timestampMs": 32376,
 			"confidence": 1
 		},
 		{
 			"text": " 60",
-			"startMs": 32541,
-			"endMs": 32912,
-			"timestampMs": 32727,
+			"startMs": 32899,
+			"endMs": 33270,
+			"timestampMs": 33085,
 			"confidence": 1
 		},
 		{
 			"text": " Fälle",
-			"startMs": 32947,
-			"endMs": 33121,
-			"timestampMs": 33034,
+			"startMs": 33305,
+			"endMs": 33479,
+			"timestampMs": 33392,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 33156,
-			"endMs": 33261,
-			"timestampMs": 33209,
+			"startMs": 33514,
+			"endMs": 33619,
+			"timestampMs": 33567,
 			"confidence": 1
 		},
 		{
 			"text": " Mädchen,",
-			"startMs": 33319,
-			"endMs": 33830,
-			"timestampMs": 33575,
+			"startMs": 33677,
+			"endMs": 34188,
+			"timestampMs": 33933,
 			"confidence": 1
 		},
 		{
 			"text": " 29",
-			"startMs": 34005,
-			"endMs": 34782,
-			"timestampMs": 34394,
+			"startMs": 34363,
+			"endMs": 35140,
+			"timestampMs": 34752,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 34829,
-			"endMs": 34968,
-			"timestampMs": 34899,
+			"startMs": 35187,
+			"endMs": 35326,
+			"timestampMs": 35257,
 			"confidence": 1
 		},
 		{
 			"text": " Jungen.",
-			"startMs": 35003,
-			"endMs": 35485,
-			"timestampMs": 35340,
+			"startMs": 35361,
+			"endMs": 35843,
+			"timestampMs": 35698,
 			"confidence": 1
 		},
 		{
 			"text": " Bundesweit",
-			"startMs": 35565,
-			"endMs": 36145,
-			"timestampMs": 35855,
+			"startMs": 35963,
+			"endMs": 36543,
+			"timestampMs": 36253,
 			"confidence": 1
 		},
 		{
 			"text": " stieg",
-			"startMs": 36192,
-			"endMs": 36413,
-			"timestampMs": 36303,
+			"startMs": 36590,
+			"endMs": 36811,
+			"timestampMs": 36701,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 36459,
-			"endMs": 36540,
-			"timestampMs": 36500,
+			"startMs": 36857,
+			"endMs": 36938,
+			"timestampMs": 36898,
 			"confidence": 1
 		},
 		{
 			"text": " Zahl",
-			"startMs": 36610,
-			"endMs": 36854,
-			"timestampMs": 36732,
+			"startMs": 37008,
+			"endMs": 37252,
+			"timestampMs": 37130,
 			"confidence": 1
 		},
 		{
 			"text": " auf",
-			"startMs": 36923,
-			"endMs": 37028,
-			"timestampMs": 36976,
+			"startMs": 37321,
+			"endMs": 37426,
+			"timestampMs": 37374,
 			"confidence": 1
 		},
 		{
 			"text": " 9.438",
-			"startMs": 37109,
-			"endMs": 38793,
-			"timestampMs": 37951,
+			"startMs": 37507,
+			"endMs": 39191,
+			"timestampMs": 38349,
 			"confidence": 1
 		},
 		{
 			"text": " Fälle,",
-			"startMs": 38816,
-			"endMs": 39094,
-			"timestampMs": 38955,
+			"startMs": 39214,
+			"endMs": 39492,
+			"timestampMs": 39353,
 			"confidence": 1
 		},
 		{
 			"text": " plus",
-			"startMs": 39118,
-			"endMs": 39385,
-			"timestampMs": 39252,
+			"startMs": 39516,
+			"endMs": 39783,
+			"timestampMs": 39650,
 			"confidence": 1
 		},
 		{
 			"text": " siebeneinhalb",
-			"startMs": 39408,
-			"endMs": 40012,
-			"timestampMs": 39710,
+			"startMs": 39806,
+			"endMs": 40410,
+			"timestampMs": 40108,
 			"confidence": 1
 		},
 		{
 			"text": " Prozent.",
-			"startMs": 40046,
-			"endMs": 40726,
-			"timestampMs": 40499,
+			"startMs": 40444,
+			"endMs": 41124,
+			"timestampMs": 40897,
 			"confidence": 1
 		},
 		{
 			"text": " Der",
-			"startMs": 40766,
-			"endMs": 40929,
-			"timestampMs": 40848,
+			"startMs": 41164,
+			"endMs": 41327,
+			"timestampMs": 41246,
 			"confidence": 1
 		},
 		{
 			"text": " Anstieg",
-			"startMs": 40975,
-			"endMs": 41335,
-			"timestampMs": 41155,
+			"startMs": 41373,
+			"endMs": 41733,
+			"timestampMs": 41553,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 41381,
-			"endMs": 41428,
-			"timestampMs": 41405,
+			"startMs": 41779,
+			"endMs": 41826,
+			"timestampMs": 41803,
 			"confidence": 1
 		},
 		{
 			"text": " Hessen",
-			"startMs": 41486,
-			"endMs": 41730,
-			"timestampMs": 41608,
+			"startMs": 41884,
+			"endMs": 42128,
+			"timestampMs": 42006,
 			"confidence": 1
 		},
 		{
 			"text": " fiel",
-			"startMs": 41776,
-			"endMs": 41927,
-			"timestampMs": 41852,
+			"startMs": 42174,
+			"endMs": 42325,
+			"timestampMs": 42250,
 			"confidence": 1
 		},
 		{
 			"text": " damit",
-			"startMs": 41962,
-			"endMs": 42148,
-			"timestampMs": 42055,
+			"startMs": 42360,
+			"endMs": 42546,
+			"timestampMs": 42453,
 			"confidence": 1
 		},
 		{
 			"text": " stärker",
-			"startMs": 42171,
-			"endMs": 42542,
-			"timestampMs": 42357,
+			"startMs": 42569,
+			"endMs": 42940,
+			"timestampMs": 42755,
 			"confidence": 1
 		},
 		{
 			"text": " aus.",
-			"startMs": 42577,
-			"endMs": 43129,
-			"timestampMs": 42972,
+			"startMs": 42975,
+			"endMs": 43527,
+			"timestampMs": 43370,
 			"confidence": 1
 		},
 		{
 			"text": " Das",
-			"startMs": 43209,
-			"endMs": 43383,
-			"timestampMs": 43296,
+			"startMs": 43647,
+			"endMs": 43821,
+			"timestampMs": 43734,
 			"confidence": 1
 		},
 		{
 			"text": " widerspricht",
-			"startMs": 43418,
-			"endMs": 43836,
-			"timestampMs": 43627,
+			"startMs": 43856,
+			"endMs": 44274,
+			"timestampMs": 44065,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 43859,
-			"endMs": 43929,
-			"timestampMs": 43894,
+			"startMs": 44297,
+			"endMs": 44367,
+			"timestampMs": 44332,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurter",
-			"startMs": 43975,
-			"endMs": 44347,
-			"timestampMs": 44161,
+			"startMs": 44413,
+			"endMs": 44785,
+			"timestampMs": 44599,
 			"confidence": 1
 		},
 		{
 			"text": " Studie",
-			"startMs": 44370,
-			"endMs": 44683,
-			"timestampMs": 44527,
+			"startMs": 44808,
+			"endMs": 45121,
+			"timestampMs": 44965,
 			"confidence": 1
 		},
 		{
 			"text": " nicht.",
-			"startMs": 44730,
-			"endMs": 45177,
-			"timestampMs": 45015,
+			"startMs": 45168,
+			"endMs": 45615,
+			"timestampMs": 45453,
 			"confidence": 1
 		},
 		{
 			"text": " Sie",
-			"startMs": 45217,
-			"endMs": 45368,
-			"timestampMs": 45293,
+			"startMs": 45655,
+			"endMs": 45806,
+			"timestampMs": 45731,
 			"confidence": 1
 		},
 		{
 			"text": " befragt",
-			"startMs": 45391,
-			"endMs": 45739,
-			"timestampMs": 45565,
+			"startMs": 45829,
+			"endMs": 46177,
+			"timestampMs": 46003,
 			"confidence": 1
 		},
 		{
 			"text": " 15-",
-			"startMs": 45786,
-			"endMs": 46215,
-			"timestampMs": 46001,
+			"startMs": 46224,
+			"endMs": 46653,
+			"timestampMs": 46439,
 			"confidence": 1
 		},
 		{
 			"text": " bis",
-			"startMs": 46239,
-			"endMs": 46343,
-			"timestampMs": 46291,
+			"startMs": 46677,
+			"endMs": 46781,
+			"timestampMs": 46729,
 			"confidence": 1
 		},
 		{
 			"text": " 18-Jährige",
-			"startMs": 46424,
-			"endMs": 47086,
-			"timestampMs": 46755,
+			"startMs": 46862,
+			"endMs": 47524,
+			"timestampMs": 47193,
 			"confidence": 1
 		},
 		{
 			"text": " an",
-			"startMs": 47133,
-			"endMs": 47226,
-			"timestampMs": 47180,
+			"startMs": 47571,
+			"endMs": 47664,
+			"timestampMs": 47618,
 			"confidence": 1
 		},
 		{
 			"text": " Schulen",
-			"startMs": 47284,
-			"endMs": 47690,
-			"timestampMs": 47487,
+			"startMs": 47722,
+			"endMs": 48128,
+			"timestampMs": 47925,
 			"confidence": 1
 		},
 		{
 			"text": " zu",
-			"startMs": 47748,
-			"endMs": 47852,
-			"timestampMs": 47800,
+			"startMs": 48186,
+			"endMs": 48290,
+			"timestampMs": 48238,
 			"confidence": 1
 		},
 		{
 			"text": " ihrem",
-			"startMs": 47945,
-			"endMs": 48143,
-			"timestampMs": 48044,
+			"startMs": 48383,
+			"endMs": 48581,
+			"timestampMs": 48482,
 			"confidence": 1
 		},
 		{
 			"text": " Konsum.",
-			"startMs": 48201,
-			"endMs": 48892,
-			"timestampMs": 48660,
+			"startMs": 48639,
+			"endMs": 49330,
+			"timestampMs": 49098,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 48932,
-			"endMs": 49071,
-			"timestampMs": 49002,
+			"startMs": 49370,
+			"endMs": 49509,
+			"timestampMs": 49440,
 			"confidence": 1
 		},
 		{
 			"text": " Klinikstatistik",
-			"startMs": 49095,
-			"endMs": 49838,
-			"timestampMs": 49467,
+			"startMs": 49533,
+			"endMs": 50276,
+			"timestampMs": 49905,
 			"confidence": 1
 		},
 		{
 			"text": " zählt",
-			"startMs": 49884,
-			"endMs": 50070,
-			"timestampMs": 49977,
+			"startMs": 50322,
+			"endMs": 50508,
+			"timestampMs": 50415,
 			"confidence": 1
 		},
 		{
 			"text": " dagegen",
-			"startMs": 50093,
-			"endMs": 50465,
-			"timestampMs": 50279,
+			"startMs": 50531,
+			"endMs": 50903,
+			"timestampMs": 50717,
 			"confidence": 1
 		},
 		{
 			"text": " Krankenhausfälle",
-			"startMs": 50511,
-			"endMs": 51242,
-			"timestampMs": 50877,
+			"startMs": 50949,
+			"endMs": 51680,
+			"timestampMs": 51315,
 			"confidence": 1
 		},
 		{
 			"text": " einer",
-			"startMs": 51277,
-			"endMs": 51428,
-			"timestampMs": 51353,
+			"startMs": 51715,
+			"endMs": 51866,
+			"timestampMs": 51791,
 			"confidence": 1
 		},
 		{
 			"text": " breiteren",
-			"startMs": 51451,
-			"endMs": 51869,
-			"timestampMs": 51660,
+			"startMs": 51889,
+			"endMs": 52307,
+			"timestampMs": 52098,
 			"confidence": 1
 		},
 		{
 			"text": " Altersgruppe",
-			"startMs": 51927,
-			"endMs": 52403,
-			"timestampMs": 52165,
+			"startMs": 52365,
+			"endMs": 52841,
+			"timestampMs": 52603,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 52438,
-			"endMs": 52485,
-			"timestampMs": 52462,
+			"startMs": 52876,
+			"endMs": 52923,
+			"timestampMs": 52900,
 			"confidence": 1
 		},
 		{
 			"text": " ganz",
-			"startMs": 52531,
-			"endMs": 52717,
-			"timestampMs": 52624,
+			"startMs": 52969,
+			"endMs": 53155,
+			"timestampMs": 53062,
 			"confidence": 1
 		},
 		{
 			"text": " Hessen.",
-			"startMs": 52763,
-			"endMs": 53268,
-			"timestampMs": 53030,
+			"startMs": 53201,
+			"endMs": 53706,
+			"timestampMs": 53468,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 53308,
-			"endMs": 53447,
-			"timestampMs": 53378,
+			"startMs": 53746,
+			"endMs": 53897,
+			"timestampMs": 53822,
+			"confidence": 1
+		},
+		{
+			"text": " konkreten",
+			"startMs": 53932,
+			"endMs": 54315,
+			"timestampMs": 54124,
 			"confidence": 1
 		},
 		{
 			"text": " Ursachen",
-			"startMs": 53517,
-			"endMs": 53900,
-			"timestampMs": 53709,
+			"startMs": 54373,
+			"endMs": 54721,
+			"timestampMs": 54547,
 			"confidence": 1
 		},
 		{
 			"text": " des",
-			"startMs": 53935,
-			"endMs": 54039,
-			"timestampMs": 53987,
+			"startMs": 54744,
+			"endMs": 54837,
+			"timestampMs": 54791,
 			"confidence": 1
 		},
 		{
 			"text": " Anstiegs",
-			"startMs": 54121,
-			"endMs": 54515,
-			"timestampMs": 54318,
+			"startMs": 54919,
+			"endMs": 55313,
+			"timestampMs": 55116,
 			"confidence": 1
 		},
 		{
 			"text": " bleiben",
-			"startMs": 54550,
-			"endMs": 54794,
-			"timestampMs": 54672,
+			"startMs": 55337,
+			"endMs": 55592,
+			"timestampMs": 55465,
 			"confidence": 1
 		},
 		{
 			"text": " offen.",
-			"startMs": 54829,
-			"endMs": 55264,
-			"timestampMs": 55230,
+			"startMs": 55627,
+			"endMs": 56051,
+			"timestampMs": 55987,
 			"confidence": 1
 		},
 		{
 			"text": " In",
-			"startMs": 55344,
-			"endMs": 55495,
-			"timestampMs": 55420,
+			"startMs": 56171,
+			"endMs": 56322,
+			"timestampMs": 56247,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 55530,
-			"endMs": 55832,
-			"timestampMs": 55681,
+			"startMs": 56357,
+			"endMs": 56659,
+			"timestampMs": 56508,
 			"confidence": 1
 		},
 		{
 			"text": " berät",
-			"startMs": 55866,
-			"endMs": 56133,
-			"timestampMs": 56000,
+			"startMs": 56693,
+			"endMs": 56960,
+			"timestampMs": 56827,
 			"confidence": 1
 		},
 		{
 			"text": " das",
-			"startMs": 56157,
-			"endMs": 56261,
-			"timestampMs": 56209,
+			"startMs": 56984,
+			"endMs": 57088,
+			"timestampMs": 57036,
 			"confidence": 1
 		},
 		{
 			"text": " Projekt",
-			"startMs": 56308,
-			"endMs": 56598,
-			"timestampMs": 56453,
+			"startMs": 57135,
+			"endMs": 57425,
+			"timestampMs": 57280,
 			"confidence": 1
 		},
 		{
 			"text": " Hart",
-			"startMs": 56644,
-			"endMs": 56865,
-			"timestampMs": 56755,
+			"startMs": 57471,
+			"endMs": 57692,
+			"timestampMs": 57582,
 			"confidence": 1
 		},
 		{
 			"text": " am",
-			"startMs": 56911,
-			"endMs": 57027,
-			"timestampMs": 56969,
+			"startMs": 57738,
+			"endMs": 57854,
+			"timestampMs": 57796,
 			"confidence": 1
 		},
 		{
 			"text": " Limit",
-			"startMs": 57120,
-			"endMs": 57318,
-			"timestampMs": 57219,
+			"startMs": 57947,
+			"endMs": 58145,
+			"timestampMs": 58046,
 			"confidence": 1
 		},
 		{
 			"text": " betroffene",
-			"startMs": 57353,
-			"endMs": 57701,
-			"timestampMs": 57527,
+			"startMs": 58180,
+			"endMs": 58528,
+			"timestampMs": 58354,
 			"confidence": 1
 		},
 		{
 			"text": " Jugendliche",
-			"startMs": 57736,
-			"endMs": 58235,
-			"timestampMs": 57986,
+			"startMs": 58563,
+			"endMs": 59062,
+			"timestampMs": 58813,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 58293,
-			"endMs": 58397,
-			"timestampMs": 58345,
+			"startMs": 59120,
+			"endMs": 59224,
+			"timestampMs": 59172,
 			"confidence": 1
 		},
 		{
 			"text": " ihre",
-			"startMs": 58467,
-			"endMs": 58618,
-			"timestampMs": 58543,
+			"startMs": 59294,
+			"endMs": 59445,
+			"timestampMs": 59370,
 			"confidence": 1
 		},
 		{
 			"text": " Eltern,",
-			"startMs": 58676,
-			"endMs": 59175,
-			"timestampMs": 58926,
+			"startMs": 59503,
+			"endMs": 60002,
+			"timestampMs": 59753,
 			"confidence": 1
 		},
 		{
 			"text": " auch",
-			"startMs": 59351,
-			"endMs": 59514,
-			"timestampMs": 59433,
+			"startMs": 60178,
+			"endMs": 60341,
+			"timestampMs": 60260,
 			"confidence": 1
 		},
 		{
 			"text": " direkt",
-			"startMs": 59549,
-			"endMs": 59839,
-			"timestampMs": 59694,
+			"startMs": 60376,
+			"endMs": 60666,
+			"timestampMs": 60521,
 			"confidence": 1
 		},
 		{
 			"text": " nach",
-			"startMs": 59885,
-			"endMs": 59990,
-			"timestampMs": 59938,
+			"startMs": 60712,
+			"endMs": 60817,
+			"timestampMs": 60765,
 			"confidence": 1
 		},
 		{
 			"text": " einem",
-			"startMs": 60036,
-			"endMs": 60210,
-			"timestampMs": 60123,
+			"startMs": 60863,
+			"endMs": 61037,
+			"timestampMs": 60950,
 			"confidence": 1
 		},
 		{
 			"text": " Klinikaufenthalt.",
-			"startMs": 60257,
-			"endMs": 61284,
-			"timestampMs": 60873,
+			"startMs": 61084,
+			"endMs": 62111,
+			"timestampMs": 61700,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 61324,
-			"endMs": 61626,
-			"timestampMs": 61475,
+			"startMs": 62151,
+			"endMs": 62453,
+			"timestampMs": 62302,
 			"confidence": 1
 		},
 		{
 			"text": " DAK",
-			"startMs": 61696,
-			"endMs": 62555,
-			"timestampMs": 62126,
+			"startMs": 62523,
+			"endMs": 63382,
+			"timestampMs": 62953,
 			"confidence": 1
 		},
 		{
 			"text": " setzt",
-			"startMs": 62624,
-			"endMs": 62880,
-			"timestampMs": 62752,
+			"startMs": 63451,
+			"endMs": 63707,
+			"timestampMs": 63579,
 			"confidence": 1
 		},
 		{
 			"text": " ihre",
-			"startMs": 62926,
-			"endMs": 63054,
-			"timestampMs": 62990,
+			"startMs": 63753,
+			"endMs": 63881,
+			"timestampMs": 63817,
 			"confidence": 1
 		},
 		{
 			"text": " Präventionskampagne",
-			"startMs": 63077,
-			"endMs": 63983,
-			"timestampMs": 63530,
+			"startMs": 63904,
+			"endMs": 64810,
+			"timestampMs": 64357,
 			"confidence": 1
 		},
 		{
 			"text": " 2027",
-			"startMs": 64041,
-			"endMs": 65341,
-			"timestampMs": 64691,
+			"startMs": 64868,
+			"endMs": 66168,
+			"timestampMs": 65518,
 			"confidence": 1
 		},
 		{
 			"text": " fort.",
-			"startMs": 65364,
-			"endMs": 65835,
-			"timestampMs": 65689,
+			"startMs": 66191,
+			"endMs": 66662,
+			"timestampMs": 66516,
 			"confidence": 1
 		},
 		{
 			"text": " Weniger",
-			"startMs": 65895,
-			"endMs": 66278,
-			"timestampMs": 66087,
+			"startMs": 66722,
+			"endMs": 67105,
+			"timestampMs": 66914,
 			"confidence": 1
 		},
 		{
 			"text": " Konsum",
-			"startMs": 66301,
-			"endMs": 66661,
-			"timestampMs": 66481,
+			"startMs": 67128,
+			"endMs": 67488,
+			"timestampMs": 67308,
 			"confidence": 1
 		},
 		{
 			"text": " bedeutet",
-			"startMs": 66696,
-			"endMs": 67044,
-			"timestampMs": 66870,
+			"startMs": 67523,
+			"endMs": 67871,
+			"timestampMs": 67697,
 			"confidence": 1
 		},
 		{
 			"text": " also",
-			"startMs": 67102,
-			"endMs": 67300,
-			"timestampMs": 67201,
+			"startMs": 67929,
+			"endMs": 68127,
+			"timestampMs": 68028,
 			"confidence": 1
 		},
 		{
 			"text": " nicht",
-			"startMs": 67369,
-			"endMs": 67532,
-			"timestampMs": 67451,
+			"startMs": 68196,
+			"endMs": 68359,
+			"timestampMs": 68278,
 			"confidence": 1
 		},
 		{
 			"text": " automatisch",
-			"startMs": 67590,
-			"endMs": 68275,
-			"timestampMs": 67933,
+			"startMs": 68417,
+			"endMs": 69102,
+			"timestampMs": 68760,
 			"confidence": 1
 		},
 		{
 			"text": " weniger",
-			"startMs": 68414,
-			"endMs": 68890,
-			"timestampMs": 68652,
+			"startMs": 69241,
+			"endMs": 69717,
+			"timestampMs": 69479,
 			"confidence": 1
 		},
 		{
 			"text": " Risiken.",
-			"startMs": 68960,
-			"endMs": 69604,
-			"timestampMs": 69448,
+			"startMs": 69787,
+			"endMs": 70431,
+			"timestampMs": 70275,
 			"confidence": 1
 		},
 		{
 			"text": " Findet",
-			"startMs": 69624,
-			"endMs": 69891,
-			"timestampMs": 69758,
+			"startMs": 70451,
+			"endMs": 70718,
+			"timestampMs": 70585,
 			"confidence": 1
 		},
 		{
 			"text": " ihr,",
-			"startMs": 69914,
-			"endMs": 70042,
-			"timestampMs": 69978,
+			"startMs": 70741,
+			"endMs": 70869,
+			"timestampMs": 70805,
 			"confidence": 1
 		},
 		{
 			"text": " dass",
-			"startMs": 70065,
-			"endMs": 70181,
-			"timestampMs": 70123,
+			"startMs": 70892,
+			"endMs": 71008,
+			"timestampMs": 70950,
 			"confidence": 1
 		},
 		{
 			"text": " an",
-			"startMs": 70228,
-			"endMs": 70297,
-			"timestampMs": 70263,
+			"startMs": 71055,
+			"endMs": 71124,
+			"timestampMs": 71090,
 			"confidence": 1
 		},
 		{
 			"text": " Schulen",
-			"startMs": 70344,
-			"endMs": 70669,
-			"timestampMs": 70507,
+			"startMs": 71171,
+			"endMs": 71496,
+			"timestampMs": 71334,
 			"confidence": 1
 		},
 		{
 			"text": " genug",
-			"startMs": 70704,
-			"endMs": 70936,
-			"timestampMs": 70820,
+			"startMs": 71531,
+			"endMs": 71763,
+			"timestampMs": 71647,
 			"confidence": 1
 		},
 		{
 			"text": " über",
-			"startMs": 70994,
-			"endMs": 71110,
-			"timestampMs": 71052,
+			"startMs": 71821,
+			"endMs": 71937,
+			"timestampMs": 71879,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 71133,
-			"endMs": 71203,
-			"timestampMs": 71168,
+			"startMs": 71960,
+			"endMs": 72030,
+			"timestampMs": 71995,
 			"confidence": 1
 		},
 		{
 			"text": " Risiken",
-			"startMs": 71238,
-			"endMs": 71540,
-			"timestampMs": 71389,
+			"startMs": 72065,
+			"endMs": 72367,
+			"timestampMs": 72216,
 			"confidence": 1
 		},
 		{
 			"text": " von",
-			"startMs": 71574,
-			"endMs": 71679,
-			"timestampMs": 71627,
+			"startMs": 72401,
+			"endMs": 72506,
+			"timestampMs": 72454,
 			"confidence": 1
 		},
 		{
 			"text": " Alkohol",
-			"startMs": 71737,
-			"endMs": 72085,
-			"timestampMs": 71911,
+			"startMs": 72564,
+			"endMs": 72912,
+			"timestampMs": 72738,
 			"confidence": 1
 		},
 		{
 			"text": " aufgeklärt",
-			"startMs": 72132,
-			"endMs": 72538,
-			"timestampMs": 72335,
+			"startMs": 72959,
+			"endMs": 73365,
+			"timestampMs": 73162,
 			"confidence": 1
 		},
 		{
 			"text": " wird?",
-			"startMs": 72573,
-			"endMs": 72828,
-			"timestampMs": 72701,
+			"startMs": 73400,
+			"endMs": 73655,
+			"timestampMs": 73528,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 73037,
-			"endMs": 73153,
-			"timestampMs": 73095,
+			"startMs": 73864,
+			"endMs": 73980,
+			"timestampMs": 73922,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 73188,
-			"endMs": 73316,
-			"timestampMs": 73252,
+			"startMs": 74015,
+			"endMs": 74143,
+			"timestampMs": 74079,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 73362,
-			"endMs": 73734,
-			"timestampMs": 73548,
+			"startMs": 74189,
+			"endMs": 74561,
+			"timestampMs": 74375,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 73769,
-			"endMs": 73850,
-			"timestampMs": 73810,
+			"startMs": 74596,
+			"endMs": 74677,
+			"timestampMs": 74637,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 73908,
-			"endMs": 74245,
-			"timestampMs": 74077,
+			"startMs": 74735,
+			"endMs": 75072,
+			"timestampMs": 74904,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 74280,
-			"endMs": 74442,
-			"timestampMs": 74361,
+			"startMs": 75107,
+			"endMs": 75269,
+			"timestampMs": 75188,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 74477,
-			"endMs": 75563,
-			"timestampMs": 75046,
+			"startMs": 75304,
+			"endMs": 76390,
+			"timestampMs": 75873,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-08T12:32:41.608Z",
+	"generatedAt": "2026-12-08T12:37:33.494Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1414,7 +1428,7 @@
 			"speed": 1.2
 		},
 		"seed": 20261104,
-		"characters": 1466
+		"characters": 1486
 	},
-	"measuredLufsBeforeMaster": -14.02
+	"measuredLufsBeforeMaster": -13.98
 }
