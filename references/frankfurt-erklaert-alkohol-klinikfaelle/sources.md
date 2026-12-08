@@ -99,7 +99,7 @@
 
 ## Nachkontrolle
 - 08.12.2026, 13:20 Uhr: DAK-Seiten unverändert (Stand „Aktualisiert am 06.12.2026“), keine Korrekturmeldung, keine eigene Destatis- oder HSL-Pressemitteilung zu den Werten.
-- Vor der Vertonung erneut geprüft: siehe Produktionsbericht (Uhrzeit dort).
+- 08.12.2026, ca. 14:03 Uhr MEZ (während des finalen Renders, Lauf #145): DAK-HE25 und DAK-BUND25 erneut abgerufen (HTTP 200). Weiterhin „Aktualisiert am 06.12.2026“, keine Korrektur, alle Zahlen identisch: Hessen 586 / 529, Gruppen 29 · 60 · 273 · 224 (Vorjahr 27 · 58 · 232 · 212), Bund 9.438 / 8.781, 1.553 / 1.419 und 7.885 / 7.362. Die Bundes-Altersgruppen heißen dort „10 bis unter 15“ und „15 bis unter 20“; das entspricht 10–14 bzw. 15–19 Jahren.
 
 ## Bewusst NICHT verwendet
 - **„586 jugendliche Rauschtrinker“, „Betroffene“, „586 Jugendliche“** (DAK-Formulierung) → Krankenhausstatistik zählt Behandlungsfälle (Mehrfachzählung möglich).
