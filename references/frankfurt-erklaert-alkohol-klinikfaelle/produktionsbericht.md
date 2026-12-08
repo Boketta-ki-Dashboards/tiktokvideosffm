@@ -112,6 +112,15 @@ Behoben in mehreren Prüfrunden:
 - **Skalen:** Die Säulen der 10–14-Jährigen hatten eine eigene Skala. Jetzt nutzen sie dieselbe Skala wie die 15–19-Jährigen.
 - **Quellenzeile:** Die Zeile der Schluss-Szene war länger als 112 Zeichen und wurde gekürzt.
 
+**Lauf #146 ersetzt:** Technisch bestanden: 2.351 Frames = 78,379 s, 19,42 MB, −14,5 LUFS / −1,6 dBTP, Versatz 0 ms, keine Stille, keine Schwarzbilder.
+Die Dunkelprüfung (5 fps, Luma < 26) fand aber 14 Bilder mit 85 % dunklen Pixeln, alle in der Deutschland-Szene (≈ 37–43 s; 83–85 %). Ursache: `GermanyPlane`
+gehört zu einer fertigen Folge und bleibt unverändert; es füllt den Hintergrund mit festem Dunkelblau (#070B22).
+Korrektur nur in #29:
+- Aufhellungsebene mit `mixBlendMode: 'screen'` (Petrol/Medizinblau, Deckkraft 0,3–0,4) über der Karte;
+- untere Abdunklung zurückgenommen;
+- Deutschland etwas größer (Zoom 0,5 → 0,56).
+Standbild-Messung danach: 30–39 % dunkle Pixel.
+
 ## 6. Tests
 
 - `tests/erklaert-alkohol-klinik.test.ts` (9 Tests):
@@ -131,7 +140,7 @@ Behoben in mehreren Prüfrunden:
 
 ## 7. Export (Workflow-Artefakt)
 
-Finaler Render mit `stimme: vorhanden` (kein ElevenLabs-Aufruf, 0 Credits). Lauf #145 wurde kurz nach Beginn des Renderns abgebrochen, weil
+Finaler Render **Lauf #147** mit `stimme: vorhanden` (kein ElevenLabs-Aufruf, 0 Credits). Lauf #146 wurde wegen der Dunkelprüfung ersetzt (siehe 5). Lauf #145 wurde kurz nach Beginn des Renderns abgebrochen, weil
 dieser Produktionsbericht und die Nachkontrolle in `sources.md` noch nicht im Commit lagen. Er sollte nicht ohne Bericht im Artefakt enden.
 Technische Messwerte des finalen Laufs (Länge, Größe, Lautheit, Dunkelprüfung) hängt der Workflow unten automatisch an.
 

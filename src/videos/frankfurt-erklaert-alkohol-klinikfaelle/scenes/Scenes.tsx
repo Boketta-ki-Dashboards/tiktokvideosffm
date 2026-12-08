@@ -611,7 +611,7 @@ export const JuengereScene: React.FC<SceneProps> = ({cues}) => {
 const [FX, FY] = germanyGeo().project(FRANKFURT_LL);
 const DE_ANCHOR: [number, number] = [540, 720];
 const CAM_HESSEN: PlaneCamera = {x: FX, y: FY - 30, zoom: 1.05, tilt: 44, rotate: -4};
-const CAM_DE: PlaneCamera = {x: 500, y: 640, zoom: 0.5, tilt: 42, rotate: -2};
+const CAM_DE: PlaneCamera = {x: 500, y: 640, zoom: 0.56, tilt: 42, rotate: -2};
 
 export const CompareModule: React.FC<{title: string; pct: string; n: string; color: string; on: number; highlight?: number}> = ({title, pct, n, color, on, highlight = 0}) => (
 	<div style={{width: 400, padding: '14px 18px', borderRadius: 22, background: KC.panel, border: `${2.5 + highlight * 1.5}px solid ${withAlpha(color, 0.6 + 0.4 * highlight)}`, boxShadow: `0 18px 44px rgba(0,0,0,0.5), 0 0 ${30 * highlight}px ${withAlpha(color, 0.35)}`, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, opacity: Math.min(1, on * 1.5), translate: `0 ${(1 - on) * 30}px`}}>
@@ -638,10 +638,12 @@ export const DeutschlandScene: React.FC<SceneProps> = ({cues, durationInFrames})
 	const hl = on(atStaerker);
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
-			<AbsoluteFill style={{background: 'radial-gradient(ellipse 110% 60% at 50% 40%, #13405A 0%, #0B1F3E 52%, #050A1C 100%)'}} />
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse 125% 85% at 50% 46%, #1D5C7A 0%, #133863 50%, #0E2347 100%)'}} />
 			<Stars seed="kl-de" n={30} height={380} />
 			<GermanyPlane camera={cam} anchor={DE_ANCHOR} markers={markers} glow={1} stateBorders={0.32} overlay={<HessenOverlay hessen={1} frankfurt={1} pulse={0.6 + 0.4 * hl} />} />
-			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,10,24,0.78) 0%, rgba(4,10,24,0.2) 22%, rgba(4,10,24,0.08) 42%, rgba(4,10,24,0.5) 56%, rgba(4,10,24,0.8) 100%)'}} />
+			{/* Aufhellung nur in dieser Szene: GermanyPlane (fertige Folge #07, unverändert) füllt den Hintergrund mit #070B22 – Dunkelprüfung ≤ 85 % */}
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse 120% 80% at 50% 45%, rgba(46,120,150,0.4) 0%, rgba(30,74,122,0.34) 60%, rgba(22,50,96,0.3) 100%)', mixBlendMode: 'screen'}} />
+			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,10,24,0.66) 0%, rgba(4,10,24,0.14) 22%, rgba(4,10,24,0.02) 42%, rgba(4,10,24,0.16) 60%, rgba(4,10,24,0.4) 100%)'}} />
 			<SceneTag text="HESSEN & DEUTSCHLAND" color={KC.petrol} icon="pin" />
 			<In at={0} dy={14} style={{left: LAYOUT.left, width: LAYOUT.width, top: 362, display: 'flex', justifyContent: 'center'}}>
 				<KatChip kind="amtlich" text="AMTLICHE STATISTIK · 10–19 JAHRE · LAUT DAK" />
