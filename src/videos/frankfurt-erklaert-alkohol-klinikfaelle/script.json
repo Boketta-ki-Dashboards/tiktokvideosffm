@@ -1,0 +1,35 @@
+{
+	"videoId": "frankfurt-erklaert-alkohol-klinikfaelle",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {"mode": "letters", "maxInnerGapMs": 280},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#28). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#28). Auftrag 08.12.2026: exakt ≈ 70 s reine Informationszeit (verlängerte Sonderausgabe) + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). Bezugsjahr 2025 (Veröffentlichung DAK 07.12.2026). „DAK“ gesprochen „De A Ka“, Zahlen ausgeschrieben, Untertitel zeigen Ziffern. Recherchestand 08.12.2026."
+	},
+	"sampleText": "Ewa, Frankfurt! Laut {DAK|De A Ka} stiegen die stationären Behandlungsfälle bei {10- bis 19-Jährigen|Zehn- bis Neunzehnjährigen} aus Hessen von {529|fünfhundertneunundzwanzig} auf {586|fünfhundertsechsundachtzig}. Bundesweit waren es {9.438|neuntausendvierhundertachtunddreißig}. In Frankfurt berät das Projekt Hart am Limit. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "r1", "text": "Gestern ging es um sinkenden Alkoholkonsum bei Frankfurter Schülern.", "pauseAfterMs": 40},
+		{"id": "r2", "text": "Doch in Hessen stiegen die Krankenhausfälle wieder.", "pauseAfterMs": 80},
+		{"id": "h1", "text": "Laut {DAK|De A Ka} gab es {2025|zweitausendfünfundzwanzig} {586|fünfhundertsechsundachtzig} stationäre Behandlungsfälle wegen Alkoholvergiftung bei {10- bis 19-Jährigen|Zehn- bis Neunzehnjährigen} aus Hessen, nach {529|fünfhundertneunundzwanzig} im Vorjahr.", "pauseAfterMs": 40},
+		{"id": "h2", "text": "Das sind knapp elf Prozent mehr, aber noch weniger als {2022|zweitausendzweiundzwanzig}.", "pauseAfterMs": 80},
+		{"id": "g1", "text": "Besonders stark stiegen die Fälle bei {15- bis 19-jährigen|fünfzehn- bis neunzehnjährigen} Jungen: um knapp {18|achtzehn} Prozent auf {273|zweihundertdreiundsiebzig}.", "pauseAfterMs": 60},
+		{"id": "g2", "text": "Bei den {10- bis 14-Jährigen|Zehn- bis Vierzehnjährigen} ist es umgekehrt: {60|sechzig} Fälle bei Mädchen, {29|neunundzwanzig} bei Jungen.", "pauseAfterMs": 80},
+		{"id": "d1", "text": "Bundesweit stieg die Zahl auf {9.438|neuntausendvierhundertachtunddreißig} Fälle, plus siebeneinhalb Prozent.", "pauseAfterMs": 40},
+		{"id": "d2", "text": "Der Anstieg in Hessen fiel damit stärker aus.", "pauseAfterMs": 80},
+		{"id": "k1", "text": "Das widerspricht der Frankfurter Studie nicht.", "pauseAfterMs": 40},
+		{"id": "k2", "text": "Sie befragt {15- bis 18-Jährige|Fünfzehn- bis Achtzehnjährige} an Schulen zu ihrem Konsum.", "pauseAfterMs": 40},
+		{"id": "k3", "text": "Die Klinikstatistik zählt dagegen Krankenhausfälle einer breiteren Altersgruppe in ganz Hessen.", "pauseAfterMs": 40},
+		{"id": "k4", "text": "Die Ursachen des Anstiegs bleiben offen.", "pauseAfterMs": 80},
+		{"id": "p1", "text": "In Frankfurt berät das Projekt Hart am Limit betroffene Jugendliche und ihre Eltern, auch direkt nach einem Klinikaufenthalt.", "pauseAfterMs": 40},
+		{"id": "p2", "text": "Die {DAK|De A Ka} setzt ihre Präventionskampagne {2027|zweitausendsiebenundzwanzig} fort.", "pauseAfterMs": 60},
+		{"id": "p3", "text": "Weniger Konsum bedeutet also nicht automatisch weniger Risiken.", "pauseAfterMs": 20},
+		{"id": "cta", "text": "Findet ihr, dass an Schulen genug über die Risiken von Alkohol aufgeklärt wird? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}
