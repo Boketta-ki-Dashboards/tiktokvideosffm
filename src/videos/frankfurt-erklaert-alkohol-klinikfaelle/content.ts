@@ -16,7 +16,7 @@ export const COVER = {
 	zahlLabel: 'Klinikfälle · Hessen · 10–19 Jahre',
 	plus: plusProzent(KENNZAHLEN.prozentVorjahr),
 	tag: 'STATIONÄRE BEHANDLUNGSFÄLLE 2025',
-	thumb: `LAUT DAK-GESUNDHEIT · DATEN: STATISTISCHES LANDESAMT · STAND ${STAND.date}`,
+	thumb: `LAUT DAK · DATEN: STATISTISCHES LANDESAMT · STAND ${STAND.date}`,
 } as const;
 
 /** Vorschau-Überschrift (Auftrag) – nur für Beschreibung/Prüfbogen. */
@@ -49,6 +49,6 @@ export const SOURCE_LINE = [
 	{from: 'k1', text: 'MoSyD 2025/26 (Institut für Suchtforschung) ↔ Krankenhausstatistik (DAK, HSL) · Methodik: Destatis'},
 	{from: 'p1', text: 'JJ e.V., Jugendberatung und Suchthilfe Am Merianplatz: Seite „Hart am Limit (HaLT)“, abgerufen 08.12.2026'},
 	{from: 'p2', text: 'DAK-Gesundheit Hessen, 07.12.2026: Kampagne „bunt statt blau“ wird 2027 fortgesetzt'},
-	{from: 'p3', text: `${DAK_HE} · Ursachen laut Quellen nicht geklärt`},
+	{from: 'p3', text: 'DAK-Gesundheit Hessen, 07.12.2026 · Ursachen des Anstiegs laut Quellen nicht abschließend geklärt'},
 	{from: 'cta', text: STAND.label},
 ] as const;

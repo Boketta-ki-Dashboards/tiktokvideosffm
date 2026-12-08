@@ -274,6 +274,6 @@ test('Fertige Folgen unverändert: neue Bausteine nur in #26 bzw. als neue Datei
 	} catch {
 		return; // ohne git (z. B. Archiv-Build) nicht prüfbar
 	}
-	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(genz-konferenz|eintracht-fanzine|mosyd-jugend)/, `nur #26 bzw. die neuen Folgen #27/#28 geändert: ${f}`);
+	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(genz-konferenz|eintracht-fanzine|mosyd-jugend|alkohol-klinikfaelle)/, `nur #26 bzw. die neuen Folgen #27–#29 geändert: ${f}`);
 	assert.equal(videos.FrankfurtErklaertExplosionBerger.outputName, 'FrankfurtRedNews_Explosion_BergerStrasse_ViolenceAsAService_03Dez2026');
 });

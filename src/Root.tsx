@@ -359,12 +359,46 @@ import {
 	SOURCE_CHECK_SIZE as JUGEND_SOURCE_CHECK_SIZE,
 	SZENENBILDER as JUGEND_SZENENBILDER,
 } from './videos/frankfurt-erklaert-mosyd-jugend/FrankfurtErklaertMosydJugendOverlayCheck';
+import {
+	calculateErklaertKlinikMetadata,
+	erklaertKlinikDefaultProps,
+	erklaertKlinikSchema,
+	FrankfurtErklaertAlkoholKlinik,
+} from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinik';
+import {FrankfurtErklaertAlkoholKlinikCover} from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikCover';
+import {FrankfurtErklaertAlkoholKlinikCoverVorschau} from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikCoverVorschau';
+import {
+	FrankfurtErklaertAlkoholKlinikInfografik,
+	FrankfurtErklaertAlkoholKlinikOverlayCheck,
+	FrankfurtErklaertAlkoholKlinikSourceCheck,
+	FrankfurtErklaertAlkoholKlinikSzenenbilder,
+	SOURCE_CHECK_SIZE as KLINIK_SOURCE_CHECK_SIZE,
+	SZENENBILDER as KLINIK_SZENENBILDER,
+} from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #29 – Weniger Alkohol, aber mehr Krankenhausfälle? DAK/HSL 2025 (Recherchestand 08.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information ≈ 70 s nach der Begrüßung) */}
+				<Composition
+					id="FrankfurtErklaertAlkoholKlinik"
+					component={FrankfurtErklaertAlkoholKlinik}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2400}
+					schema={erklaertKlinikSchema}
+					defaultProps={erklaertKlinikDefaultProps}
+					calculateMetadata={calculateErklaertKlinikMetadata}
+				/>
+				<Still id="FrankfurtErklaertAlkoholKlinik-Cover" component={FrankfurtErklaertAlkoholKlinikCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertAlkoholKlinik-CoverVorschau" component={FrankfurtErklaertAlkoholKlinikCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAlkoholKlinik-OverlayCheck" component={FrankfurtErklaertAlkoholKlinikOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAlkoholKlinik-QuellenCheck" component={FrankfurtErklaertAlkoholKlinikSourceCheck} width={KLINIK_SOURCE_CHECK_SIZE.width} height={KLINIK_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAlkoholKlinik-Szenenbilder" component={FrankfurtErklaertAlkoholKlinikSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={KLINIK_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertAlkoholKlinik-Infografik" component={FrankfurtErklaertAlkoholKlinikInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #28 – Frankfurts Jugend 2002 vs. 2026, MoSyD 2025/26 (Recherchestand 07.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information ≈ 69,5 s nach der Begrüßung) */}
 				<Composition
 					id="FrankfurtErklaertMosydJugend"
