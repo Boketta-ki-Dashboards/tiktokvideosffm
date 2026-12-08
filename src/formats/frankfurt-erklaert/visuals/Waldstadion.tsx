@@ -503,3 +503,6 @@ export const Waldstadion: React.FC<WaldstadionProps> = ({camera: c, mode = 'worl
 		</svg>
 	);
 };
+
+/** Kamera-Transformation und Polygon-Projektion (mit Nahebenen-Schnitt) für weitere Perspektiv-Welten (ab #29, z. B. Klinikwelt). */
+export {toCam as worldToCam, polyPts as worldPolygon};
