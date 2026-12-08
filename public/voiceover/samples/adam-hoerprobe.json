@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Zweitausendzwei hatten nur vier Prozent noch nie Alkohol, Tabak oder andere Drogen konsumiert. Das zeigt die Frankfurter Drogentrendstudie mit eintausendeinhundertvierundvierzig ausgewerteten Schülern. Mögliche Gründe laut Studienleiter Bernd Werse: mehr Akzeptanz für Abstinenz. E-Produkte wie Vapes nutzen zehn Prozent täglich. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
-	"sampleFrom": "frankfurt-erklaert-mosyd-jugend",
+	"text": "{Ewa|Eywa}, Frankfurt! Laut {DAK|De A Ka} stiegen die stationären Behandlungsfälle bei {10- bis 19-Jährigen|Zehn- bis Neunzehnjährigen} aus Hessen von {529|fünfhundertneunundzwanzig} auf {586|fünfhundertsechsundachtzig}. Bundesweit waren es {9.438|neuntausendvierhundertachtunddreißig}. In Frankfurt berät das Projekt Hart am Limit. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-alkohol-klinikfaelle",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 408,
-	"cacheKey": "144f4b23509c75c2292b",
-	"durationSeconds": 22.224
+	"characters": 340,
+	"cacheKey": "dc1dcb78f78b48e9c2b8",
+	"durationSeconds": 17.136
 }
