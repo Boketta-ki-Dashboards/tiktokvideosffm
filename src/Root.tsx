@@ -368,6 +368,21 @@ import {
 	SZENENBILDER as JUGEND_SZENENBILDER,
 } from './videos/frankfurt-erklaert-mosyd-jugend/FrankfurtErklaertMosydJugendOverlayCheck';
 import {
+	calculateErklaertZeilMetadata,
+	erklaertZeilDefaultProps,
+	erklaertZeilSchema,
+	FrankfurtErklaertAbschiebungZeil,
+} from './videos/frankfurt-erklaert-abschiebung-zeil/FrankfurtErklaertAbschiebungZeil';
+import {FrankfurtErklaertAbschiebungZeilCover} from './videos/frankfurt-erklaert-abschiebung-zeil/FrankfurtErklaertAbschiebungZeilCover';
+import {FrankfurtErklaertAbschiebungZeilCoverVorschau} from './videos/frankfurt-erklaert-abschiebung-zeil/FrankfurtErklaertAbschiebungZeilCoverVorschau';
+import {
+	FrankfurtErklaertAbschiebungZeilOverlayCheck,
+	FrankfurtErklaertAbschiebungZeilSourceCheck,
+	FrankfurtErklaertAbschiebungZeilSzenenbilder,
+	SOURCE_CHECK_SIZE as ZEIL_SOURCE_CHECK_SIZE,
+	SZENENBILDER as ZEIL_SZENENBILDER,
+} from './videos/frankfurt-erklaert-abschiebung-zeil/FrankfurtErklaertAbschiebungZeilOverlayCheck';
+import {
 	calculateErklaertKlinikMetadata,
 	erklaertKlinikDefaultProps,
 	erklaertKlinikSchema,
@@ -389,6 +404,23 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #30 – Zeil-Krawalle: erster Tatverdächtiger abgeschoben, was wird aus dem Strafverfahren? (Recherchestand 09.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information 60 s nach der Begrüßung), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertAbschiebungZeil"
+					component={FrankfurtErklaertAbschiebungZeil}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2250}
+					schema={erklaertZeilSchema}
+					defaultProps={erklaertZeilDefaultProps}
+					calculateMetadata={calculateErklaertZeilMetadata}
+				/>
+				<Still id="FrankfurtErklaertAbschiebungZeil-Cover" component={FrankfurtErklaertAbschiebungZeilCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertAbschiebungZeil-CoverVorschau" component={FrankfurtErklaertAbschiebungZeilCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAbschiebungZeil-OverlayCheck" component={FrankfurtErklaertAbschiebungZeilOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAbschiebungZeil-QuellenCheck" component={FrankfurtErklaertAbschiebungZeilSourceCheck} width={ZEIL_SOURCE_CHECK_SIZE.width} height={ZEIL_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertAbschiebungZeil-Szenenbilder" component={FrankfurtErklaertAbschiebungZeilSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={ZEIL_SZENENBILDER.length} />
 				{/* Format B #29 – Weniger Alkohol, aber mehr Krankenhausfälle? DAK/HSL 2025 (Recherchestand 08.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information ≈ 70 s nach der Begrüßung) */}
 				<Composition
 					id="FrankfurtErklaertAlkoholKlinik"
