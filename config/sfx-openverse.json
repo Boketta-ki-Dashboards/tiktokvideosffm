@@ -147,9 +147,9 @@
 		},
 		{
 			"id": "atmo.city",
-			"openverseId": "85e2469d-221b-4cf3-98a9-d4e71cfa3cbf",
-			"startSec": 30,
-			"note": "Leichter Straßenverkehr (Tom_Kaszuba), ohne Stimmen/Hupen laut Beschreibung. Freigegeben 09.12.2026."
+			"openverseId": "db2f8e01-74b1-404c-b36a-7ca1dca02bba",
+			"startSec": 10,
+			"note": "Leichter Verkehr an einer kleinen Kreuzung (Duesenbert, „Light traffic at a small intersection“, Knoxville/USA, 48 s), ohne Stimmen/Hupen laut Beschreibung, CC0 auf der Freesound-Seite geprüft. Ersetzt am 09.12.2026 die zuerst freigegebene 11-Minuten-Aufnahme von Tom_Kaszuba (Download vom Freesound-CDN zweimal nach 180 s abgebrochen)."
 		}
 	]
 }

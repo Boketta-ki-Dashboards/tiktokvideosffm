@@ -2,7 +2,8 @@
 
 Wie `voice-jobs/auftrag.json`: Datei `audio-jobs/auftrag.json` ändern und pushen → der Workflow
 `.github/workflows/audio-bibliothek.yml` startet auf dem gepushten Branch (auch vor einem Merge).
-Alternativ im GitHub-Tab **Actions → „Audio-Bibliothek (Audio Engine V1)“ → Run workflow**.
+Alternativ im GitHub-Tab **Actions → „Audio-Bibliothek (Audio Engine V1)“ → Run workflow** – diesen Knopf zeigt GitHub erst, wenn
+der Workflow auch auf dem Standard-Branch `main` liegt; bis dahin immer über diese Datei.
 
 ```json
 {"aktion": "demo", "nr": 1}

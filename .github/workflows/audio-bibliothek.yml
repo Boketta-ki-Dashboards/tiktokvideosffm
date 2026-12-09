@@ -11,7 +11,8 @@ name: Audio-Bibliothek (Audio Engine V1)
 #   demo             – Audio-Demo rendern: AudioDemo-Legacy + AudioDemo-V1 (MP4) + Audio-QA-Berichte als Artefakt
 #   alles            – earshot + openverse-import + demo
 #
-# Start: Actions → „Audio-Bibliothek (Audio Engine V1)“ → Run workflow (auf main) oder audio-jobs/auftrag.json ändern und pushen.
+# Start: audio-jobs/auftrag.json ändern und pushen (läuft auf dem gepushten Branch) oder – sobald der Workflow auf main liegt –
+# Actions → „Audio-Bibliothek (Audio Engine V1)“ → Run workflow.
 # Kosten: keine. Es werden KEINE ElevenLabs-Effekte erzeugt und keine Secrets benötigt (Openverse optional mit eigenen,
 # kostenlosen Zugangsdaten OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET, falls als Secret vorhanden – sonst anonym).
 # Fällt Openverse aus (z. B. HTTP 429), endet der Schritt mit Hinweis ohne Fehler – vorhandene Sounds bleiben nutzbar.
