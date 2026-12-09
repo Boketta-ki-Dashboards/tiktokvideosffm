@@ -17,7 +17,7 @@ Format-A-Folgen klingen unverändert (Altbestand eingefroren in `legacy-snapshot
 config/sfx-earshot.json        Bauplan: 39 Earshot-Sounds (Werkzeug, Design, Seed, Beschreibung) + fester Earshot-Commit
 config/sfx-openverse.json      Suchziele, Ausschlusswörter, freigegebene CC0-Aufnahmen (approved) + Ersatz-Sounds
 public/sfx/earshot/            erzeugte Dateien (WAV 48 kHz/16 bit; Atmos MP3 192k) – im Repository, kein Netz beim Rendern
-public/sfx/openverse/          importierte CC0-Aufnahmen (MP3 192k, Loop-Ausschnitt)
+public/sfx/openverse/          importierte CC0-Aufnahmen (MP3 192k, 24-s-Ausschnitt): atmo.station · atmo.subway · atmo.murmur · atmo.city
 src/lib/sfx-v1.ts              Katalog: Kategorie, Ebene, Mischpegel, Ausrichtung, Verwendung, sensibler Modus, Ersatz
 src/lib/sfx-v1-files.ts        generiert: Datei, Dauer, Einsatz-/Höhepunkt, Lautheit je Sound
 src/lib/audio-engine.ts        Engine-Wahl: Folgen #01–#29 + Format A = legacy, alles Neue = v1
@@ -85,7 +85,7 @@ Zum Vergleich: der bisherige Schnitt-Whoosh lag bei ≈ −49 LUFS, `softImpact`
 **Sensibler Modus** (`audio.sensitive: true` bzw. `SfxProvider sensitive`): Riser und Menschenmengen-Atmos stumm,
 `impact.deep` → `impact.subtle`, `whoosh.cinematic` → `whoosh.soft`, `headline.accent` → `document.reveal`.
 
-## Katalog (39 Sounds + 4 Openverse-Atmos)
+## Katalog (43 Sounds: 39 Earshot + 4 Openverse/CC0)
 
 ### cinematic
 
@@ -143,10 +143,10 @@ Zum Vergleich: der bisherige Schnitt-Whoosh lag bei ≈ −49 LUFS, `softImpact`
 | `atmo.traffic` | atmo/traffic | bed | -40 LUFS | earshot | earshot/atmo.traffic.mp3 | 20.00 s | entfernter Verkehr (synthetisch) |
 | `atmo.crowd` | atmo/crowd | bed | -40 LUFS | earshot | earshot/atmo.crowd.mp3 | 20.00 s | Café/Foyer-Gemurmel (synthetisch) – nie bei Demo-/Gewaltthemen · sensibel: stumm |
 | `atmo.room` | atmo/room | bed | -40 LUFS | earshot | earshot/atmo.room.mp3 | 20.00 s | neutraler Raumklang (Studio, Amt, Saal) |
-| `atmo.station` | atmo/station | bed | -40 LUFS | noch nicht importiert → atmo.crowd | – | – | Bahnhofshalle (Openverse CC0) |
-| `atmo.subway` | atmo/subway | bed | -40 LUFS | noch nicht importiert → atmo.traffic | – | – | U-/S-Bahn-Fahrt innen (Openverse CC0) |
-| `atmo.murmur` | atmo/murmur | bed | -40 LUFS | noch nicht importiert → atmo.crowd | – | – | entferntes Stimmengewirr (Openverse CC0) – nie bei Demo-/Gewaltthemen · sensibel: stumm |
-| `atmo.city` | atmo/city | bed | -40 LUFS | noch nicht importiert → atmo.street | – | – | leichter Stadtverkehr (Openverse CC0) |
+| `atmo.station` | atmo/station | bed | -40 LUFS | openverse | openverse/atmo.station.mp3 | 24.00 s | Bahnhofshalle (Openverse CC0) |
+| `atmo.subway` | atmo/subway | bed | -40 LUFS | openverse | openverse/atmo.subway.mp3 | 24.00 s | U-/S-Bahn-Fahrt innen (Openverse CC0) |
+| `atmo.murmur` | atmo/murmur | bed | -40 LUFS | openverse | openverse/atmo.murmur.mp3 | 24.00 s | entferntes Stimmengewirr (Openverse CC0) – nie bei Demo-/Gewaltthemen · sensibel: stumm |
+| `atmo.city` | atmo/city | bed | -40 LUFS | openverse | openverse/atmo.city.mp3 | 24.00 s | leichter Stadtverkehr (Openverse CC0) |
 | `foley.footsteps` | foley/footsteps | foley | -36 LUFS | earshot | earshot/foley.footsteps.wav | 3.00 s | Schritte (≈ 3 s, symbolisch) |
 | `foley.door` | foley/door | foley | -34 LUFS · Höhepunkt | earshot | earshot/foley.door.wav | 2.12 s | Tür fällt ins Schloss (Gipfel = Schließen) |
 | `foley.train` | foley/train | foley | -34 LUFS | earshot | earshot/foley.train.mp3 | 4.98 s | Zug fährt vorbei (≈ 5 s) |

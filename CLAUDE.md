@@ -189,8 +189,8 @@ Skill `.claude/skills/frankfurtrednews-audio/SKILL.md`. Adam bleibt die Hauptsti
   Jede neue Format-B-Folge nutzt automatisch `v1` – nie eine neue Nummer in die Legacy-Liste eintragen, nie alte Folgen umstellen, keine globale Ersetzung.
   `SfxProvider` verlangt `engine` (`<SfxProvider enabled={sfx} master={sfxVolume} engine="v1">` in neuen Format-A-Kompositionen).
   Ohne Provider ist jeder `<Sfx>` stumm (keine Doppelungen in unsichtbar gemounteten Kompositionen); `SfxMute` schaltet Teilbäume stumm.
-- **Vor dem Storyboard die Bibliothek prüfen:** 39 Sounds in sechs Kategorien (Cinematic · News · Daten · Karte · Atmosphäre · Marke) + 4 Openverse-Atmos
-  (Ersatz bis zum Import). Katalog `src/lib/sfx-v1.ts` (`SFX_V1`, Familien/Varianten `SFX_V1_FAMILIES`), Dateien `public/sfx/earshot|openverse/`.
+- **Vor dem Storyboard die Bibliothek prüfen:** 43 Sounds in sechs Kategorien (Cinematic · News · Daten · Karte · Atmosphäre · Marke): 39 Earshot +
+  4 reale CC0-Atmos aus Openverse (Bahnhofshalle, U-Bahn innen, Stimmengemurmel, Stadtkreuzung). Katalog `src/lib/sfx-v1.ts` (`SFX_V1`, Familien/Varianten `SFX_V1_FAMILIES`), Dateien `public/sfx/earshot|openverse/`.
   Sounddesign gehört ins Storyboard: je Szene festlegen, welche Animation einen Akzent bekommt.
 - **Aufruf:** `<Sfx name="map" variant="zoom" at={frame} />` bzw. volle ID `<Sfx name="impact.statistic" at={cue} />` direkt neben der auslösenden
   Animation, an Adam-Wort-Cues (`cues.words[…]`) oder Animationsframes – nie geschätzte Frames. Deterministisch, keine Zufallsauswahl.
