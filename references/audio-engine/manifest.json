@@ -2,6 +2,72 @@
 	"$comment": "Automatisch geschrieben von scripts/audio/generate-earshot-sfx.py und scripts/audio/import-openverse.mjs – nicht von Hand ändern.",
 	"version": 1,
 	"sounds": {
+		"atmo.city": {
+			"file": "sfx/openverse/atmo.city.mp3",
+			"source": "openverse",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "ruhige Innenstadt bei Tag: leichter Verkehr, Schritte, Vögel – ohne Hupen/Sirenen",
+			"openverse": {
+				"id": "db2f8e01-74b1-404c-b36a-7ca1dca02bba",
+				"title": "Traffic_Intersection_Light_2.wav",
+				"creator": "Duesenbert",
+				"creatorUrl": "https://freesound.org/people/Duesenbert",
+				"originalSource": "https://freesound.org/people/Duesenbert/sounds/404432",
+				"provider": "freesound",
+				"source": "freesound",
+				"fileUrl": "https://cdn.freesound.org/previews/404/404432_5637638-hq.mp3",
+				"filetype": "mp3",
+				"durationSec": 48.255,
+				"tags": [
+					"ambience",
+					"car",
+					"cars",
+					"city",
+					"field-recording",
+					"intersection",
+					"road",
+					"street",
+					"suburban",
+					"traffic",
+					"truck",
+					"urban"
+				],
+				"detailUrl": "https://api.openverse.org/v1/audio/db2f8e01-74b1-404c-b36a-7ca1dca02bba/"
+			},
+			"license": {
+				"name": "CC0 1.0 (Public Domain Dedication)",
+				"spdx": "CC0-1.0",
+				"url": "https://creativecommons.org/publicdomain/zero/1.0/",
+				"openverseField": "cc0",
+				"sourcePageCheck": {
+					"verified": true,
+					"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+					"page": "https://freesound.org/people/Duesenbert/sounds/404432",
+					"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+					"checkedAt": "2026-12-09T11:29:16.528Z"
+				}
+			},
+			"retrieved": "2026-12-09",
+			"processing": [
+				"Ausschnitt 10 s bis 34.0 s des Originals",
+				"Pegel +23.0 dB → integriert -23 LUFS, True Peak ≤ -1 dBTP",
+				"Ein-/Ausblendung je 0.6 s, 48 kHz Stereo, MP3 192k"
+			],
+			"originalSha256": "c86e7f47e5642480a14b3a6b24cf2283a071c02f9f84166481b75d3c2b480d51",
+			"measured": {
+				"onsetSec": 0.023,
+				"peakSec": 6.37,
+				"durationSec": 24,
+				"lufsMomentaryMax": -18.6,
+				"lufsIntegrated": -23.4,
+				"truePeakDb": -8.7
+			},
+			"sha256": "06144cef5960b956cda7e00a90b94dd523733c2465b9e725d3eeb6bd1904811b",
+			"bytes": 577197,
+			"generated": "2026-12-09",
+			"fallback": "atmo.street"
+		},
 		"atmo.crowd": {
 			"file": "sfx/earshot/atmo.crowd.mp3",
 			"source": "earshot",

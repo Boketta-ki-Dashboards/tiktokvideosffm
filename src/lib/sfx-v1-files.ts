@@ -4,6 +4,7 @@
 export type SfxV1File = {file: string; type: 'oneshot' | 'ambience'; source: 'earshot' | 'openverse'; durationSec: number; onsetSec: number; peakSec: number; lufs: number};
 
 export const SFX_V1_FILES: Record<string, SfxV1File> = {
+	"atmo.city": {file: "sfx/openverse/atmo.city.mp3", type: "ambience", source: "openverse", durationSec: 24, onsetSec: 0.023, peakSec: 6.37, lufs: -23.4},
 	"atmo.crowd": {file: "sfx/earshot/atmo.crowd.mp3", type: "ambience", source: "earshot", durationSec: 20, onsetSec: 0, peakSec: 12.192, lufs: -23.3},
 	"atmo.murmur": {file: "sfx/openverse/atmo.murmur.mp3", type: "ambience", source: "openverse", durationSec: 24, onsetSec: 0.02, peakSec: 6.273, lufs: -23.3},
 	"atmo.room": {file: "sfx/earshot/atmo.room.mp3", type: "ambience", source: "earshot", durationSec: 20, onsetSec: 0, peakSec: 11.055, lufs: -23.3},

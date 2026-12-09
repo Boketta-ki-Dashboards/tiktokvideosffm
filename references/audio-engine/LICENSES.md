@@ -66,10 +66,11 @@
 | `map.route` | `public/sfx/earshot/map.route.wav` | earshot | Earshot `earshot sfx render swish/soft` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `b0d65f59f2a7…` |
 | `map.zoom` | `public/sfx/earshot/map.zoom.wav` | earshot | Earshot `earshot sfx render reverse_swell/short` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `e46542b0ca90…` |
 
-## Realistische Atmosphäre (11)
+## Realistische Atmosphäre (12)
 
 | ID | Datei | Quelle | Herkunft | Lizenz | Datum | SHA-256 |
 |---|---|---|---|---|---|---|
+| `atmo.city` | `public/sfx/openverse/atmo.city.mp3` | openverse | „Traffic_Intersection_Light_2.wav“ von Duesenbert (freesound, https://freesound.org/people/Duesenbert/sounds/404432; Openverse-ID db2f8e01-74b1-404c-b36a-7ca1dca02bba) | CC0 1.0 (Openverse + Originalseite geprüft) | Abruf 2026-12-09 | `06144cef5960…` |
 | `atmo.crowd` | `public/sfx/earshot/atmo.crowd.mp3` | earshot | Earshot `earshot make --sound cafe/busy` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `7baecfc33110…` |
 | `atmo.murmur` | `public/sfx/openverse/atmo.murmur.mp3` | openverse | „geroezemoes.wav“ von gecop (freesound, https://freesound.org/people/gecop/sounds/640254; Openverse-ID 0c901885-b6dc-4241-a720-89d95b1191e6) | CC0 1.0 (Openverse + Originalseite geprüft) | Abruf 2026-12-09 | `db3a0834f511…` |
 | `atmo.room` | `public/sfx/earshot/atmo.room.mp3` | earshot | Earshot `earshot make --sound room_tone/quiet` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `bb03053da446…` |
