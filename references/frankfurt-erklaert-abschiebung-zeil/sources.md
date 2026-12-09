@@ -77,4 +77,10 @@ Mehrfach veröffentlichte Fassungen desselben Textes (tagesschau.de-Übernahme d
 ## 5. Nachkontrolle
 
 - 09.12.2026, 15:10 Uhr: Stand wie oben.
-- Nachkontrolle vor dem finalen Render: Ergebnis im Produktionsbericht (`produktionsbericht.md`).
+- 09.12.2026, ca. 15:40–15:55 Uhr (Nachkontrolle vor dem finalen Render, Websuche): **keine Änderung.** Gefunden wurden nur weitere Übernahmen der
+  Ministeriumsmeldung vom 07./08.12. (u. a. wetterau.news, vorsprung-online.de, fuldainfo.de, hessenschau, Yahoo/FR) – keine zweite Redaktion mit
+  eigener Auskunft der Staatsanwaltschaft zur Einstellung, keine Mitteilung der Staatsanwaltschaft, keine weitere vollzogene Abschiebung, keine neue
+  Stellungnahme von Innenministerium oder Flüchtlingsrat zur Einstellung. Der WK-Artikel selbst wurde über die Suche nicht angezeigt (nicht umgangen).
+- gesetze-im-internet.de (§ 154b StPO) antwortete bei zwei Abrufen mit HTTP 503 → Wortlaut über dejure.org (Stand der Norm unverändert) belegt;
+  im Video nur „kann … von der Anklage absehen“ ohne Wortlautzitat.
+- Die Quellenzeile des Outros nennt weiterhin „Recherchestand 09.12.2026, 15:10 Uhr“ (letzter inhaltlicher Stand; Nachkontrolle ohne Änderung).

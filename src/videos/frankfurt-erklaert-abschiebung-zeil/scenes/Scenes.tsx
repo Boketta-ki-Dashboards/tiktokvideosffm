@@ -259,7 +259,6 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 			) : null}
 			<Sfx name="whoosh" variant="cinematic" at={flyEnd} />
 			<Sfx name="news" variant="document" at={atErst} />
-			<Sfx name="data" variant="click" at={atStraf} />
 		</AbsoluteFill>
 	);
 };
@@ -289,7 +288,7 @@ const KalenderHeader: React.FC<{at: number; out?: number; icon: P2IconName; colo
 	</In>
 );
 
-export const KalenderScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
+export const KalenderScene: React.FC<SceneProps> = ({cues}) => {
 	const frame = useCurrentFrame();
 	const d2 = cue(cues, 'd2', 130);
 	const at4 = Math.max(4, wordFrame(cues, '4.', 6) - 2);
@@ -316,10 +315,7 @@ export const KalenderScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 			</In>
 			<Illu text={`EREIGNISDATUM ≠ VERÖFFENTLICHUNGSDATUM · STAND ${STAND.date}`} top={1244} />
 			<Sfx name="paper" variant="page" at={at4 + 7} />
-			<Sfx name="data" variant="counter" at={atDrei + 4} />
-			<Sfx name="paper" variant="page" at={atMeld + 7} />
-			<Sfx name="paper" variant="move" at={atErste + 2} />
-			{durationInFrames < 0 ? null : null}
+			<Sfx name="paper" variant="document" at={atMeld + 7} />
 		</AbsoluteFill>
 	);
 };
@@ -387,9 +383,6 @@ export const VorwuerfeScene: React.FC<SceneProps> = ({cues}) => {
 			<SmallNote text="Unschuldsvermutung · Vorwürfe ≠ festgestellte Taten" top={1200} size={20} />
 			<Sfx name="paper" variant="move" at={6} />
 			<Sfx name="news" variant="document" at={atBes + 2} />
-			<Sfx name="data" variant="click" at={atBel + 2} />
-			<Sfx name="data" variant="click" at={atKoe + 2} />
-			<Sfx name="impact" variant="subtle" at={atVer + 2} volume={0.8} />
 		</AbsoluteFill>
 	);
 };
@@ -447,7 +440,6 @@ export const MeldungScene: React.FC<SceneProps> = ({cues}) => {
 				</div>
 			) : null}
 			<Sfx name="paper" variant="page" at={at9 + 7} />
-			<Sfx name="news" variant="notify" at={atBer + 2} />
 			<Sfx name="news" variant="headline" at={atErm + 2} />
 		</AbsoluteFill>
 	);
@@ -506,7 +498,7 @@ export const RechtsebenenScene: React.FC<SceneProps> = ({cues}) => {
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<InfoWorldBg seed="recht" t={frame} floorY={1160} />
 			<div style={{position: 'absolute', inset: 0, maskImage: 'linear-gradient(transparent 0px, transparent 372px, black 404px)', WebkitMaskImage: 'linear-gradient(transparent 0px, transparent 372px, black 404px)'}}>
-				<LegalTracks tracks={RECHT_TRACKS} on={on} stationOn={stationOn} stationHighlight={stationHighlight} focus={focus} zoom={1.16} bridge={{from: 1, to: 1, label: RECHT.p154b.norm.toUpperCase(), sub: RECHT.p154b.kann, on: bridgeOn, highlight: bridgeHl}} t={frame} />
+				<LegalTracks tracks={RECHT_TRACKS} on={on} stationOn={stationOn} stationHighlight={stationHighlight} focus={focus} zoom={1} bridge={{from: 1, to: 1, label: RECHT.p154b.norm.toUpperCase(), sub: RECHT.p154b.kann, on: bridgeOn, highlight: bridgeHl}} t={frame} />
 			</div>
 			<SceneTag text="ZWEI RECHTSEBENEN" color={Z.blue} icon="line" />
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 1120, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, padding: '10px 0', borderRadius: 20, background: `rgba(6,10,28,${0.9 * Math.max(s1, 0)})`, border: s1 > 0 ? `2px solid ${withAlpha('#FFFFFF', 0.2 * s1)}` : undefined}}>
@@ -525,7 +517,6 @@ export const RechtsebenenScene: React.FC<SceneProps> = ({cues}) => {
 			<Sfx name="whoosh" variant="short" at={atKann + 12} />
 			<Sfx name="data" variant="click" at={atGesetz + 14} />
 			<Sfx name="data" variant="compare" at={atWichtig + 6} />
-			<Sfx name="data" variant="compare" at={atStrafurteil + 16} />
 		</AbsoluteFill>
 	);
 };
@@ -625,9 +616,8 @@ export const OffenScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 				<StatusChip status="recht" text="VORAUSSETZUNGEN: PRÜFUNG IM EINZELFALL" size={22} />
 			</In>
 			<Illu text="ILLUSTRATION · SKYLINE STILISIERT" top={1244} />
-			<Sfx name="paper" variant="move" at={4} />
-			<Sfx name="data" variant="counter" at={atBislang + 4} />
-			<Sfx name="data" variant="click" at={atEinzel + 2} />
+			<Sfx name="whoosh" variant="soft" at={20} />
+			<Sfx name="data" variant="click" at={atBislang + 4} />
 		</AbsoluteFill>
 	);
 };
@@ -674,7 +664,6 @@ export const OutroScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 				<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 24, letterSpacing: 2.5, color: YELLOW}}>{OUTRO.line}</span>
 				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 22, color: COLORS.textMuted}}>{STAND.label}</span>
 			</div>
-			<Sfx name="paper" variant="move" at={atQ + 2} />
 		</AbsoluteFill>
 	);
 };

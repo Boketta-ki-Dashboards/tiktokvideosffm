@@ -143,7 +143,7 @@ export const Chronik3D: React.FC<Chronik3DProps> = ({items, on, flip, focus, act
 							{/* Fußpunkt auf der Schiene */}
 							<div style={{position: 'absolute', left: W / 2 - 14, top: CHRONIK_CARD.h + 56 - (it.klein ? CHRONIK_CARD.h * 0.38 : 0) / sc, width: 28, height: 28, borderRadius: 14, background: a > 0.3 ? st.color : '#1A2550', border: `4px solid ${st.color}`, boxShadow: `0 0 ${10 + 20 * a}px ${withAlpha(st.color, 0.6)}`}} />
 							{/* Beschriftung */}
-							<div style={{position: 'absolute', left: -50, right: -50, top: CHRONIK_CARD.h + 102 - (it.klein ? CHRONIK_CARD.h * 0.38 : 0) / sc, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, opacity: ft}}>
+							<div style={{position: 'absolute', left: -50, right: -50, top: it.klein ? CHRONIK_CARD.h + 48 : CHRONIK_CARD.h + 102, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, opacity: ft}}>
 								<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 18, letterSpacing: 2, color: withAlpha('#FFFFFF', 0.65)}}>{CHRONIK_KIND_LABEL[it.kind]}</span>
 								<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: it.klein ? 34 : 34, lineHeight: 1.08, color: COLORS.text, textAlign: 'center', textShadow: '0 4px 14px rgba(0,0,0,0.9)'}}>{it.titel}</span>
 								<div style={{display: 'flex', alignItems: 'center', gap: 10}}>

@@ -52,6 +52,8 @@ export const ZEIL_EPISODE: ErklaertEpisode = {
 	sourceLine: [...SOURCE_LINE],
 	audio: {
 		sensitive: true,
+		// Übergänge tragen die Szenen selbst (Kamera-Whoosh, Kalenderblatt, Dokument) – keine zusätzlichen Schnitt-Whooshes (sensibles Thema, 8–16 Akzente)
+		cuts: false,
 		ambience: [{scene: 'einstieg', name: 'atmo.city', volume: 0.8}],
 	},
 };
