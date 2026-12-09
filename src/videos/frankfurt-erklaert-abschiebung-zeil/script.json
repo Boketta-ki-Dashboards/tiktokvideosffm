@@ -1,0 +1,37 @@
+{
+	"videoId": "frankfurt-erklaert-abschiebung-zeil",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 75000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#29). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#29, Schlüssel f50850868202c0738f23). Auftrag 09.12.2026: exakt 60 s reine Informationszeit nach der Begrüßung + Intro + Follow-Outro mit Kommentarfrage (cta), keine Verlängerung auf 65/70 s. „hr“ ausgeschrieben als „Hessische Rundfunk“, Paragrafen nur im Bild. Recherchestand 09.12.2026."
+	},
+	"sampleText": "Ewa, Frankfurt! Innenminister Poseck. Nach Tunesien abgeschoben. Besonders schwerer Landfriedensbruch. Der Wiesbadener Kurier berichtet unter Berufung auf die Staatsanwaltschaft. Der Flüchtlingsrat vermutet, dass der Mann ohnehin ausreisepflichtig war.",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "e1", "text": "Nach den Halloween-Krawallen auf der Zeil wurde erstmals ein Tatverdächtiger abgeschoben.", "pauseAfterMs": 40},
+		{"id": "e2", "text": "Doch was wird aus dem Strafverfahren?", "pauseAfterMs": 60},
+		{"id": "d1", "text": "Am {4. Dezember|vierten Dezember} wurde der Mann vom Frankfurter Flughafen nach Tunesien abgeschoben.", "pauseAfterMs": 40},
+		{"id": "d2", "text": "Drei Tage später meldete das Innenministerium die erste Abschiebung im Zusammenhang mit den Ausschreitungen.", "pauseAfterMs": 60},
+		{"id": "v1", "text": "Ermittelt wurde unter anderem wegen besonders schweren Landfriedensbruchs.", "pauseAfterMs": 40},
+		{"id": "v2", "text": "Der Hessische Rundfunk nennt außerdem Beleidigung und Körperverletzung.", "pauseAfterMs": 40},
+		{"id": "v3", "text": "Verurteilt war der Mann demnach nicht.", "pauseAfterMs": 60},
+		{"id": "n1", "text": "Der Wiesbadener Kurier berichtet am {9. Dezember|neunten Dezember} unter Berufung auf die Staatsanwaltschaft: Die Ermittlungen wurden eingestellt.", "pauseAfterMs": 50},
+		{"id": "n2", "text": "Nach einer Abschiebung kann die Staatsanwaltschaft laut Gesetz auf eine Anklage verzichten – muss es aber nicht.", "pauseAfterMs": 50},
+		{"id": "n3", "text": "Wichtig: Eine Abschiebung ist kein Strafurteil – und eine Einstellung kein Freispruch.", "pauseAfterMs": 60},
+		{"id": "p1", "text": "Innenminister Poseck will weitere rechtliche Möglichkeiten für Abschiebungen nutzen.", "pauseAfterMs": 40},
+		{"id": "p2", "text": "Der Flüchtlingsrat kritisiert die politische Kommunikation und vermutet, dass der Mann ohnehin ausreisepflichtig war.", "pauseAfterMs": 60},
+		{"id": "o1", "text": "Weitere Abschiebungen sind bislang nicht öffentlich bestätigt.", "pauseAfterMs": 40},
+		{"id": "o2", "text": "Ob sie möglich sind, muss in jedem Einzelfall geprüft werden.", "pauseAfterMs": 60},
+		{"id": "cta", "text": "Sollen wir euch über den weiteren Stand der Zeil-Ermittlungen informieren? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

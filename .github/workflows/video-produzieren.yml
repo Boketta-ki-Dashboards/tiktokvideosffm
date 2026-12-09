@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertAbschiebungZeil
           - FrankfurtErklaertAlkoholKlinik
           - FrankfurtErklaertMosydJugend
           - FrankfurtErklaertEintrachtFanzine
