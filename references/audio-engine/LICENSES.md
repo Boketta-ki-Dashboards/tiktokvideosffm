@@ -66,13 +66,16 @@
 | `map.route` | `public/sfx/earshot/map.route.wav` | earshot | Earshot `earshot sfx render swish/soft` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `b0d65f59f2a7…` |
 | `map.zoom` | `public/sfx/earshot/map.zoom.wav` | earshot | Earshot `earshot sfx render reverse_swell/short` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `e46542b0ca90…` |
 
-## Realistische Atmosphäre (8)
+## Realistische Atmosphäre (11)
 
 | ID | Datei | Quelle | Herkunft | Lizenz | Datum | SHA-256 |
 |---|---|---|---|---|---|---|
 | `atmo.crowd` | `public/sfx/earshot/atmo.crowd.mp3` | earshot | Earshot `earshot make --sound cafe/busy` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `7baecfc33110…` |
+| `atmo.murmur` | `public/sfx/openverse/atmo.murmur.mp3` | openverse | „geroezemoes.wav“ von gecop (freesound, https://freesound.org/people/gecop/sounds/640254; Openverse-ID 0c901885-b6dc-4241-a720-89d95b1191e6) | CC0 1.0 (Openverse + Originalseite geprüft) | Abruf 2026-12-09 | `db3a0834f511…` |
 | `atmo.room` | `public/sfx/earshot/atmo.room.mp3` | earshot | Earshot `earshot make --sound room_tone/quiet` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `bb03053da446…` |
+| `atmo.station` | `public/sfx/openverse/atmo.station.mp3` | openverse | „Railway station ticket hall Helsinki.wav“ von susipekka (freesound, https://freesound.org/people/susipekka/sounds/545157; Openverse-ID 301e1ab2-f1dd-4065-8704-6eadd0183ccf) | CC0 1.0 (Openverse + Originalseite geprüft) | Abruf 2026-12-09 | `38d87876b8f9…` |
 | `atmo.street` | `public/sfx/earshot/atmo.street.mp3` | earshot | Earshot `earshot make --sound city/street` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `cbf1ff66746f…` |
+| `atmo.subway` | `public/sfx/openverse/atmo.subway.mp3` | openverse | „10_Atmosphere_inside_the_train.wav“ von 14G_Panska_Hoskovcova_Eliska (freesound, https://freesound.org/people/14G_Panska_Hoskovcova_Eliska/sounds/419478; Openverse-ID f78cec14-d151-4489-b0f3-1cabd7b18088) | CC0 1.0 (Openverse + Originalseite geprüft) | Abruf 2026-12-09 | `e7941c1bfc39…` |
 | `atmo.traffic` | `public/sfx/earshot/atmo.traffic.mp3` | earshot | Earshot `earshot make --sound city/distant` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `c3bbd8ad3f23…` |
 | `foley.door` | `public/sfx/earshot/foley.door.wav` | earshot | Earshot `earshot make --sound door/shut` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `107671c5eaa8…` |
 | `foley.footsteps` | `public/sfx/earshot/foley.footsteps.wav` | earshot | Earshot `earshot make --sound step/concrete` | Earshot-Ausgabe, frei nutzbar (Werkzeug MIT; Quellaufnahmen CC0/PD) | erzeugt 2026-12-09 | `b60dd5eed269…` |

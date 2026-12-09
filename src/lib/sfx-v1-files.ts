@@ -5,8 +5,11 @@ export type SfxV1File = {file: string; type: 'oneshot' | 'ambience'; source: 'ea
 
 export const SFX_V1_FILES: Record<string, SfxV1File> = {
 	"atmo.crowd": {file: "sfx/earshot/atmo.crowd.mp3", type: "ambience", source: "earshot", durationSec: 20, onsetSec: 0, peakSec: 12.192, lufs: -23.3},
+	"atmo.murmur": {file: "sfx/openverse/atmo.murmur.mp3", type: "ambience", source: "openverse", durationSec: 24, onsetSec: 0.02, peakSec: 6.273, lufs: -23.3},
 	"atmo.room": {file: "sfx/earshot/atmo.room.mp3", type: "ambience", source: "earshot", durationSec: 20, onsetSec: 0, peakSec: 11.055, lufs: -23.3},
+	"atmo.station": {file: "sfx/openverse/atmo.station.mp3", type: "ambience", source: "openverse", durationSec: 24, onsetSec: 0.023, peakSec: 18.884, lufs: -23.4},
 	"atmo.street": {file: "sfx/earshot/atmo.street.mp3", type: "ambience", source: "earshot", durationSec: 20, onsetSec: 0, peakSec: 19.762, lufs: -23.3},
+	"atmo.subway": {file: "sfx/openverse/atmo.subway.mp3", type: "ambience", source: "openverse", durationSec: 24, onsetSec: 0.013, peakSec: 7.601, lufs: -23.4},
 	"atmo.traffic": {file: "sfx/earshot/atmo.traffic.mp3", type: "ambience", source: "earshot", durationSec: 20, onsetSec: 0, peakSec: 17.676, lufs: -23.3},
 	"brand.follow": {file: "sfx/earshot/brand.follow.wav", type: "oneshot", source: "earshot", durationSec: 0.36, onsetSec: 0, peakSec: 0.008, lufs: -16},
 	"brand.intro": {file: "sfx/earshot/brand.intro.wav", type: "oneshot", source: "earshot", durationSec: 1.3, onsetSec: 0.097, peakSec: 0.469, lufs: -16},
