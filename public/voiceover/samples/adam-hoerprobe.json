@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Laut {DAK|De A Ka} stiegen die stationären Behandlungsfälle bei {10- bis 19-Jährigen|Zehn- bis Neunzehnjährigen} aus Hessen von {529|fünfhundertneunundzwanzig} auf {586|fünfhundertsechsundachtzig}. Bundesweit waren es {9.438|neuntausendvierhundertachtunddreißig}. In Frankfurt berät das Projekt Hart am Limit. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
-	"sampleFrom": "frankfurt-erklaert-alkohol-klinikfaelle",
+	"text": "{Ewa|Eywa}, Frankfurt! Innenminister Poseck. Nach Tunesien abgeschoben. Besonders schwerer Landfriedensbruch. Der Wiesbadener Kurier berichtet unter Berufung auf die Staatsanwaltschaft. Der Flüchtlingsrat vermutet, dass der Mann ohnehin ausreisepflichtig war.",
+	"sampleFrom": "frankfurt-erklaert-abschiebung-zeil",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 340,
-	"cacheKey": "dc1dcb78f78b48e9c2b8",
-	"durationSeconds": 17.136
+	"characters": 253,
+	"cacheKey": "3fd4ecb2e9637d547c87",
+	"durationSeconds": 14.328
 }
