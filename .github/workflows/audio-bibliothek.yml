@@ -164,7 +164,11 @@ jobs:
       - name: Neue Sounds ins Repository übernehmen
         if: steps.job.outputs.speichern == 'true' && steps.job.outputs.aktion != 'pruefen' && steps.job.outputs.aktion != 'demo'
         run: |
-          git add -A public/sfx/earshot public/sfx/openverse references/audio-engine src/lib/sfx-v1-files.ts
+          PATHS=()
+          for p in public/sfx/earshot public/sfx/openverse references/audio-engine src/lib/sfx-v1-files.ts; do
+            if [ -e "$p" ]; then PATHS+=("$p"); fi
+          done
+          git add -A -- "${PATHS[@]}"
           if git diff --cached --quiet; then
             echo "Keine neuen Sounds." >> "$GITHUB_STEP_SUMMARY"
             exit 0
