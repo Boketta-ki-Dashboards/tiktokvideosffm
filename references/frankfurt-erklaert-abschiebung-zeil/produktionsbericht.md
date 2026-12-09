@@ -121,3 +121,10 @@ Prüfbögen Cover-Vorschau, Overlay und Quellenzeile.
   `visuals/ZeilWelt.tsx`, `visuals/Chronik3D.tsx`, `visuals/LegalTracks.tsx`, `visuals/legal-tracks.ts`, `tests/erklaert-abschiebung-zeil.test.ts`.
 - Geändert: `src/Root.tsx`, `config/videos.json`, Workflow-Option, Schutzlisten in älteren Tests (nur Whitelist für #30). Keine fertige Folge verändert.
 - `npm test`: 448 Tests grün; TypeScript und ESLint ohne Fehler.
+
+## H – Export
+
+- `FrankfurtRedNews_Zeil_Krawalle_Erste_Abschiebung_Ermittlungsverfahren_09Dez2026.mp4` · 1080 × 1920 · 9:16 · 30 fps · H.264 High, yuv420p, BT.709 ·
+  AAC 48 kHz · **68,95 s = 2.068 Frames** · 22,72 MB · −14,5 LUFS, LRA 2,5 LU, True Peak −1,3 dBTP (Mastering der bestehenden Pipeline unverändert;
+  0,2 dB über der Normangabe −1,5 dBTP, kein Clipping) · keine Schwarzbilder (ffmpeg blackframe: 0 Frames ≥ 85 % dunkel) · Dekodierung fehlerfrei.
+- Render: Workflow „Video produzieren (ElevenLabs Adam)“, Lauf #150 (<https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/48373156570>), `stimme: vorhanden` (0 Credits).
