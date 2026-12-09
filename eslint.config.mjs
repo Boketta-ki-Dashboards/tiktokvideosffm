@@ -11,6 +11,6 @@ export default [
 		},
 	},
 	{
-		ignores: ['node_modules/**', 'output/**', '.claude/**', '.cache/**', 'src/lib/sfx-premium.ts'],
+		ignores: ['node_modules/**', 'output/**', '.claude/**', '.cache/**', 'src/lib/sfx-premium.ts', 'src/lib/sfx-v1-files.ts'],
 	},
 ];

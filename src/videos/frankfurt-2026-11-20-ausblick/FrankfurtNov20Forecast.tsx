@@ -130,7 +130,7 @@ export const FrankfurtNov20Forecast: React.FC<Nov20Props> = ({subtitles, sfx, mu
 	const sceneCues = tl.scenes.map((scene, i) => cuesFor(scene.from, scene.id, NOV20_SCENES[i].segmentIds, voiceover, fps));
 
 	return (
-		<SfxProvider enabled={sfx} master={sfxVolume}>
+		<SfxProvider enabled={sfx} master={sfxVolume} engine="legacy">
 			<AbsoluteFill style={{backgroundColor: '#070B1A'}}>
 				<TransitionSeries>
 					{tl.scenes.flatMap((scene, i) => {

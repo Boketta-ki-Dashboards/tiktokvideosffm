@@ -130,7 +130,7 @@ export const FrankfurtPoliceRights: React.FC<PoliceRightsProps> = ({subtitles, s
 	const sceneCues = tl.scenes.map((scene, i) => policeRightsCues(scene.from, scene.id, POLICE_RIGHTS_SCENES[i].segmentIds, voiceover, fps));
 
 	return (
-		<SfxProvider enabled={sfx} master={sfxVolume}>
+		<SfxProvider enabled={sfx} master={sfxVolume} engine="legacy">
 			<AbsoluteFill style={{backgroundColor: '#05071A'}}>
 				<TransitionSeries>
 					{tl.scenes.flatMap((scene, i) => {

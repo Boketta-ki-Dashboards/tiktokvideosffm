@@ -1,0 +1,155 @@
+{
+	"$comment": "Audio Engine V1 – reale Atmos aus Openverse (https://openverse.org, API https://api.openverse.org/v1/). Zweistufig, NIE automatisch: (1) `node scripts/audio/import-openverse.mjs --search` sucht je Ziel, filtert nach Lizenz/Redaktionsregeln, prüft die Lizenz zusätzlich auf der Originalseite und schreibt references/audio-engine/openverse-kandidaten.json. (2) Ein Mensch bzw. Claude hört/prüft die Kandidaten (Titel, Beschreibung, Tags, Originalseite) und trägt die Openverse-ID unter `approved` ein (optional `startSec` = Beginn des 24-s-Ausschnitts im Original, `note` = Begründung der Freigabe). (3) `--import` übernimmt NUR freigegebene IDs (Lizenz wird beim Import erneut auf der Originalseite geprüft). Fällt Openverse aus (z. B. HTTP 429), bleiben die vorhandenen Sounds nutzbar – das Skript beendet sich ohne Fehler (außer mit --strict).",
+	"api": "https://api.openverse.org/v1/",
+	"policy": {
+		"licenses": [
+			"cc0"
+		],
+		"sources": [
+			"freesound",
+			"wikimedia_audio"
+		],
+		"minDurationSec": 20,
+		"maxDurationSec": 900,
+		"excludeWords": [
+			"scream",
+			"screaming",
+			"shout",
+			"shouting",
+			"yell",
+			"riot",
+			"protest",
+			"demonstration",
+			"demo ",
+			"chant",
+			"chanting",
+			"police",
+			"siren",
+			"ambulance",
+			"fire engine",
+			"gun",
+			"gunshot",
+			"shot",
+			"explosion",
+			"bomb",
+			"fight",
+			"fighting",
+			"crash",
+			"accident",
+			"alarm",
+			"panic",
+			"cry",
+			"crying",
+			"war",
+			"stadium",
+			"football",
+			"soccer",
+			"cheer",
+			"cheering",
+			"applause",
+			"music",
+			"song",
+			"singing",
+			"radio",
+			"tv ",
+			"television",
+			"voice over",
+			"speech",
+			"announcement",
+			"dialogue",
+			"conversation",
+			"interview",
+			"argument",
+			"horror",
+			"creepy",
+			"scary",
+			"drone music",
+			"synth"
+		]
+	},
+	"master": {
+		"lengthSec": 24,
+		"skipStartSec": 2,
+		"fadeSec": 0.6,
+		"lufsIntegrated": -23,
+		"truePeakDb": -1,
+		"bitrate": "192k",
+		"sampleRate": 48000
+	},
+	"targets": [
+		{
+			"id": "atmo.station",
+			"category": "atmosphere",
+			"description": "Bahnhofshalle: Hall, entfernte Schritte, Rollkoffer, gedämpftes Stimmengewirr – ohne verständliche Durchsagen",
+			"queries": [
+				"train station ambience",
+				"railway station hall",
+				"station concourse ambience",
+				"train station interior"
+			],
+			"fallback": "atmo.crowd"
+		},
+		{
+			"id": "atmo.subway",
+			"category": "atmosphere",
+			"description": "Fahrt in einer U-/S-Bahn: Rollgeräusch, Schienenstöße, Innenraum – ohne Durchsagen",
+			"queries": [
+				"subway train interior",
+				"metro train inside ride",
+				"underground train interior ambience",
+				"tram interior"
+			],
+			"fallback": "atmo.traffic"
+		},
+		{
+			"id": "atmo.murmur",
+			"category": "atmosphere",
+			"description": "entferntes, ruhiges Stimmengemurmel (Halle/Foyer) – keine Rufe, kein Jubel, keine Demo",
+			"queries": [
+				"distant crowd murmur",
+				"people talking indoor hall ambience",
+				"foyer ambience murmur",
+				"walla crowd background"
+			],
+			"fallback": "atmo.crowd"
+		},
+		{
+			"id": "atmo.city",
+			"category": "atmosphere",
+			"description": "ruhige Innenstadt bei Tag: leichter Verkehr, Schritte, Vögel – ohne Hupen/Sirenen",
+			"queries": [
+				"city street ambience daytime",
+				"town square ambience",
+				"pedestrian street ambience",
+				"urban ambience light traffic"
+			],
+			"fallback": "atmo.street"
+		}
+	],
+	"approved": [
+		{
+			"id": "atmo.station",
+			"openverseId": "301e1ab2-f1dd-4065-8704-6eadd0183ccf",
+			"startSec": 20,
+			"note": "Bahnhofshalle Helsinki (susipekka): Hall, Schritte, Koffer, einzelne unverständliche Stimmen; laut Beschreibung keine Durchsage. Freigegeben 09.12.2026 nach Prüfung von Lizenz (CC0 auf Freesound), Titel, Tags und Beschreibung."
+		},
+		{
+			"id": "atmo.subway",
+			"openverseId": "f78cec14-d151-4489-b0f3-1cabd7b18088",
+			"startSec": 15,
+			"note": "Innenraum einer U-Bahn während der Fahrt (Prag, 14G_Panska_Hoskovcova_Eliska); Beschreibung ohne Durchsage. Freigegeben 09.12.2026."
+		},
+		{
+			"id": "atmo.murmur",
+			"openverseId": "0c901885-b6dc-4241-a720-89d95b1191e6",
+			"startSec": 10,
+			"note": "Entferntes Stimmengewirr (gecop): „you can not hear exact words only distant chatter“. Freigegeben 09.12.2026."
+		},
+		{
+			"id": "atmo.city",
+			"openverseId": "85e2469d-221b-4cf3-98a9-d4e71cfa3cbf",
+			"startSec": 30,
+			"note": "Leichter Straßenverkehr (Tom_Kaszuba), ohne Stimmen/Hupen laut Beschreibung. Freigegeben 09.12.2026."
+		}
+	]
+}

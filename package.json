@@ -21,6 +21,13 @@
     "test": "node --test tests/*.test.ts",
     "voice:estimate": "node scripts/voice/estimate-manifest.mjs",
     "sfx": "node scripts/audio/generate-sfx.mjs && node scripts/audio/generate-music.mjs",
+    "sfx:setup": "bash scripts/audio/setup-earshot.sh",
+    "sfx:earshot": ".cache/earshot-venv/bin/python -I scripts/audio/generate-earshot-sfx.py",
+    "sfx:openverse": "node scripts/audio/import-openverse.mjs",
+    "sfx:index": "node scripts/audio/build-sfx-index.mjs",
+    "sfx:verify": "node scripts/audio/verify-sfx.mjs",
+    "audio:qa": "node scripts/audio/audio-qa.mjs",
+    "audio:demo-voice": "node scripts/audio/build-demo-voice.mjs",
     "voice:setup-chatterbox": "bash scripts/voice/setup-chatterbox.sh",
     "voice:chatterbox": "node scripts/voice/chatterbox-tts.mjs"
   },

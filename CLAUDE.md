@@ -148,7 +148,7 @@ Cloudbasiertes Produktionssystem für animierte TikTok-Erklärvideos (Nachrichte
   einzige Tonquelle mountet; gleiche Timeline/Übergänge/Cue-Formeln; Premium-Szenen erzeugen keinen eigenen Ton. Workflow mit `stimme: vorhanden`
   (kein ElevenLabs-Aufruf), Eintrag `vergleich` in `config/videos.json` → Ton-Identitätsprüfung, FFprobe-Bericht (`scripts/tech-report.mjs`) und
   Vorher-Nachher-Bogen (`scripts/compare-scenes.mjs`). Die Original-Fassung bleibt unverändert erhalten.
-- **SFX-System (ab `FrankfurtWorldwide` für alle neuen Videos):** Effekte nur über `src/lib/sfx.ts` (semantische Namen, dezente Grundlautstärken ≤ 0,4)
+- **SFX-System (ab `FrankfurtWorldwide` bis #29 = Engine `legacy`; neue Folgen: Audio Engine V1, s. u.):** Effekte nur über `src/lib/sfx.ts` (semantische Namen, dezente Grundlautstärken ≤ 0,4)
   und `<Sfx name="…" at={frame} />` direkt in der Szene neben der auslösenden Animation (bildgenau, an Stimm-Cues). Komposition umschließt alles mit
   `<SfxProvider enabled={sfx}>`. Zuordnung: Text/Kalender/Chips → `click`/`pop` · Social-Karten → `notify` · Statistik → `softImpact` · Karte/Land → `blip`,
   Schwenk → `whoosh` · Schlagzeilen → `typewriter`/`paper` · Faktencheck → `stamp` · Weltkarten-Finale → `riser` + `boom` ·
@@ -178,6 +178,48 @@ Cloudbasiertes Produktionssystem für animierte TikTok-Erklärvideos (Nachrichte
 - Uhrzeiten nur so genau wie belegt („kurz vor 23 Uhr“ statt erfundener Minute); Ticker-Zeiten als „Meldung“ kennzeichnen.
 - Karten: Bewegungen/Routen nur zeigen, wenn belegt – sonst „Reihenfolge der Meldungen“ und so beschriften.
   OpenStreetMap-Hinweis „© OpenStreetMap-Mitwirkende“ muss sichtbar sein (macht `CityStreetMap`).
+
+## FrankfurtRedNews Audio Engine V1 – dauerhafter Produktionsstandard
+
+Gilt ab 09.12.2026 für **jede neue Folge** (Format B ab #30, neue Format-A-Folgen). Ausführlich: `references/audio-engine/README.md`,
+Skill `.claude/skills/frankfurtrednews-audio/SKILL.md`. Adam bleibt die Hauptstimme und hat immer Vorrang.
+
+- **Engine-Wahl (zentral, `src/lib/audio-engine.ts`):** Folgen #01–#29 (`LEGACY_ERKLAERT_EPISODES`) und die Format-A-Kompositionen stehen fest auf
+  `legacy` und klingen unverändert (Altbestand eingefroren in `references/audio-engine/legacy-snapshot.json`, geprüft von Test + `verify-sfx`).
+  Jede neue Format-B-Folge nutzt automatisch `v1` – nie eine neue Nummer in die Legacy-Liste eintragen, nie alte Folgen umstellen, keine globale Ersetzung.
+  `SfxProvider` verlangt `engine` (`<SfxProvider enabled={sfx} master={sfxVolume} engine="v1">` in neuen Format-A-Kompositionen).
+  Ohne Provider ist jeder `<Sfx>` stumm (keine Doppelungen in unsichtbar gemounteten Kompositionen); `SfxMute` schaltet Teilbäume stumm.
+- **Vor dem Storyboard die Bibliothek prüfen:** 39 Sounds in sechs Kategorien (Cinematic · News · Daten · Karte · Atmosphäre · Marke) + 4 Openverse-Atmos
+  (Ersatz bis zum Import). Katalog `src/lib/sfx-v1.ts` (`SFX_V1`, Familien/Varianten `SFX_V1_FAMILIES`), Dateien `public/sfx/earshot|openverse/`.
+  Sounddesign gehört ins Storyboard: je Szene festlegen, welche Animation einen Akzent bekommt.
+- **Aufruf:** `<Sfx name="map" variant="zoom" at={frame} />` bzw. volle ID `<Sfx name="impact.statistic" at={cue} />` direkt neben der auslösenden
+  Animation, an Adam-Wort-Cues (`cues.words[…]`) oder Animationsframes – nie geschätzte Frames. Deterministisch, keine Zufallsauswahl.
+  Whoosh/Riser/Zoom/Graph-Rise mit `align: 'peak'` (Höhepunkt liegt auf `at`). Atmos nur über `ep.audio.ambience` bzw. `<Ambience>`.
+  Alte Namen (`pop`, `blip`, `click` …) werden unter V1 auf V1-Sounds abgebildet (`LEGACY_TO_V1`).
+- **Episodeneinstellungen:** `ErklaertEpisode.audio` (`sensitive`, `cuts` {variant, minGapSec 8}, `brand` {intro, outro, follow: Wort im Abo-Aufruf},
+  `ambience` [{scene, toScene, name, volume}]). Standard V1: Marken-Akzent beim Format-Badge, leiser Schnitt-Whoosh höchstens alle 8 s, Outro-Akzent,
+  Follow-Ding auf „folgt“. Inhaltliche Akzente setzen die Szenen selbst.
+- **Dichte:** ≈ 8–16 bewusste Akzente pro 65–70 s Informationsfolge (mehr nur, wenn das Storyboard es trägt). Keine Effekte an jedem Untertitelwechsel,
+  keine Dauer-Whooshes, keine lauten Bässe (`impact.deep` höchstens 1× pro Folge), keine Pegelsprünge, Atmos −40 LUFS unter der Stimme.
+  Pegel stehen als Ziel-Lautheit im Katalog (accent −29…−34, motion −33/−34, ui −34…−39, foley −34…−36, bed −40 LUFS); Szenen ändern
+  `volume` nur ausnahmsweise (≤ 1,5).
+- **Redaktion:** Geräusche sind Illustration, nie Originalton oder Beweis. Keine künstlichen Schreie, Schüsse, Explosionen, Sirenen, Fangesänge oder
+  dramatischen Menschenmengen. Bei Straftaten, Gewalt, Gerichtsverfahren, Polizeieinsätzen, Abschiebungen, Unfällen: `audio: {sensitive: true}`
+  (Riser + Menschenmengen stumm, tiefe/große Akzente abgeschwächt) und insgesamt sparsamer.
+- **Fehlt ein Sound wirklich:** zuerst Varianten prüfen; dann Earshot (Zeile in `config/sfx-earshot.json` + Eintrag in `SFX_V1`, Workflow
+  „Audio-Bibliothek (Audio Engine V1)“ mit `aktion: earshot` oder `npm run sfx:setup && npm run sfx:earshot -- --only <id>`). Earshot nur aus dem
+  offiziellen GitHub-Repository mit festem Commit (`config/sfx-earshot.json`), NIE das PyPI-Paket `earshot`, keine Listening-Modelle.
+  Vorhandene Dateien nie neu erzeugen (`--force` nur bewusst – ändert jede Folge, die den Sound nutzt).
+- **Openverse nur rechtlich geprüft:** nur CC0, nur Freesound/Wikimedia, Lizenz zusätzlich auf der Originalseite bestätigt, Ausschlusswörter;
+  `--search` liefert nur Kandidaten, übernommen wird nur, was in `config/sfx-openverse.json → approved` steht (`aktion: openverse-import`).
+  Fällt Openverse aus, läuft die Produktion mit den Ersatz-Atmos weiter. Kein zusätzlicher bezahlter Dienst, keine neuen Secrets.
+- **Neue Sounds zentral:** nur über die Skripte (Manifest mit Herkunft/Lizenz/SHA-256, `sfx-v1-files.ts`, `LICENSES.md` werden automatisch geschrieben),
+  danach `npm run sfx:verify` + `npm test`. Keine Einzeldateien in Folgen-Ordnern, `src/lib/sfx-premium.ts` nie von Hand ändern, keine automatischen
+  ElevenLabs-Effekte.
+- **Vor dem finalen Render:** `npm run sfx:verify`; Standbilder wie gewohnt; `npm run audio:qa -- --comp <Name>` (bzw. im Workflow automatisch
+  `*_AUDIO_QA.md`): kein Effekt lauter als Adam, Abstand ≥ 8 dB, Akzentzahl, Häufungen, Mix −14 LUFS / True Peak ≤ −1,5 dBTP (Exportnorm).
+  Hinweise im Bericht lesen und Pegel/Anzahl korrigieren, bevor das Video veröffentlicht wird.
+- **Demo/Referenz:** `AudioDemo-Legacy` ↔ `AudioDemo-V1` (gleiche Bilder, 25,8 s, Adam-Sätze aus #29, 0 Credits); Workflow `aktion: demo`.
 
 ## Videos
 
@@ -219,6 +261,7 @@ Cloudbasiertes Produktionssystem für animierte TikTok-Erklärvideos (Nachrichte
 | `FrankfurtHeadlines` | `src/videos/frankfurt-2026-10-31/` | Folge 1 (Sicherung, unveröffentlicht): Demo, Nacht, internationale Schlagzeilen |
 | `FrankfurtShops` | `src/videos/frankfurt-2026-10-31-geschaefte/` | Folge 2 (veröffentlicht): Schadenskarte aller recherchierten Geschäfte; Daten in `data/shops.json` (Tests: `tests/shops.test.ts`) |
 | `FrankfurtNextDemo` | `src/videos/frankfurt-2026-11-04-naechste-demo/` | Folge 3: „Wann geht es weiter?“ – Termine 14./20./21.11., Polizei, Verbotsdebatte, Recht; Daten in `data/termine.json` (Tests: `tests/termine.test.ts`) |
+| `AudioDemo-Legacy` / `AudioDemo-V1` | `src/videos/audio-demo/` | **Audio-Engine-Demo** (nur Qualitätskontrolle, nicht veröffentlichen): identische Bilder aus #29 (Titel, Statistik/Diagramm, Kartenzoom, Übergänge, Outro), 25,8 s Adam aus vorhandenen #29-Sätzen (`npm run audio:demo-voice`, 0 Credits); Legacy = bisheriger Klang, V1 = Audio Engine V1; Workflow „Audio-Bibliothek“ `aktion: demo` |
 
 ## Formate (dauerhaft)
 
@@ -348,10 +391,11 @@ src/
   videos/<id>/  ein Ordner pro Video: script.json, voiceover.json, content.ts, scenes/, Komposition
   showcase/     Vorschau aller Bausteine (Platzhalter)
   Root.tsx      Registrierung aller Kompositionen
-public/         statische Dateien (voiceover/, sfx/)
+public/         statische Dateien (voiceover/, sfx/ – Audio Engine V1: sfx/earshot/, sfx/openverse/)
 voices/         Stimmvorlagen für Chatterbox (nur mit Lizenz, siehe voices/README.md)
 src/data/maps/  Stadtpläne aus OpenStreetMap (ODbL)
 voice-input/    hochgeladene Roh-Sprecherdateien (<video-id>.mp3|wav|m4a)
+audio-jobs/     Aufträge für den Workflow „Audio-Bibliothek (Audio Engine V1)“
 tests/          Unit-Tests (node --test)
 scripts/        Node-Skripte: render, verify, still, voice/*, audio/*
 references/     Quellen, Recherche, Lizenznachweise
@@ -367,6 +411,7 @@ output/         Renderings (nicht versioniert)
 4. Komposition in `src/Root.tsx` registrieren (mit `calculateMetadata`).
 5. Neues Video in `config/videos.json` und als Option im Workflow `video-produzieren.yml` eintragen.
 6. `npm run check`, `npm run still -- --comp <Id> --every 30`, Bilder ansehen (auch Frame 0 = TikTok-Vorschau).
+5b. Sounddesign mit Audio Engine V1 im Storyboard planen (8–16 Akzente, `audio.sensitive` bei sensiblen Themen), vor dem Render `npm run sfx:verify` + `npm run audio:qa -- --comp <Id>`.
 5a. Stimme immer mit Adam: Auftrag `{"video": "<Komposition>", "aktion": "hoerprobe"}` → anhören → `"aktion": "video"`.
 7. `npm run render -- <Id>` → Prüfbericht muss grün sein → GitHub-Workflow „Video produzieren (ElevenLabs Adam)“ (Artefakt `FrankfurtRed3_Folge<N>_…`).
 
@@ -382,6 +427,10 @@ npm run voice:setup-chatterbox && npm run voice:chatterbox -- --video frankfurt-
 npm run voice:setup-piper && npm run voice:piper -- --video frankfurt-2026-10-31
 node scripts/maps/build-osm-map.mjs --bbox 8.6700,50.1085,8.6915,50.1185 --out src/data/maps/frankfurt-innenstadt.json
 npm run voice:import -- --video frankfurt-2026-10-31 --file voice-input/sprecher.mp3
+npm run sfx:verify                            # Soundbibliothek V1 prüfen (Lizenzen, Pfade, Pegel, Altbestand)
+npm run audio:qa -- --comp AudioDemo-V1       # Stimme ↔ Effekte, Akzente, Lautheit (nur Ton)
+npm run sfx:setup && npm run sfx:earshot      # nur zum Erzeugen neuer Sounds (Earshot, fester Commit)
+npm run sfx:openverse -- --search             # CC0-Kandidaten (Import nur nach Freigabe: --import)
 ```
 
 In Cloud-Containern mit vorinstallierter Chrome Headless Shell wird diese automatisch gefunden
@@ -395,3 +444,5 @@ In Cloud-Containern mit vorinstallierter Chrome Headless Shell wird diese automa
 - Schriften: Montserrat, Inter – SIL Open Font License.
 - Stimme Adam: ElevenLabs-Standardstimme; kommerzielle Nutzung durch den bezahlten Tarif (Starter) abgedeckt.
 - Fallback-Stimme `de_DE-thorsten-high`: Datensatz Thorsten-Voice, CC0. Piper-Engine: GPL-3.0 (nur Werkzeug).
+- Audio Engine V1: Earshot (MIT, Commit 7a7f7c5) – gerenderte Sounds frei nutzbar ohne Namensnennung; Openverse-Aufnahmen nur CC0 mit Prüfung der
+  Originalseite. Nachweis je Datei in `references/audio-engine/manifest.json` / `LICENSES.md`.

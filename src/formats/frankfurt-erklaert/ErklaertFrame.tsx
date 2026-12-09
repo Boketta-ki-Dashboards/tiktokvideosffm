@@ -2,12 +2,14 @@ import React from 'react';
 import {AbsoluteFill, useVideoConfig} from 'remotion';
 import {linearTiming, type TransitionPresentation, TransitionSeries} from '@remotion/transitions';
 import {z} from 'zod';
-import {Sfx, SfxProvider} from '../../components/audio/Sfx';
+import {Ambience, Sfx, SfxProvider} from '../../components/audio/Sfx';
 import {MusicBed, Voiceover} from '../../components/audio/Voiceover';
 import {GrainOverlay} from '../../components/backgrounds/GrainOverlay';
 import {SafeAreaGuides} from '../../components/layout/SafeArea';
 import {TikTokSubtitles} from '../../components/subtitles/TikTokSubtitles';
+import {type AudioEngine, audioEngineForEpisode} from '../../lib/audio-engine';
 import type {VoiceoverManifest} from '../../lib/script-timing';
+import {type SfxV1Id, thinCuts} from '../../lib/sfx-v1';
 import type {SceneSpec, Timeline} from '../../lib/timeline';
 import type {Cues} from '../../videos/frankfurt-2026-10-31/cues';
 import {type BadgePlacement, FormatBadge} from './Branding';
@@ -36,6 +38,24 @@ export type ErklaertProps = {
 	showSafeArea: boolean;
 	voiceover: VoiceoverManifest;
 	timeline?: Timeline;
+};
+
+/**
+ * Ton einer Folge (Audio Engine). Ohne Angabe: fertige Folgen #01–#29 `legacy` (unverändert), jede neue Folge `v1`
+ * mit Standard-Sounddesign (weiche Schnitt-Akzente höchstens alle 8 s, Marken-Akzent beim Format-Badge, Abschluss-Akzent
+ * am Outro, Abo-Akzent auf „folgt“). Alle Werte deterministisch aus Timeline und Adam-Zeitstempeln.
+ */
+export type ErklaertAudio = {
+	/** Ausdrückliche Wahl; Standard laut `audioEngineForEpisode` (src/lib/audio-engine.ts). */
+	engine?: AudioEngine;
+	/** Sensibles Thema (Straftat, Gewalt, Gericht, Polizei, Abschiebung …): keine Riser, keine Menschenmengen, weichere Akzente. */
+	sensitive?: boolean;
+	/** Nur V1 – Schnitt-Akzente: `false` = keine; Standard Whoosh „soft“, Mindestabstand 8 s, Gipfel auf dem Schnitt. */
+	cuts?: false | {variant?: 'soft' | 'short' | 'sweep' | 'reverse' | 'cinematic'; minGapSec?: number; volume?: number};
+	/** Nur V1 – Marken-Akzente: `intro` Frame (Standard `badgeFrom`), `outro` am Outro-Schnitt, `follow` auf diesem Wort im Outro. `false` = aus. */
+	brand?: {intro?: number | false; outro?: boolean; follow?: string | false};
+	/** Nur V1 – Atmosphäre: von Szene `scene` bis einschließlich `toScene` (Standard: dieselbe Szene). */
+	ambience?: Array<{scene: string; toScene?: string; name: Extract<SfxV1Id, `atmo.${string}`>; volume?: number}>;
 };
 
 export type ErklaertEpisode = {
@@ -67,7 +87,12 @@ export type ErklaertEpisode = {
 	musicSrc?: string;
 	/** Ab #28: überlange Wörter in den Untertiteln automatisch verkleinern (`TikTokSubtitles.fitLongWords`); ohne Angabe wie bisher – fertige Folgen unverändert. */
 	subtitleFit?: boolean;
+	/** Audio Engine (ab #30): ohne Angabe #01–#29 `legacy`, neue Folgen `v1` (siehe `ErklaertAudio`). */
+	audio?: ErklaertAudio;
 };
+
+/** Engine einer Folge (für Tests, Prüfbögen und das Audio-QA-Skript). */
+export const erklaertAudioEngine = (ep: ErklaertEpisode): AudioEngine => audioEngineForEpisode(ep.episode, ep.audio?.engine);
 
 /** Timeline einer Kurzfolge – nie länger als 60 s (Formatgrenze, siehe ./timeline.ts). */
 export const erklaertTimeline = (ep: ErklaertEpisode, manifest: VoiceoverManifest, fps: number) => erklaertTimelineFor(ep.scenes, ep.script, manifest, fps, ep.maxSeconds, ep.edition ?? false);
@@ -81,9 +106,10 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 	const tl = timeline ?? erklaertTimeline(ep, voiceover, fps);
 	const sceneCues = tl.scenes.map((scene, i) => cuesForScene(scene.from, ep.scenes[i], ep.keywords[scene.id], voiceover, fps));
 	const outro = tl.scenes.find((s) => s.id === 'outro');
+	const engine = erklaertAudioEngine(ep);
 
 	return (
-		<SfxProvider enabled={sfx} master={sfxVolume}>
+		<SfxProvider enabled={sfx} master={sfxVolume} engine={engine} sensitive={ep.audio?.sensitive ?? false}>
 			<AbsoluteFill style={{backgroundColor: '#05071A'}}>
 				<TransitionSeries>
 					{tl.scenes.flatMap((scene, i) => {
@@ -108,11 +134,53 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 				{ep.sourceLine ? <SourceLine entries={resolveSourceLine(ep.sourceLine, voiceover, fps, {start: ep.badgeFrom ?? 0, end: tl.durationInFrames})} /> : null}
 				<Voiceover manifest={voiceover} volume={voiceVolume} />
 				{music ? <MusicBed src={ep.musicSrc ?? 'music/ambient-bed.mp3'} segments={voiceover.segments} volume={0.3} duckedVolume={0.09} /> : null}
-				{tl.scenes.slice(1).map((s) => (
-					<Sfx key={`cut-${s.id}`} name="whoosh" at={Math.max(0, s.cutFrame - 5)} volume={0.75} />
-				))}
+				{engine === 'legacy' ? (
+					tl.scenes.slice(1).map((s) => <Sfx key={`cut-${s.id}`} name="whoosh" at={Math.max(0, s.cutFrame - 5)} volume={0.75} />)
+				) : (
+					<ErklaertAudioV1 ep={ep} tl={tl} voiceover={voiceover} />
+				)}
 				{showSafeArea ? <SafeAreaGuides /> : null}
 			</AbsoluteFill>
 		</SfxProvider>
+	);
+};
+
+/**
+ * Standard-Sounddesign der Audio Engine V1 für Format B: wenige, bewusste Akzente statt eines Whooshs an jedem Schnitt.
+ * Szenen setzen ihre inhaltlichen Akzente selbst (`<Sfx>` neben der auslösenden Animation).
+ */
+const ErklaertAudioV1: React.FC<{ep: ErklaertEpisode; tl: Timeline; voiceover: VoiceoverManifest}> = ({ep, tl, voiceover}) => {
+	const {fps} = useVideoConfig();
+	const a = ep.audio ?? {};
+	const outroIndex = tl.scenes.findIndex((s) => s.id === 'outro');
+	const outro = outroIndex >= 0 ? tl.scenes[outroIndex] : undefined;
+	const brandOutro = Boolean(outro) && a.brand?.outro !== false;
+	const cutFrames = tl.scenes
+		.slice(1)
+		.filter((s) => !(brandOutro && s.id === 'outro'))
+		.map((s) => s.cutFrame);
+	const cuts = a.cuts === false ? [] : thinCuts(cutFrames, fps, a.cuts?.minGapSec ?? 8);
+	const intro = a.brand?.intro === false ? null : (a.brand?.intro ?? ep.badgeFrom ?? 0);
+	const followWord = a.brand?.follow === false ? null : (a.brand?.follow ?? 'folgt');
+	// Wort-Cue direkt aus den Adam-Zeitstempeln (unabhängig von den Schlüsselwörtern der Szene)
+	const followAt = outro && followWord ? cuesForScene(outro.from, ep.scenes[outroIndex], [followWord], voiceover, fps).words?.[followWord] : undefined;
+	return (
+		<>
+			{intro === null ? null : <Sfx name="brand" variant="intro" at={intro} />}
+			{cuts.map((f) => (
+				<Sfx key={`cut-${f}`} name="whoosh" variant={a.cuts ? (a.cuts.variant ?? 'soft') : 'soft'} at={f} volume={a.cuts ? (a.cuts.volume ?? 1) : 1} />
+			))}
+			{brandOutro && outro ? <Sfx name="brand" variant="outro" at={outro.cutFrame} /> : null}
+			{outro && followAt !== undefined ? <Sfx name="brand" variant="follow" at={outro.from + followAt} /> : null}
+			{(a.ambience ?? []).map((amb) => {
+				const first = tl.scenes.find((s) => s.id === amb.scene);
+				const last = tl.scenes.find((s) => s.id === (amb.toScene ?? amb.scene));
+				if (!first || !last) {
+					throw new Error(`audio.ambience: unbekannte Szene „${amb.scene}“/„${amb.toScene}“`);
+				}
+
+				return <Ambience key={`atmo-${amb.scene}`} name={amb.name} from={first.from} durationInFrames={last.from + last.durationInFrames - first.from} volume={amb.volume} />;
+			})}
+		</>
 	);
 };

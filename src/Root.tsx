@@ -1,6 +1,14 @@
 import React from 'react';
 import {Composition, Folder, Still} from 'remotion';
 import {VIDEO} from './theme/tokens';
+import {
+	AudioDemoLegacy,
+	AudioDemoV1,
+	audioDemoDefaultProps,
+	audioDemoSchema,
+	calculateAudioDemoLegacyMetadata,
+	calculateAudioDemoV1Metadata,
+} from './videos/audio-demo/AudioDemo';
 import {ComponentShowcase, SHOWCASE_DURATION} from './showcase/ComponentShowcase';
 import {
 	calculateFrankfurtMetadata,
@@ -936,6 +944,31 @@ export const RemotionRoot: React.FC = () => {
 					height={VIDEO.height}
 					fps={VIDEO.fps}
 					durationInFrames={SHOWCASE_DURATION}
+				/>
+			</Folder>
+			{/* FrankfurtRedNews Audio Engine V1 – Vergleichs-Demo (gleiche Bilder aus #29, Sprachausschnitte aus #29, nicht zur Veröffentlichung) */}
+			<Folder name="AudioEngine">
+				<Composition
+					id="AudioDemo-Legacy"
+					component={AudioDemoLegacy}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={900}
+					schema={audioDemoSchema}
+					defaultProps={audioDemoDefaultProps}
+					calculateMetadata={calculateAudioDemoLegacyMetadata}
+				/>
+				<Composition
+					id="AudioDemo-V1"
+					component={AudioDemoV1}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={900}
+					schema={audioDemoSchema}
+					defaultProps={audioDemoDefaultProps}
+					calculateMetadata={calculateAudioDemoV1Metadata}
 				/>
 			</Folder>
 		</>

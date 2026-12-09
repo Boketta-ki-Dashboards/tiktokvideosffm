@@ -259,6 +259,12 @@ jobs:
         if: steps.job.outputs.aktion == 'video'
         run: npm run check
 
+      # Audio Engine V1: alle Sounds liegen fertig im Repository (kein Earshot, kein Openverse, kein Netz nötig).
+      # Prüft Lizenzen, Pfade, Prüfsummen, Pegel und dass die bisherige Effektbibliothek unverändert ist.
+      - name: Soundbibliothek prüfen (Audio Engine V1)
+        if: steps.job.outputs.aktion == 'video'
+        run: node scripts/audio/verify-sfx.mjs
+
       - name: Video rendern (H.264, 1080×1920, 30 fps)
         if: steps.job.outputs.aktion == 'video'
         run: |
@@ -323,6 +329,18 @@ jobs:
           MAXP=$(jq -r --arg v "${{ steps.job.outputs.video }}" '.[$v].maxPauseMs // empty' config/videos.json)
           if [ -n "$MAXP" ]; then node scripts/voice/check-pauses.mjs --video "${{ steps.job.outputs.video_id }}" --max "$MAXP"; fi
 
+      # Audio Engine V1 (additiv, blockiert nicht): Stimme und Effekte als getrennte Tonspuren (nur Ton, keine Bilder) +
+      # Mix aus dem fertigen MP4 → Abstand Effekte ↔ Stimme, Akzentdichte, Häufungen, Lautheit, True Peak.
+      # Bericht *_AUDIO_QA.md im Video-Artefakt und in der Zusammenfassung.
+      - name: Audio-QA (Stimme ↔ Effekte, Akzente, Lautheit)
+        if: steps.job.outputs.aktion == 'video'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          node scripts/audio/audio-qa.mjs --comp "${{ steps.job.outputs.video }}" \
+            --video "output/${{ steps.job.outputs.out }}.mp4" --out "output/audio-qa"
+          cp output/audio-qa/audio-qa.md "output/${{ steps.job.outputs.out }}_AUDIO_QA.md"
+
       # Ton-Referenz für den Identitätsvergleich: nur die Tonspur der Vergleichs-Komposition (schnell, keine Bilder)
       - name: Original-Tonspur zum Vergleich rendern
         if: steps.job.outputs.aktion == 'video' && steps.job.outputs.vergleich != ''
@@ -383,6 +401,7 @@ jobs:
             output/*_QUELLENBERICHT.md
             output/*_PRODUKTIONSBERICHT.md
             output/*_TIKTOK_TEXT.md
+            output/*_AUDIO_QA.md
             ${{ steps.stills.outputs.file != '' && format('output/{0}', steps.stills.outputs.file) || 'output/__keine_infografik__' }}
             output/${{ steps.job.outputs.out }}.report.json
           if-no-files-found: error
