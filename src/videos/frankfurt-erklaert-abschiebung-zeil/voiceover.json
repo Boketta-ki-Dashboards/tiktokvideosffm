@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-abschiebung-zeil",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-abschiebung-zeil/voiceover-adam.mp3",
-	"durationMs": 66277,
+	"durationMs": 67437,
 	"segments": [
 		{
 			"id": "hook1",
@@ -19,86 +19,86 @@
 		},
 		{
 			"id": "e2",
-			"startMs": 5829,
-			"endMs": 7483,
+			"startMs": 5959,
+			"endMs": 7613,
 			"hash": "4b9fd4428c4c26daa108"
 		},
 		{
 			"id": "d1",
-			"startMs": 7543,
-			"endMs": 11612,
+			"startMs": 7763,
+			"endMs": 11832,
 			"hash": "74852b500b4fa03ff688"
 		},
 		{
 			"id": "d2",
-			"startMs": 11652,
-			"endMs": 17277,
+			"startMs": 12002,
+			"endMs": 17627,
 			"hash": "c2c18be71855cc18ee1d"
 		},
 		{
 			"id": "v1",
-			"startMs": 17337,
-			"endMs": 21000,
+			"startMs": 17737,
+			"endMs": 21400,
 			"hash": "8b3fbb8f9a773e224c5e"
 		},
 		{
 			"id": "v2",
-			"startMs": 21040,
-			"endMs": 24413,
+			"startMs": 21540,
+			"endMs": 24913,
 			"hash": "5a2b0fd6a5992a63a4f5"
 		},
 		{
 			"id": "v3",
-			"startMs": 24453,
-			"endMs": 26514,
+			"startMs": 25003,
+			"endMs": 27064,
 			"hash": "6b4f6944561ca2a0fd7c"
 		},
 		{
 			"id": "n1",
-			"startMs": 26574,
-			"endMs": 33292,
+			"startMs": 27284,
+			"endMs": 34002,
 			"hash": "17c31dde6fdd095ef632"
 		},
 		{
 			"id": "n2",
-			"startMs": 33342,
-			"endMs": 38934,
+			"startMs": 34142,
+			"endMs": 39734,
 			"hash": "b16dab46d1e4fb2bf0b9"
 		},
 		{
 			"id": "n3",
-			"startMs": 38984,
-			"endMs": 43788,
+			"startMs": 39874,
+			"endMs": 44678,
 			"hash": "5b20233f179e39d17512"
 		},
 		{
 			"id": "p1",
-			"startMs": 43848,
-			"endMs": 47639,
+			"startMs": 44758,
+			"endMs": 48549,
 			"hash": "4ba69bb16a5c3f7cfc09"
 		},
 		{
 			"id": "p2",
-			"startMs": 47679,
-			"endMs": 53815,
+			"startMs": 48619,
+			"endMs": 54755,
 			"hash": "5f7e6cd019c211ceaf74"
 		},
 		{
 			"id": "o1",
-			"startMs": 53875,
-			"endMs": 56760,
+			"startMs": 54915,
+			"endMs": 57800,
 			"hash": "365dc60632af50bf4025"
 		},
 		{
 			"id": "o2",
-			"startMs": 56800,
-			"endMs": 60091,
+			"startMs": 57890,
+			"endMs": 61181,
 			"hash": "7b64ddf0d910449c1c94"
 		},
 		{
 			"id": "cta",
-			"startMs": 60151,
-			"endMs": 66277,
+			"startMs": 61311,
+			"endMs": 67437,
 			"hash": "e25873b556781c3fcc5e"
 		}
 	],
@@ -196,1085 +196,1085 @@
 		},
 		{
 			"text": " Doch",
-			"startMs": 5829,
-			"endMs": 6050,
-			"timestampMs": 5940,
+			"startMs": 5959,
+			"endMs": 6180,
+			"timestampMs": 6070,
 			"confidence": 1
 		},
 		{
 			"text": " was",
-			"startMs": 6073,
-			"endMs": 6166,
-			"timestampMs": 6120,
+			"startMs": 6203,
+			"endMs": 6296,
+			"timestampMs": 6250,
 			"confidence": 1
 		},
 		{
 			"text": " wird",
-			"startMs": 6201,
-			"endMs": 6317,
-			"timestampMs": 6259,
+			"startMs": 6331,
+			"endMs": 6447,
+			"timestampMs": 6389,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 6363,
-			"endMs": 6433,
-			"timestampMs": 6398,
+			"startMs": 6493,
+			"endMs": 6563,
+			"timestampMs": 6528,
 			"confidence": 1
 		},
 		{
 			"text": " dem",
-			"startMs": 6468,
-			"endMs": 6560,
-			"timestampMs": 6514,
+			"startMs": 6598,
+			"endMs": 6690,
+			"timestampMs": 6644,
 			"confidence": 1
 		},
 		{
 			"text": " Strafverfahren?",
-			"startMs": 6595,
-			"endMs": 7483,
-			"timestampMs": 7141,
+			"startMs": 6725,
+			"endMs": 7613,
+			"timestampMs": 7271,
 			"confidence": 1
 		},
 		{
 			"text": " Am",
-			"startMs": 7543,
-			"endMs": 7671,
-			"timestampMs": 7607,
+			"startMs": 7763,
+			"endMs": 7891,
+			"timestampMs": 7827,
 			"confidence": 1
 		},
 		{
 			"text": " 4.",
-			"startMs": 7717,
-			"endMs": 7926,
-			"timestampMs": 7822,
+			"startMs": 7937,
+			"endMs": 8146,
+			"timestampMs": 8042,
 			"confidence": 1
 		},
 		{
 			"text": " Dezember",
-			"startMs": 7961,
-			"endMs": 8344,
-			"timestampMs": 8153,
+			"startMs": 8181,
+			"endMs": 8564,
+			"timestampMs": 8373,
 			"confidence": 1
 		},
 		{
 			"text": " wurde",
-			"startMs": 8379,
-			"endMs": 8588,
-			"timestampMs": 8484,
+			"startMs": 8599,
+			"endMs": 8808,
+			"timestampMs": 8704,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 8623,
-			"endMs": 8716,
-			"timestampMs": 8670,
+			"startMs": 8843,
+			"endMs": 8936,
+			"timestampMs": 8890,
 			"confidence": 1
 		},
 		{
 			"text": " Mann",
-			"startMs": 8762,
-			"endMs": 8901,
-			"timestampMs": 8832,
+			"startMs": 8982,
+			"endMs": 9121,
+			"timestampMs": 9052,
 			"confidence": 1
 		},
 		{
 			"text": " vom",
-			"startMs": 8948,
-			"endMs": 9064,
-			"timestampMs": 9006,
+			"startMs": 9168,
+			"endMs": 9284,
+			"timestampMs": 9226,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurter",
-			"startMs": 9110,
-			"endMs": 9470,
-			"timestampMs": 9290,
+			"startMs": 9330,
+			"endMs": 9690,
+			"timestampMs": 9510,
 			"confidence": 1
 		},
 		{
 			"text": " Flughafen",
-			"startMs": 9505,
-			"endMs": 9981,
-			"timestampMs": 9743,
+			"startMs": 9725,
+			"endMs": 10201,
+			"timestampMs": 9963,
 			"confidence": 1
 		},
 		{
 			"text": " nach",
-			"startMs": 10016,
-			"endMs": 10144,
-			"timestampMs": 10080,
+			"startMs": 10236,
+			"endMs": 10364,
+			"timestampMs": 10300,
 			"confidence": 1
 		},
 		{
 			"text": " Tunesien",
-			"startMs": 10167,
-			"endMs": 10701,
-			"timestampMs": 10434,
+			"startMs": 10387,
+			"endMs": 10921,
+			"timestampMs": 10654,
 			"confidence": 1
 		},
 		{
 			"text": " abgeschoben.",
-			"startMs": 10771,
-			"endMs": 11612,
-			"timestampMs": 11270,
+			"startMs": 10991,
+			"endMs": 11832,
+			"timestampMs": 11490,
 			"confidence": 1
 		},
 		{
 			"text": " Drei",
-			"startMs": 11652,
-			"endMs": 11919,
-			"timestampMs": 11786,
+			"startMs": 12002,
+			"endMs": 12269,
+			"timestampMs": 12136,
 			"confidence": 1
 		},
 		{
 			"text": " Tage",
-			"startMs": 11977,
-			"endMs": 12198,
-			"timestampMs": 12088,
+			"startMs": 12327,
+			"endMs": 12548,
+			"timestampMs": 12438,
 			"confidence": 1
 		},
 		{
 			"text": " später",
-			"startMs": 12221,
-			"endMs": 12616,
-			"timestampMs": 12419,
+			"startMs": 12571,
+			"endMs": 12966,
+			"timestampMs": 12769,
 			"confidence": 1
 		},
 		{
 			"text": " meldete",
-			"startMs": 12674,
-			"endMs": 13010,
-			"timestampMs": 12842,
+			"startMs": 13024,
+			"endMs": 13360,
+			"timestampMs": 13192,
 			"confidence": 1
 		},
 		{
 			"text": " das",
-			"startMs": 13045,
-			"endMs": 13161,
-			"timestampMs": 13103,
+			"startMs": 13395,
+			"endMs": 13511,
+			"timestampMs": 13453,
 			"confidence": 1
 		},
 		{
 			"text": " Innenministerium",
-			"startMs": 13231,
-			"endMs": 14009,
-			"timestampMs": 13620,
+			"startMs": 13581,
+			"endMs": 14359,
+			"timestampMs": 13970,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 14055,
-			"endMs": 14125,
-			"timestampMs": 14090,
+			"startMs": 14405,
+			"endMs": 14475,
+			"timestampMs": 14440,
 			"confidence": 1
 		},
 		{
 			"text": " erste",
-			"startMs": 14195,
-			"endMs": 14485,
-			"timestampMs": 14340,
+			"startMs": 14545,
+			"endMs": 14835,
+			"timestampMs": 14690,
 			"confidence": 1
 		},
 		{
 			"text": " Abschiebung",
-			"startMs": 14543,
-			"endMs": 15100,
-			"timestampMs": 14822,
+			"startMs": 14893,
+			"endMs": 15450,
+			"timestampMs": 15172,
 			"confidence": 1
 		},
 		{
 			"text": " im",
-			"startMs": 15274,
-			"endMs": 15390,
-			"timestampMs": 15332,
+			"startMs": 15624,
+			"endMs": 15740,
+			"timestampMs": 15682,
 			"confidence": 1
 		},
 		{
 			"text": " Zusammenhang",
-			"startMs": 15448,
-			"endMs": 15983,
-			"timestampMs": 15716,
+			"startMs": 15798,
+			"endMs": 16333,
+			"timestampMs": 16066,
 			"confidence": 1
 		},
 		{
 			"text": " mit",
-			"startMs": 16029,
-			"endMs": 16122,
-			"timestampMs": 16076,
+			"startMs": 16379,
+			"endMs": 16472,
+			"timestampMs": 16426,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 16145,
-			"endMs": 16250,
-			"timestampMs": 16198,
+			"startMs": 16495,
+			"endMs": 16600,
+			"timestampMs": 16548,
 			"confidence": 1
 		},
 		{
 			"text": " Ausschreitungen.",
-			"startMs": 16331,
-			"endMs": 17277,
-			"timestampMs": 16941,
+			"startMs": 16681,
+			"endMs": 17627,
+			"timestampMs": 17291,
 			"confidence": 1
 		},
 		{
 			"text": " Ermittelt",
-			"startMs": 17337,
-			"endMs": 17720,
-			"timestampMs": 17529,
+			"startMs": 17737,
+			"endMs": 18120,
+			"timestampMs": 17929,
 			"confidence": 1
 		},
 		{
 			"text": " wurde",
-			"startMs": 17755,
-			"endMs": 17941,
-			"timestampMs": 17848,
+			"startMs": 18155,
+			"endMs": 18341,
+			"timestampMs": 18248,
 			"confidence": 1
 		},
 		{
 			"text": " unter",
-			"startMs": 18010,
-			"endMs": 18196,
-			"timestampMs": 18103,
+			"startMs": 18410,
+			"endMs": 18596,
+			"timestampMs": 18503,
 			"confidence": 1
 		},
 		{
 			"text": " anderem",
-			"startMs": 18254,
-			"endMs": 18672,
-			"timestampMs": 18463,
+			"startMs": 18654,
+			"endMs": 19072,
+			"timestampMs": 18863,
 			"confidence": 1
 		},
 		{
 			"text": " wegen",
-			"startMs": 18742,
-			"endMs": 18962,
-			"timestampMs": 18852,
+			"startMs": 19142,
+			"endMs": 19362,
+			"timestampMs": 19252,
 			"confidence": 1
 		},
 		{
 			"text": " besonders",
-			"startMs": 18997,
-			"endMs": 19392,
-			"timestampMs": 19195,
-			"confidence": 1
-		},
-		{
-			"text": " schweren",
-			"startMs": 19415,
-			"endMs": 19775,
+			"startMs": 19397,
+			"endMs": 19792,
 			"timestampMs": 19595,
 			"confidence": 1
 		},
 		{
+			"text": " schweren",
+			"startMs": 19815,
+			"endMs": 20175,
+			"timestampMs": 19995,
+			"confidence": 1
+		},
+		{
 			"text": " Landfriedensbruchs.",
-			"startMs": 19845,
-			"endMs": 21000,
-			"timestampMs": 20472,
+			"startMs": 20245,
+			"endMs": 21400,
+			"timestampMs": 20872,
 			"confidence": 1
 		},
 		{
 			"text": " Der",
-			"startMs": 21040,
-			"endMs": 21203,
-			"timestampMs": 21122,
+			"startMs": 21540,
+			"endMs": 21703,
+			"timestampMs": 21622,
 			"confidence": 1
 		},
 		{
 			"text": " Hessische",
-			"startMs": 21226,
-			"endMs": 21504,
-			"timestampMs": 21365,
+			"startMs": 21726,
+			"endMs": 22004,
+			"timestampMs": 21865,
 			"confidence": 1
 		},
 		{
 			"text": " Rundfunk",
-			"startMs": 21539,
-			"endMs": 21946,
-			"timestampMs": 21743,
+			"startMs": 22039,
+			"endMs": 22446,
+			"timestampMs": 22243,
 			"confidence": 1
 		},
 		{
 			"text": " nennt",
-			"startMs": 21992,
-			"endMs": 22143,
-			"timestampMs": 22068,
+			"startMs": 22492,
+			"endMs": 22643,
+			"timestampMs": 22568,
 			"confidence": 1
 		},
 		{
 			"text": " außerdem",
-			"startMs": 22189,
-			"endMs": 22584,
-			"timestampMs": 22387,
+			"startMs": 22689,
+			"endMs": 23084,
+			"timestampMs": 22887,
 			"confidence": 1
 		},
 		{
 			"text": " Beleidigung",
-			"startMs": 22631,
-			"endMs": 23223,
-			"timestampMs": 22927,
+			"startMs": 23131,
+			"endMs": 23723,
+			"timestampMs": 23427,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 23304,
-			"endMs": 23397,
-			"timestampMs": 23351,
+			"startMs": 23804,
+			"endMs": 23897,
+			"timestampMs": 23851,
 			"confidence": 1
 		},
 		{
 			"text": " Körperverletzung.",
-			"startMs": 23455,
-			"endMs": 24413,
-			"timestampMs": 24059,
+			"startMs": 23955,
+			"endMs": 24913,
+			"timestampMs": 24559,
 			"confidence": 1
 		},
 		{
 			"text": " Verurteilt",
-			"startMs": 24453,
-			"endMs": 25068,
-			"timestampMs": 24761,
+			"startMs": 25003,
+			"endMs": 25618,
+			"timestampMs": 25311,
 			"confidence": 1
 		},
 		{
 			"text": " war",
-			"startMs": 25138,
-			"endMs": 25266,
-			"timestampMs": 25202,
+			"startMs": 25688,
+			"endMs": 25816,
+			"timestampMs": 25752,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 25301,
-			"endMs": 25370,
-			"timestampMs": 25336,
+			"startMs": 25851,
+			"endMs": 25920,
+			"timestampMs": 25886,
 			"confidence": 1
 		},
 		{
 			"text": " Mann",
-			"startMs": 25417,
-			"endMs": 25602,
-			"timestampMs": 25510,
+			"startMs": 25967,
+			"endMs": 26152,
+			"timestampMs": 26060,
 			"confidence": 1
 		},
 		{
 			"text": " demnach",
-			"startMs": 25684,
-			"endMs": 26032,
-			"timestampMs": 25858,
+			"startMs": 26234,
+			"endMs": 26582,
+			"timestampMs": 26408,
 			"confidence": 1
 		},
 		{
 			"text": " nicht.",
-			"startMs": 26090,
-			"endMs": 26514,
-			"timestampMs": 26386,
+			"startMs": 26640,
+			"endMs": 27064,
+			"timestampMs": 26936,
 			"confidence": 1
 		},
 		{
 			"text": " Der",
-			"startMs": 26574,
-			"endMs": 26725,
-			"timestampMs": 26650,
+			"startMs": 27284,
+			"endMs": 27435,
+			"timestampMs": 27360,
 			"confidence": 1
 		},
 		{
 			"text": " Wiesbadener",
-			"startMs": 26760,
-			"endMs": 27282,
-			"timestampMs": 27021,
+			"startMs": 27470,
+			"endMs": 27992,
+			"timestampMs": 27731,
 			"confidence": 1
 		},
 		{
 			"text": " Kurier",
-			"startMs": 27329,
-			"endMs": 27700,
-			"timestampMs": 27515,
+			"startMs": 28039,
+			"endMs": 28410,
+			"timestampMs": 28225,
 			"confidence": 1
 		},
 		{
 			"text": " berichtet",
-			"startMs": 27747,
-			"endMs": 28083,
-			"timestampMs": 27915,
+			"startMs": 28457,
+			"endMs": 28793,
+			"timestampMs": 28625,
 			"confidence": 1
 		},
 		{
 			"text": " am",
-			"startMs": 28130,
-			"endMs": 28188,
-			"timestampMs": 28159,
+			"startMs": 28840,
+			"endMs": 28898,
+			"timestampMs": 28869,
 			"confidence": 1
 		},
 		{
 			"text": " 9.",
-			"startMs": 28246,
-			"endMs": 28594,
-			"timestampMs": 28420,
+			"startMs": 28956,
+			"endMs": 29304,
+			"timestampMs": 29130,
 			"confidence": 1
 		},
 		{
 			"text": " Dezember",
-			"startMs": 28641,
-			"endMs": 29117,
-			"timestampMs": 28879,
+			"startMs": 29351,
+			"endMs": 29827,
+			"timestampMs": 29589,
 			"confidence": 1
 		},
 		{
 			"text": " unter",
-			"startMs": 29349,
-			"endMs": 29569,
-			"timestampMs": 29459,
+			"startMs": 30059,
+			"endMs": 30279,
+			"timestampMs": 30169,
 			"confidence": 1
 		},
 		{
 			"text": " Berufung",
-			"startMs": 29604,
-			"endMs": 30034,
-			"timestampMs": 29819,
+			"startMs": 30314,
+			"endMs": 30744,
+			"timestampMs": 30529,
 			"confidence": 1
 		},
 		{
 			"text": " auf",
-			"startMs": 30092,
-			"endMs": 30185,
-			"timestampMs": 30139,
+			"startMs": 30802,
+			"endMs": 30895,
+			"timestampMs": 30849,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 30231,
-			"endMs": 30301,
-			"timestampMs": 30266,
+			"startMs": 30941,
+			"endMs": 31011,
+			"timestampMs": 30976,
 			"confidence": 1
 		},
 		{
 			"text": " Staatsanwaltschaft:",
-			"startMs": 30336,
-			"endMs": 31473,
-			"timestampMs": 30905,
+			"startMs": 31046,
+			"endMs": 32183,
+			"timestampMs": 31615,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 31614,
-			"endMs": 31707,
-			"timestampMs": 31661,
+			"startMs": 32324,
+			"endMs": 32417,
+			"timestampMs": 32371,
 			"confidence": 1
 		},
 		{
 			"text": " Ermittlungen",
-			"startMs": 31742,
-			"endMs": 32230,
-			"timestampMs": 31986,
+			"startMs": 32452,
+			"endMs": 32940,
+			"timestampMs": 32696,
 			"confidence": 1
 		},
 		{
 			"text": " wurden",
-			"startMs": 32276,
-			"endMs": 32485,
-			"timestampMs": 32381,
+			"startMs": 32986,
+			"endMs": 33195,
+			"timestampMs": 33091,
 			"confidence": 1
 		},
 		{
 			"text": " eingestellt.",
-			"startMs": 32555,
-			"endMs": 33292,
-			"timestampMs": 33008,
+			"startMs": 33265,
+			"endMs": 34002,
+			"timestampMs": 33718,
 			"confidence": 1
 		},
 		{
 			"text": " Nach",
-			"startMs": 33342,
-			"endMs": 33551,
-			"timestampMs": 33447,
+			"startMs": 34142,
+			"endMs": 34351,
+			"timestampMs": 34247,
 			"confidence": 1
 		},
 		{
 			"text": " einer",
-			"startMs": 33597,
-			"endMs": 33760,
-			"timestampMs": 33679,
+			"startMs": 34397,
+			"endMs": 34560,
+			"timestampMs": 34479,
 			"confidence": 1
 		},
 		{
 			"text": " Abschiebung",
-			"startMs": 33783,
-			"endMs": 34340,
-			"timestampMs": 34062,
+			"startMs": 34583,
+			"endMs": 35140,
+			"timestampMs": 34862,
 			"confidence": 1
 		},
 		{
 			"text": " kann",
-			"startMs": 34399,
-			"endMs": 34549,
-			"timestampMs": 34474,
+			"startMs": 35199,
+			"endMs": 35349,
+			"timestampMs": 35274,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 34573,
-			"endMs": 34642,
-			"timestampMs": 34608,
+			"startMs": 35373,
+			"endMs": 35442,
+			"timestampMs": 35408,
 			"confidence": 1
 		},
 		{
 			"text": " Staatsanwaltschaft",
-			"startMs": 34689,
-			"endMs": 35525,
-			"timestampMs": 35107,
+			"startMs": 35489,
+			"endMs": 36325,
+			"timestampMs": 35907,
 			"confidence": 1
 		},
 		{
 			"text": " laut",
-			"startMs": 35594,
-			"endMs": 35803,
-			"timestampMs": 35699,
+			"startMs": 36394,
+			"endMs": 36603,
+			"timestampMs": 36499,
 			"confidence": 1
 		},
 		{
 			"text": " Gesetz",
-			"startMs": 35861,
-			"endMs": 36186,
-			"timestampMs": 36024,
+			"startMs": 36661,
+			"endMs": 36986,
+			"timestampMs": 36824,
 			"confidence": 1
 		},
 		{
 			"text": " auf",
-			"startMs": 36233,
-			"endMs": 36303,
-			"timestampMs": 36268,
+			"startMs": 37033,
+			"endMs": 37103,
+			"timestampMs": 37068,
 			"confidence": 1
 		},
 		{
 			"text": " eine",
-			"startMs": 36372,
-			"endMs": 36523,
-			"timestampMs": 36448,
+			"startMs": 37172,
+			"endMs": 37323,
+			"timestampMs": 37248,
 			"confidence": 1
 		},
 		{
 			"text": " Anklage",
-			"startMs": 36581,
-			"endMs": 37162,
-			"timestampMs": 36872,
+			"startMs": 37381,
+			"endMs": 37962,
+			"timestampMs": 37672,
 			"confidence": 1
 		},
 		{
 			"text": " verzichten –",
-			"startMs": 37197,
-			"endMs": 37836,
-			"timestampMs": 37517,
+			"startMs": 37997,
+			"endMs": 38636,
+			"timestampMs": 38317,
 			"confidence": 1
 		},
 		{
 			"text": " muss",
-			"startMs": 37976,
-			"endMs": 38127,
-			"timestampMs": 38052,
+			"startMs": 38776,
+			"endMs": 38927,
+			"timestampMs": 38852,
 			"confidence": 1
 		},
 		{
 			"text": " es",
-			"startMs": 38162,
-			"endMs": 38220,
-			"timestampMs": 38191,
+			"startMs": 38962,
+			"endMs": 39020,
+			"timestampMs": 38991,
 			"confidence": 1
 		},
 		{
 			"text": " aber",
-			"startMs": 38278,
-			"endMs": 38429,
-			"timestampMs": 38354,
+			"startMs": 39078,
+			"endMs": 39229,
+			"timestampMs": 39154,
 			"confidence": 1
 		},
 		{
 			"text": " nicht.",
-			"startMs": 38464,
-			"endMs": 38934,
-			"timestampMs": 38801,
+			"startMs": 39264,
+			"endMs": 39734,
+			"timestampMs": 39601,
 			"confidence": 1
 		},
 		{
 			"text": " Wichtig:",
-			"startMs": 38984,
-			"endMs": 39530,
-			"timestampMs": 39257,
+			"startMs": 39874,
+			"endMs": 40420,
+			"timestampMs": 40147,
 			"confidence": 1
 		},
 		{
 			"text": " Eine",
-			"startMs": 39717,
-			"endMs": 39891,
-			"timestampMs": 39804,
+			"startMs": 40607,
+			"endMs": 40781,
+			"timestampMs": 40694,
 			"confidence": 1
 		},
 		{
 			"text": " Abschiebung",
-			"startMs": 39937,
-			"endMs": 40460,
-			"timestampMs": 40199,
+			"startMs": 40827,
+			"endMs": 41350,
+			"timestampMs": 41089,
 			"confidence": 1
 		},
 		{
 			"text": " ist",
-			"startMs": 40518,
-			"endMs": 40599,
-			"timestampMs": 40559,
+			"startMs": 41408,
+			"endMs": 41489,
+			"timestampMs": 41449,
 			"confidence": 1
 		},
 		{
 			"text": " kein",
-			"startMs": 40646,
-			"endMs": 40785,
-			"timestampMs": 40716,
+			"startMs": 41536,
+			"endMs": 41675,
+			"timestampMs": 41606,
 			"confidence": 1
 		},
 		{
 			"text": " Strafurteil –",
-			"startMs": 40820,
-			"endMs": 41877,
-			"timestampMs": 41349,
+			"startMs": 41710,
+			"endMs": 42767,
+			"timestampMs": 42239,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 42017,
-			"endMs": 42122,
-			"timestampMs": 42070,
+			"startMs": 42907,
+			"endMs": 43012,
+			"timestampMs": 42960,
 			"confidence": 1
 		},
 		{
 			"text": " eine",
-			"startMs": 42157,
-			"endMs": 42273,
-			"timestampMs": 42215,
+			"startMs": 43047,
+			"endMs": 43163,
+			"timestampMs": 43105,
 			"confidence": 1
 		},
 		{
 			"text": " Einstellung",
-			"startMs": 42319,
-			"endMs": 42749,
-			"timestampMs": 42534,
+			"startMs": 43209,
+			"endMs": 43639,
+			"timestampMs": 43424,
 			"confidence": 1
 		},
 		{
 			"text": " kein",
-			"startMs": 42795,
-			"endMs": 42934,
-			"timestampMs": 42865,
+			"startMs": 43685,
+			"endMs": 43824,
+			"timestampMs": 43755,
 			"confidence": 1
 		},
 		{
 			"text": " Freispruch.",
-			"startMs": 42992,
-			"endMs": 43788,
-			"timestampMs": 43556,
+			"startMs": 43882,
+			"endMs": 44678,
+			"timestampMs": 44446,
 			"confidence": 1
 		},
 		{
 			"text": " Innenminister",
-			"startMs": 43848,
-			"endMs": 44452,
-			"timestampMs": 44150,
+			"startMs": 44758,
+			"endMs": 45362,
+			"timestampMs": 45060,
 			"confidence": 1
 		},
 		{
 			"text": " Poseck",
-			"startMs": 44498,
-			"endMs": 44812,
-			"timestampMs": 44655,
+			"startMs": 45408,
+			"endMs": 45722,
+			"timestampMs": 45565,
 			"confidence": 1
 		},
 		{
 			"text": " will",
-			"startMs": 44858,
-			"endMs": 44986,
-			"timestampMs": 44922,
+			"startMs": 45768,
+			"endMs": 45896,
+			"timestampMs": 45832,
 			"confidence": 1
 		},
 		{
 			"text": " weitere",
-			"startMs": 45032,
-			"endMs": 45369,
-			"timestampMs": 45201,
+			"startMs": 45942,
+			"endMs": 46279,
+			"timestampMs": 46111,
 			"confidence": 1
 		},
 		{
 			"text": " rechtliche",
-			"startMs": 45427,
-			"endMs": 45764,
-			"timestampMs": 45596,
+			"startMs": 46337,
+			"endMs": 46674,
+			"timestampMs": 46506,
 			"confidence": 1
 		},
 		{
 			"text": " Möglichkeiten",
-			"startMs": 45798,
-			"endMs": 46367,
-			"timestampMs": 46083,
+			"startMs": 46708,
+			"endMs": 47277,
+			"timestampMs": 46993,
 			"confidence": 1
 		},
 		{
 			"text": " für",
-			"startMs": 46414,
-			"endMs": 46518,
-			"timestampMs": 46466,
+			"startMs": 47324,
+			"endMs": 47428,
+			"timestampMs": 47376,
 			"confidence": 1
 		},
 		{
 			"text": " Abschiebungen",
-			"startMs": 46553,
-			"endMs": 47064,
-			"timestampMs": 46809,
+			"startMs": 47463,
+			"endMs": 47974,
+			"timestampMs": 47719,
 			"confidence": 1
 		},
 		{
 			"text": " nutzen.",
-			"startMs": 47099,
-			"endMs": 47639,
-			"timestampMs": 47517,
+			"startMs": 48009,
+			"endMs": 48549,
+			"timestampMs": 48427,
 			"confidence": 1
 		},
 		{
 			"text": " Der",
-			"startMs": 47679,
-			"endMs": 47842,
-			"timestampMs": 47761,
+			"startMs": 48619,
+			"endMs": 48782,
+			"timestampMs": 48701,
 			"confidence": 1
 		},
 		{
 			"text": " Flüchtlingsrat",
-			"startMs": 47876,
-			"endMs": 48503,
-			"timestampMs": 48190,
+			"startMs": 48816,
+			"endMs": 49443,
+			"timestampMs": 49130,
 			"confidence": 1
 		},
 		{
 			"text": " kritisiert",
-			"startMs": 48550,
-			"endMs": 48933,
-			"timestampMs": 48742,
+			"startMs": 49490,
+			"endMs": 49873,
+			"timestampMs": 49682,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 48956,
-			"endMs": 49026,
-			"timestampMs": 48991,
+			"startMs": 49896,
+			"endMs": 49966,
+			"timestampMs": 49931,
 			"confidence": 1
 		},
 		{
 			"text": " politische",
-			"startMs": 49072,
-			"endMs": 49502,
-			"timestampMs": 49287,
+			"startMs": 50012,
+			"endMs": 50442,
+			"timestampMs": 50227,
 			"confidence": 1
 		},
 		{
 			"text": " Kommunikation",
-			"startMs": 49537,
-			"endMs": 50303,
-			"timestampMs": 49920,
+			"startMs": 50477,
+			"endMs": 51243,
+			"timestampMs": 50860,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 50373,
-			"endMs": 50442,
-			"timestampMs": 50408,
-			"confidence": 1
-		},
-		{
-			"text": " vermutet,",
-			"startMs": 50489,
-			"endMs": 51127,
-			"timestampMs": 50808,
-			"confidence": 1
-		},
-		{
-			"text": " dass",
-			"startMs": 51266,
-			"endMs": 51429,
+			"startMs": 51313,
+			"endMs": 51382,
 			"timestampMs": 51348,
 			"confidence": 1
 		},
 		{
+			"text": " vermutet,",
+			"startMs": 51429,
+			"endMs": 52067,
+			"timestampMs": 51748,
+			"confidence": 1
+		},
+		{
+			"text": " dass",
+			"startMs": 52206,
+			"endMs": 52369,
+			"timestampMs": 52288,
+			"confidence": 1
+		},
+		{
 			"text": " der",
-			"startMs": 51475,
-			"endMs": 51568,
-			"timestampMs": 51522,
+			"startMs": 52415,
+			"endMs": 52508,
+			"timestampMs": 52462,
 			"confidence": 1
 		},
 		{
 			"text": " Mann",
-			"startMs": 51615,
-			"endMs": 51812,
-			"timestampMs": 51714,
+			"startMs": 52555,
+			"endMs": 52752,
+			"timestampMs": 52654,
 			"confidence": 1
 		},
 		{
 			"text": " ohnehin",
-			"startMs": 51905,
-			"endMs": 52369,
-			"timestampMs": 52137,
+			"startMs": 52845,
+			"endMs": 53309,
+			"timestampMs": 53077,
 			"confidence": 1
 		},
 		{
 			"text": " ausreisepflichtig",
-			"startMs": 52462,
-			"endMs": 53333,
-			"timestampMs": 52898,
+			"startMs": 53402,
+			"endMs": 54273,
+			"timestampMs": 53838,
 			"confidence": 1
 		},
 		{
 			"text": " war.",
-			"startMs": 53368,
-			"endMs": 53815,
-			"timestampMs": 53705,
+			"startMs": 54308,
+			"endMs": 54755,
+			"timestampMs": 54645,
 			"confidence": 1
 		},
 		{
 			"text": " Weitere",
-			"startMs": 53875,
-			"endMs": 54293,
-			"timestampMs": 54084,
+			"startMs": 54915,
+			"endMs": 55333,
+			"timestampMs": 55124,
 			"confidence": 1
 		},
 		{
 			"text": " Abschiebungen",
-			"startMs": 54339,
-			"endMs": 54862,
-			"timestampMs": 54601,
+			"startMs": 55379,
+			"endMs": 55902,
+			"timestampMs": 55641,
 			"confidence": 1
 		},
 		{
 			"text": " sind",
-			"startMs": 54908,
-			"endMs": 55036,
-			"timestampMs": 54972,
+			"startMs": 55948,
+			"endMs": 56076,
+			"timestampMs": 56012,
 			"confidence": 1
 		},
 		{
 			"text": " bislang",
-			"startMs": 55071,
-			"endMs": 55349,
-			"timestampMs": 55210,
+			"startMs": 56111,
+			"endMs": 56389,
+			"timestampMs": 56250,
 			"confidence": 1
 		},
 		{
 			"text": " nicht",
-			"startMs": 55396,
-			"endMs": 55547,
-			"timestampMs": 55472,
+			"startMs": 56436,
+			"endMs": 56587,
+			"timestampMs": 56512,
 			"confidence": 1
 		},
 		{
 			"text": " öffentlich",
-			"startMs": 55605,
-			"endMs": 55953,
-			"timestampMs": 55779,
+			"startMs": 56645,
+			"endMs": 56993,
+			"timestampMs": 56819,
 			"confidence": 1
 		},
 		{
 			"text": " bestätigt.",
-			"startMs": 56000,
-			"endMs": 56760,
-			"timestampMs": 56401,
+			"startMs": 57040,
+			"endMs": 57800,
+			"timestampMs": 57441,
 			"confidence": 1
 		},
 		{
 			"text": " Ob",
-			"startMs": 56800,
-			"endMs": 56974,
-			"timestampMs": 56887,
+			"startMs": 57890,
+			"endMs": 58064,
+			"timestampMs": 57977,
 			"confidence": 1
 		},
 		{
 			"text": " sie",
-			"startMs": 57021,
-			"endMs": 57090,
-			"timestampMs": 57056,
+			"startMs": 58111,
+			"endMs": 58180,
+			"timestampMs": 58146,
 			"confidence": 1
 		},
 		{
 			"text": " möglich",
-			"startMs": 57125,
-			"endMs": 57473,
-			"timestampMs": 57299,
+			"startMs": 58215,
+			"endMs": 58563,
+			"timestampMs": 58389,
 			"confidence": 1
 		},
 		{
 			"text": " sind,",
-			"startMs": 57497,
-			"endMs": 57845,
-			"timestampMs": 57671,
+			"startMs": 58587,
+			"endMs": 58935,
+			"timestampMs": 58761,
 			"confidence": 1
 		},
 		{
 			"text": " muss",
-			"startMs": 58019,
-			"endMs": 58170,
-			"timestampMs": 58095,
+			"startMs": 59109,
+			"endMs": 59260,
+			"timestampMs": 59185,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 58228,
-			"endMs": 58286,
-			"timestampMs": 58257,
+			"startMs": 59318,
+			"endMs": 59376,
+			"timestampMs": 59347,
 			"confidence": 1
 		},
 		{
 			"text": " jedem",
-			"startMs": 58356,
-			"endMs": 58600,
-			"timestampMs": 58478,
+			"startMs": 59446,
+			"endMs": 59690,
+			"timestampMs": 59568,
 			"confidence": 1
 		},
 		{
 			"text": " Einzelfall",
-			"startMs": 58692,
-			"endMs": 59180,
-			"timestampMs": 58936,
+			"startMs": 59782,
+			"endMs": 60270,
+			"timestampMs": 60026,
 			"confidence": 1
 		},
 		{
 			"text": " geprüft",
-			"startMs": 59215,
-			"endMs": 59575,
-			"timestampMs": 59395,
+			"startMs": 60305,
+			"endMs": 60665,
+			"timestampMs": 60485,
 			"confidence": 1
 		},
 		{
 			"text": " werden.",
-			"startMs": 59598,
-			"endMs": 60091,
-			"timestampMs": 60127,
+			"startMs": 60688,
+			"endMs": 61181,
+			"timestampMs": 61217,
 			"confidence": 1
 		},
 		{
 			"text": " Sollen",
-			"startMs": 60151,
-			"endMs": 60430,
-			"timestampMs": 60291,
+			"startMs": 61311,
+			"endMs": 61590,
+			"timestampMs": 61451,
 			"confidence": 1
 		},
 		{
 			"text": " wir",
-			"startMs": 60464,
-			"endMs": 60557,
-			"timestampMs": 60511,
+			"startMs": 61624,
+			"endMs": 61717,
+			"timestampMs": 61671,
 			"confidence": 1
 		},
 		{
 			"text": " euch",
-			"startMs": 60581,
-			"endMs": 60743,
-			"timestampMs": 60662,
+			"startMs": 61741,
+			"endMs": 61903,
+			"timestampMs": 61822,
 			"confidence": 1
 		},
 		{
 			"text": " über",
-			"startMs": 60790,
-			"endMs": 60894,
-			"timestampMs": 60842,
+			"startMs": 61950,
+			"endMs": 62054,
+			"timestampMs": 62002,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 60917,
-			"endMs": 61010,
-			"timestampMs": 60964,
+			"startMs": 62077,
+			"endMs": 62170,
+			"timestampMs": 62124,
 			"confidence": 1
 		},
 		{
 			"text": " weiteren",
-			"startMs": 61045,
-			"endMs": 61370,
-			"timestampMs": 61208,
+			"startMs": 62205,
+			"endMs": 62530,
+			"timestampMs": 62368,
 			"confidence": 1
 		},
 		{
 			"text": " Stand",
-			"startMs": 61405,
-			"endMs": 61614,
-			"timestampMs": 61510,
+			"startMs": 62565,
+			"endMs": 62774,
+			"timestampMs": 62670,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 61649,
-			"endMs": 61730,
-			"timestampMs": 61690,
+			"startMs": 62809,
+			"endMs": 62890,
+			"timestampMs": 62850,
 			"confidence": 1
 		},
 		{
 			"text": " Zeil-Ermittlungen",
-			"startMs": 61776,
-			"endMs": 62461,
-			"timestampMs": 62119,
+			"startMs": 62936,
+			"endMs": 63621,
+			"timestampMs": 63279,
 			"confidence": 1
 		},
 		{
 			"text": " informieren?",
-			"startMs": 62519,
-			"endMs": 63065,
-			"timestampMs": 62792,
+			"startMs": 63679,
+			"endMs": 64225,
+			"timestampMs": 63952,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 63287,
-			"endMs": 63438,
-			"timestampMs": 63363,
+			"startMs": 64447,
+			"endMs": 64598,
+			"timestampMs": 64523,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 63461,
-			"endMs": 63601,
-			"timestampMs": 63531,
+			"startMs": 64621,
+			"endMs": 64761,
+			"timestampMs": 64691,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 63647,
-			"endMs": 64088,
-			"timestampMs": 63868,
+			"startMs": 64807,
+			"endMs": 65248,
+			"timestampMs": 65028,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 64135,
-			"endMs": 64251,
-			"timestampMs": 64193,
+			"startMs": 65295,
+			"endMs": 65411,
+			"timestampMs": 65353,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 64309,
-			"endMs": 64727,
-			"timestampMs": 64518,
+			"startMs": 65469,
+			"endMs": 65887,
+			"timestampMs": 65678,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 64762,
-			"endMs": 65017,
-			"timestampMs": 64890,
+			"startMs": 65922,
+			"endMs": 66177,
+			"timestampMs": 66050,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 65064,
-			"endMs": 66277,
-			"timestampMs": 65691,
+			"startMs": 66224,
+			"endMs": 67437,
+			"timestampMs": 66851,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-09T14:17:33.250Z",
+	"generatedAt": "2026-12-09T14:19:18.580Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1291,5 +1291,5 @@
 		"seed": 20261104,
 		"characters": 1310
 	},
-	"measuredLufsBeforeMaster": -13.88
+	"measuredLufsBeforeMaster": -13.89
 }
