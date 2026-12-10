@@ -85,6 +85,14 @@ Keine Sirenen, Menschenmengen, Sprechchöre, Riser oder tiefen Einschläge.
   Sicherheitszone der Anfrage-Karten, MESSETURM-Beschriftung, doppelte AUFTAKT-Beschriftung, Kamera der Gesamtroute (Ostende sichtbar).
 - Private Chat-Screenshots: nicht im Repository, nicht im Video, nicht im Artefakt (Test).
 
-## G – Render
+## G – Render (Lauf #154, `stimme: vorhanden`, 0 ElevenLabs-Credits)
 
-(wird nach dem Lauf ergänzt)
+- MP4 `FrankfurtRedNews_GenZ_FFM_Demoroute_12Dezember_Veranstalterauskunft_10Dez2026.mp4`: 1080 × 1920, 30 fps, H.264 High, yuv420p, BT.709,
+  AAC 48 kHz, Faststart · **73,6 s = 2.208 Frames** (Grenze 75 s) · 30,84 MB · −14,6 LUFS, LRA 2,4 LU, True Peak −1,1 dBTP · Technikbericht BESTANDEN.
+- Audio-QA (lokal + im Artefakt): keine Fehler; 21 Effekte, davon 14 Akzente (≈ 13 je 70 s), Abstand zur Stimme ≥ 10,8 dB, Effekte −35,1 LUFS.
+- Hinweis: True Peak −1,1 dBTP liegt 0,4 dB über der Exportnorm (−1,5 dBTP); das Mastering der bestehenden Pipeline wurde bewusst nicht geändert
+  (wie #30 mit −1,3 dBTP). Spitzen stammen aus der Sprecherspur (Momentary max −9,8 LUFS), nicht aus den Effekten.
+- `blackdetect` (0,3 s, pix_th 0,08): keine dunklen Abschnitte. Titelbild-, Overlay- und Quellenzeilen-Prüfbogen sowie 10 Szenenbilder und
+  Infografik `FrankfurtRedNews_GenZ_FFM_Veranstalterangaben_12Dez2026.png` angesehen: Texte vollständig lesbar, Kopfzeile unter der Suchleiste,
+  Quellenzeile unter den Untertiteln. Keine Chatbilder im Artefakt.
+- Eine menschliche Hörkontrolle des fertigen Videos hat nicht stattgefunden (nur Whisper-Gegenprobe und Pegelmessung).
