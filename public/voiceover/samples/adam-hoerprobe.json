@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Innenminister Poseck. Nach Tunesien abgeschoben. Besonders schwerer Landfriedensbruch. Der Wiesbadener Kurier berichtet unter Berufung auf die Staatsanwaltschaft. Der Flüchtlingsrat vermutet, dass der Mann ohnehin ausreisepflichtig war.",
-	"sampleFrom": "frankfurt-erklaert-abschiebung-zeil",
+	"text": "{Ewa|Eywa}, Frankfurt! Die Veranstaltungsleitung von {Gen Z FFM|Dschen Zett Eff Eff Emm}. Als Musikact ist {Gordie|Gordi} angekündigt. Außerdem ein {Gen-Z-Weihnachtsmann|Dschen Zett Weihnachtsmann}. Zum Eschenheimer Tor und über die Friedberger Landstraße. Gegen {14:30 Uhr|vierzehn Uhr dreißig}.",
+	"sampleFrom": "frankfurt-erklaert-genz-demoroute-12dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 253,
-	"cacheKey": "3fd4ecb2e9637d547c87",
-	"durationSeconds": 14.328
+	"characters": 234,
+	"cacheKey": "f7115bd1b4a3de8f9307",
+	"durationSeconds": 12.816
 }
