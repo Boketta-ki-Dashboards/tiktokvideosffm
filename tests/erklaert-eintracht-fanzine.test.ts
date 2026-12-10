@@ -251,7 +251,7 @@ test('Fertige Folgen unverändert: Änderungen nur in #27, neue Bausteine als ne
 	} catch {
 		return; // ohne git (z. B. Archiv-Build) nicht prüfbar
 	}
-	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(eintracht-fanzine|mosyd-jugend|alkohol-klinikfaelle|abschiebung-zeil)/, `nur #27 bzw. die neuen Folgen #28/#29 geändert: ${f}`);
+	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(eintracht-fanzine|mosyd-jugend|alkohol-klinikfaelle|abschiebung-zeil|genz-demoroute-12dez)/, `nur #27 bzw. die neuen Folgen #28/#29 geändert: ${f}`);
 	// ältere Folgen importieren die neuen Bausteine nicht
 	assert.equal(videos.FrankfurtErklaertGenZKonferenz.outputName, 'FrankfurtRedNews_GenZ_BundesweiteKonferenz_GenerationAufbruch_04Dez2026');
 	assert.doesNotMatch(read('../src/videos/frankfurt-erklaert-genz-konferenz/scenes/Scenes.tsx'), /Waldstadion|Magazine3D/);

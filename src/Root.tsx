@@ -398,12 +398,45 @@ import {
 	SOURCE_CHECK_SIZE as KLINIK_SOURCE_CHECK_SIZE,
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
+import {
+	calculateErklaertDemorouteMetadata,
+	erklaertDemorouteDefaultProps,
+	erklaertDemorouteSchema,
+	FrankfurtErklaertGenZDemoroute,
+} from './videos/frankfurt-erklaert-genz-demoroute-12dez/FrankfurtErklaertGenZDemoroute';
+import {FrankfurtErklaertGenZDemorouteCover, FrankfurtErklaertGenZDemorouteInfografik} from './videos/frankfurt-erklaert-genz-demoroute-12dez/FrankfurtErklaertGenZDemorouteCover';
+import {FrankfurtErklaertGenZDemorouteCoverVorschau} from './videos/frankfurt-erklaert-genz-demoroute-12dez/FrankfurtErklaertGenZDemorouteCoverVorschau';
+import {
+	FrankfurtErklaertGenZDemorouteOverlayCheck,
+	FrankfurtErklaertGenZDemorouteSourceCheck,
+	FrankfurtErklaertGenZDemorouteSzenenbilder,
+	SOURCE_CHECK_SIZE as DEMOROUTE_SOURCE_CHECK_SIZE,
+	SZENENBILDER as DEMOROUTE_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-demoroute-12dez/FrankfurtErklaertGenZDemorouteOverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #31 – GEN Z FFM: Die Demoroute für den 12. Dezember steht! (Auskunft der Veranstaltungsleitung, Stand 10.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information ≈ 65 s nach der Begrüßung), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertGenZDemoroute"
+					component={FrankfurtErklaertGenZDemoroute}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={2250}
+					schema={erklaertDemorouteSchema}
+					defaultProps={erklaertDemorouteDefaultProps}
+					calculateMetadata={calculateErklaertDemorouteMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZDemoroute-Cover" component={FrankfurtErklaertGenZDemorouteCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZDemoroute-CoverVorschau" component={FrankfurtErklaertGenZDemorouteCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZDemoroute-OverlayCheck" component={FrankfurtErklaertGenZDemorouteOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZDemoroute-QuellenCheck" component={FrankfurtErklaertGenZDemorouteSourceCheck} width={DEMOROUTE_SOURCE_CHECK_SIZE.width} height={DEMOROUTE_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZDemoroute-Szenenbilder" component={FrankfurtErklaertGenZDemorouteSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={DEMOROUTE_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZDemoroute-Infografik" component={FrankfurtErklaertGenZDemorouteInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #30 – Zeil-Krawalle: erster Tatverdächtiger abgeschoben, was wird aus dem Strafverfahren? (Recherchestand 09.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information 60 s nach der Begrüßung), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaertAbschiebungZeil"

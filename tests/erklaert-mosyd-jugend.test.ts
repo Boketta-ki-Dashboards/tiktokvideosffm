@@ -291,7 +291,7 @@ test('Fertige Folgen unverändert: Änderungen nur in #28, neue Bausteine als ne
 	} catch {
 		return; // ohne git (z. B. Archiv-Build) nicht prüfbar
 	}
-	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(mosyd-jugend|alkohol-klinikfaelle|abschiebung-zeil)/, `nur #28 bzw. die neue Folge #29 geändert: ${f}`);
+	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(mosyd-jugend|alkohol-klinikfaelle|abschiebung-zeil|genz-demoroute-12dez)/, `nur #28 bzw. die neue Folge #29 geändert: ${f}`);
 	assert.equal(videos.FrankfurtErklaertEintrachtFanzine.outputName, 'FrankfurtRedNews_Eintracht_Fanzine_SchwarzAufWeiss_Anklage_05Dez2026');
 	assert.doesNotMatch(read('../src/videos/frankfurt-erklaert-eintracht-fanzine/scenes/Scenes.tsx'), /EraSkyline|Stats'|PersonGrid100|CompareBars3D/);
 });

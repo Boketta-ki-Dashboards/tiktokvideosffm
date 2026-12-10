@@ -293,7 +293,7 @@ test('Fertige Folgen unverändert: Änderungen nur in #29, neue Bausteine als ne
 	} catch {
 		return; // ohne git (z. B. Archiv-Build) nicht prüfbar
 	}
-	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(alkohol-klinikfaelle|abschiebung-zeil)/, `nur die neue Folge #29 geändert: ${f}`);
+	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(alkohol-klinikfaelle|abschiebung-zeil|genz-demoroute-12dez)/, `nur die neue Folge #29 geändert: ${f}`);
 	// Waldstadion nur um einen Export ergänzt (Fanzine-Folge #27 rendert unverändert)
 	assert.match(read('../src/formats/frankfurt-erklaert/visuals/Waldstadion.tsx'), /export \{toCam as worldToCam, polyPts as worldPolygon\};/);
 	assert.match(klinikweltSrc, /export const Klinikwelt/);
