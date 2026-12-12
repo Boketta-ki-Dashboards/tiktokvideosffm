@@ -10,6 +10,9 @@ Abschnitt B nachgetragen. Erst dann werden der Sprechertext der Abschnitte „Ve
 vertont und gerendert. Vorher bleiben diese Felder in `data/bilanz.ts → ERGEBNIS` auf `{art: 'offen'}`. Im Bild steht dann „NOCH NICHT
 VERÖFFENTLICHT“. Kein Wert wird geschätzt, und ein fehlender Wert gilt nie als 0.
 
+**Nachtrag Ergebnisrecherche: 12.12.2026, 21:35 Uhr** (Abschnitt B, nur vorläufige Medienberichte, keine Polizei- oder Ministeriumsbilanz;
+Originalmitteilung des LfV gefunden, A5). Die veröffentlichte Fassung „heute“ und `data/bilanz.ts` bleiben unverändert.
+
 Alle Zahlen im Video stammen aus `src/videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/data/bilanz.ts`. Ton, Szenen, Titelbild und
 Bilanz-Dashboard lesen dieselbe Datei.
 
@@ -51,7 +54,8 @@ Bilanz-Dashboard lesen dieselbe Datei.
 - **Verfassungsschutz:** „Der hessische Verfassungsschutz warnte dennoch am Freitag vor einer möglichen Einflussnahme extremistischer
   Gruppierungen auf die für Samstag geplante ‚Gen Z regelt'-Demonstration.“ – „Es gebe ein ‚linksextremistisches Personenpotenzial' im
   ‚**niedrigen dreistelligen Bereich**', hieß es in einer Mitteilung der Behörde.“
-  - Geografischer Bezug: die eine geplante „Gen Z regelt“-Demonstration in Frankfurt. Keine Aussage zu Hessen insgesamt oder zu anderen Orten.
+  - Geografischer Bezug laut hessenschau: die eine geplante „Gen Z regelt“-Demonstration in Frankfurt. **Überholt:** Die Originalmitteilung
+    (A5, Nachtrag 12.12., 21:30 Uhr) bezieht die Einschätzung auf die Proteste am 12.12. insgesamt (Frankfurt, dazu Kassel und Wiesbaden).
   - Der Artikel sagt nicht, dass so viele Personen an der Demo teilnehmen würden. Er sagt nur, dass es ein solches Personenpotenzial gebe.
     Im Video heißt es deshalb wörtlich „Personenpotenzial“, und es ist „keine Teilnehmerzahl“ (Test).
 - **Polizei:** Zwischenüberschrift „Polizei mit Großaufgebot“. „Die Polizei kündigte an, bis in den späten Abend mit **zahlreichen
@@ -84,6 +88,25 @@ Bilanz-Dashboard lesen dieselbe Datei.
   Mitteilungen, /presse-0 nur die Kontaktdaten der Pressestelle. Das ist ein Befund zum Abrufzeitpunkt, kein Ausschluss.
 - Die Originalmitteilung ist für uns deshalb **nicht abrufbar**. Der Wortlaut im Video folgt der hessenschau (A3) und ist im Ton so
   gekennzeichnet („Laut hessenschau …“).
+- **Nachtrag 12.12.2026, ca. 21:30 Uhr – Originalmitteilung gefunden:** Sie steht unter einem anderen Host,
+  https://lfv.hessen.de/publikationen/aktuelles-und-analysen/gen-z-jugendproteste-am-12122026 (verlinkt über
+  https://verfassungsschutz.lfv.hessen.de/publikationen/aktuelles-und-analysen), HTTP 200. Titel „Gen-Z-Jugendproteste am 12. Dezember 2026:
+  LfV Hessen warnt vor Vereinnahmung durch Extremisten“, „Wiesbaden, 11.Dezember 2026“, ohne Uhrzeit.
+  - Kernsatz: „Nach derzeitiger Einschätzung des hessischen Verfassungsschutzes erscheint die Teilnahme eines niedrigen dreistelligen
+    linksextremistischen Personenpotenzials an den Protesten am 12. Dezember wahrscheinlich.“
+  - **Geografischer Bezug:** Der Satz nennt keine Stadt, sondern „den Protesten am 12. Dezember“. Der nächste Satz lautet: „Neben
+    Versammlungen in Frankfurt am Main sind bislang auch Demonstrationen in Kassel und Wiesbaden geplant.“ Die Einschätzung bezieht sich im
+    Original also auf die Proteste am 12.12. **in Hessen insgesamt**, nicht nur auf Frankfurt. Die hessenschau (A3) hatte sie der
+    Frankfurter „Gen Z regelt“-Demonstration zugeordnet → **A3-Angabe zum geografischen Bezug ist damit überholt.**
+  - Die veröffentlichte Fassung „heute“ sagt im Ton nur „Laut hessenschau sprach die Behörde von …“ und nennt keine Stadt; die Szene zeigt
+    die Hessen-Platte mit Frankfurt-Markierung. Falsch ist das nicht, aber enger als das Original. `LFV.bezug` in `data/bilanz.ts`
+    („auf die geplante Gen-Z-Demonstration in Frankfurt (laut hessenschau)“) wird im Bild nicht angezeigt und bleibt laut Auftrag
+    unverändert. Eine spätere Fassung sagt „für die Proteste am 12. Dezember in Hessen“.
+  - Weitere Sätze, die das Video **nicht** verwendet: „Etwa die Hälfte dieses Personenpotenzials ist als grundsätzlich gewaltorientiert zu
+    bewerten.“ · Mobilisierung autonomer linksextremistischer Gruppen in Frankfurt für den 13.12. („ACAB-Tag“) · Zitat LfV-Präsident Bernd
+    Neumann („Legitime Anliegen junger Menschen dürfen nicht zum Vehikel extremistischer Agitation und Gewalt werden.“).
+  - Wichtig für jede Einordnung: „Es gehe ausdrücklich nicht darum, sämtliche Teilnehmenden oder die gesamte Protestbewegung unter
+    Extremismusverdacht zu stellen.“ – Das deckt die Karte „KEINE EINSTUFUNG DER DEMO“ im Video.
 
 ### A6 dpa über WELT (11.12.2026)
 
@@ -205,6 +228,100 @@ Stand 12.12.2026, 14:15 Uhr (Abschlusscheck A12): **weiterhin keine Ergebnisse**
 keine Polizeibilanz, keine Zahl der Einsatzkräfte (Presseportal, Innenministerium, hessenschau, dpa, t-online). Die Fassung „heute“ sagt
 das so („noch offen“, „lagen bei Redaktionsschluss noch nicht vor“, „Die Bilanz steht noch aus“).
 
+### Ergebnisrecherche am Abend (12.12.2026, Abrufe ca. 21:30–21:35 Uhr)
+
+Nur Nachtrag in dieser Datei. **Die veröffentlichte Fassung „heute“ und `data/bilanz.ts` bleiben unverändert** (`ZEITBEZUG = 'heute'`).
+Alle Angaben unten sind **VORLÄUFIG** (Medienberichte vom Nachmittag/Abend). Eine Bilanz der Polizei oder des Innenministeriums lag zum
+Abrufzeitpunkt **nicht** vor. Kategorien getrennt, nichts addiert.
+
+#### B1 Polizeipräsidium Frankfurt – Presseportal (Abruf ca. 21:30 Uhr)
+
+- https://www.presseportal.de/blaulicht/nr/4970 – am 12.12. weiterhin nur die Meldungen **1532–1534** (12:36/12:37 Uhr, ohne Demo-Bezug),
+  keine Meldung vom 13.12. Neueste Meldung mit Bezug zu den Versammlungen bleibt **1526** (11.12., 13:12 Uhr, Vorab-Hinweis, A4).
+- **Keine** veröffentlichte Teilnehmerzahl, keine Zahl der Einsatzkräfte, keine Festnahmen/Ingewahrsamnahmen/Anzeigen/Platzverweise,
+  keine Verletzten, keine Gesamteinschätzung auf dem Presseportal. Die Social-Media-Kanäle der Polizei (X/Instagram/WhatsApp) wurden
+  **nicht** ausgewertet und ersetzen keine veröffentlichte Meldung.
+- Alle Polizeiangaben in B3–B5 sind deshalb **Polizeiangaben laut Medium**, nicht aus einer eigenen Mitteilung der Polizei.
+
+#### B2 Innenministerium, Verfassungsschutz, Stadt (Abruf ca. 21:30 Uhr)
+
+- **Innenministerium** (https://innen.hessen.de/presse): neueste Mitteilungen vom 11.12., **keine** zu den Versammlungen, keine Aussage von
+  Innenminister Poseck zum 12.12.
+- **LfV Hessen**: keine Mitteilung nach den Versammlungen. Gefunden wurde aber die **Originalmitteilung vom 11.12.** (siehe A5 – Nachtrag).
+  Ob und in welchem Umfang sich die Einschätzung bestätigt hat, ist **nicht öffentlich belegt**.
+- **Stadt/Ordnungsamt** (frankfurt.de): nicht erneut abgerufen (bisher HTTP 403, Bot-Schutz, nicht umgangen). Keine städtische
+  Nachbetrachtung bekannt.
+- **tagesschau.de** (hr-Übernahmen): vom Abrufwerkzeug abgelehnt, nicht gelesen.
+
+#### B3 t-online – „Gen Z regelt Frankfurt: Demos bleiben weit hinter Erwartungen zurück“ (aktualisiert 12.12.2026, 16:37 Uhr)
+
+- URL: https://frankfurt.t-online.de/region/frankfurt-am-main/id_101572760/gen-z-regelt-frankfurt-demos-bleiben-weit-hinter-erwartungen-zurueck.html
+  (dieselbe Artikel-ID wie A9, neue Überschrift). Unterzeile „200 statt 800“. Abruf ca. 21:30 Uhr, HTTP 200. Kein dpa-Vermerk.
+- **Demo ab der Festhalle:** „Erwartet waren zunächst 500 Teilnehmer – es kamen laut Polizei circa 200.“ – Zeitpunkt nur „Kurz nach dem
+  Beginn der Demos“, keine Uhrzeit.
+- **Demo ab der Gallusanlage:** „rund 60 Teilnehmer“ laut Polizei, ebenfalls „Kurz nach dem Beginn“. Der Artikel schreibt: „Zur Demo hat
+  ‚Gen Z regelt Frankfurt' aufgerufen.“ (Widerspruch zu B4, siehe C.)
+- Verlauf: „Der Verlauf war bislang friedlich, die Kundgebungen gehen aber noch bis zum Abend.“ → Zwischenstand, keine Bilanz.
+- Erwähnt eine weitere Gen-Z-Demo am 31.12. in Frankfurt – Quelle und Stufe (Gerücht/Ankündigung/Anmeldung) **nicht belegt**, nicht
+  verwendet.
+- Keine Zahlen zu Einsatzkräften, Festnahmen, Anzeigen, Verletzten, Verstößen.
+
+#### B4 hessenschau – „Demos in Wiesbaden und Frankfurt: 1.000 Menschen bei ‚Prüf'-Demo, Hunderte bei ‚Gen Z regelt'“ (12.12.2026, 17:35 Uhr)
+
+- URL: https://www.hessenschau.de/gesellschaft/demos-in-wiesbaden-und-frankfurt-1000-menschen-bei-pruef-demo-hunderte-bei-gen-z-regelt-v1,gen-z-demos-100.html
+- „Veröffentlicht am 12.12.26 um 17:35 Uhr“, kein „Stand“. Redaktion Anna Lisa Lüft, Quelle hessenschau.de / Frank Angermund / Luisa
+  Schneider. Abruf ca. 21:30 Uhr, HTTP 200.
+- **Messe:** „An der Messe, die als Treffpunkt ausgegeben wurde, versammelten sich laut Polizei am Nachmittag etwa 60 Menschen.“ –
+  „Die Behörden waren vorab von rund 500 Teilnehmenden ausgegangen.“ – „Ein angekündigter Demozug setzte sich gar nicht erst in Bewegung,
+  gegen 16 Uhr wurde die Demo laut Polizei für beendet erklärt – offenbar wegen des geringen Zulaufs.“
+- **Gallusanlage:** „An der Frankfurter Gallusanlage kamen rund 400 Menschen zu einer weiteren Jugend-Demonstration zusammen.“ (ab 15 Uhr;
+  **kein Urheber der Zahl genannt**). Teilnehmende von der Messe schlossen sich laut Artikel diesem Zug an.
+- **Pyrotechnik:** „Am Kornmarkt kam es kurzzeitig zu einer Unterbrechung, nachdem ein Teilnehmer Pyrotechnik gezündet hatte.“ →
+  Einzelvorfall; der Artikel nennt **keine** Festnahme, keine Anzeige und keinen festgestellten Auflagenverstoß (die Pyrotechnik-Auflage
+  galt laut A2/A3/A9 für die Gallusanlage-Versammlung). Nicht als bestätigter Auflagenverstoß werten, solange keine Behörde das sagt.
+- **Verkehr:** „Die Trams 11, 12 und 14 fielen im Innenstadtbereich zeitweise aus oder wurden umgeleitet.“
+- Organisation: „Dazu aufgerufen hatte unter anderem die Initiative ‚Gen Z regelt'.“ (bezogen auf die Messe-Demo).
+- Keine Angaben zu Einsatzkräften, Festnahmen, Anzeigen, Verletzten; nichts zu Weihnachtsmarkt/Einzelhandel; keine Stellungnahme von
+  Innenministerium, Ordnungsamt oder Verfassungsschutz.
+- Audio-Beitrag „Hunderte Menschen bei ‚Gen Z'-Demos in Frankfurt“ (17:36 Uhr,
+  https://www.hessenschau.de/panorama/hunderte-menschen-bei-gen-z-demos-in-frankfurt,demos-frankfurt-118.html): nur Überschrift, kein Text.
+
+#### B5 hessenschau – Porträts und Kurzvideo (12.12.2026, 19:19/19:22 Uhr)
+
+- „Wehrpflicht, Bildung, Umwelt: Darum demonstrieren sie bei den Gen Z-Protesten“ (19:22 Uhr, Katrin Kimpel):
+  https://www.hessenschau.de/gesellschaft/wehrpflicht-bildung-umwelt-darum-demonstrieren-sie-bei-den-gen-z-protesten-v1,portraits-gen-z-100.html
+  – „In Frankfurt sind am Samstag rund 400 Menschen auf die Straße gegangen“ (**kein Urheber der Zahl**). Porträts mit Vornamen und Alter
+  von Teilnehmenden → **nicht verwendet** (keine Privatpersonen im Video).
+- Kurzvideo „Hunderte bei Gen Z-Demo in Frankfurt“ (19:19 Uhr):
+  https://www.hessenschau.de/video-podcast/videos/kurzvideos/hunderte-bei-gen-z-demo-in-frankfurt,genz-frankfurt-108.html – „Weniger
+  Teilnehmer als erwartet bei Jugendprotest“. Fremdes Videomaterial wird nicht übernommen.
+
+#### B6 Radio Frankfurt – „Gen-Z-Demos in Frankfurt: Weniger Teilnehmer als erwartet, Polizei im Großeinsatz“ (12.12.2026)
+
+- URL: https://radiofrankfurt.de/gen-z-demos-in-frankfurt-weniger-teilnehmer-als-erwartet-polizei-im-grosseinsatz/ – ohne Uhrzeit
+  („Zuletzt aktualisiert: vor 3 Stunden“ beim Abruf ca. 21:30 Uhr), laut eigener Angabe KI-gestützt aus stern, tagesschau.de und FFH
+  (**Sekundärquelle**, stern nicht selbst gelesen).
+- „kurz nach dem Start laut Polizei rund 350 Teilnehmer bei der einen Demo“ und „etwa 60“ bei der anderen – **Zuordnung offen**. Die
+  kleinere Demo hätten laut stern die Veranstalter früh beendet (hessenschau B4: „laut Polizei für beendet erklärt“).
+- „Auch in Frankfurt war zunächst alles ruhig“. Polizei „bis in den späten Abend präsent“, keine Zahl.
+
+#### Was daraus belegt ist – und was nicht (Stand 12.12.2026, 21:35 Uhr)
+
+| Punkt | Stand | Status |
+|---|---|---|
+| Beide Versammlungen haben begonnen | B3, B4, B6 | Medienberichte (vorläufig) |
+| Messe/Festhalle-Demo: kein Demozug, gegen 16 Uhr beendet | B4 („laut Polizei“), B6 („laut stern“ durch Veranstalter) | vorläufig; wer beendet hat, widersprüchlich |
+| Teilnehmerzahlen je Versammlung | B3: Festhalle ca. 200 / Gallus ca. 60 · B4: Messe ca. 60 / Gallus ca. 400 · B6: 350 / 60 ohne Zuordnung | **widersprüchlich**, verschiedene Zeitpunkte; nicht verwendbar ohne beide Fassungen |
+| Gesamtzahl Frankfurt | B5: „rund 400“ (ohne Urheber) | Medienangabe, keine Polizeizahl |
+| Gesamterwartung 800 deutlich verfehlt | B3, B4, B5, B6 übereinstimmend | belastbar als Tendenz, ohne eigene Rechnung |
+| Pyrotechnik | ein Teilnehmer, kurze Unterbrechung am Kornmarkt (B4) | Einzelvorfall; kein bestätigter Auflagenverstoß |
+| Verkehr | Trams 11, 12, 14 zeitweise ausgefallen/umgeleitet (B4) | Medienangabe |
+| Verlauf insgesamt | „bislang friedlich“ (B3, 16:37 Uhr), „zunächst alles ruhig“ (B6) | Zwischenstand, keine Bilanz |
+| Einsatzkräfte, Festnahmen, Anzeigen, Verletzte | – | **noch nicht veröffentlicht** |
+| Polizei-/Ministeriumsbilanz | – | **noch nicht veröffentlicht** |
+| Nachträgliche LfV-Einordnung | – | **nicht öffentlich belegt** |
+| Weihnachtsmarkt/Einzelhandel | – | keine Angaben |
+
 ---
 
 ## C. Abweichungen und Einordnung
@@ -220,6 +337,9 @@ das so („noch offen“, „lagen bei Redaktionsschluss noch nicht vor“, „D
 | Initiative ↔ Versammlung | hessenschau (11.12.) ordnet Zug 1 „Gen Z regelt“ zu · t-online (12.12., 10:36 Uhr, A9) schreibt bei Zug 2 „Zur Demo hat ‚Gen Z regelt Frankfurt' aufgerufen.“ · Radio Frankfurt nennt keine Organisation | Widerspruch nicht auflösbar → im Bild neutral „VERSAMMLUNG 1 · START AN DER MESSE“ / „VERSAMMLUNG 2 · START GALLUSANLAGE“, im Ton keine Organisation |
 | Geltungsbereich der Auflagen | nur Zug 2: Radio Frankfurt (A2 und erster Artikel A10), hessenschau, t-online · „beide“: nur die Zusammenfassung des zweiten Radio-Frankfurt-Artikels (A10), der im eigenen Text anders formuliert | Karte bleibt „NUR VERSAMMLUNG 2“ |
 | Summe 800 | eigene Addition und laut t-online auch Angabe des Ordnungsamts („insgesamt mit rund 800“) | unverändert als ERWARTUNG, nie als Zählung |
+| LfV-Bezug | hessenschau (A3): Frankfurter „Gen Z regelt“-Demo · Originalmitteilung (A5-Nachtrag): „Proteste am 12. Dezember“, dazu Kassel/Wiesbaden | Fassung „heute“ nennt im Ton keine Stadt; eine spätere Fassung folgt dem Original („in Hessen“) |
+| Tatsächliche Teilnehmer je Versammlung (vorläufig) | t-online 16:37 (B3): Festhalle „circa 200“, Gallusanlage „rund 60“ (laut Polizei, kurz nach Beginn) · hessenschau 17:35 (B4): Messe „etwa 60“ (laut Polizei, am Nachmittag), Gallusanlage „rund 400“ (ohne Urheber) · Radio Frankfurt/stern (B6): 350 und 60 ohne Zuordnung | Zuordnung widersprüchlich; in einer Bilanz-Fassung nur mit Urheber und Zeitpunkt, keine Summe aus verschiedenen Quellen, keine Prozent-Abweichung je Versammlung |
+| Ende der Messe-Demo | hessenschau: „laut Polizei für beendet erklärt“ · Radio Frankfurt: laut stern von den Veranstaltern beendet | nur „gegen 16 Uhr beendet“, ohne Urheber der Entscheidung |
 
 ---
 
@@ -259,6 +379,15 @@ das so („noch offen“, „lagen bei Redaktionsschluss noch nicht vor“, „D
   Versammlung spielt keine Rolle.
 - **Veranstalterbezeichnung „Gen Z regelt Frankfurt“** (t-online 12.12., A9) und das Motto von Zug 2: wegen des Widerspruchs zur hessenschau
   nicht verwendet (siehe C).
+- **Aus der Ergebnisrecherche am Abend (B, 12.12., 21:35 Uhr)** – auch für eine spätere Bilanz-Fassung nicht vorgesehen:
+  - „Etwa die Hälfte … gewaltorientiert“ (LfV, A5-Nachtrag): Teil der Vorab-Einschätzung über ein Personenpotenzial, keine Aussage über
+    Anwesende; im Video würde es wie eine Zuschreibung an die Demonstrierenden wirken.
+  - **„ACAB-Tag“ am 13.12.** (LfV): eigene Mobilisierung autonomer Gruppen, nicht die Gen-Z-Versammlungen; die Parole wird nicht
+    wiedergegeben. Nur relevant, falls Behörden dazu am 13.12. selbst etwas melden – dann getrennt und ohne Gleichsetzung.
+  - **Weitere Gen-Z-Demo am 31.12.** (t-online B3): Urheber und Stufe nicht belegt.
+  - **Porträts mit Vornamen/Alter** (hessenschau B5) und fremdes Videomaterial: keine Privatpersonen, keine Fremdaufnahmen.
+  - **Pyrotechnik am Kornmarkt als „Auflagenverstoß“**: Das hat keine Behörde so festgestellt (B4 nennt nur die Unterbrechung).
+  - **Social-Media-Beiträge der Polizei** (X/Instagram/WhatsApp): nicht ausgewertet, kein Ersatz für eine veröffentlichte Meldung.
 
 ---
 
