@@ -1,47 +1,144 @@
-# Produktionsbericht – #32 „Gen Z am 12. Dezember – was wurde aus den Erwartungen der Sicherheitsbehörden?“
+# Produktionsbericht – #32 „Gen Z heute in Frankfurt – was erwarten die Sicherheitsbehörden?“
 
-Komposition `FrankfurtErklaertGenZBehoerdenbilanz` · Veröffentlichung geplant So 13.12.2026 · Stand dieses Berichts: 12.12.2026, ca. 02:40 Uhr
-(wird nach Vertonung und Render vervollständigt: Sprechertext, Laufzeiten, Audio-Cue-Plan mit absoluten Frames, Audio-QA, Export).
+Komposition `FrankfurtErklaertGenZBehoerdenbilanz` · **Fassung „heute“** (`data/bilanz.ts → ZEITBEZUG = 'heute'`) · Veröffentlichung am
+Versammlungstag **Sa 12.12.2026** (Wunsch des Kanalbetreibers am 12.12. mittags; ursprünglich geplant: So 13.12. mit „gestern“) ·
+**Recherchestand 12.12.2026, 14:15 Uhr** (`sources.md`, A12) · Stand dieses Berichts: 12.12.2026, ca. 14:45 Uhr.
 
-## Ablauf
+## A – Redaktionelle Entscheidung
+
+- Um 14:15 Uhr hatten die Versammlungen gerade begonnen; **keine** Teilnehmerzahl, kein Verlauf, keine Polizeibilanz, keine nachträgliche
+  Einschätzung des Verfassungsschutzes veröffentlicht (Presseportal bis Nr. 1534, nichts Demo-Bezogenes nach Nr. 1526; Innenministerium nichts).
+- Deshalb erklärt die Folge, **was die Behörden erwarten und was noch offen ist** – nicht „was passiert ist“. Ergebnisfelder bleiben im
+  Datenmodell `OFFEN` und erscheinen im Bild als „NOCH NICHT VERÖFFENTLICHT“ (nie 0, nie geschätzt). Test: keine Ergebniswörter im Ton
+  („verlief friedlich“, „kamen“, „Festnahmen“, „Ausschreitungen“, „weniger/mehr als erwartet“), kein „morgen“/„Sonntag“.
+- Eine Bilanz-Fassung (`ZEITBEZUG = 'danach'`, „gestern“) bleibt im Code vorbereitet; sie wird nur erstellt, wenn der Kanalbetreiber das möchte
+  und belegte Ergebnisse vorliegen.
+- Keine Initiative einer Versammlung zugeordnet (t-online und hessenschau widersprechen sich), keine Demoroute aus #31 wiederholt,
+  „niedriger dreistelliger Bereich“ nie in eine Zahl oder einen Anteil umgerechnet, Online-Ankündigungen nur als „deutlich mehr“ (kein Faktor).
+
+## B – Finaler Sprechertext (gemessene Adam-Zeiten, Stimme Lauf #157)
+
+| Segment | Text | Start–Ende (s) |
+|---|---|---|
+| hook1 | Ewa, Frankfurt! | 0,12–1,14 |
+| a1 | Heute gehen in Frankfurt erneut junge Menschen auf die Straße. | 1,44–4,18 |
+| a2 | Was erwarten die Behörden – und was ist noch offen? | 4,28–6,63 |
+| b1 | Angemeldet sind laut Ordnungsamt zwei Demonstrationen. | 6,78–9,77 |
+| b2 | Erwartet werden fünfhundert Menschen bei der ersten und dreihundert bei der zweiten. | 9,83–13,36 |
+| b3 | Zusammen rund achthundert – eine Erwartung, keine Zählung. | 13,44–16,90 |
+| c1 | Gestern warnte außerdem der hessische Verfassungsschutz vor möglicher extremistischer Einflussnahme. | 17,02–21,62 |
+| c2 | Laut hessenschau sprach die Behörde von einem linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich. | 21,70–27,59 |
+| c3 | Eine Einschätzung – keine Teilnehmerzahl und kein Nachweis von Straftaten. | 27,67–32,07 |
+| d1 | Wie viele tatsächlich kommen, ist noch offen. | 32,19–34,15 |
+| d2 | Online kündigten laut hessenschau deutlich mehr ihr Kommen an – das ist aber keine Teilnehmerzahl. | 34,20–39,15 |
+| d3 | Zahlen der Polizei lagen bei Redaktionsschluss noch nicht vor. | 39,23–42,29 |
+| e1 | Die Polizei will bis in den späten Abend mit zahlreichen Einsatzkräften vor Ort sein – eine Zahl nennt sie nicht. | 42,41–48,05 |
+| e2 | Für die zweite Versammlung gelten Auflagen: kein Alkohol, keine Pyrotechnik, begrenzte Lautstärke. | 48,13–53,70 |
+| f1 | Mitten im Weihnachtsgeschäft rechnet die Polizei ganztägig mit erheblichen Verkehrseinschränkungen. | 53,82–58,59 |
+| f2 | Bus und Bahn sind heute im Stadtgebiet kostenlos – auch am nächsten Samstag. | 58,66–62,82 |
+| g1 | Die Erwartungen sind bekannt – die Bilanz steht noch aus. | 62,94–66,03 |
+| cta | Sollen wir euch über die Bilanz und neue Informationen der Behörden auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt FrankfurtRedNews! | 66,19–73,85 |
+
+- **Informationszeit nach der Begrüßung: 65,05 s** (Ende „Ewa, Frankfurt!“ 1,142 s → Beginn Abo-Aufruf 66,194 s) = 1.951,6 Frames
+  (Vorgabe 65 s / 1.950 Frames; Test 64,5–65,5 s). Abschnitte (jeweils bis zum nächsten Satzbeginn, inkl. Pausen): Einstieg 5,64 s · Erwartungen 10,24 s ·
+  Verfassungsschutz 15,17 s · Offen/Online 10,22 s · Polizei & Auflagen 11,41 s · Weihnachtsgeschäft & ÖPNV 9,12 s · Stand 3,25 s = 65,05 s.
+  Gegenüber der Vorgabe (7/10/13/15/10/6/4 s) mehr Zeit für Verfassungsschutz-Einordnung, Polizei und Verkehr, weniger für den Verlauf –
+  zum Versammlungsbeginn gab es noch keinen Verlauf zu berichten.
+- Intro (Begrüßung) 1,14 s · Abo-Aufruf 7,66 s · Sprecherspur 73,85 s · **Timeline 2.260 Frames = 75,33 s** (Grenze Sonderausgabe 80 s).
+- 1.251 gesprochene Zeichen im Informationsteil (≈ 19,2 Zeichen/s inkl. Pausen, wie #30/#31); alle Pausen ≤ 300 ms (Grenze 400 ms).
+
+## C – Stimme (ElevenLabs Adam)
+
+- Voice-ID `pNInz6obpgDQGcFmaJgB` („Adam“, premade), Modell `eleven_multilingual_v2`, stability 0.45, similarity_boost 0.8, style 0.2,
+  use_speaker_boost true, **speed 1.20** (Profil `kurzformat-60`, unverändert), seed 20261104, `mp3_44100_128`; Untertitel aus den
+  ElevenLabs-Zeichen-Zeitstempeln (`captionsSource: elevenlabs-alignment`).
+- Läufe: Hörprobe #156 (02:08–02:15 Uhr, kritische Begriffe) · **Stimme #157** (`nur-stimme`, 12.12., ca. 14:09 Uhr, 1.422 Zeichen laut Manifest,
+  Begrüßung aus dem Cache) · Render #158 mit `stimme: vorhanden` (0 Credits). Verbrauch nur für die neu formulierten Sätze der Fassung „heute“.
+- **Whisper-Gegenprobe** (lokal, Modell medium): Gesamtspur wortgleich; „Ewa“ → „Ey war“ (richtig, „Eywa“), „folgt Frankfurt Red News“.
+  In der Gesamtspur ließ Whisper c3 und f2 aus (bekannte Halluzination bei dichter Folge); Einzelabschnitte bestätigt: „Eine Einschätzung.
+  Keine Teilnehmerzahl und kein Nachweis von Straftaten.“ · „Bus und Bahn sind heute im Stadtgebiet kostenlos, auch am nächsten Samstag.“
+- „Gen Z“ wird bewusst **nicht gesprochen** (Hörprobe #156: „G&Z-Proteste“ mitten im Satz) – steht nur im Bild.
+
+## D – Bild (Szenen, neue Bausteine)
+
+| Szene | Frames (absolut) | Inhalt |
+|---|---|---|
+| einstieg | 0–203 | Titelbild ab Frame 0 („GEN Z HEUTE · WAS ERWARTEN DIE BEHÖRDEN?“), Kamerafahrt über den winterlichen Main, 3D-Kalender 12. DEZEMBER: „HEUTE · AB 14 UHR“ → „BILANZ: NOCH OFFEN“ |
+| erwartung | 196–510 | 3D-Statistiklandschaft: zwei Plattformen 500 / 300 (gleiche Skala), „800 ERWARTET“ + „ERWARTUNG ≠ ZÄHLUNG“ |
+| lfv | 503–965 | Behörden-Ebenen (Glas/Metall) über Hessen-Umriss, „BEHÖRDLICHE EINSCHÄTZUNG VOM 11.12.“, Wortlaut laut hessenschau, „KEINE TEILNEHMERZAHL · KEIN NACHWEIS VON STRAFTATEN“ |
+| verlauf | 958–1272 | Erwartung ⇄ tatsächliche Zahl: links 500 / 300 ERWARTET, rechts „NOCH NICHT VERÖFFENTLICHT“ (kein 0-Balken), Online-Karte „DEUTLICH MEHR ANGEKÜNDIGT · ONLINE-ANKÜNDIGUNG ≠ TEILNAHME“ |
+| polizei | 1265–1614 | Behördenstudio ohne Einsatzorte/Taktik: „Angekündigt … keine Zahl genannt“, Auflagen-Karte NUR VERSAMMLUNG 2 (Alkohol, Glas, Pyrotechnik, 75 dB(A); Vermummung „gilt ohnehin gesetzlich“) |
+| stadt | 1607–1888 | Winterliche Main-/Markt-Welt (`MainWelt`, Kamera Markt → Markt nah, ILLUSTRATION), „WEIHNACHTSMARKT · WEIHNACHTSGESCHÄFT“, Verkehrshinweis „GANZTÄGIG ERHEBLICHE VERKEHRSEINSCHRÄNKUNGEN · laut Polizei“, Straßenbahn fährt ein, „BUS & BAHN KOSTENLOS“ HEUTE / NÄCHSTER SAMSTAG, Tarifgebiet 5000 ohne Flughafen |
+| fazit | 1881–1985 | Stand-Übersicht (dieselbe Komponente wie die Infografik): ANGEMELDET 2 VERSAMMLUNGEN · ERWARTET 500 + 300 = 800 (Erwartung, keine Zählung) · TATSÄCHLICH LAUT QUELLE je Versammlung „noch nicht veröffentlicht“ · POLIZEILICHE EINORDNUNG offen · NOCH OFFEN: Teilnehmerzahlen, Verlauf und Bilanz, Bestätigung der LfV-Einschätzung |
+| outro | 1978–2259 | Kommentarfrage + Abo-Aufruf mit offiziellem Logo, @frankfurtrednews |
+
+- Wiederverwendbare neue Bausteine (Commit 91db12f): Erwartung-⇄-Ergebnis-Vergleich mit gemeinsamer Skala und Status „noch nicht veröffentlicht“,
+  gläserne Behörden-Ebenen („SYMBOLISCHE DARSTELLUNG · KEINE AMTLICHEN DOKUMENTE“), 3D-Kalender mit Blattwechsel, winterliche Main-/Altstadt-Welt.
+  Alle Werte aus einer Datei `data/bilanz.ts` (Video, Untertitel-Quellenzeile, Titelbild, Infografik).
+- Korrekturen dieser Fassung: Titelbild-Hauptzeile 118 → 96 px (Ränder angeschnitten), Online-Karte nach oben (überdeckte Ortsbeschriftungen
+  bzw. Untertitel), Verkehrskarte früher (leerer Szenenanfang), Einstiegs-Cue „erwarten“.
+- Geprüft: 24 Standbilder mit echten Adam-Zeiten + Nachrenderings (Frame 0, 1100, 1240, 1660, Titelbild) – alle Texte lesbar, keine Überdeckung.
+
+## E – Audio Engine V1 (Cue-Plan)
+
+Engine `v1`, nicht sensibel, `cuts: false` (Übergänge tragen die Szenen), Atmo `atmo.city` unter Einstieg (0,8) und Stadt → Stand (0,7).
+**22 `<Sfx>`-Aufrufe + 3 Marken-Akzente = 25 Ereignisse.** Frames: „relativ“ = ab Ende der Begrüßung (Frame 34), „Start“ = tatsächlicher
+Dateistart (bei `align: peak` liegt der Höhepunkt auf „absolut“). Lautstärke = Faktor zur Katalog-Ziel-Lautheit (Ebene).
+
+| Absolut | Relativ | Start | Szene · Auslöser | Asset | Dauer (s) | Ebene · Faktor |
+|---:|---:|---:|---|---|---:|---|
+| 45 | 11 | 40 | einstieg · Kamerafahrt Main → Kalender | `whoosh.short` (peak) | 0,54 | motion · 0,136 |
+| 48 | 14 | 45 | Rahmen · Format-Badge | `brand.intro` | 1,30 | accent · 0,224 |
+| 129 | 95 | 129 | einstieg · „erwarten“ – Schlagzeile | `headline.accent` | 0,51 | accent · 0,178 |
+| 181 | 147 | 174 | einstieg · „offen“ – Kalenderblatt dreht | `page.turn` | 0,51 | ui · 0,126 |
+| 245 | 211 | 227 | erwartung · „zwei“ – Plattformen wachsen | `graph.rise` (peak) | 0,60 | accent · 0,146 |
+| 316 | 282 | 316 | erwartung · „fünfhundert“ | `number.reveal` | 0,17 | ui · 0,143 |
+| 364 | 330 | 364 | erwartung · „dreihundert“ | `number.reveal` | 0,17 | ui · 0,143 |
+| 425 | 391 | 425 | erwartung · „achthundert“ – 800 ERWARTET | `impact.statistic` | 0,20 | accent · 0,288 |
+| 547 | 513 | 540 | lfv · „Verfassungsschutz“ – Ebenen fahren auf | `paper.move` | 0,32 | ui · 0,126 |
+| 553 | 519 | 553 | lfv · Hessen-Umriss markiert | `map.marker` | 0,09 | ui · 0,138 |
+| 702 | 668 | 702 | lfv · „linksextremistischen“ – Wortlaut-Karte | `document.reveal` | 0,84 | accent · 0,158 |
+| 873 | 839 | 873 | lfv · „Teilnehmerzahl“ – Status-Hinweis | `counter.tick` | 0,07 | ui · 0,117 |
+| 980 | 946 | 972 | verlauf · Vergleichswelt baut sich auf | `transition.sweep` (peak) | 0,74 | motion · 0,126 |
+| 1002 | 968 | 1002 | verlauf · „tatsächlich“ – NOCH NICHT VERÖFFENTLICHT | `compare.accent` | 0,12 | ui · 0,158 |
+| 1026 | 992 | 1026 | verlauf · „Online“ – Online-Karte | `number.reveal` | 0,17 | ui · 0,143 |
+| 1187 | 1153 | 1185 | verlauf · „Zahlen der Polizei“ – Hinweis | `reveal.accent` | 0,81 | accent · 0,178 |
+| 1269 | 1235 | 1264 | polizei · Behördenstudio fährt ein | `whoosh.short` (peak) | 0,54 | motion · 0,136 |
+| 1288 | 1254 | 1288 | polizei · Polizei-Karte „keine Zahl genannt“ | `document.reveal` | 0,84 | accent · 0,158 |
+| 1482 | 1448 | 1482 | polizei · „Auflagen“ – NUR VERSAMMLUNG 2 | `data.click` | 0,05 | ui · 0,243 |
+| 1664 | 1630 | 1664 | stadt · „Polizei“ – Verkehrshinweis | `data.click` | 0,05 | ui · 0,243 |
+| 1754 | 1720 | 1751 | stadt · „Bus“ – Straßenbahn fährt durchs Bild | `foley.train` | 4,98 | foley · 0,130 |
+| 1849 | 1815 | 1849 | stadt · „nächsten Samstag“ – Hinweis 19.12. | `notify.soft` | 0,27 | accent · 0,158 |
+| 1883 | 1849 | 1881 | fazit · Stand-Übersicht | `reveal.accent` | 0,81 | accent · 0,178 |
+| 1982 | 1948 | 1980 | Rahmen · Outro-Schnitt | `brand.outro` | 1,85 | accent · 0,200 |
+| 2149 | 2115 | 2149 | Rahmen · „folgt“ | `brand.follow` | 0,36 | accent · 0,178 |
+
+- Nur vorhandene, lizenzgeprüfte Assets (Earshot MIT, Commit 7a7f7c5; Atmo `atmo.city` CC0 über Openverse, Nachweis `references/audio-engine/`).
+  **Keine neuen Sounds**, keine ElevenLabs-Effekte, keine Sirenen, Menschenmengen, Sprechchöre, Riser oder tiefen Einschläge.
+- Berechnet mit den echten Adam-Wort-Cues (`cuesForScene` + Szenenformeln, `sfxStartFrame`), nicht geschätzt.
+
+## F – Qualitätskontrolle
+
+- `npm run check`: TypeScript, ESLint, **479/479 Tests** grün (`tests/erklaert-genz-behoerdenbilanz.test.ts`: Zeitbezug „heute“, keine
+  Ergebniswörter, keine Platzhalter im Ton, keine Demoroute, keine Chatbilder, Auflagen nur Versammlung 2, keine Zahl aus „dreistellig“,
+  Quellenzeilen ≤ 112 Zeichen, Titelbild in `COVER_ZONE`, TikTok-Text mit fünf Hashtags ohne Links).
+- `npm run sfx:verify`: Soundbibliothek in Ordnung (bekannter Hinweis zur Lautheit von `data.click`).
+- Audio-QA und Technikbericht: siehe Artefakt des Render-Laufs (`*_AUDIO_QA.md`, `*.technik.md`) bzw. Abschnitt G.
+- Private Chat-Screenshots aus #31: nicht im Repository, nicht im Video, nicht im Artefakt.
+
+## G – Render
+
+Lauf #158 (`aktion: video`, `stimme: vorhanden`, 0 ElevenLabs-Credits), nur diese Komposition, kostenloser Standard-Runner `ubuntu-24.04`,
+Artefakt-Aufbewahrung 7 Tage. Ergebnis wird nach Abschluss ergänzt.
+
+## Vorgeschichte (Nacht 11./12.12.)
 
 | Zeit (MEZ) | Schritt | Ergebnis |
 |---|---|---|
 | 12.12., 00:35–00:45 | Vorab-Recherche (hessenschau, Radio Frankfurt, Polizei 1526, LfV, RMV/traffiQ) | `sources.md` Abschnitt A |
-| 12.12., ca. 01:10 | Datenmodell, neue Bausteine, Szenen, Prüfbögen, Tests | Commit 91db12f, 474/474 Tests, `sfx:verify` grün |
-| 12.12., ca. 01:20 | Hörprobe kritischer Begriffe, Auftrag Nr. 155 (Lauf 48905253897) | **nicht gestartet** – siehe Blocker (behoben) |
-| 12.12., ca. 02:05 | Repository öffentlich; Workflow-Optimierung (kein PR-Render alter Folgen, 7 Tage Aufbewahrung), Sicherheitsprüfung | Commit 0695df3, `references/sicherheitspruefung-2026-12-12.md` |
-| 12.12., 02:08–02:15 | Hörprobe erneut, Auftrag Nr. 156 (Lauf 48911308817, kostenloser Standard-Runner) | erfolgreich, 30,8 s, Artefakt `Adam-Hoerprobe-run156` (läuft nach 7 Tagen ab) |
-| 12.12., ca. 02:30 | Prüfbögen Overlay/Quellenzeile angesehen; zwei Überdeckungen behoben (OFFEN-Hinweis über „300 ERWARTUNG“, Ortsmarke „FRANKFURT“ unter den Untertiteln) | Standbilder 900/1067/1342 geprüft |
-
-## Hörprobe Nr. 156 – Whisper-Gegenprobe (lokal, Modell medium)
-
-Adam `pNInz6obpgDQGcFmaJgB`, `eleven_multilingual_v2`, stability 0.45, similarity 0.8, style 0.2, Speaker-Boost, speed 1.20 (Profil
-`kurzformat-60`), seed 20261104.
-
-| Begriff | Whisper hört | Bewertung |
-|---|---|---|
-| Ewa, Frankfurt! | „Hey war Frankfurt!“ | richtig („Eywa“) |
-| Gen-Z-Proteste (mitten im Satz, nach „erneut“) | „G&Z-Proteste“ / „GNZ-Proteste“ | unsicher → im Sprechertext nicht mitten im Satz verwenden (Entwurf nutzt „junge Protestbewegung“) |
-| Ordnungsamt, Versammlungsbehörde, Teilnehmererwartung | wörtlich | richtig |
-| Verfassungsschutz, linksextremistischer Einflussnahme, niedrigen dreistelligen Bereich | wörtlich | richtig |
-| Polizeipräsidium, Polizeigroßeinsatz, Polizeibilanz, Vermummungsverbot, Pyrotechnik | wörtlich | richtig |
-| Gen Z regelt (Satzanfang) | „GEN Z regelt“ | richtig |
-| Gen Z FFM | „GEN ZFFM“ | richtig |
-| dreizehnter Dezember | „13. Dezember“ | richtig |
-| Für mehr Nachrichten aus Frankfurt folgt FrankfurtRedNews! | „… folgt Frankfurt Red News“ (Einzelausschnitt) | richtig |
-
-## Blocker (behoben am 12.12.2026, ca. 02:05 Uhr)
-
-Behoben durch die Umstellung des Repositorys auf „öffentlich“ (kostenlose Standard-Runner); Lauf 156 lief ohne Änderung an Runnern oder Ausgabenlimits.
-
-**GitHub Actions startete keine Jobs (12.12.2026, ca. 01:20 Uhr).** Meldung von GitHub zum Lauf 155:
-„The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the
-'Billing & plans' section in your settings“.
-
-- Folge: Hörprobe, Vertonung mit Adam (Secret `ELEVENLABS_API_KEY` gibt es nur im Workflow) und der normgerechte Render im Workflow sind
-  blockiert. ElevenLabs wurde nicht aufgerufen, es wurden **keine Credits verbraucht**.
-- Kein Umweg: kein Wechsel auf Chatterbox/Piper (CLAUDE.md), keine Stimme außerhalb des Workflows.
-- Behebung nur durch den Kanalbetreiber: GitHub → Settings → Billing & plans (Zahlungsmethode bzw. Ausgabenlimit für Actions).
-- Weiterhin möglich und erledigt: Recherche, Daten, Szenen, Tests und lokale Standbilder. Die Ergebnisrecherche läuft am 12.12. abends
-  und am 13.12. morgens.
+| 12.12., ca. 01:10 | Datenmodell, neue Bausteine, Szenen, Prüfbögen, Tests | Commit 91db12f |
+| 12.12., ca. 01:20 | Hörprobe Nr. 155 | **nicht gestartet**: GitHub Actions ohne verfügbares Kontingent („recent account payments have failed …“) |
+| 12.12., ca. 02:05 | Repository öffentlich; Workflow-Optimierung, Sicherheitsprüfung | Commit 0695df3, `references/sicherheitspruefung-2026-12-12.md` |
+| 12.12., 02:08–02:15 | Hörprobe Nr. 156 (kostenloser Standard-Runner) | erfolgreich |
+| 12.12., ca. 12:30 | Lagecheck (t-online 10:36, Radio Frankfurt, Polizei, Innenministerium, LfV) | `sources.md` A9–A11 |
+| 12.12., ca. 13:20–14:15 | Umstellung auf Fassung „heute“, Stimme #157, Szenen/Titelbild/Tests, Abschlusscheck A12 | Commits 2b4d491, 7e20222, 7d99ac4 |
