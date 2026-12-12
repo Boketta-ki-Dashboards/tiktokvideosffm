@@ -221,6 +221,26 @@ Skill `.claude/skills/frankfurtrednews-audio/SKILL.md`. Adam bleibt die Hauptsti
   Hinweise im Bericht lesen und Pegel/Anzahl korrigieren, bevor das Video veröffentlicht wird.
 - **Demo/Referenz:** `AudioDemo-Legacy` ↔ `AudioDemo-V1` (gleiche Bilder, 25,8 s, Adam-Sätze aus #29, 0 Credits); Workflow `aktion: demo`.
 
+## GitHub Actions – Ressourcen und öffentliches Repository (dauerhaft ab 12.12.2026)
+
+Das Repository ist öffentlich (kostenlose Standard-Runner `ubuntu-24.04`). Keine kostenpflichtigen/größeren Runner, keine Ausgabenlimits ändern.
+
+- **Nur die gewünschte Folge rendern.** „Video rendern“ (`render-video.yml`) startet NIE automatisch (früher: jede PR-Änderung des Workflows →
+  Matrix mit 33 vollständigen Renderings alter Folgen, bei offenem PR bei jedem Push). Normalfall `workflow_dispatch` mit genau einer Komposition;
+  vollständige Regression aller fertigen Folgen nur manuell mit `regression: true` (immer Spur aus dem Repository, nie ElevenLabs, max. 4 parallel).
+  Neue Folgen werden über „Video produzieren“ (`voice-jobs/auftrag.json`) gerendert – nie zusätzlich über „Video rendern“.
+- **Keine Doppelaufträge:** `concurrency` je Branch + Komposition (Render, wartet statt abzubrechen – bezahlte Stimme nie abbrechen) bzw. je Branch
+  (Produktion); CI bricht bei neuen Pushes in einen PR den älteren Lauf ab. CI (Typecheck, Lint, Tests, Bundle, Testbilder) bleibt bei jedem PR/Push auf main.
+- **Aufbewahrung:** alle Artefakte (Video, Stimme, Hörprobe, Prüfbilder, Audio-Bibliothek) `retention-days: 7`. Fertige MP4s rechtzeitig herunterladen.
+  Bestehende Artefakte werden nur mit ausdrücklicher Freigabe des Kanalbetreibers gelöscht.
+- **Secrets:** `ELEVENLABS_API_KEY` (und `OPENVERSE_CLIENT_ID/SECRET`) nur in `video-produzieren.yml`/`audio-bibliothek.yml`, die ausschließlich per
+  Push auf einen Branch dieses Repositorys oder `workflow_dispatch` starten (Schreibrechte nötig). Nie `pull_request_target`, nie Secrets in `pull_request`-
+  Workflows; CI läuft mit `contents: read` ohne Secrets → Pull Requests aus Forks erreichen weder Secrets noch ElevenLabs. Empfehlung in den
+  Repository-Einstellungen: Actions → „Require approval for all outside collaborators“.
+- **Nichts Privates ins Repository oder in Artefakte:** keine Chat-Screenshots, privaten Nachrichten, Kontaktdaten, Klarnamen privater Personen,
+  vollständigen Transkripte fremder Videos (nur die verwendeten Kurzzitate), keine Pressefotos. Vor dem Commit neuer `references/`-Dateien prüfen:
+  Würde das öffentlich lesbar sein dürfen? Git-Historie wird nicht eigenmächtig umgeschrieben; ein veröffentlichter Schlüssel wird sofort rotiert.
+
 ## Videos
 
 | Komposition | Ordner | Inhalt |

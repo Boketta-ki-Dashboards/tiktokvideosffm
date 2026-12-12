@@ -9,6 +9,12 @@ on:
 permissions:
   contents: read
 
+# Bei schnell aufeinanderfolgenden Pushes in einen PR nur den neuesten Stand prüfen (ältere Läufe werden abgebrochen);
+# auf main läuft jeder Push vollständig durch.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   check:
     runs-on: ubuntu-24.04

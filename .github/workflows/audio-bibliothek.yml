@@ -217,7 +217,7 @@ jobs:
             output/demo/*_TECHNIK.md
             output/demo/qa-*/audio-qa.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7
 
       - name: Prüfbericht der Soundbibliothek als Artefakt
         if: always()
@@ -229,4 +229,4 @@ jobs:
             references/audio-engine/openverse-kandidaten.json
             references/audio-engine/LICENSES.md
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7

@@ -251,7 +251,7 @@ jobs:
             public/voiceover/samples/adam-hoerprobe.mp3
             public/voiceover/samples/adam-hoerprobe.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7
 
       # ---------- Video ----------
       - name: Chrome Headless Shell für Remotion bereitstellen
@@ -408,7 +408,7 @@ jobs:
             ${{ steps.stills.outputs.file != '' && format('output/{0}', steps.stills.outputs.file) || 'output/__keine_infografik__' }}
             output/${{ steps.job.outputs.out }}.report.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7
 
       - name: Technischen Prüfbericht als Artefakt bereitstellen
         if: always() && steps.job.outputs.aktion == 'video'
@@ -420,7 +420,7 @@ jobs:
             output/${{ steps.job.outputs.out }}.technik.json
             output/${{ steps.job.outputs.out }}.report.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
 
       - name: Vorher-Nachher-Bogen als Artefakt bereitstellen
         if: always() && steps.job.outputs.aktion == 'video' && steps.job.outputs.vergleich != ''
@@ -432,7 +432,7 @@ jobs:
             output/vergleich/vergleich-*.png
             output/vergleich/frames.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
 
       - name: Adam-Sprecherspur als Artefakt bereitstellen
         if: steps.job.outputs.aktion != 'hoerprobe'
@@ -443,4 +443,4 @@ jobs:
             public/voiceover/${{ steps.job.outputs.video_id }}/voiceover-adam.mp3
             src/videos/${{ steps.job.outputs.video_id }}/voiceover.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7

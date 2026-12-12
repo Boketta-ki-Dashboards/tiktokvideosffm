@@ -7,7 +7,7 @@ Alle Fakten der Folge stehen in `src/videos/frankfurt-erklaert-genz-demoroute-12
 
 - **Art:** schriftliche Auskunft auf eine direkte Anfrage von FrankfurtRedNews, 09./10.12.2026. Die Absenderin bezeichnet sich selbst als
   „Veranstaltungsleitung und Anmelderin“ der Versammlung von **Gen Z FFM** am Samstag, 12.12.2026.
-- **Freigabe:** Die Absenderin hat der Verwendung zugestimmt („Ja klar …“). Öffentlich genannt wird nur der vom Kanalbetreiber freigegebene,
+- **Freigabe:** Die Absenderin hat der Verwendung zugestimmt (Zustimmung liegt dem Kanalbetreiber schriftlich vor). Öffentlich genannt wird nur der vom Kanalbetreiber freigegebene,
   öffentliche Benutzername **@beagegenrechts** (Dankeskarte). Keine Klarnamen, keine Profilbilder, keine weiteren Chatinhalte.
 - **Belegmaterial:** Chat-Screenshots liegen dem Kanalbetreiber vor. Sie sind redaktionelles Arbeitsmaterial und werden **bewusst nicht**
   ins Repository, ins Video oder in Render-Artefakte übernommen (Test `tests/erklaert-genz-demoroute.test.ts` prüft, dass zur Folge keine Bilddateien versioniert sind).
