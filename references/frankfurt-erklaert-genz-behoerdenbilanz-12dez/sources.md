@@ -3,7 +3,8 @@
 FrankfurtRedNews · Format B „Frankfurt erklärt in 60 Sekunden“ · Komposition `FrankfurtErklaertGenZBehoerdenbilanz`
 Versammlungen: **Samstag, 12.12.2026** · Veröffentlichung: **Sonntag, 13.12.2026**
 
-**Recherchestand:** Vorab-Recherchestand 12.12.2026, 00:45 Uhr (Abrufe 00:35–00:44 Uhr MEZ). Die Ergebnisse vom 12./13.12. werden in
+**Recherchestand:** Vorab-Recherchestand 12.12.2026, 00:45 Uhr (Abrufe 00:35–00:44 Uhr MEZ), Lagecheck 12.12.2026, ca. 12:30 Uhr
+(A9–A11, keine Änderung der Erwartungen). Die Ergebnisse vom 12./13.12. werden in
 Abschnitt B nachgetragen. Erst dann werden der Sprechertext der Abschnitte „Verlauf“, „Polizeibilanz“ und „Abschluss“ geschrieben, die Folge
 vertont und gerendert. Vorher bleiben diese Felder in `data/bilanz.ts → ERGEBNIS` auf `{art: 'offen'}`. Im Bild steht dann „NOCH NICHT
 VERÖFFENTLICHT“. Kein Wert wird geschätzt, und ein fehlender Wert gilt nie als 0.
@@ -111,6 +112,53 @@ Bilanz-Dashboard lesen dieselbe Datei.
 - Ein Zusammenhang mit den Demonstrationen wird in keiner der Quellen hergestellt, und das Video stellt auch keinen her. Für Sonntag,
   13.12., gilt keine kostenlose Fahrt (Test: kein solcher Satz).
 
+### Lagecheck am Versammlungstag (12.12.2026, ca. 12:30 Uhr, vor Beginn der Versammlungen)
+
+Ergebnis: **keine Absage, keine Änderung der Zahl der Versammlungen, keine neue Behördenangabe zu Einsatzkräften oder Teilnehmern.**
+Die Vorab-Zahlen (500 · 300 · Summe 800 als Erwartung) bleiben unverändert.
+
+#### A9 t-online – „‚Gen Z regelt' zieht durch Frankfurt“ / „Gen-Z-Demos in Frankfurt heute: …“ (aktualisiert 12.12.2026, 10:36 Uhr)
+
+- URL: https://frankfurt.t-online.de/region/frankfurt-am-main/id_101572760/gen-z-demos-in-frankfurt-diese-auflagen-gelten-am-samstag.html
+- Abruf 12.12.2026, ca. 12:30 Uhr, HTTP 200. Der Artikel nennt als Grundlage die „Mitteilung der Stadt Frankfurt am Main vom 10. Dezember
+  2026“ (A1, für uns weiter HTTP 403).
+- „Das Frankfurter Ordnungsamt rechnet insgesamt mit rund 800 Teilnehmenden“, davon 500 bei der Demo ab der Festhalle und 300 bei der Demo
+  ab der Gallusanlage. Das bestätigt A2/A3. Die Summe 800 stammt hier also auch vom Ordnungsamt selbst (über t-online), nicht nur aus
+  unserer Addition.
+- **Beschränkungsverfügung nur für die Demo ab der Gallusanlage:** „Für die Demo … wurde eine Beschränkungsverfügung erlassen.“ Alkohol,
+  Glasflaschen und Pyrotechnik verboten, Vermummungsverbot, „Die Lautstärke ist auf 75 Dezibel beschränkt.“ Für die Demo ab der Festhalle
+  nennt der Artikel keine Auflagen. Das bestätigt A2 und die Karte „NUR VERSAMMLUNG 2“.
+- „Die Polizei bereitet sich auf einen größeren Einsatz vor.“ Keine Zahl der Einsatzkräfte.
+- **Widerspruch zur Organisation:** Der Artikel schreibt bei der Demo ab der Gallusanlage „Zur Demo hat ‚Gen Z regelt Frankfurt'
+  aufgerufen.“ Die hessenschau (A3, 11.12.) ordnet „Gen Z regelt“ dagegen der 500er-Demo ab der Messe zu. Auch die Zwischenüberschriften des
+  t-online-Artikels sind dazu nicht einheitlich. → siehe C; im Video bleibt es bei „Versammlung 1“ / „Versammlung 2“ ohne Organisation.
+- Routen und Endzeiten (Abschluss am Friedberger Platz gegen 18 Uhr bzw. am Alfred-Brehm-Platz gegen 21 Uhr) werden nicht verwendet
+  (keine Wiederholung von #31, keine Endzeit im Video).
+
+#### A10 Radio Frankfurt – zwei weitere Überblicksartikel (10.12.2026)
+
+- „Zwei Gen-Z-Demos am Samstag: Route, Zeiten und Regeln“: https://radiofrankfurt.de/zwei-gen-z-demos-am-samstag-route-zeiten-und-regeln/
+  – „Für die zweite Versammlung hat das Ordnungsamt laut Vorsprung Online eine Beschränkungsverfügung erlassen“, inkl. 75 dB(A). Kein
+  Veranstalter genannt.
+- „Samstag wird's laut in der Innenstadt: zwei Gen-Z-Demos mit Routen und Auflagen“:
+  https://radiofrankfurt.de/samstag-wirds-laut-in-der-innenstadt-zwei-gen-z-demos-mit-routen-und-auflagen/ – im Text „Für die
+  Versammlungen hat die Stadt eine Beschränkungsverfügung erlassen.“, in der Zusammenfassung dagegen „Für beide Versammlungen gelten
+  Verbote …“. Der Artikel ist in sich nicht einheitlich. → siehe C; es bleibt bei „nur Versammlung 2“ (A2, A3, A9 und der erste Artikel
+  von A10 sind sich darin einig).
+- Abruf beider Artikel 12.12.2026, ca. 12:25 Uhr, HTTP 200. Beide sind laut eigener Angabe KI-gestützt erstellt (Sekundärquelle).
+
+#### A11 Polizei, Stadt, Innenministerium, LfV zum Lagecheck
+
+- **Polizei Frankfurt** (Presseportal-Liste https://www.presseportal.de/blaulicht/nr/4970, Abruf ca. 12:20 Uhr): neueste Meldung mit
+  Demo-Bezug weiter **1526** (11.12., 13:12 Uhr, A4). Die Meldungen 1527–1531 vom 11.12. haben keinen Demo-Bezug. Eine Meldung vom 12.12.
+  war zum Abrufzeitpunkt nicht gelistet. Meldung 1526 nennt für den Einsatztag ein Bürgertelefon, ein Telefon für Gewerbetreibende und
+  Live-Informationen über die Social-Media-Kanäle der Polizei. Diese Angaben sind operativ und werden **nicht** gezeigt.
+- **Stadt Frankfurt auf X** (Beitrag „Ab 14 Uhr werden am Samstag, 12. Dezember, zwei Demonstrationen der Gen-Z stattfinden …“,
+  https://x.com/Stadt_FFM/status/2131354988240642429): nur als Treffer einer Websuche gesehen, **nicht geöffnet**. Nichts daraus verwendet,
+  außer dass er die Zahl „zwei“ stützt.
+- **Innenministerium** (innen.hessen.de/presse): keine neue Mitteilung zum 12.12. gefunden (Suche ca. 12:25 Uhr).
+- **LfV Hessen**: keine neue Mitteilung gefunden; Stand wie A5.
+
 ---
 
 ## B. Veröffentlichungen WÄHREND und NACH den Versammlungen (12./13.12.2026)
@@ -134,7 +182,9 @@ Stand 12.12.2026, 00:45 Uhr: **noch keine Ergebnisse veröffentlicht** (die Vers
 | Auflagen | Radio Frankfurt: 5 inkl. 75 dB(A), nur Zug 2 · hessenschau: Alkohol/Glas/Pyro + gesetzliches Vermummungsverbot | Karte „NUR VERSAMMLUNG 2“, Vermummungsverbot mit Zusatz „gilt ohnehin gesetzlich“, Quellenzeile nennt Radio Frankfurt für 75 dB(A) |
 | Ende | Radio Frankfurt: Zug 1 Abschluss gegen 18 Uhr, Zug 2 Kundgebung bis ca. 21 Uhr · Polizei: Versammlungen 14:00–18:30 | keine Endzeit im Video |
 | LfV-Wortlaut | hessenschau: „niedrigen dreistelligen Bereich“ (Mitteilung 11.12.) · FOCUS 19.11.: „niedriges bis mittleres dreistelliges“ (betraf den 20.11.) | nur hessenschau 11.12.; FOCUS siehe „Bewusst NICHT verwendet“ |
-| Initiative ↔ Versammlung | hessenschau ordnet Zug 1 „Gen Z regelt“ zu, Radio Frankfurt nennt keine Organisation | im Bild neutral „VERSAMMLUNG 1 · START AN DER MESSE“ / „VERSAMMLUNG 2 · START GALLUSANLAGE“ |
+| Initiative ↔ Versammlung | hessenschau (11.12.) ordnet Zug 1 „Gen Z regelt“ zu · t-online (12.12., 10:36 Uhr, A9) schreibt bei Zug 2 „Zur Demo hat ‚Gen Z regelt Frankfurt' aufgerufen.“ · Radio Frankfurt nennt keine Organisation | Widerspruch nicht auflösbar → im Bild neutral „VERSAMMLUNG 1 · START AN DER MESSE“ / „VERSAMMLUNG 2 · START GALLUSANLAGE“, im Ton keine Organisation |
+| Geltungsbereich der Auflagen | nur Zug 2: Radio Frankfurt (A2 und erster Artikel A10), hessenschau, t-online · „beide“: nur die Zusammenfassung des zweiten Radio-Frankfurt-Artikels (A10), der im eigenen Text anders formuliert | Karte bleibt „NUR VERSAMMLUNG 2“ |
+| Summe 800 | eigene Addition und laut t-online auch Angabe des Ordnungsamts („insgesamt mit rund 800“) | unverändert als ERWARTUNG, nie als Zählung |
 
 ---
 
@@ -164,6 +214,11 @@ Stand 12.12.2026, 00:45 Uhr: **noch keine Ergebnisse veröffentlicht** (die Vers
 - **Hotline-Nummern, Standort des Presseteams, Einsatzbereiche**: operative Angaben, nicht gezeigt.
 - Ein Hinweis in einer automatischen Suchzusammenfassung vom 12.12., ca. 00:38 Uhr, „die Beteiligung sei wegen Regens deutlich unter den
   Erwartungen geblieben“, wurde **nicht verwendet**. Er erschien vor Beginn der Versammlungen, ohne Quelle, und ist nicht belegbar.
+- Dieselbe Behauptung tauchte beim Lagecheck um ca. 12:30 Uhr erneut in einer automatischen Suchzusammenfassung auf („Ein Bericht vom Samstag
+  selbst …“, angeblich Osthessen|News). Das ist **vor 14 Uhr unmöglich**. In derselben Trefferliste stand ein t-online-Newsblog vom 20.11.
+  („Regen und wenig Teilnehmer“), der vermutlich verwechselt wurde. **Nicht verwendet.**
+- **Veranstalterbezeichnung „Gen Z regelt Frankfurt“** (t-online 12.12., A9) und das Motto von Zug 2: wegen des Widerspruchs zur hessenschau
+  nicht verwendet (siehe C).
 
 ---
 
