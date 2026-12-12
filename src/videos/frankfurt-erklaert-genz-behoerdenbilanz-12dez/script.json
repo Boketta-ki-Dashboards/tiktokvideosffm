@@ -15,7 +15,7 @@
 		},
 		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#31). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 12.12.2026: exakt 65 s reine Informationszeit nach der Begrüßung + Intro + Follow-Outro mit Kommentarfrage (cta). ENTWURF: Abschnitte d–g werden erst nach Veröffentlichung belastbarer Ergebnisse (Polizei/Innenministerium) geschrieben – vorher keine Vollvertonung."
 	},
-	"sampleText": "Ewa, Frankfurt! Der hessische Verfassungsschutz sprach von einem linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich. Das Ordnungsamt, die Versammlungsbehörde und das Polizeipräsidium. Ein Polizeigroßeinsatz, ein Vermummungsverbot, keine Pyrotechnik. Am dreizehnten Dezember: die Bilanz der {Gen-Z-Demonstrationen|Dschen Zett Demonstrationen}. Folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleText": "Ewa, Frankfurt! Gestern fanden erneut {Gen-Z-Proteste|Dschen Zett Proteste} in Frankfurt statt. Das Ordnungsamt und die Versammlungsbehörde hatten eine Teilnehmererwartung veröffentlicht. Der hessische Verfassungsschutz warnte vor linksextremistischer Einflussnahme, im niedrigen dreistelligen Bereich. Polizeipräsidium, Polizeigroßeinsatz, Polizeibilanz, Vermummungsverbot und Pyrotechnik. {Gen Z regelt|Dschen Zett regelt} und {Gen Z FFM|Dschen Zett Eff Eff Emm}. Stand: dreizehnter Dezember. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
 	"segments": [
 		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
 		{"id": "a1", "text": "Gestern gab es in Frankfurt erneut zwei Demonstrationen der jungen Protestbewegung.", "pauseAfterMs": 120},
