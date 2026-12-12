@@ -2,7 +2,7 @@
 
 Komposition `FrankfurtErklaertGenZBehoerdenbilanz` · **Fassung „heute“** (`data/bilanz.ts → ZEITBEZUG = 'heute'`) · Veröffentlichung am
 Versammlungstag **Sa 12.12.2026** (Wunsch des Kanalbetreibers am 12.12. mittags; ursprünglich geplant: So 13.12. mit „gestern“) ·
-**Recherchestand 12.12.2026, 14:15 Uhr** (`sources.md`, A12) · Stand dieses Berichts: 12.12.2026, ca. 14:45 Uhr.
+**Recherchestand 12.12.2026, 14:15 Uhr** (`sources.md`, A12) · Stand dieses Berichts: 12.12.2026, ca. 14:55 Uhr.
 
 ## A – Redaktionelle Entscheidung
 
@@ -124,7 +124,7 @@ Dateistart (bei `align: peak` liegt der Höhepunkt auf „absolut“). Faktor = 
   Ergebniswörter, keine Platzhalter im Ton, keine Demoroute, keine Chatbilder, Auflagen nur Versammlung 2, keine Zahl aus „dreistellig“,
   Quellenzeilen ≤ 112 Zeichen, Titelbild in `COVER_ZONE`, TikTok-Text mit fünf Hashtags ohne Links).
 - `npm run sfx:verify`: Soundbibliothek in Ordnung (bekannter Hinweis zur Lautheit von `data.click`).
-- Audio-QA und Technikbericht: siehe Artefakt des Render-Laufs (`*_AUDIO_QA.md`, `*.technik.md`) bzw. Abschnitt G.
+- Audio-QA und Technikbericht: Abschnitt G (Artefakt `*_AUDIO_QA.md`, Technikbericht im `*_PRODUKTIONSBERICHT.md`).
 - Private Chat-Screenshots aus #31: nicht im Repository, nicht im Video, nicht im Artefakt.
 
 ## G – Render
@@ -133,7 +133,19 @@ Dateistart (bei `align: peak` liegt der Höhepunkt auf „absolut“). Faktor = 
   aber **Abbruch an der Pausenprüfung** (430 ms nach „Straftaten.“, Grenze 400 ms) → kein Artefakt. Lokale Audio-QA zeigte außerdem
   21 Akzente ≙ 19,5 je 70 s (Richtwert 8–16). Beides korrigiert (siehe B und E).
 - **Lauf #159** (`aktion: video`, `stimme: vorhanden`, 0 ElevenLabs-Credits), nur diese Komposition, kostenloser Standard-Runner `ubuntu-24.04`,
-  Artefakt-Aufbewahrung 7 Tage. Ergebnis wird nach Abschluss ergänzt.
+  Artefakt-Aufbewahrung 7 Tage (bis 19.12.2026): **erfolgreich**.
+- MP4 `FrankfurtRedNews_GenZ_FFM_Behoerden_Erwartungen_12Dezember_Veroeffentlichung_12Dez2026.mp4`: 1080 × 1920, 30 fps, H.264 High, yuv420p,
+  BT.709, AAC 48 kHz 189 kbit/s, Faststart · **75,285 s = 2.258 Frames** (Grenze 80 s) · 29,64 MB · −14,5 LUFS, LRA 2,3 LU, True Peak −1,3 dBTP ·
+  Versatz Stimme ↔ Video 0 ms · Pausenprüfung bestanden · Technikbericht **BESTANDEN**.
+- Audio-QA (Artefakt und lokal identisch): **keine Fehler, keine Hinweise** – 23 erkannte Effekte, davon 16 Akzente ≙ 14,9 je 70 s, Abstand zur
+  Stimme ≥ 16,2 dB, Effekte −35,4 LUFS, kein Clipping. True Peak −1,3 dBTP liegt 0,2 dB über der Exportnorm (−1,5 dBTP); das Mastering der
+  Pipeline wurde wie bei #30/#31 bewusst nicht geändert, die Spitzen stammen aus der Sprecherspur.
+- `blackdetect` (0,3 s, pix_th 0,08): keine dunklen Abschnitte. Kontaktbogen aus dem fertigen MP4 (18 Zeitpunkte), Titelbild, Infografik
+  `FrankfurtRedNews_GenZ_FFM_Lage_12Dezember2026.png`, Prüfbögen und 10 Szenenbilder angesehen: Texte lesbar, Kopfzeile unter der Suchleiste,
+  Quellenzeile unter den Untertiteln. In der Kamerafahrt zur ersten Plattform (≈ 9–11 s) läuft „Versammlung 2“ gewollt kurz aus dem Bild.
+- Hinweis: Der Produktionsbericht im Artefakt ist der Stand vor Lauf #158/#159 (Workflow kopiert die Datei des auslösenden Commits); maßgeblich
+  ist diese Fassung im Repository.
+- Eine menschliche Hörkontrolle des fertigen Videos hat nicht stattgefunden (nur Whisper-Gegenprobe und Pegelmessung).
 
 ## Vorgeschichte (Nacht 11./12.12.)
 
