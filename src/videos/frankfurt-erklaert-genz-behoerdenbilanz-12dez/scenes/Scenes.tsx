@@ -346,8 +346,9 @@ export const ErwartungScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 				</div>
 			</div>
 			<Sfx name="data" variant="rise" at={atZwei} />
-			<Sfx name="data" variant="number" at={atF + 4} />
-			<Sfx name="data" variant="number" at={atD + 4} />
+			{/* Kennzahlen 500/300 leicht unter der Akzent-Schwelle (Audio-QA: ≤ 16 Akzente je 70 s), 800 bleibt der Akzent */}
+			<Sfx name="data" variant="number" at={atF + 4} volume={0.85} />
+			<Sfx name="data" variant="number" at={atD + 4} volume={0.85} />
 			<Sfx name="impact" variant="statistic" at={atZ + 2} />
 		</AbsoluteFill>
 	);
@@ -463,8 +464,8 @@ export const LfvScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 				))}
 			</div>
 			<Illu text={SYMBOL_TEXT} top={1066} />
+			{/* kein zusätzlicher Marker-Klick 0,2 s nach den Dokumentenebenen (Häufung, Audio-QA) */}
 			<Sfx name="paper" variant="move" at={atVS} />
-			<Sfx name="map" variant="marker" at={atVS + 6} />
 			<Sfx name="news" variant="document" at={atZitat + 2} />
 			<Sfx name="data" variant="counter" at={atTeil + 4} />
 		</AbsoluteFill>
@@ -554,8 +555,8 @@ export const VerlaufScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 				</In>
 			) : null}
 			<Sfx name="whoosh" variant="sweep" at={atSaeulen + 8} />
-			<Sfx name="data" variant="compare" at={atT1 + 6} />
-			<Sfx name="data" variant="number" at={HEUTE ? atOnline + 4 : atT2 + 8} />
+			<Sfx name="data" variant="compare" at={atT1 + 6} volume={0.8} />
+			<Sfx name="data" variant="number" at={HEUTE ? atOnline + 4 : atT2 + 8} volume={0.85} />
 			<Sfx name="reveal" variant="accent" at={atVerlauf + 6} />
 		</AbsoluteFill>
 	);
