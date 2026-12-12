@@ -21,7 +21,10 @@ import {TramSide} from '../../frankfurt-erklaert-20nov-oepnv/visuals/Transit';
 import {P2Icon, type P2IconName, useSpring} from '../../frankfurt-erklaert-genz-phase2-2026-11-14/scenes/kit';
 import {COVER, OUTRO, STAND} from '../content';
 import {BILANZ_COVER_CAM, BILANZ_COVER_LAYOUT} from '../cover-layout';
-import {AUFLAGEN, DATEN, ERGEBNIS, ERWARTUNG_SUMME, KENNZAHL_LABEL, LFV, NAHVERKEHR, OFFENE_FRAGEN, POLIZEI_VORAB, POSTEN, VERLAUF_POSTEN, VERSAMMLUNGEN} from '../data/bilanz';
+import {AUFLAGEN, DATEN, ERGEBNIS, ERWARTUNG_SUMME, KENNZAHL_LABEL, LFV, NAHVERKEHR, OFFENE_FRAGEN, ONLINE, POLIZEI_VORAB, POSTEN, VERLAUF_POSTEN, VERSAMMLUNGEN, ZEITBEZUG} from '../data/bilanz';
+
+/** Fassung 'heute' (Veröffentlichung am Versammlungstag) bzw. 'danach' (Bilanz-Fassung). */
+const HEUTE = ZEITBEZUG === 'heute';
 
 const RED = ACCENT.brand;
 const YELLOW = COLORS.signal;
@@ -87,10 +90,16 @@ const MesswertZeile: React.FC<{label: string; werte: Messwert[]; size?: number}>
 
 /* ------------------------------------------------------------------ Kalender */
 
-const BLAETTER: KalenderBlatt[] = [
-	{tag: '12', monat: 'DEZEMBER', jahr: '2026', wochentag: 'SAMSTAG', zeile: 'DEMONSTRATIONEN', akzent: '#3E5BC8'},
-	{tag: '13', monat: 'DEZEMBER', jahr: '2026', wochentag: 'SONNTAG', zeile: 'DIE BILANZ', akzent: '#D9A23A'},
-];
+/** 'heute': dasselbe Datum, das Blatt dreht von „HEUTE · AB 14 UHR“ auf „BILANZ: NOCH OFFEN“ · 'danach': 12. → 13. Dezember. */
+const BLAETTER: KalenderBlatt[] = HEUTE
+	? [
+			{tag: '12', monat: 'DEZEMBER', jahr: '2026', wochentag: 'SAMSTAG', zeile: 'HEUTE · AB 14 UHR', akzent: '#3E5BC8'},
+			{tag: '12', monat: 'DEZEMBER', jahr: '2026', wochentag: 'SAMSTAG', zeile: 'BILANZ: NOCH OFFEN', akzent: '#D9A23A'},
+		]
+	: [
+			{tag: '12', monat: 'DEZEMBER', jahr: '2026', wochentag: 'SAMSTAG', zeile: 'DEMONSTRATIONEN', akzent: '#3E5BC8'},
+			{tag: '13', monat: 'DEZEMBER', jahr: '2026', wochentag: 'SONNTAG', zeile: 'DIE BILANZ', akzent: '#D9A23A'},
+		];
 
 /* ------------------------------------------------------------------ Titelbild */
 
@@ -133,7 +142,7 @@ const CoverMini: React.FC<{top: number; height: number}> = ({top, height}) => {
 };
 
 /**
- * Titelbild „GEN Z: DIE BILANZ DER BEHÖRDEN“ – Main-Skyline am Winterabend (Main-Altstadt-Welt), Datum „12. DEZEMBER · FRANKFURT“,
+ * Titelbild (Fassung 'heute': „GEN Z HEUTE: WAS ERWARTEN DIE BEHÖRDEN?“) – Main-Skyline am Winterabend (Main-Altstadt-Welt), Datum „12. DEZEMBER · FRANKFURT“,
  * 3D-Kalenderblatt + Miniatur Erwartung ⇄ Bilanz (gleiche Skala), Quellenkarte. Keine Menschenmenge, keine Ausschreitungsbilder.
  */
 export const BilanzCover: React.FC<{morph?: number; thumbnail?: boolean; meta?: number; stage?: boolean; cam?: WorldCam}> = ({morph = 0, thumbnail = false, meta = 1, stage = true, cam = BILANZ_COVER_CAM}) => {
@@ -200,7 +209,7 @@ export const BilanzCover: React.FC<{morph?: number; thumbnail?: boolean; meta?: 
 	);
 };
 
-/* ------------------------------------------------------------------ Szene 1: Titelbild → Flug über den Main, Kalender 12. → 13. */
+/* ------------------------------------------------------------------ Szene 1: Titelbild → Flug über den Main, Tageskalender (Blatt dreht am Wort „offen“) */
 
 export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
@@ -210,8 +219,8 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 	const morph = interpolate(frame, [morphAt, morphAt + 12], [0, 1], clamp);
 	const meta = interpolate(frame, [morphAt - 10, morphAt], [1, 0], clamp);
 	const atKal = morphAt + 8;
-	const atErw = Math.max(atKal + 20, wordFrame(cues, 'Erwartungen', a2.from + 30) - 6);
-	const atFlip = Math.max(atErw + 10, wordFrame(cues, 'tatsächlich', a2.from + 70) - 8);
+	const atErw = Math.max(atKal + 20, wordFrame(cues, HEUTE ? 'erwarten' : 'Erwartungen', a2.from + 30) - 6);
+	const atFlip = Math.max(atErw + 10, wordFrame(cues, HEUTE ? 'offen' : 'tatsächlich', a2.from + 70) - 8);
 	const cam: WorldCam = interpolateWorldCam(
 		frame,
 		[
@@ -237,10 +246,10 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 			{frame < morphAt + 14 ? <BilanzCover morph={morph} meta={meta} stage={false} /> : null}
 			{after ? (
 				<>
-					<SceneTag text="1 · GESTERN IN FRANKFURT" color={Z.blue} icon="clock" />
+					<SceneTag text={HEUTE ? '1 · HEUTE IN FRANKFURT' : '1 · GESTERN IN FRANKFURT'} color={Z.blue} icon="clock" />
 					<div style={{position: 'absolute', left: 0, right: 0, top: 400, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, opacity: Math.min(1, headOn * 1.6), translate: `0 ${(1 - headOn) * 40}px`}}>
-						<RaumText text="WAS WURDE AUS DEN" size={54} color="#FFFFFF" side={STEEL_SIDE} depth={7} />
-						<RaumText text="ERWARTUNGEN?" size={104} color={YELLOW} side={GOLD_SIDE} depth={12} glow={0.4} />
+						<RaumText text={HEUTE ? 'WAS ERWARTEN' : 'WAS WURDE AUS DEN'} size={HEUTE ? 70 : 54} color="#FFFFFF" side={STEEL_SIDE} depth={7} />
+						<RaumText text={HEUTE ? 'DIE BEHÖRDEN?' : 'ERWARTUNGEN?'} size={HEUTE ? 96 : 104} color={YELLOW} side={GOLD_SIDE} depth={12} glow={0.4} />
 					</div>
 					<div style={{position: 'absolute', left: 540 - 280, top: 640, width: 560, height: 640, opacity: Math.min(1, kalOn * 1.5), translate: `0 ${(1 - kalOn) * 120}px`, scale: String(0.84)}}>
 						<TagesKalender3D blaetter={BLAETTER} blatt={blatt} rotX={14} rotY={kalRot} on={kalOn} />
@@ -473,6 +482,7 @@ export const VerlaufScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 	const atT1 = Math.max(atSaeulen + 24, wordFrame(cues, 'tatsächlich', d1.from + 40) - 4);
 	const atT2 = Math.max(atT1 + 30, d2.from + 10);
 	const atVerlauf = Math.max(atT2 + 30, d3.from + 4);
+	const atOnline = Math.max(atT1 + 20, wordFrame(cues, 'Online', d2.from + 4) - 4);
 	const cam = interpolateWorldCam(
 		frame,
 		[
@@ -506,11 +516,11 @@ export const VerlaufScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<ErwartungBilanzBuehne posten={VERLAUF_POSTEN} camera={cam} phase={phase} t={frame} />
 			<Shade top={0.74} mid={0} bottom={0.5} />
-			<SceneTag text="4 · DER VERLAUF" color={Z.mint} icon="users" />
+			<SceneTag text={HEUTE ? '4 · NOCH OFFEN' : '4 · DER VERLAUF'} color={HEUTE ? Z.amber : Z.mint} icon="users" />
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 372, display: 'flex', justifyContent: 'center', gap: 14}}>
 				<div style={{opacity: Math.min(1, head * 1.6), translate: `0 ${(1 - head) * -16}px`}}>
 					<Panel color={Z.erw} style={{padding: '8px 16px'}}>
-						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 26, color: Z.erw, whiteSpace: 'nowrap'}}>VORHER ERWARTET</span>
+						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 26, color: Z.erw, whiteSpace: 'nowrap'}}>{HEUTE ? 'ERWARTET' : 'VORHER ERWARTET'}</span>
 					</Panel>
 				</div>
 				<div style={{opacity: Math.min(1, head2 * 1.6), translate: `0 ${(1 - head2) * -16}px`}}>
@@ -529,13 +539,23 @@ export const VerlaufScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 					</Panel>
 				) : (
 					<Panel color={Z.amber} dashed style={{padding: '8px 16px'}}>
-						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 24, color: Z.amber, whiteSpace: 'nowrap'}}>VERLAUF: {OFFEN_TEXT}</span>
+						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 24, color: Z.amber, whiteSpace: 'nowrap'}}>{HEUTE ? 'ZAHLEN DER POLIZEI' : 'VERLAUF'}: {OFFEN_TEXT}</span>
 					</Panel>
 				)}
 			</In>
+			{HEUTE ? (
+				<In at={atOnline} dy={24} out={interpolate(frame, [atVerlauf - 6, atVerlauf + 4], [1, 0], clamp)} style={{left: LAYOUT.left, width: LAYOUT.width, top: 440, display: 'flex', justifyContent: 'center'}}>
+					<Panel color={Z.erw} style={{padding: '8px 16px'}}>
+						<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2}}>
+							<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 27, color: COLORS.text, whiteSpace: 'nowrap'}}>{ONLINE.text}</span>
+							<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 22, color: COLORS.textMuted, whiteSpace: 'nowrap'}}>{ONLINE.bezug} · <span style={{color: Z.amber, fontWeight: 900}}>{ONLINE.hinweis}</span></span>
+						</div>
+					</Panel>
+				</In>
+			) : null}
 			<Sfx name="whoosh" variant="sweep" at={atSaeulen + 8} />
 			<Sfx name="data" variant="compare" at={atT1 + 6} />
-			<Sfx name="data" variant="number" at={atT2 + 8} />
+			<Sfx name="data" variant="number" at={HEUTE ? atOnline + 4 : atT2 + 8} />
 			<Sfx name="reveal" variant="accent" at={atVerlauf + 6} />
 		</AbsoluteFill>
 	);
@@ -556,7 +576,7 @@ const PolizeiInhalt: React.FC<{at: number}> = ({at}) => {
 	if (!zahlen.length)
 		return (
 			<div style={{display: 'flex', flexDirection: 'column', gap: 10}}>
-				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 28, color: '#E6ECFF'}}>Vorab: {POLIZEI_VORAB.grosseinsatzText}, keine Zahl der Einsatzkräfte genannt</span>
+				<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 28, color: '#E6ECFF'}}>{HEUTE ? 'Angekündigt: bis in den späten Abend mit zahlreichen Einsatzkräften vor Ort · keine Zahl genannt' : `Vorab: ${POLIZEI_VORAB.grosseinsatzText}, keine Zahl der Einsatzkräfte genannt`}</span>
 				<KennzahlModul label="POLIZEIBILANZ" wert={{art: 'offen'}} on={interpolate(frame, [at, at + 14], [0, 1], clamp)} />
 			</div>
 		);
@@ -619,7 +639,7 @@ export const PolizeiScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 				<BehoerdenEbenen ebenen={ebenen} fokus={fokus} rotY={-10} rotX={4} mitteY={0.4} />
 				<Illu text={SYMBOL_TEXT} top={1066} />
 			</div>
-			<SceneTag text="5 · POLIZEIBILANZ" color={Z.mint} icon="shield" />
+			<SceneTag text={HEUTE ? '5 · POLIZEI & AUFLAGEN' : '5 · POLIZEIBILANZ'} color={HEUTE ? Z.blue : Z.mint} icon="shield" />
 			<In at={atAuflagen} dy={40} style={{left: LAYOUT.left, top: 1010}}>
 				<AuflagenKarte at={atAuflagen + 6} />
 			</In>
@@ -636,7 +656,8 @@ export const StadtScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const f1 = cue(cues, 'f1', 0);
 	const f2 = cue(cues, 'f2', 90);
-	const atBus = Math.max(8, wordFrame(cues, 'Bus', f1.from + 40) - 6);
+	const atVerkehr = Math.max(8, wordFrame(cues, 'Polizei', f1.from + 30) - 6);
+	const atBus = Math.max(atVerkehr + 14, wordFrame(cues, 'Bus', f2.from + 4) - 6);
 	const atNaechst = Math.max(atBus + 16, wordFrame(cues, 'nächsten', f2.from + 4) - 4);
 	const cam = interpolateWorldCam(frame, [{frame: 0, cam: {...MAIN_CAMS.markt, x: 110, y: 22}}, {frame: durationInFrames + 10, cam: MAIN_CAMS.marktNah}], EASE_IN_OUT);
 	const tram = useSpring(atBus, 14, 150);
@@ -644,7 +665,7 @@ export const StadtScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 		<In at={at} dy={14} style={{position: 'relative'}}>
 			<span style={{display: 'inline-flex', alignItems: 'center', gap: 8, padding: '6px 14px', borderRadius: 14, background: done ? withAlpha(Z.mint, 0.16) : withAlpha(Z.gold, 0.16), border: `2.5px solid ${done ? Z.mint : Z.gold}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: COLORS.text, whiteSpace: 'nowrap'}}>
 				{t}
-				<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 20, color: done ? Z.mint : Z.gold}}>{done ? 'GESTERN' : 'NÄCHSTER SAMSTAG'}</span>
+				<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 20, color: done ? Z.mint : Z.gold}}>{done ? (HEUTE ? 'HEUTE' : 'GESTERN') : 'NÄCHSTER SAMSTAG'}</span>
 			</span>
 		</In>
 	);
@@ -658,7 +679,17 @@ export const StadtScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, color: COLORS.text, whiteSpace: 'nowrap'}}>WEIHNACHTSMARKT · WEIHNACHTSGESCHÄFT</span>
 				</Panel>
 			</In>
-			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 470, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
+			{HEUTE ? (
+				<In at={atVerkehr} dy={18} style={{left: LAYOUT.left, width: LAYOUT.width, top: 462, display: 'flex', justifyContent: 'center'}}>
+					<Panel color={Z.blue} style={{padding: '8px 16px'}}>
+						<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+							<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 27, color: COLORS.text, whiteSpace: 'nowrap'}}>GANZTÄGIG ERHEBLICHE VERKEHRSEINSCHRÄNKUNGEN</span>
+							<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 21, color: Z.blue, whiteSpace: 'nowrap'}}>laut Polizei · Rat: öffentliche Verkehrsmittel nutzen</span>
+						</div>
+					</Panel>
+				</In>
+			) : null}
+			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: HEUTE ? 578 : 470, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
 				<div style={{opacity: Math.min(1, tram * 1.6), translate: `0 ${(1 - tram) * 30}px`}}>
 					<Panel color={Z.gold} style={{padding: '14px 18px 10px', overflow: 'hidden', width: 600}}>
 						<div style={{translate: `${(1 - tram) * 260}px 0`}}>
@@ -682,6 +713,7 @@ export const StadtScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			</div>
 			<Illu top={1270} />
 			<Sfx name="foley" variant="train" at={atBus} />
+			{HEUTE ? <Sfx name="data" variant="click" at={atVerkehr + 4} /> : null}
 			<Sfx name="news" variant="notify" at={atNaechst + 2} />
 		</AbsoluteFill>
 	);
@@ -730,7 +762,7 @@ export const BilanzUebersicht: React.FC<{start?: number; gross?: boolean}> = ({s
 					<span style={{alignSelf: 'flex-start', padding: '4px 12px', borderRadius: 10, border: `2px dashed ${Z.amber}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 22, color: Z.amber}}>{OFFEN_TEXT}</span>
 				)}
 			</UebersichtZeile>
-			<UebersichtZeile titel="WEITERHIN OFFEN" on={on(4)} color={Z.amber}>
+			<UebersichtZeile titel={HEUTE ? 'NOCH OFFEN' : 'WEITERHIN OFFEN'} on={on(4)} color={Z.amber}>
 				<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 27, lineHeight: 1.25, color: COLORS.text}}>{OFFENE_FRAGEN.join(' · ')}</span>
 			</UebersichtZeile>
 		</div>
@@ -744,7 +776,7 @@ export const FazitScene: React.FC<SceneProps> = ({durationInFrames}) => {
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<MainWelt camera={cam} t={frame + 600} />
 			<Shade top={0.86} mid={0.45} bottom={0.86} />
-			<SceneTag text="7 · DIE BILANZ" color={Z.mint} icon="check" />
+			<SceneTag text={HEUTE ? '7 · DER STAND' : '7 · DIE BILANZ'} color={HEUTE ? Z.blue : Z.mint} icon="check" />
 			<div style={{position: 'absolute', left: LAYOUT.left, top: 380}}>
 				<BilanzUebersicht start={0} />
 			</div>
@@ -801,7 +833,7 @@ export const OutroScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	);
 };
 
-/* ------------------------------------------------------------------ Infografik „Bilanz des 12. Dezember“ (ein Bild, gleiche Daten) */
+/* ------------------------------------------------------------------ Infografik „Lage am 12. Dezember“ bzw. „Bilanz des 12. Dezember“ (ein Bild, gleiche Daten) */
 
 export const BilanzInfografik: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: '#080C1F', overflow: 'hidden'}}>
@@ -809,7 +841,7 @@ export const BilanzInfografik: React.FC = () => (
 		<AbsoluteFill style={{background: 'linear-gradient(rgba(4,8,24,0.92) 0%, rgba(4,8,24,0.72) 30%, rgba(4,8,24,0.55) 50%, rgba(4,8,24,0.8) 70%, rgba(4,8,24,0.95) 100%)'}} />
 		<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 150, display: 'flex', flexDirection: 'column', gap: 8}}>
 			<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, letterSpacing: 2, color: Z.blue}}>FRANKFURTREDNEWS · {DATEN.veranstaltungKurz}</span>
-			<RaumText text="BILANZ DES 12. DEZEMBER" size={66} color={YELLOW} side={GOLD_SIDE} depth={9} />
+			<RaumText text={HEUTE ? 'LAGE AM 12. DEZEMBER' : 'BILANZ DES 12. DEZEMBER'} size={66} color={YELLOW} side={GOLD_SIDE} depth={9} />
 			<div style={{display: 'flex', gap: 10, marginTop: 4}}>
 				<StatusPlakette status={ERGEBNIS.status} size={18} />
 				<span style={{fontFamily: FONTS.body, fontWeight: 800, fontSize: 22, color: COLORS.textMuted}}>{STAND.label}</span>

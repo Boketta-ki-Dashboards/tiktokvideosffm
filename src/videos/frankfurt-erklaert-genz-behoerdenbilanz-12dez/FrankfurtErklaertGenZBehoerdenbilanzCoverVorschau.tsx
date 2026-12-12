@@ -20,8 +20,8 @@ ensureFontsLoaded();
  */
 export const FrankfurtErklaertGenZBehoerdenbilanzCoverVorschau: React.FC = () => (
 	<CoverPreviewSheet
-		title="Gen Z: die Bilanz der Behörden"
-		caption={`${VORSCHAU} Was die Behörden erwartet hatten – und was bekannt wurde … mehr`}
+		title="Gen Z heute: was erwarten die Behörden?"
+		caption={`${VORSCHAU} Erwartungen, Einschätzung, was noch offen ist … mehr`}
 		cover={<BilanzCover thumbnail />}
 		avatar={(s) => <BrandLogo size={s} border={false} />}
 		handle={handleWithAt('news')}

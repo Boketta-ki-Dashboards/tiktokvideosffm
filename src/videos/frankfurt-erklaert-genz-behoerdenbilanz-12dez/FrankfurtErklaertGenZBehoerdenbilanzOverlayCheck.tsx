@@ -37,15 +37,15 @@ const shortest = pages.filter((p) => p.text.length >= 4).reduce((a, b) => (b.tex
  */
 export const SZENENBILDER: {name: string; frame: number}[] = [
 	{name: 'Titelbild_Skyline', frame: 15},
-	{name: 'Kalender_12_13_Dezember', frame: sceneEnd('einstieg')},
+	{name: 'Kalender_12_Dezember', frame: sceneEnd('einstieg')},
 	{name: 'Erwartung_500', frame: segAt('b3', -6)},
 	{name: 'Erwartung_Summe_800', frame: sceneEnd('erwartung')},
 	{name: 'Verfassungsschutz_Einschaetzung', frame: sceneEnd('lfv')},
-	{name: 'Erwartung_vs_Bilanz', frame: segAt('d3', -4)},
-	{name: 'Verlauf_Einordnung', frame: sceneEnd('verlauf')},
-	{name: 'Polizeibilanz_Auflagen', frame: sceneEnd('polizei')},
+	{name: 'Erwartung_vs_Tatsaechlich_offen', frame: segAt('d3', -4)},
+	{name: 'Noch_offen_Online', frame: sceneEnd('verlauf')},
+	{name: 'Polizei_Auflagen', frame: sceneEnd('polizei')},
 	{name: 'Weihnachtsmarkt_Nahverkehr', frame: sceneEnd('stadt')},
-	{name: 'Bilanz_Uebersicht', frame: sceneEnd('fazit')},
+	{name: 'Stand_Uebersicht', frame: sceneEnd('fazit')},
 ];
 
 /** Prüfframes: Erwartungen (ruhig), Verfassungsschutz-Ebenen (dicht), Bilanz-Übersicht; Untertitel 1- und 2-zeilig. */
@@ -59,7 +59,7 @@ const Frame: React.FC<{at: number}> = ({at}) => (
 );
 
 const CAPTION = `${VORSCHAU} Was die Behörden erwartet hatten – und was bekannt wurde … mehr`;
-const TITLE = '#32 · Gen Z: die Bilanz der Behörden';
+const TITLE = '#32 · Gen Z heute: was erwarten die Behörden?';
 
 /** Serien-Overlay-Prüfung (Export …_OVERLAY_PRUEFUNG.png, nicht zur Veröffentlichung). */
 export const FrankfurtErklaertGenZBehoerdenbilanzOverlayCheck: React.FC = () => (
@@ -69,7 +69,7 @@ export const FrankfurtErklaertGenZBehoerdenbilanzOverlayCheck: React.FC = () => 
 		panels={[
 			{label: '1 · ROHFRAME', sub: `Frame ${OVERLAY_CHECK_FRAMES.calm} · Erwartungen 500 / 300`, node: <Frame at={OVERLAY_CHECK_FRAMES.calm} />},
 			{label: '2 · SUCHLEISTE', sub: `Frame ${OVERLAY_CHECK_FRAMES.busy} · Verfassungsschutz`, node: <Frame at={OVERLAY_CHECK_FRAMES.busy} />, search: true},
-			{label: '3 · BILANZ', sub: `Frame ${OVERLAY_CHECK_FRAMES.map} · Übersicht + Suchleiste`, node: <Frame at={OVERLAY_CHECK_FRAMES.map} />, search: true},
+			{label: '3 · STAND', sub: `Frame ${OVERLAY_CHECK_FRAMES.map} · Übersicht + Suchleiste`, node: <Frame at={OVERLAY_CHECK_FRAMES.map} />, search: true},
 		]}
 	/>
 );

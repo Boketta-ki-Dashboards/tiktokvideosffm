@@ -3,8 +3,9 @@
 FrankfurtRedNews · Format B „Frankfurt erklärt in 60 Sekunden“ · Komposition `FrankfurtErklaertGenZBehoerdenbilanz`
 Versammlungen: **Samstag, 12.12.2026** · Veröffentlichung: **Sonntag, 13.12.2026**
 
-**Recherchestand:** Vorab-Recherchestand 12.12.2026, 00:45 Uhr (Abrufe 00:35–00:44 Uhr MEZ), Lagecheck 12.12.2026, ca. 12:30 Uhr
-(A9–A11, keine Änderung der Erwartungen). Die Ergebnisse vom 12./13.12. werden in
+**Recherchestand: 12.12.2026, 14:15 Uhr** (Fassung „heute“, Abschlusscheck A12). Davor: Vorab-Recherche 12.12.2026, 00:45 Uhr
+(Abrufe 00:35–00:44 Uhr MEZ) und Lagecheck ca. 12:30 Uhr (A9–A11, keine Änderung der Erwartungen). Die Social-Media-Kanäle der Polizei
+(X/Instagram/WhatsApp) wurden nicht ausgewertet; geprüft wurden Presseportal, Innenministerium und Medien. Die Ergebnisse vom 12./13.12. werden in
 Abschnitt B nachgetragen. Erst dann werden der Sprechertext der Abschnitte „Verlauf“, „Polizeibilanz“ und „Abschluss“ geschrieben, die Folge
 vertont und gerendert. Vorher bleiben diese Felder in `data/bilanz.ts → ERGEBNIS` auf `{art: 'offen'}`. Im Bild steht dann „NOCH NICHT
 VERÖFFENTLICHT“. Kein Wert wird geschätzt, und ein fehlender Wert gilt nie als 0.
@@ -159,6 +160,36 @@ Die Vorab-Zahlen (500 · 300 · Summe 800 als Erwartung) bleiben unverändert.
 - **Innenministerium** (innen.hessen.de/presse): keine neue Mitteilung zum 12.12. gefunden (Suche ca. 12:25 Uhr).
 - **LfV Hessen**: keine neue Mitteilung gefunden; Stand wie A5.
 
+### Fassung „heute“ – Veröffentlichung am Versammlungstag (Kanalbetreiber, 12.12.2026, ca. 14:00 Uhr)
+
+Der Kanalbetreiber hat klargestellt, dass die Folge **heute (Sa 12.12.)** erscheinen soll und nicht erst am Sonntag. Zu diesem Zeitpunkt
+gibt es noch keine Teilnehmerzahlen, keinen Bericht über den Verlauf und keine Polizeibilanz. Deshalb erklärt die Folge den belegten
+Stand am Versammlungstag: Erwartungen, Einschätzung des Verfassungsschutzes, Ankündigungen der Polizei, Auflagen, Verkehr. Tatsächliche
+Zahlen, Verlauf und Bilanz sind im Ton und im Bild ausdrücklich **NOCH OFFEN** („Die Bilanz steht noch aus“). Nichts wird vorweggenommen,
+nichts geschätzt (`data/bilanz.ts → ZEITBEZUG = 'heute'`, Tests).
+
+#### A12 Abschlusscheck vor Vertonung und Render (12.12.2026, ca. 14:05–14:15 Uhr) = Recherchestand 12.12.2026, 14:15 Uhr
+
+- **hessenschau** (URL wie A3), jetzt **„Stand: 12.12.26, 13:32 Uhr“** (Veröffentlichung unverändert 11.12.26, 16:29 Uhr). Weiterhin vor
+  Beginn der Versammlungen geschrieben: „Die Versammlungsbehörden erwarten 500 Teilnehmer, auf der Internetseite von ‚Gen Z regelt' haben
+  allerdings zehnmal so viele Menschen ihr Kommen angekündigt.“ – „Es werden rund 300 Teilnehmer erwartet.“ – „Die Polizei kündigte an,
+  bis in den späten Abend mit zahlreichen Einsatzkräften vor Ort zu sein.“ Verfassungsschutz unverändert („niedrigen dreistelligen
+  Bereich“, Mitteilung vom Freitag). Keine Zahl der Einsatzkräfte, nichts zum Verlauf.
+- **dpa/lhe über wnoz.de** – „Hunderte zu Jugenddemonstration in Frankfurt erwartet“ (12.12.2026, ohne Uhrzeit):
+  https://www.wnoz.de/nachrichten/baden-wuerttemberg-und-hessen/hunderte-zu-jugenddemonstration-in-frankfurt-erwartet-1218306.html –
+  „Laut Ordnungsamt der Stadt sind zwei Demonstrationen der Gen Z mit jeweils 500 und 300 Teilnehmerinnen und Teilnehmern angemeldet.“
+  – „Die Polizei bereitet sich auf einen großen Einsatz vor.“ – ganztägig erhebliche Verkehrseinschränkungen. Das LfV warnte vor einer
+  möglichen Einflussnahme extremistischer Gruppierungen. dpa ist damit die Quelle für „Angemeldet sind laut Ordnungsamt zwei
+  Demonstrationen“ im Ton (b1).
+- **t-online** (A9, weiter „Aktualisiert am 12.12.2026 – 10:36 Uhr“): Beim erneuten Abruf ordnet der Artikel „Gen Z regelt“ der
+  Festhallen-Demo (500) zu; beim Lagecheck um 12:30 Uhr las sich ein Absatz anders. Die Zuordnung bleibt im Video neutral (siehe C).
+- **Innenministerium** (innen.hessen.de/presse, Abruf ca. 14:14 Uhr): neueste Mitteilungen vom 11.12., keine zu den Versammlungen.
+- **Polizei Frankfurt** (Presseportal-Liste, Abruf ca. 14:14 Uhr): Am 12.12. stehen bis 12:37 Uhr nur die Meldungen **1532–1534** (Verkehrsunfall
+  Bockenheim, Festnahme an der A 661, Körperverletzung im Gutleutviertel), **ohne Bezug zu den Versammlungen**. Keine Teilnehmerzahl,
+  keine Bilanz.
+- Ergebnis: Es gibt keine neue Angabe, die den Sprechertext ändert. Die Quellenzeile nennt „dpa/lhe, 12.12.2026 · hessenschau, Stand
+  12.12.2026, 13:32 Uhr“.
+
 ---
 
 ## B. Veröffentlichungen WÄHREND und NACH den Versammlungen (12./13.12.2026)
@@ -169,6 +200,10 @@ Die Vorab-Zahlen (500 · 300 · Summe 800 als Erwartung) bleiben unverändert.
 > Für jede Angabe werden Quelle, URL, Veröffentlichung, Aktualisierung, Abrufzeit, Bezugszeitraum, Ort und Status festgehalten.
 
 Stand 12.12.2026, 00:45 Uhr: **noch keine Ergebnisse veröffentlicht** (die Versammlungen beginnen erst um 14 Uhr).
+
+Stand 12.12.2026, 14:15 Uhr (Abschlusscheck A12): **weiterhin keine Ergebnisse** – keine Teilnehmerzahl, kein Bericht über den Verlauf,
+keine Polizeibilanz, keine Zahl der Einsatzkräfte (Presseportal, Innenministerium, hessenschau, dpa, t-online). Die Fassung „heute“ sagt
+das so („noch offen“, „lagen bei Redaktionsschluss noch nicht vor“, „Die Bilanz steht noch aus“).
 
 ---
 
@@ -217,6 +252,11 @@ Stand 12.12.2026, 00:45 Uhr: **noch keine Ergebnisse veröffentlicht** (die Vers
 - Dieselbe Behauptung tauchte beim Lagecheck um ca. 12:30 Uhr erneut in einer automatischen Suchzusammenfassung auf („Ein Bericht vom Samstag
   selbst …“, angeblich Osthessen|News). Das ist **vor 14 Uhr unmöglich**. In derselben Trefferliste stand ein t-online-Newsblog vom 20.11.
   („Regen und wenig Teilnehmer“), der vermutlich verwechselt wurde. **Nicht verwendet.**
+- **„Mehr als 2.000 Polizisten stehen in Frankfurt … bereit“**: tauchte in einer Suchzusammenfassung am 12.12. auf, stammt aber aus einem
+  dpa-Anreißer zum **20.11.** auf derselben Seite (A12). Keine Angabe für den 12.12., nicht verwendet.
+- **„Zehnmal so viele“ als Zahl oder Multiplikator im Bild**: Im Ton und im Bild steht nur „deutlich mehr“ online angekündigt, mit dem
+  Hinweis „Online-Ankündigung ≠ Teilnahme“. So entsteht keine Hochrechnung (z. B. 5.000), und die unklare Zuordnung der Website zu einer
+  Versammlung spielt keine Rolle.
 - **Veranstalterbezeichnung „Gen Z regelt Frankfurt“** (t-online 12.12., A9) und das Motto von Zug 2: wegen des Widerspruchs zur hessenschau
   nicht verwendet (siehe C).
 

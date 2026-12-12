@@ -12,7 +12,7 @@ export const BILANZ_COVER_LAYOUT = {
 	kickerSize: 88,
 	heroTop: 606,
 	heroBottom: 730,
-	heroSize: 118,
+	heroSize: 96,
 	line3Top: 732,
 	line3Bottom: 828,
 	line3Size: 84,

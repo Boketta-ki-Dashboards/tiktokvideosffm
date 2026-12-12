@@ -1,7 +1,7 @@
 import type {SceneSpec} from '../../lib/timeline';
 
 /**
- * Szenenplan #32 „Gen Z am 12. Dezember – was wurde aus den Erwartungen der Sicherheitsbehörden?“ (Informationsteil exakt ≈ 65 s nach der
+ * Szenenplan #32 „Gen Z heute in Frankfurt – was erwarten die Sicherheitsbehörden?“ (Fassung 'heute', Informationsteil ≈ 65 s nach der
  * Begrüßung, sieben Abschnitte laut Auftrag) – eine zusammenhängende Welt: Main-Altstadt-Welt (Winterabend) ⇄ Daten-Raum.
  * 1 Titelbild → Flug über den Main, 3D-Tageskalender 12. → 13. Dezember [einstieg]
  * 2 Daten-Raum: zwei Plattformen 500 / 300 (hohle Figuren = ERWARTUNG), Summe 800 [erwartung]
@@ -24,12 +24,12 @@ export const BILANZ_SCENES: SceneSpec[] = [
 
 /** Schlüsselwörter für bildgenaue Einblendungen (Wortanfang; erstes Vorkommen in der Szene). */
 export const BILANZ_KEYWORDS: Record<string, string[]> = {
-	einstieg: ['Ewa', 'Gestern', 'Frankfurt', 'erneut', 'zwei', 'Demonstrationen', 'Vorher', 'Behörden', 'Erwartungen', 'veröffentlicht', 'tatsächlich', 'passiert'],
-	erwartung: ['Ordnungsamt', 'zwei', 'Demonstrationen', 'Erwartet', 'fünfhundert', 'ersten', 'dreihundert', 'zweiten', 'Versammlung', 'Zusammen', 'achthundert', 'Erwartung', 'Zählung'],
-	lfv: ['Freitag', 'Verfassungsschutz', 'extremistischer', 'Einflussnahme', 'gewarnt', 'hessenschau', 'Behörde', 'linksextremistischen', 'Personenpotenzial', 'niedrigen', 'dreistelligen', 'Bereich', 'Einschätzung', 'Teilnehmerzahl', 'Nachweis', 'Straftaten'],
-	verlauf: ['Polizei', 'tatsächlich', 'Erwartung', 'zweite', 'Versammlung', 'Veranstalter', 'Verlauf'],
-	polizei: ['Polizei', 'Bilanz', 'Festnahmen', 'Auflagen', 'zweite', 'Versammlung', 'Verstöße'],
-	stadt: ['Gleichzeitig', 'Weihnachtsgeschäft', 'Bus', 'Bahn', 'Stadtgebiet', 'kostenlos', 'nächsten', 'Samstag'],
-	fazit: ['Fazit', 'Bilanz', 'offen'],
-	outro: ['Sollen', 'Aufarbeitung', 'Informationen', 'Behörden', 'Laufenden', 'Nachrichten', 'Frankfurt', 'folgt', 'FrankfurtRedNews'],
+	einstieg: ['Ewa', 'Heute', 'Frankfurt', 'erneut', 'junge', 'Menschen', 'Straße', 'erwarten', 'Behörden', 'offen'],
+	erwartung: ['Angemeldet', 'Ordnungsamt', 'zwei', 'Demonstrationen', 'Erwartet', 'fünfhundert', 'ersten', 'dreihundert', 'zweiten', 'Zusammen', 'achthundert', 'Erwartung', 'Zählung'],
+	lfv: ['Gestern', 'Verfassungsschutz', 'extremistischer', 'Einflussnahme', 'hessenschau', 'Behörde', 'linksextremistischen', 'Personenpotenzial', 'niedrigen', 'dreistelligen', 'Bereich', 'Einschätzung', 'Teilnehmerzahl', 'Nachweis', 'Straftaten'],
+	verlauf: ['tatsächlich', 'offen', 'Online', 'hessenschau', 'Teilnehmerzahl', 'Polizei', 'Redaktionsschluss'],
+	polizei: ['Polizei', 'Abend', 'Einsatzkräften', 'Zahl', 'zweite', 'Versammlung', 'Auflagen', 'Alkohol', 'Pyrotechnik', 'Lautstärke'],
+	stadt: ['Weihnachtsgeschäft', 'Polizei', 'Verkehrseinschränkungen', 'Bus', 'Bahn', 'heute', 'Stadtgebiet', 'kostenlos', 'nächsten', 'Samstag'],
+	fazit: ['Erwartungen', 'bekannt', 'Bilanz'],
+	outro: ['Sollen', 'Bilanz', 'Informationen', 'Behörden', 'Laufenden', 'Nachrichten', 'Frankfurt', 'folgt', 'FrankfurtRedNews'],
 };

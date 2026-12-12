@@ -26,7 +26,7 @@ import type {BilanzStatus, Messwert, VergleichsPosten, ZahlWert} from '../../../
 export const ZEITBEZUG: 'heute' | 'danach' = 'heute';
 
 /** Recherchestand (im Bild, nicht im Ton). `final` = letzter Faktencheck vor der Vertonung. */
-export const STAND = {date: '12.12.2026', time: '14:30', label: 'Recherchestand 12.12.2026, 14:30 Uhr', short: 'Stand: 12.12.2026, 14:30 Uhr', final: true} as const;
+export const STAND = {date: '12.12.2026', time: '14:15', label: 'Recherchestand 12.12.2026, 14:15 Uhr', short: 'Stand: 12.12.2026, 14:15 Uhr', final: true} as const;
 
 export const DATEN = {
 	produktion: 'Samstag, 12.12.2026',

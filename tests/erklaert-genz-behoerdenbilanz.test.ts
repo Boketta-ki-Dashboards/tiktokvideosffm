@@ -1,6 +1,7 @@
 /**
- * „Gen Z am 12. Dezember – was wurde aus den Erwartungen der Sicherheitsbehörden?“ (FrankfurtErklaertGenZBehoerdenbilanz, #32,
- * Versammlungen Sa 12.12.2026, Veröffentlichung So 13.12.2026):
+ * #32 FrankfurtErklaertGenZBehoerdenbilanz – Versammlungen Sa 12.12.2026. Fassung ZEITBEZUG 'heute' (Veröffentlichung am Versammlungstag,
+ * Wunsch des Kanalbetreibers: „Gen Z heute in Frankfurt – was erwarten die Sicherheitsbehörden?“, Bilanz ausdrücklich noch offen) bzw.
+ * 'danach' (Bilanz-Fassung nach belegten Ergebnissen):
  * Erwartung (500 + 300 = 800, Summe ≠ Zählung) · Verfassungsschutz nur als Einschätzung vor den Demos (keine Zahl, kein Prozentwert) ·
  * tatsächliche Ergebnisse nur aus belegten Veröffentlichungen (offen ≠ 0, nichts erfunden, keine Platzhalter im Ton) · Polizeikategorien
  * getrennt, nie addiert · Auflagen nur für Versammlung 2 · keine Wiederholung der Demoroute (#31) · keine privaten Chatbilder ·
@@ -36,6 +37,7 @@ import {COVER, OUTRO, SOURCE_LINE, STAND, TITEL, VORSCHAU} from '../src/videos/f
 import {BILANZ_COVER_LAYOUT as L} from '../src/videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/cover-layout.ts';
 import {
 	AUFLAGEN,
+	DATEN,
 	ERGEBNIS,
 	ERWARTUNG_SUMME,
 	KENNZAHL_LABEL,
@@ -45,7 +47,9 @@ import {
 	POLIZEI_VORAB,
 	POSTEN,
 	VERSAMMLUNGEN,
+	ZEITBEZUG,
 } from '../src/videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/data/bilanz.ts';
+const HEUTE = ZEITBEZUG === 'heute';
 import {BILANZ_KEYWORDS, BILANZ_SCENES} from '../src/videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/plan.ts';
 
 const dir = '../src/videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/';
@@ -85,15 +89,34 @@ test('Dramaturgie: Erwartung → Verfassungsschutz → Verlauf → Polizeibilanz
 			for (const w of words) assert.ok(text.includes(w), `Schlüsselwort „${w}“ in ${scene}`);
 		}
 	}
-	assert.equal(seg('cta'), 'Sollen wir euch auch über die weitere Aufarbeitung und neue Informationen der Behörden auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt FrankfurtRedNews!');
+	assert.equal(
+		seg('cta'),
+		HEUTE
+			? 'Sollen wir euch über die Bilanz und neue Informationen der Behörden auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt FrankfurtRedNews!'
+			: 'Sollen wir euch auch über die weitere Aufarbeitung und neue Informationen der Behörden auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt FrankfurtRedNews!',
+	);
 });
 
-test('Zeitbezug: Veröffentlichung am Sonntag 13.12. – „gestern“, keine Vorschau auf die vergangenen Demos', () => {
-	assert.match(seg('a1'), /^Gestern/);
-	assert.doesNotMatch(all, /\b(heute|morgen) (finden|beginnen|gibt es|startet|starten)|bleibt abzuwarten|werden kommen/i);
-	assert.doesNotMatch(all, /\bheute\b/i, 'kein „heute“ über den Veranstaltungstag');
-	assert.match(seg('b1'), /hatte .* angekündigt/, 'Erwartungen im Plusquamperfekt (vorher)');
-	assert.match(seg('c1'), /hatte .* gewarnt/);
+test('Zeitbezug: Fassung „heute“ (Lage am Versammlungstag, nichts vorweggenommen) bzw. „danach“ (gestern, keine Vorschau)', () => {
+	if (HEUTE) {
+		assert.match(seg('a1'), /^Heute/);
+		assert.match(seg('c1'), /^Gestern warnte/, 'Warnung des Verfassungsschutzes vom Freitag = gestern');
+		assert.match(seg('b1'), /^Angemeldet sind laut Ordnungsamt zwei Demonstrationen/);
+		// Bilanz und Zahlen ausdrücklich offen – kein vorweggenommener Verlauf
+		assert.match(seg('d1'), /noch offen/);
+		assert.match(seg('d3'), /Zahlen der Polizei lagen bei Redaktionsschluss noch nicht vor/);
+		assert.match(seg('g1'), /Bilanz steht noch aus/);
+		assert.doesNotMatch(all, /(verlief|verliefen|blieb|blieben)\b[^.]*(friedlich|ruhig)|\bkamen\b|nahmen [^.]* teil|Festnahmen|Ausschreitungen|weniger als erwartet|mehr als erwartet/i);
+		assert.doesNotMatch(all, /\bmorgen\b|\bSonntag\b|\bgestern (fanden|gab es|zogen)/i);
+		assert.equal(ERGEBNIS.status, 'NOCH OFFEN');
+		assert.equal(DATEN.veroeffentlichung, 'Samstag, 12.12.2026');
+	} else {
+		assert.match(seg('a1'), /^Gestern/);
+		assert.doesNotMatch(all, /\b(heute|morgen) (finden|beginnen|gibt es|startet|starten)|bleibt abzuwarten|werden kommen/i);
+		assert.doesNotMatch(all, /\bheute\b/i, 'kein „heute“ über den Veranstaltungstag');
+		assert.match(seg('b1'), /hatte .* angekündigt/, 'Erwartungen im Plusquamperfekt (vorher)');
+		assert.match(seg('c1'), /hatte .* gewarnt/);
+	}
 });
 
 test('Erwartung: 500 + 300 = 800 als Summe der Erwartungen, keine Zählung', () => {
@@ -110,7 +133,7 @@ test('Erwartung: 500 + 300 = 800 als Summe der Erwartungen, keine Zählung', () 
 	assert.match(scenesSrc, /ERWARTET/);
 	// Online-Ankündigungen nie als Teilnahme, keine eigene Hochrechnung („5.000“)
 	assert.match(ONLINE.hinweis, /ONLINE-ANKÜNDIGUNG ≠ TEILNAHME/);
-	assert.doesNotMatch(visible, /5\.000|fünftausend/);
+	assert.doesNotMatch(visible, /5\.000|fünftausend|zehnmal|zehnfach|10-?mal|×\s*10/i, 'kein Multiplikator, keine Hochrechnung');
 	// keine Zuordnung einer Initiative zu einer Versammlung im Bild
 	for (const v of VERSAMMLUNGEN) assert.doesNotMatch(`${v.label} ${v.start}`, /Gen Z|Jugend organisiert|Generation Aufbruch/i);
 });
@@ -120,7 +143,7 @@ test('Verfassungsschutz: Einschätzung vor den Demos, Wortlaut laut hessenschau,
 	assert.equal(LFV.datum, '11.12.2026');
 	assert.match(seg('c2'), /Laut hessenschau/);
 	assert.match(seg('c2'), /linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich/);
-	assert.match(seg('c3'), /Einschätzung vor den Demos – keine Teilnehmerzahl und kein Nachweis von Straftaten/);
+	assert.match(seg('c3'), /Einschätzung – keine Teilnehmerzahl und kein Nachweis von Straftaten/);
 	assert.deepEqual([...LFV.keine], ['KEINE TEILNEHMERZAHL', 'KEIN NACHWEIS VON STRAFTATEN', 'KEINE EINSTUFUNG DER DEMO']);
 	assert.match(sources, /niedrigen dreistelligen Bereich/);
 	// nie in eine Zahl oder einen Anteil umgerechnet
@@ -130,7 +153,7 @@ test('Verfassungsschutz: Einschätzung vor den Demos, Wortlaut laut hessenschau,
 	// keine Gleichsetzung
 	assert.doesNotMatch(visible, /Gen Z (ist|sind) (links)?extrem|extremistische Demo|Extremisten-Demo/i);
 	// Nachträgliche Bestätigung nur mit Beleg
-	if (ERGEBNIS.lfvNachtraeglich.art === 'offen' && STAND.final) {
+	if (ERGEBNIS.lfvNachtraeglich.art === 'offen' && STAND.final && !HEUTE) {
 		assert.match(all, /nicht öffentlich belegt|bislang nicht|liegt .* nicht vor/, 'offene Bestätigung im Ton benannt');
 	}
 });
@@ -165,7 +188,7 @@ test('Ergebnisse: nur belegte Angaben – offen ≠ 0, nichts erfunden, keine Pl
 	const platzhalter = script.segments.filter((s: {text: string}) => /PLATZHALTER/.test(s.text)).map((s: {id: string}) => s.id);
 	if (isAdam || STAND.final) assert.deepEqual(platzhalter, [], `Platzhalter in ${platzhalter.join(', ')}`);
 	assert.doesNotMatch(script.sampleText, /PLATZHALTER/);
-	if (STAND.final) assert.notEqual(ERGEBNIS.status, 'NOCH OFFEN', 'finaler Stand braucht eine belegte Bilanz oder den ausdrücklichen Vermerk');
+	if (STAND.final && !HEUTE) assert.notEqual(ERGEBNIS.status, 'NOCH OFFEN', 'Bilanz-Fassung braucht eine belegte Bilanz');
 	// Polizei nur, was veröffentlicht ist: keine Zahl der Einsatzkräfte vorab
 	assert.equal(POLIZEI_VORAB.kraefte.art, 'text');
 	assert.doesNotMatch(all, /\d[\d.]* (Einsatzkräfte|Polizisten|Beamte)/);
@@ -267,17 +290,24 @@ test('Audio Engine V1: #32 nicht in der Legacy-Liste, dezente Akzente, keine Ala
 test('FrankfurtRedNews, Prüfbögen, Szenenbilder, Export-Namen, Titelbild nach COVER_ZONE, Quellenzeile', () => {
 	assert.match(scenesSrc, /BrandLogo/);
 	assert.ok(handleWithAt('news').includes('frankfurtrednews'));
-	assert.equal(cfg.outputName, 'FrankfurtRedNews_GenZ_FFM_Behoerdenbilanz_12Dezember_Veroeffentlichung_13Dez2026');
+	assert.equal(cfg.outputName, HEUTE ? 'FrankfurtRedNews_GenZ_FFM_Behoerden_Erwartungen_12Dezember_Veroeffentlichung_12Dez2026' : 'FrankfurtRedNews_GenZ_FFM_Behoerdenbilanz_12Dezember_Veroeffentlichung_13Dez2026');
 	assert.equal(cfg.thumbnailName, `${cfg.outputName}_THUMBNAIL`);
-	assert.equal(cfg.infografikName, 'FrankfurtRedNews_GenZ_FFM_Bilanz_12Dezember2026');
+	assert.equal(cfg.infografikName, HEUTE ? 'FrankfurtRedNews_GenZ_FFM_Lage_12Dezember2026' : 'FrankfurtRedNews_GenZ_FFM_Bilanz_12Dezember2026');
 	assert.equal(cfg.szenenbilder.length, 10);
 	for (const n of cfg.szenenbilder) assert.match(overlay, new RegExp(`name: '${n}'`), `Szenenbild ${n}`);
 	assert.match(compSrc, /badgePlacement: 'top-right'/);
 	assert.match(compSrc, /subtitleFit: true/);
 	// Titelbild
-	assert.equal(VORSCHAU, 'GEN Z: DIE BILANZ DER BEHÖRDEN');
-	assert.equal(COVER.kicker, 'GEN Z');
-	assert.deepEqual([...COVER.big], ['DIE BILANZ', 'DER BEHÖRDEN']);
+	if (HEUTE) {
+		assert.equal(VORSCHAU, 'GEN Z HEUTE: WAS ERWARTEN DIE BEHÖRDEN?');
+		assert.equal(COVER.kicker, 'GEN Z HEUTE');
+		assert.deepEqual([...COVER.big], ['WAS ERWARTEN', 'DIE BEHÖRDEN?']);
+		assert.doesNotMatch(JSON.stringify(COVER), /BILANZ DER BEHÖRDEN|WIE VIELE KAMEN/, 'keine Bilanz-Schlagzeile vor der Bilanz');
+	} else {
+		assert.equal(VORSCHAU, 'GEN Z: DIE BILANZ DER BEHÖRDEN');
+		assert.equal(COVER.kicker, 'GEN Z');
+		assert.deepEqual([...COVER.big], ['DIE BILANZ', 'DER BEHÖRDEN']);
+	}
 	assert.equal(COVER.datum, '12. DEZEMBER · FRANKFURT');
 	assert.ok(L.brandTop >= COVER_ZONE.coreTop + 50 && L.brandTop <= 400);
 	const order = [L.brandBottom, L.kickerTop, L.kickerBottom, L.heroTop, L.heroBottom, L.line3Top, L.line3Bottom, L.dateTop, L.dateBottom, L.viewTop, L.viewBottom, L.sourceTop, L.sourceBottom, L.metaTop, L.metaBottom, L.thumbTop];
@@ -287,8 +317,8 @@ test('FrankfurtRedNews, Prüfbögen, Szenenbilder, Export-Namen, Titelbild nach 
 	assert.ok(L.sideMin >= COVER_ZONE.side);
 	const w = (t: string, size: number) => t.length * size * 0.62;
 	const max = 1080 - 2 * L.sideMin;
-	assert.ok(w(COVER.big[0], L.heroSize) <= max, 'DIE BILANZ passt');
-	assert.ok(w(COVER.big[1], L.line3Size) <= max, 'DER BEHÖRDEN passt');
+	assert.ok(w(COVER.big[0], L.heroSize) <= max, `${COVER.big[0]} passt`);
+	assert.ok(w(COVER.big[1], L.line3Size) <= max, `${COVER.big[1]} passt`);
 	assert.ok(w(`${COVER.kicker}:`, L.kickerSize) <= max);
 	assert.ok(COVER.thumb.length * 19 * 0.62 <= 920, 'Standzeile im PNG passt');
 	// „800 ERWARTET – WIE VIELE KAMEN WIRKLICH?“ nur mit tatsächlichen Zahlen für beide Versammlungen

@@ -30,7 +30,7 @@ export const OUTRO = {
 } as const;
 
 /** Kurzlabel der Ergebnisquelle (Fassung 'heute': ausdrücklich noch keine Veröffentlichung). */
-const ERGEBNIS_QUELLE = ERGEBNIS.verlauf?.quelle ?? `Polizei Frankfurt: bis ${STAND.time} Uhr keine Teilnehmerzahl und keine Bilanz veröffentlicht`;
+const ERGEBNIS_QUELLE = ERGEBNIS.verlauf?.quelle ?? `Presseportal der Polizei und Medien: bis ${STAND.time} Uhr keine Teilnehmerzahl, keine Bilanz`;
 
 /** Quellenzeile unter den Untertiteln (wechselt mit dem Sprechersegment, ≤ 112 Zeichen). */
 export const SOURCE_LINE = [

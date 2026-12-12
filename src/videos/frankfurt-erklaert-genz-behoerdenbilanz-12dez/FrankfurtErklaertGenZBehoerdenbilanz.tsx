@@ -15,11 +15,11 @@ import voiceoverManifest from './voiceover.json';
 ensureFontsLoaded();
 
 /**
- * Format B #32 „Gen Z am 12. Dezember – was wurde aus den Erwartungen der Sicherheitsbehörden?“ (FrankfurtRedNews, Veröffentlichung So 13.12.2026):
- * Titelbild über der Main-Skyline am Winterabend → Flug über den Main, 3D-Tageskalender 12. → 13. Dezember → Daten-Raum mit zwei Plattformen
+ * Format B #32 „Gen Z heute in Frankfurt – was erwarten die Sicherheitsbehörden?“ (FrankfurtRedNews, Veröffentlichung Sa 12.12.2026, Fassung 'heute'):
+ * Titelbild über der Main-Skyline am Winterabend → Flug über den Main, 3D-Tageskalender (12. Dezember: HEUTE → BILANZ NOCH OFFEN) → Daten-Raum mit zwei Plattformen
  * (500 / 300 erwartet, Summe 800 = Erwartung) → Behörden-Ebenen über der 3D-Hessen-Platte (Einschätzung des Verfassungsschutzes vom 11.12.)
- * → Erwartung ⇄ Bilanz (gleiche Skala, nur veröffentlichte Werte) → Polizei-Ebene + Auflagen Versammlung 2 → Weihnachtsmarkt am Mainkai,
- * kostenloser Nahverkehr → Bilanz-Übersicht → Kommentarfrage + Abo-Aufruf.
+ * → Erwartung ⇄ tatsächlich (gleiche Skala, offen ≠ 0, Online-Ankündigung ≠ Teilnahme) → Polizei-Ebene + Auflagen Versammlung 2 → Weihnachtsmarkt am Mainkai,
+ * Verkehrshinweis, kostenloser Nahverkehr → Übersicht zum Stand → Kommentarfrage + Abo-Aufruf.
  * Audio Engine V1 (nicht sensibel, solange keine Straftaten/Verletzten berichtet sind: angemeldete Versammlungen und Behördenangaben; trotzdem
  * nüchtern – keine Sirenen, keine Menschenmengen, keine tiefen Einschläge).
  */
