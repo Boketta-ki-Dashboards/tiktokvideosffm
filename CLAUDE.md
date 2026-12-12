@@ -230,7 +230,11 @@ Das Repository ist öffentlich (kostenlose Standard-Runner `ubuntu-24.04`). Kein
   vollständige Regression aller fertigen Folgen nur manuell mit `regression: true` (immer Spur aus dem Repository, nie ElevenLabs, max. 4 parallel).
   Neue Folgen werden über „Video produzieren“ (`voice-jobs/auftrag.json`) gerendert – nie zusätzlich über „Video rendern“.
 - **Keine Doppelaufträge:** `concurrency` je Branch + Komposition (Render, wartet statt abzubrechen – bezahlte Stimme nie abbrechen) bzw. je Branch
-  (Produktion); CI bricht bei neuen Pushes in einen PR den älteren Lauf ab. CI (Typecheck, Lint, Tests, Bundle, Testbilder) bleibt bei jedem PR/Push auf main.
+  (Produktion); CI bricht bei neuen Pushes in einen PR den älteren Lauf ab. CI (Typecheck, Lint, Tests, Soundbibliothek, Bundle, Testbilder) bleibt bei jedem PR/Push auf main.
+- **CI-Testbilder mit EINEM Bundle:** `scripts/ci-stills.mjs --liste smoke|alle` liest `config/ci-testbilder.json` (früher 133 Einzelaufrufe mit je eigenem
+  Bundle → Abbruch nach 20 min). `smoke` (≤ 30 Bilder, je Format/Bausteintyp ein Vertreter + letzte fertige und aktuelle Folge) läuft automatisch;
+  `alle` (vollständige Bild-Regression, ≈ 670 Bilder) nur manuell: CI „Run workflow“ mit `testbilder: alle`. Neue Folge: in `smoke` die aktuelle Folge
+  tauschen, in `alle` anhängen (Test `tests/github-actions-ressourcen.test.ts` prüft Registrierung, Größe, Aufbewahrung, Trigger, Secrets).
 - **Aufbewahrung:** alle Artefakte (Video, Stimme, Hörprobe, Prüfbilder, Audio-Bibliothek) `retention-days: 7`. Fertige MP4s rechtzeitig herunterladen.
   Bestehende Artefakte werden nur mit ausdrücklicher Freigabe des Kanalbetreibers gelöscht.
 - **Secrets:** `ELEVENLABS_API_KEY` (und `OPENVERSE_CLIENT_ID/SECRET`) nur in `video-produzieren.yml`/`audio-bibliothek.yml`, die ausschließlich per
@@ -443,6 +447,7 @@ output/         Renderings (nicht versioniert)
 npm run dev                                   # Remotion Studio (Vorschau)
 npm run check                                 # TypeScript + ESLint + Unit-Tests
 npm run still -- --comp FrankfurtHeadlines --every 30
+node scripts/ci-stills.mjs --liste smoke       # CI-Testbilder mit einem Bundle (alle = volle Bild-Regression)
 npm run render -- FrankfurtHeadlines          # MP4 + Prüfbericht in output/
 npm run verify -- output/FrankfurtHeadlines.mp4
 npm run voice:setup-chatterbox && npm run voice:chatterbox -- --video frankfurt-2026-10-31 --check

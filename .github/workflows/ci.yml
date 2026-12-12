@@ -1,10 +1,22 @@
 name: CI
 
-# Schnelle Qualitätsprüfung bei jedem Push/PR: Typen, Lint, Bundle + Testbilder.
+# Schnelle Qualitätsprüfung bei jedem Push/PR: Typen, Lint, Unit-Tests, Soundbibliothek, Bundle + Testbilder (Smoke-Test).
+# Testbilder kommen aus config/ci-testbilder.json und werden mit EINEM Bundle gerendert (scripts/ci-stills.mjs).
+# Vollständige Bild-Regression aller Folgen nur manuell: „Run workflow“ mit testbilder = alle.
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+    inputs:
+      testbilder:
+        description: "Testbilder: smoke = Vertreter je Format + aktuelle Folge · alle = vollständige Bild-Regression aller Folgen (≈ 670 Bilder)"
+        required: true
+        default: smoke
+        type: choice
+        options:
+          - smoke
+          - alle
 
 permissions:
   contents: read
@@ -18,7 +30,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: ${{ inputs.testbilder == 'alle' && 90 || 20 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -48,141 +60,8 @@ jobs:
       - name: Chrome Headless Shell
         run: npx remotion browser ensure
 
-      - name: Testbilder rendern (Smoke-Test)
-        run: |
-          node scripts/render-still.mjs --comp FrankfurtHeadlines --frames 30,330,560,960,1250,1650 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtShops --frames 60,300,560,1250,1900,2150,2300 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtNextDemo --frames 60,200,420,700,1000,1350,1650,1900 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtWorldwide --frames 0,100,400,850,1200,1500,1800,2100,2400 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtWorldwide-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtNov20Forecast --frames 0,150,500,1000,1600,2200,2700,3000 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtNov20Forecast-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtNov20ForecastPremium --frames 0,150,500,1000,1600,2200,2700,3000 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtNov20ForecastPremium-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil2 --frames 0,60,250,500,700,950,1150,1400,1650 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil2-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil3 --frames 0,60,250,500,800,1050,1300,1550 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil3-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil3-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil4 --frames 0,60,300,600,900,1200,1500,1800 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil4-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76FragenTeil4-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertAchtPolizisten --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2100,2250 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertAchtPolizisten-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertAchtPolizisten-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertAchtPolizisten-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertAchtPolizisten-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertAchtPolizisten-Szenenbilder --frames 0,1,2,3,4,5,6,7,8 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertExplosionBerger --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2100,2250 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertExplosionBerger-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertExplosionBerger-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertExplosionBerger-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertExplosionBerger-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertExplosionBerger-Szenenbilder --frames 0,1,2,3,4,5,6,7,8 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEintrachtFanzine --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEintrachtFanzine-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEintrachtFanzine-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEintrachtFanzine-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEintrachtFanzine-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEintrachtFanzine-Szenenbilder --frames 0,1,2,3,4,5,6,7,8 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZKonferenz --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2100,2200 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZKonferenz-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZKonferenz-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZKonferenz-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZKonferenz-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZKonferenz-Szenenbilder --frames 0,1,2,3,4,5,6,7,8 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertSilvester --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2040 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertSilvester-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertSilvester-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertSilvester-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertSilvester-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertSilvester-Szenenbilder --frames 0,1,2,3,4,5 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2030 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert34Staedte-Szenenbilder --frames 0,1,2,3,4,5 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte --frames 0,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1950,2100,2240 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertWeihnachtsmaerkte-Szenenbilder --frames 0,1,2,3,4,5 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEineWocheDanach --frames 0,120,300,600,900,1200,1450,1650,1850,2050,2200 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEineWocheDanach-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEineWocheDanach-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEineWocheDanach-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEineWocheDanach-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertEineWocheDanach-Infografik --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGratisNahverkehr --frames 0,60,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1900 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGratisNahverkehr-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGratisNahverkehr-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGratisNahverkehr-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGratisNahverkehr-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPlanungstreffen --frames 0,60,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1900 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPlanungstreffen-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPlanungstreffen-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPlanungstreffen-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPlanungstreffen-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertCondorFluege --frames 0,60,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800,1900 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertCondorFluege-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertCondorFluege-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertCondorFluege-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertCondorFluege-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert12DezemberAusblick --frames 0,60,150,300,450,600,750,900,1050,1200,1350,1500,1650,1800 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert12DezemberAusblick-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert12DezemberAusblick-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert12DezemberAusblick-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert12DezemberAusblick-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberStaedte --frames 0,60,150,300,450,600,750,900,1050,1200,1350,1500,1600 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberStaedte-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberStaedte-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberStaedte-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberStaedte-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberVorbilanz --frames 0,60,150,300,450,600,750,900,1050,1200,1350,1500,1600 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberVorbilanz-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberVorbilanz-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberVorbilanz-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberVorbilanz-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert2150Kontrollen --frames 0,60,200,330,480,640,800,960,1100,1250,1400,1550,1650 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert2150Kontrollen-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert2150Kontrollen-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert2150Kontrollen-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert2150Kontrollen-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberBundesweit --frames 0,90,200,330,450,600,760,900,1050,1200,1350,1500,1620 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberBundesweit-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberBundesweit-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberBundesweit-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberBundesweit-QuellenCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberOepnv --frames 0,120,200,300,420,560,700,860,1000,1150,1300,1450,1580 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberOepnv-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberOepnv-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberOepnv-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDemoUpdate --frames 0,120,200,300,420,560,680,820,960,1120,1300,1500,1660 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDemoUpdate-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDemoUpdate-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDemoUpdate-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDreiProteste --frames 0,150,300,460,640,860,1040,1150,1290,1500,1640,1720 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDreiProteste-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDreiProteste-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert20NovemberDreiProteste-OverlayCheck --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert13Demonstranten --frames 0,140,220,400,620,800,1000,1300,1600,1760 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert13Demonstranten-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert13Demonstranten-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPhase2 --frames 0,130,250,500,700,820,950,1100,1400,1600,1740 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPhase2-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertGenZPhase2-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert14November --frames 0,90,300,650,950,1300,1600,1800 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert14November-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert14November-CoverVorschau --frames 0 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76Fragen --frames 0,150,300,500,650,850,1100,1300,1480,1650 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaert76Fragen-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertDemoFilmen --frames 0,180,400,520,700,880,1100,1290,1420,1580,1720 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtErklaertDemoFilmen-Cover --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtPoliceRights --frames 0,200,600,1100,1800,2300,2800,3300,3550 --scale 0.5
-          node scripts/render-still.mjs --comp FrankfurtPoliceRights-Cover --scale 0.5
-          node scripts/render-still.mjs --comp AudioDemo-V1 --frames 0,150,300,450,600,760 --scale 0.5
+      - name: Testbilder rendern (${{ inputs.testbilder || 'smoke' }})
+        run: node scripts/ci-stills.mjs --liste "${{ inputs.testbilder || 'smoke' }}" --scale 0.5
 
       - name: Testbilder hochladen
         uses: actions/upload-artifact@v4
