@@ -165,13 +165,14 @@ export const ErwartungBilanzBuehne: React.FC<{posten: VergleichsPosten[]; camera
 		if (tl > 0.01) {
 			for (const s of L.slots.filter((x) => x.kind === 'tatsaechlich')) {
 				const v = skalenWert(s.wert);
-				const yTop = (v === null ? BUEHNE.hoehe * 0.55 : H(v)) * (phase.tatsaechlich[i] ?? 0) + 4;
+				const offen = s.wert.art === 'offen';
+				// OFFEN: Hinweis mittig IN der schraffierten Säule (unterhalb der Erwartungs-Zahl), nie darüber → keine Überdeckung
+				const yTop = offen ? Math.min(H(exp.wert) * 0.42, BUEHNE.hoehe * 0.3) : (v === null ? BUEHNE.hoehe * 0.55 : H(v)) * (phase.tatsaechlich[i] ?? 0) + 4;
 				const p = projectWorld(c, [s.x, yTop, L.z]);
 				if (!p) continue;
-				const offen = s.wert.art === 'offen';
 				const urheber = s.wert.art === 'offen' ? null : URHEBER_LABEL[s.wert.urheber];
 				labels.push(
-					<div key={`tl${i}-${s.index}`} style={{position: 'absolute', left: p.x, top: p.y, translate: '-50% -100%', opacity: tl, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
+					<div key={`tl${i}-${s.index}`} style={{position: 'absolute', left: p.x, top: p.y, translate: offen ? '-50% -50%' : '-50% -100%', opacity: tl, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4}}>
 						{offen ? (
 							<span style={{padding: '6px 10px', borderRadius: 10, background: 'rgba(8,10,26,0.92)', border: `2px dashed ${OFFEN_FARBE}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 17, lineHeight: 1.1, color: OFFEN_FARBE, textAlign: 'center', whiteSpace: 'pre-line'}}>{OFFEN_TEXT.replace(' NICHT ', '\nNICHT ')}</span>
 						) : (

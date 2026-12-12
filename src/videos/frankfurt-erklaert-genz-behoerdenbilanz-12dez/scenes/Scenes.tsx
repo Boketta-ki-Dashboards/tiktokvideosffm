@@ -374,8 +374,9 @@ const HessenWelt: React.FC<{cam: WorldCam; rise: number; pin: number; t: number}
 					<circle cx={p.x} cy={p.y} r={6} fill="#FFFFFF" opacity={pin} />
 				</svg>
 			) : null}
-			{p2 && pin > 0.01 ? (
-				<div style={{position: 'absolute', left: p2.x, top: p2.y, translate: '-50% -100%', opacity: pin, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 24, color: COLORS.text, textShadow: '0 4px 14px rgba(0,0,0,0.9)', whiteSpace: 'nowrap'}}>FRANKFURT</div>
+			{p2 && pin > 0.01 && p2.y < 1250 ? (
+				// Ortsmarke nur oberhalb des Untertitel-Bands (y ≥ 1250 würde sie verdeckt) – weich ausblenden
+				<div style={{position: 'absolute', left: p2.x, top: p2.y, translate: '-50% -100%', opacity: pin * interpolate(p2.y, [1160, 1250], [1, 0], clamp), fontFamily: FONTS.heading, fontWeight: 900, fontSize: 24, color: COLORS.text, textShadow: '0 4px 14px rgba(0,0,0,0.9)', whiteSpace: 'nowrap'}}>FRANKFURT</div>
 			) : null}
 		</>
 	);
