@@ -1,6 +1,6 @@
 /**
- * EINE Datenquelle für #32 „Gen Z am 12. Dezember – was wurde aus den Erwartungen der Sicherheitsbehörden?“ (FrankfurtRedNews,
- * Produktion ab Sa 12.12.2026, Veröffentlichung So 13.12.2026). Ton (script.json), Bild (Szenen, Titelbild, Bilanz-Dashboard/PNG)
+ * EINE Datenquelle für #32 „Gen Z heute in Frankfurt – was erwarten die Sicherheitsbehörden?“ (FrankfurtRedNews,
+ * Produktion und Veröffentlichung Sa 12.12.2026, Fassung ZEITBEZUG 'heute'). Ton (script.json), Bild (Szenen, Titelbild, Bilanz-Dashboard/PNG)
  * und Test (tests/erklaert-genz-behoerdenbilanz.test.ts) lesen dieselben Werte.
  * Belege, Abrufzeiten, Abweichungen und „Bewusst NICHT verwendet“: references/frankfurt-erklaert-genz-behoerdenbilanz-12dez/sources.md.
  *
@@ -18,21 +18,29 @@
  */
 import type {BilanzStatus, Messwert, VergleichsPosten, ZahlWert} from '../../../formats/frankfurt-erklaert/visuals/erwartung-bilanz';
 
-/** Recherchestand (im Bild, nicht im Ton). `final` erst nach der Recherche am Veröffentlichungstag. */
-export const STAND = {date: '12.12.2026', time: '00:45', label: 'Vorab-Recherchestand 12.12.2026, 00:45 Uhr', short: 'Stand: 12.12.2026', final: false} as const;
+/**
+ * Zeitbezug der Fassung. Kanalbetreiber 12.12.2026, ca. 14:00 Uhr: Veröffentlichung HEUTE (Sa 12.12.), nicht erst am Sonntag →
+ * 'heute' = Lage am Versammlungstag (Erwartungen, Einschätzung, Vorbereitung; tatsächliche Zahlen und Bilanz ausdrücklich NOCH OFFEN).
+ * 'danach' = spätere Bilanz-Fassung, erst wenn Polizei/Innenministerium belastbare Ergebnisse veröffentlicht haben.
+ */
+export const ZEITBEZUG: 'heute' | 'danach' = 'heute';
+
+/** Recherchestand (im Bild, nicht im Ton). `final` = letzter Faktencheck vor der Vertonung. */
+export const STAND = {date: '12.12.2026', time: '14:30', label: 'Recherchestand 12.12.2026, 14:30 Uhr', short: 'Stand: 12.12.2026, 14:30 Uhr', final: true} as const;
 
 export const DATEN = {
 	produktion: 'Samstag, 12.12.2026',
-	veroeffentlichung: 'Sonntag, 13.12.2026',
+	veroeffentlichung: 'Samstag, 12.12.2026',
 	veranstaltung: 'Samstag, 12.12.2026',
 	veranstaltungKurz: 'SAMSTAG · 12. DEZEMBER',
-	veroeffentlichungKurz: 'SONNTAG · 13. DEZEMBER',
+	veroeffentlichungKurz: 'SAMSTAG · 12. DEZEMBER',
 } as const;
 
 /** Quellen (Kurzlabels für die Quellenzeile; Volltitel, URL und Abrufzeit in sources.md). */
 export const QUELLEN = {
 	ordnungsamt: {kurz: 'Ordnungsamt Frankfurt, 10.12.2026', weg: 'über Radio Frankfurt (10.12.) und hessenschau (11.12.)', abrufbar: false},
-	hessenschau: {kurz: 'hessenschau, 11.12.2026 (Stand 21:06 Uhr)', abrufbar: true},
+	hessenschau: {kurz: 'hessenschau, Stand 12.12.2026, 13:32 Uhr', abrufbar: true},
+	dpa: {kurz: 'dpa/lhe, 12.12.2026', abrufbar: true},
 	radioFrankfurt: {kurz: 'Radio Frankfurt, 10.12.2026', abrufbar: true},
 	polizei1526: {kurz: 'Polizei Frankfurt, Meldung 1526 vom 11.12.2026, 13:12 Uhr', abrufbar: true},
 	lfv: {kurz: 'Mitteilung LfV Hessen vom 11.12. laut hessenschau', abrufbar: false},
@@ -83,8 +91,11 @@ export const AUFLAGEN: {id: AuflageId; text: string; sub?: string}[] = [
 	{id: 'vermummung', text: 'VERMUMMUNGSVERBOT', sub: 'gilt ohnehin gesetzlich'},
 ];
 
-/** Online-Ankündigungen (hessenschau 11.12.): „zehnmal so viele“ wie die 500 erwarteten – KEINE Teilnehmerzahl, keine eigene Hochrechnung. */
-export const ONLINE = {text: '„ZEHNMAL SO VIELE“ ONLINE ANGEKÜNDIGT', bezug: 'auf der Internetseite der Initiative laut hessenschau, 11.12.', hinweis: 'ONLINE-ANKÜNDIGUNG ≠ TEILNAHME'} as const;
+/**
+ * Online-Ankündigungen (hessenschau, Stand 12.12., 13:32 Uhr: „zehnmal so viele“ wie die 500 erwarteten) – im Ton und im Bild nur
+ * „deutlich mehr“: KEINE Teilnehmerzahl, keine eigene Hochrechnung, kein Multiplikator im Bild.
+ */
+export const ONLINE = {text: 'ONLINE DEUTLICH MEHR ANGEKÜNDIGT', bezug: 'laut hessenschau (Stand 12.12., 13:32 Uhr)', hinweis: 'ONLINE-ANKÜNDIGUNG ≠ TEILNAHME'} as const;
 
 /** Verfassungsschutz Hessen – Einschätzung VOR den Demonstrationen (laut hessenschau, Mitteilung der Behörde vom Freitag, 11.12.). */
 export const LFV = {
@@ -105,6 +116,7 @@ export const POLIZEI_VORAB = {
 	grosseinsatzText: 'Großeinsatz angekündigt',
 	kraefte: {art: 'text', text: 'zahlreiche Einsatzkräfte', urheber: 'polizei', quelle: QUELLEN.hessenschau.kurz, stand: '11.12.2026', status: 'BESTÄTIGTE PLANUNG'} as Messwert,
 	zeitfenster: 'VERSAMMLUNGEN ZWISCHEN 14:00 UND 18:30 UHR',
+	abend: 'BIS IN DEN SPÄTEN ABEND MIT ZAHLREICHEN EINSATZKRÄFTEN',
 	verkehr: 'GANZTÄGIG ERHEBLICHE VERKEHRSEINSCHRÄNKUNGEN ERWARTET',
 	rat: 'ÖFFENTLICHE VERKEHRSMITTEL NUTZEN',
 	quelle: QUELLEN.polizei1526.kurz,
@@ -195,5 +207,8 @@ export const VERLAUF_POSTEN: VergleichsPosten[] =
 			]
 		: POSTEN;
 
-/** Was nach der Bilanz offen ist (wird mit dem Recherchestand am 13.12. aktualisiert). */
-export const OFFENE_FRAGEN = ['Nachträgliche Einordnung des Verfassungsschutzes', 'Ausgang möglicher Ermittlungsverfahren'] as const;
+/** Was zum Recherchestand offen ist (Fassung 'heute': Zahlen, Verlauf und Bilanz stehen noch aus). */
+export const OFFENE_FRAGEN =
+	ZEITBEZUG === 'heute'
+		? (['Tatsächliche Teilnehmerzahlen', 'Verlauf und Bilanz der Polizei', 'Ob sich die Einschätzung des Verfassungsschutzes bestätigt'] as const)
+		: (['Nachträgliche Einordnung des Verfassungsschutzes', 'Ausgang möglicher Ermittlungsverfahren'] as const);
