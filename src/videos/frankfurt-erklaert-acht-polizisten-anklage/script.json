@@ -1,0 +1,34 @@
+{
+	"videoId": "frankfurt-erklaert-acht-polizisten-anklage",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {"mode": "letters", "maxInnerGapMs": 280},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#23). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#23). Auftrag 02.12.2026: Informationsteil bis 70 s (verlängerte Sonderausgabe) + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). Recherchestand 02.12.2026."
+	},
+	"sampleText": "Ewa, Frankfurt! Gegen acht Beamte des ersten Frankfurter Polizeireviers auf der Zeil hat die Staatsanwaltschaft drei Anklagen erhoben. Strafvereitelung im Amt, Verfolgung Unschuldiger, Schöffengericht. Zwei Dienstgeschäftsverbote bleiben bestehen, acht Disziplinarverfahren laufen weiter. Eine Anklage ist noch keine Verurteilung. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "e1", "text": "Gegen acht Beamte des ersten Frankfurter Polizeireviers auf der Zeil hat die Staatsanwaltschaft drei Anklagen erhoben.", "pauseAfterMs": 100},
+		{"id": "h1", "text": "Den Anstoß gab ein internes Monitoring der Polizei.", "pauseAfterMs": 50},
+		{"id": "h2", "text": "Untersucht wurden {15|fünfzehn} Tatkomplexe von Februar bis Ende April {2025|zweitausendfünfundzwanzig}.", "pauseAfterMs": 100},
+		{"id": "a1", "text": "Die erste Anklage betrifft fünf Beamte: Vier sollen einen kontrollierten Mann grundlos geschlagen haben.", "pauseAfterMs": 50},
+		{"id": "a2", "text": "Laut Staatsanwaltschaft sollen sie danach in Berichten eine Messerdrohung erfunden haben.", "pauseAfterMs": 100},
+		{"id": "b1", "text": "Zwei weiteren Beamten wird ein Faustschlag, dessen Verschweigen und eine falsche Beschuldigung vorgeworfen.", "pauseAfterMs": 100},
+		{"id": "c1", "text": "Im dritten Fall soll ein Beamter einen Festgenommenen im Streifenwagen geohrfeigt haben.", "pauseAfterMs": 300},
+		{"id": "d1", "text": "Ermittelt wurde gegen insgesamt {18|achtzehn} Polizeibedienstete.", "pauseAfterMs": 50},
+		{"id": "d2", "text": "Gegen zehn wurden die Verfahren eingestellt – unter anderem mangels hinreichenden Tatverdachts, bei einem wegen geringer Schuld.", "pauseAfterMs": 100},
+		{"id": "k1", "text": "Dienstrechtlich: Drei Probebeamte erhielten Entlassungsverfügungen – eine ist bestandskräftig, zwei sind angefochten.", "pauseAfterMs": 50},
+		{"id": "k2", "text": "Zwei Dienstgeschäftsverbote bleiben bestehen, acht Disziplinarverfahren laufen nach eingestellten Strafverfahren weiter.", "pauseAfterMs": 100},
+		{"id": "k3", "text": "Leitung und Dienstgruppe des Reviers wurden neu aufgestellt, mehr erfahrene Kräfte sollen dort arbeiten.", "pauseAfterMs": 100},
+		{"id": "z1", "text": "Jetzt entscheiden die Gerichte, ob sie die Anklagen zulassen.", "pauseAfterMs": 50},
+		{"id": "z2", "text": "Eine Anklage ist noch keine Verurteilung.", "pauseAfterMs": 100},
+		{"id": "cta", "text": "Was haltet ihr von den bisherigen Konsequenzen? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

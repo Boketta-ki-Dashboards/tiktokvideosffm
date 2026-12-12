@@ -1,0 +1,2610 @@
+{
+	"$comment": "Automatisch geschrieben von scripts/audio/generate-earshot-sfx.py und scripts/audio/import-openverse.mjs – nicht von Hand ändern.",
+	"version": 1,
+	"sounds": {
+		"atmo.city": {
+			"file": "sfx/openverse/atmo.city.mp3",
+			"source": "openverse",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "ruhige Innenstadt bei Tag: leichter Verkehr, Schritte, Vögel – ohne Hupen/Sirenen",
+			"openverse": {
+				"id": "db2f8e01-74b1-404c-b36a-7ca1dca02bba",
+				"title": "Traffic_Intersection_Light_2.wav",
+				"creator": "Duesenbert",
+				"creatorUrl": "https://freesound.org/people/Duesenbert",
+				"originalSource": "https://freesound.org/people/Duesenbert/sounds/404432",
+				"provider": "freesound",
+				"source": "freesound",
+				"fileUrl": "https://cdn.freesound.org/previews/404/404432_5637638-hq.mp3",
+				"filetype": "mp3",
+				"durationSec": 48.255,
+				"tags": [
+					"ambience",
+					"car",
+					"cars",
+					"city",
+					"field-recording",
+					"intersection",
+					"road",
+					"street",
+					"suburban",
+					"traffic",
+					"truck",
+					"urban"
+				],
+				"detailUrl": "https://api.openverse.org/v1/audio/db2f8e01-74b1-404c-b36a-7ca1dca02bba/"
+			},
+			"license": {
+				"name": "CC0 1.0 (Public Domain Dedication)",
+				"spdx": "CC0-1.0",
+				"url": "https://creativecommons.org/publicdomain/zero/1.0/",
+				"openverseField": "cc0",
+				"sourcePageCheck": {
+					"verified": true,
+					"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+					"page": "https://freesound.org/people/Duesenbert/sounds/404432",
+					"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+					"checkedAt": "2026-12-09T11:29:16.528Z"
+				}
+			},
+			"retrieved": "2026-12-09",
+			"processing": [
+				"Ausschnitt 10 s bis 34.0 s des Originals",
+				"Pegel +23.0 dB → integriert -23 LUFS, True Peak ≤ -1 dBTP",
+				"Ein-/Ausblendung je 0.6 s, 48 kHz Stereo, MP3 192k"
+			],
+			"originalSha256": "c86e7f47e5642480a14b3a6b24cf2283a071c02f9f84166481b75d3c2b480d51",
+			"measured": {
+				"onsetSec": 0.023,
+				"peakSec": 6.37,
+				"durationSec": 24,
+				"lufsMomentaryMax": -18.6,
+				"lufsIntegrated": -23.4,
+				"truePeakDb": -8.7
+			},
+			"sha256": "06144cef5960b956cda7e00a90b94dd523733c2465b9e725d3eeb6bd1904811b",
+			"bytes": 577197,
+			"generated": "2026-12-09",
+			"fallback": "atmo.street"
+		},
+		"atmo.crowd": {
+			"file": "sfx/earshot/atmo.crowd.mp3",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "leises, entferntes Stimmengemurmel (ruhiger Restaurant-Loop, gedämpft) – nie bei Demo-/Gewaltthemen",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "cafe/busy",
+				"seed": 0,
+				"params": {
+					"bright": -0.5,
+					"space": 0.4,
+					"energy": -0.6
+				},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "bed",
+				"designSays": [
+					"a busy restaurant with murmuring voices and clinking dishes"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`restaurant` (cafe/busy): \"Restaurant\" by Joseph Sardin (BigSoundBank.com), https://bigsoundbank.com/restaurant-s0624.html, CC0 1.0 (public domain); the seconds 7.0 to 23.0 of the recording"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make cafe/busy (Seed 0)",
+				"Pegel +5.6 dB → integriert -23 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, MP3 192k (Loop, Überblendung in Remotion)"
+			],
+			"audit": null,
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 12.192,
+				"durationSec": 20,
+				"lufsMomentaryMax": -16.6,
+				"lufsIntegrated": -23.3,
+				"truePeakDb": -2.65,
+				"lowShareBelow120Hz": 0.081,
+				"spectralCentroidHz": 1658
+			},
+			"sha256": "7baecfc3311076926fa9f9fdcffdb5e9ca2b6f93c97975bde4f686fc3ffbcfdb",
+			"bytes": 481581,
+			"generated": "2026-12-09",
+			"configHash": "874def3a1f555c6f"
+		},
+		"atmo.murmur": {
+			"file": "sfx/openverse/atmo.murmur.mp3",
+			"source": "openverse",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "entferntes, ruhiges Stimmengemurmel (Halle/Foyer) – keine Rufe, kein Jubel, keine Demo",
+			"openverse": {
+				"id": "0c901885-b6dc-4241-a720-89d95b1191e6",
+				"title": "geroezemoes.wav",
+				"creator": "gecop",
+				"creatorUrl": "https://freesound.org/people/gecop",
+				"originalSource": "https://freesound.org/people/gecop/sounds/640254",
+				"provider": "freesound",
+				"source": "freesound",
+				"fileUrl": "https://cdn.freesound.org/previews/640/640254_3562198-hq.mp3",
+				"filetype": "mp3",
+				"durationSec": 120.84,
+				"tags": [
+					"ambience",
+					"chatter",
+					"crowd",
+					"distant",
+					"indistinct",
+					"murmur",
+					"murmuring",
+					"people",
+					"talking",
+					"voices"
+				],
+				"detailUrl": "https://api.openverse.org/v1/audio/0c901885-b6dc-4241-a720-89d95b1191e6/"
+			},
+			"license": {
+				"name": "CC0 1.0 (Public Domain Dedication)",
+				"spdx": "CC0-1.0",
+				"url": "https://creativecommons.org/publicdomain/zero/1.0/",
+				"openverseField": "cc0",
+				"sourcePageCheck": {
+					"verified": true,
+					"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+					"page": "https://freesound.org/people/gecop/sounds/640254",
+					"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+					"checkedAt": "2026-12-09T11:05:30.285Z"
+				}
+			},
+			"retrieved": "2026-12-09",
+			"processing": [
+				"Ausschnitt 10 s bis 34.0 s des Originals",
+				"Pegel +16.2 dB → integriert -23 LUFS, True Peak ≤ -1 dBTP",
+				"Ein-/Ausblendung je 0.6 s, 48 kHz Stereo, MP3 192k"
+			],
+			"originalSha256": "a2df56684ffd2338c8ec9817f8252fc35cb035b817f4f5a0226aa4c1a4e07633",
+			"measured": {
+				"onsetSec": 0.02,
+				"peakSec": 6.273,
+				"durationSec": 24,
+				"lufsMomentaryMax": -17.4,
+				"lufsIntegrated": -23.3,
+				"truePeakDb": -7.7
+			},
+			"sha256": "db3a0834f511c9fb9fa8f382ab3157623784ea1039725325946189e0e2135d56",
+			"bytes": 577197,
+			"generated": "2026-12-09",
+			"fallback": "atmo.crowd"
+		},
+		"atmo.room": {
+			"file": "sfx/earshot/atmo.room.mp3",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "ruhige Raumatmo (Wohnung, Fenster zu) – Büro/Saal/Behörde",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "room_tone/quiet",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "bed",
+				"designSays": [
+					"the quiet sound of an apartment with the windows closed"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`room` (room_tone/quiet): \"Apartment Closed Window\" by Joseph Sardin (BigSoundBank.com), https://bigsoundbank.com/apartment-closed-window-s2387.html, CC0 1.0 (public domain); the seconds 8.0 to 20.0 of the recording"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make room_tone/quiet (Seed 0)",
+				"Pegel +0.6 dB → integriert -23 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, MP3 192k (Loop, Überblendung in Remotion)"
+			],
+			"audit": null,
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 11.055,
+				"durationSec": 20,
+				"lufsMomentaryMax": -21.6,
+				"lufsIntegrated": -23.3,
+				"truePeakDb": -9.26,
+				"lowShareBelow120Hz": 0.073,
+				"spectralCentroidHz": 4848
+			},
+			"sha256": "bb03053da446e2d70db964ea317cc107d2b7677041be89cdd4674379795f2ab6",
+			"bytes": 481581,
+			"generated": "2026-12-09",
+			"configHash": "bf8d2e4fb7fa7dfd"
+		},
+		"atmo.station": {
+			"file": "sfx/openverse/atmo.station.mp3",
+			"source": "openverse",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "Bahnhofshalle: Hall, entfernte Schritte, Rollkoffer, gedämpftes Stimmengewirr – ohne verständliche Durchsagen",
+			"openverse": {
+				"id": "301e1ab2-f1dd-4065-8704-6eadd0183ccf",
+				"title": "Railway station ticket hall Helsinki.wav",
+				"creator": "susipekka",
+				"creatorUrl": "https://freesound.org/people/susipekka",
+				"originalSource": "https://freesound.org/people/susipekka/sounds/545157",
+				"provider": "freesound",
+				"source": "freesound",
+				"fileUrl": "https://cdn.freesound.org/previews/545/545157_236918-hq.mp3",
+				"filetype": "mp3",
+				"durationSec": 161.952,
+				"tags": [
+					"atmo",
+					"atmosphere",
+					"background",
+					"railway",
+					"station"
+				],
+				"detailUrl": "https://api.openverse.org/v1/audio/301e1ab2-f1dd-4065-8704-6eadd0183ccf/"
+			},
+			"license": {
+				"name": "CC0 1.0 (Public Domain Dedication)",
+				"spdx": "CC0-1.0",
+				"url": "https://creativecommons.org/publicdomain/zero/1.0/",
+				"openverseField": "cc0",
+				"sourcePageCheck": {
+					"verified": true,
+					"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+					"page": "https://freesound.org/people/susipekka/sounds/545157",
+					"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+					"checkedAt": "2026-12-09T11:03:41.370Z"
+				}
+			},
+			"retrieved": "2026-12-09",
+			"processing": [
+				"Ausschnitt 20 s bis 44.0 s des Originals",
+				"Pegel +18.6 dB → integriert -23 LUFS, True Peak ≤ -1 dBTP",
+				"Ein-/Ausblendung je 0.6 s, 48 kHz Stereo, MP3 192k"
+			],
+			"originalSha256": "c0cc6583572a1711daf833ce8637d51ac73baf98d2877cea843986d39dcf746d",
+			"measured": {
+				"onsetSec": 0.023,
+				"peakSec": 18.884,
+				"durationSec": 24,
+				"lufsMomentaryMax": -16.4,
+				"lufsIntegrated": -23.4,
+				"truePeakDb": -5.4
+			},
+			"sha256": "38d87876b8f918a1f5df720ceb5fd697710a37d9522529df4f01f33b74ea9ccc",
+			"bytes": 577197,
+			"generated": "2026-12-09",
+			"fallback": "atmo.crowd"
+		},
+		"atmo.street": {
+			"file": "sfx/earshot/atmo.street.mp3",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "Stadtstraße mit vorbeifahrenden Autos und Schritten (Loop, gelernt aus „London Street“, BigSoundBank, CC0)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "city/street",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "bed",
+				"designSays": [
+					"a city street with passing cars and footsteps"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`street` (city/street, city/distant): \"London Street\" by Joseph Sardin (BigSoundBank.com), https://bigsoundbank.com/london-street-s0641.html, CC0 1.0 (public domain); the seconds 17.0 to 33.0 of the recording"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make city/street (Seed 0)",
+				"Pegel +1.4 dB → integriert -23 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, MP3 192k (Loop, Überblendung in Remotion)"
+			],
+			"audit": null,
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 19.762,
+				"durationSec": 20,
+				"lufsMomentaryMax": -20.9,
+				"lufsIntegrated": -23.3,
+				"truePeakDb": -9.62,
+				"lowShareBelow120Hz": 0.385,
+				"spectralCentroidHz": 2353
+			},
+			"sha256": "cbf1ff66746f44902b2a2a2d9ba42808b548307996456274535c58e2fc06cb0b",
+			"bytes": 481581,
+			"generated": "2026-12-09",
+			"configHash": "809a15d0293c6fb1"
+		},
+		"atmo.subway": {
+			"file": "sfx/openverse/atmo.subway.mp3",
+			"source": "openverse",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "Fahrt in einer U-/S-Bahn: Rollgeräusch, Schienenstöße, Innenraum – ohne Durchsagen",
+			"openverse": {
+				"id": "f78cec14-d151-4489-b0f3-1cabd7b18088",
+				"title": "10_Atmosphere_inside_the_train.wav",
+				"creator": "14G_Panska_Hoskovcova_Eliska",
+				"creatorUrl": "https://freesound.org/people/14G_Panska_Hoskovcova_Eliska",
+				"originalSource": "https://freesound.org/people/14G_Panska_Hoskovcova_Eliska/sounds/419478",
+				"provider": "freesound",
+				"source": "freesound",
+				"fileUrl": "https://cdn.freesound.org/previews/419/419478_8365776-hq.mp3",
+				"filetype": "mp3",
+				"durationSec": 196.856,
+				"tags": [
+					"ambient",
+					"CZ",
+					"Czech",
+					"metro",
+					"Pansk",
+					"Panska",
+					"subway",
+					"train",
+					"underground"
+				],
+				"detailUrl": "https://api.openverse.org/v1/audio/f78cec14-d151-4489-b0f3-1cabd7b18088/"
+			},
+			"license": {
+				"name": "CC0 1.0 (Public Domain Dedication)",
+				"spdx": "CC0-1.0",
+				"url": "https://creativecommons.org/publicdomain/zero/1.0/",
+				"openverseField": "cc0",
+				"sourcePageCheck": {
+					"verified": true,
+					"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+					"page": "https://freesound.org/people/14G_Panska_Hoskovcova_Eliska/sounds/419478",
+					"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+					"checkedAt": "2026-12-09T11:04:37.090Z"
+				}
+			},
+			"retrieved": "2026-12-09",
+			"processing": [
+				"Ausschnitt 15 s bis 39.0 s des Originals",
+				"Pegel +7.8 dB → integriert -23 LUFS, True Peak ≤ -1 dBTP",
+				"Ein-/Ausblendung je 0.6 s, 48 kHz Stereo, MP3 192k"
+			],
+			"originalSha256": "6bf3557ea93e8fcdb5d3167c5cfc62f18ebdbb959141520841fb15cb0e777d92",
+			"measured": {
+				"onsetSec": 0.013,
+				"peakSec": 7.601,
+				"durationSec": 24,
+				"lufsMomentaryMax": -21.2,
+				"lufsIntegrated": -23.4,
+				"truePeakDb": -11.9
+			},
+			"sha256": "e7941c1bfc397c15d05a9ea12afc0b12932792111416aaa2cfbf2ceaf8bdbe2a",
+			"bytes": 577197,
+			"generated": "2026-12-09",
+			"fallback": "atmo.traffic"
+		},
+		"atmo.traffic": {
+			"file": "sfx/earshot/atmo.traffic.mp3",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "ambience",
+			"description": "entfernter Stadtverkehr (Loop)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "city/distant",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "bed",
+				"designSays": [
+					"distant city traffic"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`street` (city/street, city/distant): \"London Street\" by Joseph Sardin (BigSoundBank.com), https://bigsoundbank.com/london-street-s0641.html, CC0 1.0 (public domain); the seconds 17.0 to 33.0 of the recording"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make city/distant (Seed 0)",
+				"Pegel +1.5 dB → integriert -23 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, MP3 192k (Loop, Überblendung in Remotion)"
+			],
+			"audit": null,
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 17.676,
+				"durationSec": 20,
+				"lufsMomentaryMax": -20.8,
+				"lufsIntegrated": -23.3,
+				"truePeakDb": -10.6,
+				"lowShareBelow120Hz": 0.368,
+				"spectralCentroidHz": 1586
+			},
+			"sha256": "c3bbd8ad3f235c5e2abdd8172f448d7e42a53f36bcf6cbf7c948d5e99f1f2ebf",
+			"bytes": 481581,
+			"generated": "2026-12-09",
+			"configHash": "063a0dd1a5d3199b"
+		},
+		"brand.follow": {
+			"file": "sfx/earshot/brand.follow.wav",
+			"source": "earshot",
+			"category": "branding",
+			"type": "oneshot",
+			"description": "freundlicher Ding – Abo-Aufruf (Follow-CTA)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_notify/ding_2045",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_notify/ding_2045 (Seed 0)",
+				"Pegel -4.9 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "brand.follow.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 0.008,
+				"durationSec": 0.36,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -5.78,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 2959
+			},
+			"sha256": "1c5e279bdaedbbbd78b416e8aba793b46d4eea738e4157c3f46bf5ae1540d8b1",
+			"bytes": 69164,
+			"generated": "2026-12-09",
+			"configHash": "249b81303be25f56"
+		},
+		"brand.intro": {
+			"file": "sfx/earshot/brand.intro.wav",
+			"source": "earshot",
+			"category": "branding",
+			"type": "oneshot",
+			"description": "dezenter FrankfurtRedNews-Intro-Akzent (Anschwellen + kurzer Ton)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_logo_sting/swell_sting",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_logo_sting/swell_sting (Seed 0)",
+				"Pegel -4.7 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "brand.intro.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.097,
+				"peakSec": 0.469,
+				"durationSec": 1.3,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -5.66,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 4449
+			},
+			"sha256": "67ba616019bc3a764c0e6dc56a9b7137da02a314850f8c6d7c53f18ea82ae47b",
+			"bytes": 249644,
+			"generated": "2026-12-09",
+			"configHash": "2e122bc22e2d3200"
+		},
+		"brand.outro": {
+			"file": "sfx/earshot/brand.outro.wav",
+			"source": "earshot",
+			"category": "branding",
+			"type": "oneshot",
+			"description": "weiches Aufblühen – Outro/Logo",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "logo_sting/soft_bloom",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx logo_sting/soft_bloom (Seed 0)",
+				"Pegel -5.9 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "brand.outro.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.066,
+				"peakSec": 0.302,
+				"durationSec": 1.85,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -6.92,
+				"lowShareBelow120Hz": 0.005,
+				"spectralCentroidHz": 6136
+			},
+			"sha256": "fc7fdb6b6e565daa5ce952c0c98be2414028bfa0968dbdb8641e04022d1e62c1",
+			"bytes": 355252,
+			"generated": "2026-12-09",
+			"configHash": "8b5bdae54ce177b8"
+		},
+		"compare.accent": {
+			"file": "sfx/earshot/compare.accent.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "doppeltes Antippen – Vergleich A ↔ B, Gleichung",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_tap/double",
+				"seed": 268774776,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_tap/double (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "compare.accent.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.01,
+				"durationSec": 0.118,
+				"lufsMomentaryMax": -19,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.179,
+				"spectralCentroidHz": 913
+			},
+			"sha256": "648b847ece4870f625c9ccf5c914385e05e8ab21860d17d6f02fadbe5800e55d",
+			"bytes": 22712,
+			"generated": "2026-12-09",
+			"configHash": "046b58b935c3f9b1"
+		},
+		"counter.tick": {
+			"file": "sfx/earshot/counter.tick.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "Oberseite einer mechanischen Taste – Zähler-/Zeitleisten-Tick",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "tick/key",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 2,
+					"recording": "recording 1 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "tick",
+				"designSays": [
+					"the bright top of a mechanical key pressed"
+				],
+				"derivedFrom": [
+					"keyboard/mechanical"
+				],
+				"recordings": [
+					"`keyboard/mechanical` (1): \"mechanical key medium.wav\" by bigmonmulgrew, https://freesound.org/people/bigmonmulgrew/sounds/378084, CC0 1.0 (Freesound page, recorded in the owner's library licence.json)",
+					"`keyboard/mechanical` (2): \"Computer Keyboard - single key - type 1.wav\" by yottasounds, https://freesound.org/people/yottasounds/sounds/380142, CC0 1.0 (public domain dedication)"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make tick/key (Seed 0)",
+				"Pegel +0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "counter.tick.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.001,
+				"peakSec": 0.008,
+				"durationSec": 0.07,
+				"lufsMomentaryMax": -20.4,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 8841
+			},
+			"sha256": "31cd2ac638246ac9f901b4c907c27ddfdef642a19c8d1f325fd87d2ae59dc204",
+			"bytes": 13424,
+			"generated": "2026-12-09",
+			"configHash": "120cf1ccccf66266"
+		},
+		"data.click": {
+			"file": "sfx/earshot/data.click.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "weicher UI-Klick – Chip, Tabellenzeile, Datenpunkt",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_click/soft",
+				"seed": 267885885,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_click/soft (Seed 0)",
+				"Pegel -0.7 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "data.click.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.007,
+				"durationSec": 0.053,
+				"lufsMomentaryMax": -25.7,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 6306
+			},
+			"sha256": "64ed4500b2fd0c7a859738f8fcfc828bea8564f0db0b5a078bbff58022c4b3a3",
+			"bytes": 10256,
+			"generated": "2026-12-09",
+			"configHash": "fd6b8a68ccba5508"
+		},
+		"document.reveal": {
+			"file": "sfx/earshot/document.reveal.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "kurzes Papier-Schnippen – Dokument/Akte öffnet sich",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "flick/paper",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 3,
+					"recording": "recording 1 of 3"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "whoosh",
+				"designSays": [
+					"a quick flick of paper"
+				],
+				"derivedFrom": [
+					"page/turn"
+				],
+				"recordings": [
+					"`page/turn` (1): \"Pages that Turn #9\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/pages-that-turn-9-s2216.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`page/turn` (2): \"Pages that Turn #5\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/pages-that-turn-5-s2212.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`page/turn` (3): \"Pages that turn #6\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/pages-that-turn-6-s2213.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make flick/paper (Seed 0)",
+				"Pegel -1.2 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "document.reveal.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.318,
+				"durationSec": 0.843,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -2.24,
+				"lowShareBelow120Hz": 0.001,
+				"spectralCentroidHz": 6027
+			},
+			"sha256": "e608af76de50dbd28400640bd8f9cd4b3e9bd55c63e40f64dcd05c7ba960c4fe",
+			"bytes": 161844,
+			"generated": "2026-12-09",
+			"configHash": "6f34693ab8e02d88"
+		},
+		"foley.door": {
+			"file": "sfx/earshot/foley.door.wav",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "oneshot",
+			"description": "Wohnungstür fällt ins Schloss (ruhig, kein Knall)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "door/shut",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 2,
+					"of": 2,
+					"recording": "recording 2 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "hit",
+				"designSays": [
+					"an apartment door closing"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`door/shut` (1): \"Apartment door, closing #3\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/apartment-door-closing-3-s2423.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`door/shut` (2): \"Apartment door, closing #4\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/apartment-door-closing-4-s2424.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make door/shut (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "foley.door.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.018,
+				"peakSec": 1.007,
+				"durationSec": 2.116,
+				"lufsMomentaryMax": -20.5,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.24,
+				"spectralCentroidHz": 4739
+			},
+			"sha256": "107671c5eaa86a6740acd444d134e0ca2611d7c877d320786b82ca9e373f924d",
+			"bytes": 406324,
+			"generated": "2026-12-09",
+			"configHash": "1e6a54d9121354f2"
+		},
+		"foley.footsteps": {
+			"file": "sfx/earshot/foley.footsteps.wav",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "oneshot",
+			"description": "sechs Schritte auf Beton – Figur geht",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "step/concrete",
+				"seed": 0,
+				"params": {
+					"dur": 3,
+					"events": 6
+				},
+				"member": {
+					"n": 1,
+					"of": 5,
+					"recording": "recording 1 of 5"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "thud",
+				"designSays": [
+					"a hard shoe stepping on concrete"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`step/concrete` (1): \"Footsteps, Shoe on Concrete\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`step/concrete` (2): \"Step, Shoe on Stone Staircase\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/step-shoe-on-stone-staircase-s0606.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`step/concrete` (3): \"Footsteps, Shoe on Concrete\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`step/concrete` (4): \"Step, Shoe on Stone Staircase\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/step-shoe-on-stone-staircase-s0606.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`step/concrete` (5): \"Footsteps, Shoe on Concrete\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make step/concrete (Seed 0)",
+				"Pegel +0.8 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "foley.footsteps.wav: clean (the tail rises again by 23 dB (a second event, a roll or a double member))"
+			},
+			"measured": {
+				"onsetSec": 0.005,
+				"peakSec": 1.387,
+				"durationSec": 3,
+				"lufsMomentaryMax": -17.4,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.485,
+				"spectralCentroidHz": 2128
+			},
+			"sha256": "b60dd5eed269a761a238aaa922f8bb878128b0cab518c5a47d01a29be9655794",
+			"bytes": 576044,
+			"generated": "2026-12-09",
+			"configHash": "adf34d87ae5d2ccc"
+		},
+		"foley.subway": {
+			"file": "sfx/earshot/foley.subway.mp3",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "oneshot",
+			"description": "U-Bahn fährt ein – Station/U-Bahn-Thema",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "subway/arrive",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 2,
+					"of": 2,
+					"recording": "recording 2 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "noise",
+				"designSays": [
+					"a metro train arriving and braking into a station"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`subway/arrive` (1): \"Metro: Stopping and Leaving\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/metro-stopping-and-leaving-s3043.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`subway/arrive` (2): \"Metro: Stopping and starting #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/metro-stopping-and-starting-1-s3039.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make subway/arrive (Seed 0)",
+				"Pegel -2.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, MP3 192k, Rand-Fades 1/8 ms"
+			],
+			"audit": null,
+			"measured": {
+				"onsetSec": 0.059,
+				"peakSec": 7.261,
+				"durationSec": 8.074,
+				"lufsMomentaryMax": -16.3,
+				"lufsIntegrated": null,
+				"truePeakDb": -4.85,
+				"lowShareBelow120Hz": 0.099,
+				"spectralCentroidHz": 2042
+			},
+			"sha256": "6dabd07973cd68bfaa74c80b5b02399daf6dcfa0066795e9caa451947a867223",
+			"bytes": 195309,
+			"generated": "2026-12-09",
+			"configHash": "9ad1c15b98eeaeab"
+		},
+		"foley.train": {
+			"file": "sfx/earshot/foley.train.mp3",
+			"source": "earshot",
+			"category": "atmosphere",
+			"type": "oneshot",
+			"description": "Zug fährt nah vorbei – Bahn-/Nahverkehrsthema (kein Ambient-Loop)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "train/pass",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 2,
+					"of": 2,
+					"recording": "recording 2 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "noise",
+				"designSays": [
+					"a train passing close by, wheels clattering over the rails"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`train/pass` (1): \"Passage of a train #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/train-passes-s0900.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`train/pass` (2): \"Passage of a train #6\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/passage-of-a-train-6-s3416.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make train/pass (Seed 0)",
+				"Pegel -2.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, MP3 192k, Rand-Fades 1/8 ms"
+			],
+			"audit": null,
+			"measured": {
+				"onsetSec": 0.11,
+				"peakSec": 2.008,
+				"durationSec": 4.979,
+				"lufsMomentaryMax": -16.3,
+				"lufsIntegrated": null,
+				"truePeakDb": -6.36,
+				"lowShareBelow120Hz": 0.014,
+				"spectralCentroidHz": 2823
+			},
+			"sha256": "33498a62a7e2d8d35f46c49f85b2e657f13fec1595967034b93d8c99d8afc3ef",
+			"bytes": 121005,
+			"generated": "2026-12-09",
+			"configHash": "7f889846c577d4ba"
+		},
+		"graph.fall": {
+			"file": "sfx/earshot/graph.fall.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "kurzer, fallender Luftzug – Säule/Kurve sinkt",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "downlifter/air_fall",
+				"seed": 1367864807,
+				"params": {
+					"dur": 0.6
+				},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx downlifter/air_fall (Seed 0)",
+				"Pegel -2.4 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "graph.fall.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.003,
+				"peakSec": 0.061,
+				"durationSec": 0.6,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -3.19,
+				"lowShareBelow120Hz": 0.071,
+				"spectralCentroidHz": 3197
+			},
+			"sha256": "a447f86219c201351ba342fcab5eeb8050bc4d5d7b02f16e4c12cb7c7f4fbf09",
+			"bytes": 115244,
+			"generated": "2026-12-09",
+			"configHash": "9bf9420a80c174b1"
+		},
+		"graph.rise": {
+			"file": "sfx/earshot/graph.rise.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "kurzer Luft-Anstieg, endet auf dem Höhepunkt – Säule/Kurve wächst (align peak auf den Zielwert)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_riser/air_gate",
+				"seed": 579362556,
+				"params": {
+					"dur": 0.6
+				},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_riser/air_gate (Seed 0)",
+				"Pegel -5.5 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "graph.rise.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.589,
+				"durationSec": 0.6,
+				"lufsMomentaryMax": -16.3,
+				"lufsIntegrated": null,
+				"truePeakDb": -6.42,
+				"lowShareBelow120Hz": 0.001,
+				"spectralCentroidHz": 6165
+			},
+			"sha256": "dbdcffd40015e50a482614b9efa13824dac594a42a8c9e88821fbc5e12216d5c",
+			"bytes": 115244,
+			"generated": "2026-12-09",
+			"configHash": "d886d7599a3d5769"
+		},
+		"headline.accent": {
+			"file": "sfx/earshot/headline.accent.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "kurzer, tiefer Treffer in einem Luftstoß – Schlagzeile steht",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "slam/title",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 2,
+					"recording": "recording 1 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "hit",
+				"designSays": [
+					"a low punchy hit inside a short burst of air"
+				],
+				"derivedFrom": [
+					"bag/drop"
+				],
+				"recordings": [
+					"`bag/drop` (1): \"rpg-audio/dropLeather\" by Kenney (kenney.nl), https://kenney.nl/assets/rpg-audio, CC0 1.0 (kenney.nl asset page and the pack License.txt)",
+					"`bag/drop` (2): \"Bag Drop Soft Surface 2\" by BenjaminNelan, https://freesound.org/people/BenjaminNelan/sounds/584441, CC0 1.0 (public domain dedication)",
+					"`bag/drop` (3): \"Canvas bag on floor\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/canvas-bag-on-floor-s0576.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`bag/drop` (4): \"Canvas bag on floor\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/canvas-bag-on-floor-s0576.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make slam/title (Seed 0)",
+				"Pegel -1.8 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "headline.accent.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.015,
+				"peakSec": 0.198,
+				"durationSec": 0.506,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -3.11,
+				"lowShareBelow120Hz": 0.413,
+				"spectralCentroidHz": 2073
+			},
+			"sha256": "ad7db7ad764f7d5a17631e28a34576621aef8498f2fd4f8bf7257261e7db351f",
+			"bytes": 97140,
+			"generated": "2026-12-09",
+			"configHash": "02c3ae4a26a8487c"
+		},
+		"impact.deep": {
+			"file": "sfx/earshot/impact.deep.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "tiefer Aufprall mit kurzem Nachhall – höchstens 1× pro Folge (Hauptzahl/Finale)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_impact/deep",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_impact/deep (Seed 0)",
+				"Pegel -0.6 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "impact.deep.wav: clean (the tail rises again by 10 dB (a second event, a roll or a double member))"
+			},
+			"measured": {
+				"onsetSec": 0.001,
+				"peakSec": 0.213,
+				"durationSec": 1.315,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -1.6,
+				"lowShareBelow120Hz": 0.964,
+				"spectralCentroidHz": 5189
+			},
+			"sha256": "ac9729a76d0cb505f0ed0bed9057917835662240155f41b18637b9ba03b30a69",
+			"bytes": 252484,
+			"generated": "2026-12-09",
+			"configHash": "8054460eab3df6d7"
+		},
+		"impact.statistic": {
+			"file": "sfx/earshot/impact.statistic.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "weich zufallende Tür als Thump – Kennzahl rastet ein",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "thump/door",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 2,
+					"recording": "recording 1 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "thud",
+				"designSays": [
+					"a door falling shut, deep and short, with a breath of air before"
+				],
+				"derivedFrom": [
+					"door/shut"
+				],
+				"recordings": [
+					"`door/shut` (1): \"Apartment door, closing #3\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/apartment-door-closing-3-s2423.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`door/shut` (2): \"Apartment door, closing #4\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/apartment-door-closing-4-s2424.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make thump/door (Seed 0)",
+				"Pegel +0.4 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "impact.statistic.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.004,
+				"peakSec": 0.031,
+				"durationSec": 0.197,
+				"lufsMomentaryMax": -19.2,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.584,
+				"spectralCentroidHz": 649
+			},
+			"sha256": "c8e238afa374e23a6e3abb1fd0735692138e2cacdec26cd713f5d7a5b5b1799b",
+			"bytes": 37772,
+			"generated": "2026-12-09",
+			"configHash": "3b0573c777d8dd65"
+		},
+		"impact.subtle": {
+			"file": "sfx/earshot/impact.subtle.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "kurzer, dezenter Aufprall – Element rastet ein",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_impact/short",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_impact/short (Seed 0)",
+				"Pegel -1.2 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "impact.subtle.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 0.178,
+				"durationSec": 0.667,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -2.16,
+				"lowShareBelow120Hz": 0.838,
+				"spectralCentroidHz": 4139
+			},
+			"sha256": "05ae2aa7bb057c33b10cb9cb5dc6240cadf24ab53d487cf105bd1aa1e5e2027f",
+			"bytes": 128068,
+			"generated": "2026-12-09",
+			"configHash": "5db0f84000e1a80f"
+		},
+		"keyboard.typing": {
+			"file": "sfx/earshot/keyboard.typing.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "Laptop-Tastatur, acht Anschläge – Schlagzeile wird getippt",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "keyboard/laptop",
+				"seed": 0,
+				"params": {
+					"dur": 1.2,
+					"events": 8
+				},
+				"member": {
+					"n": 1,
+					"of": 5,
+					"recording": "recording 1 of 5"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "click",
+				"designSays": [
+					"a key pressed on a laptop keyboard"
+				],
+				"derivedFrom": [],
+				"recordings": [
+					"`keyboard/laptop` (1): \"Slow MacBook keyboard #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/slow-macbook-keyboard-1-s1726.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`keyboard/laptop` (2): \"Slow MacBook Pro keyboard #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/slow-macbook-pro-keyboard-1-s1728.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`keyboard/laptop` (3): \"Slow MacBook keyboard #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/slow-macbook-keyboard-1-s1726.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`keyboard/laptop` (4): \"Slow MacBook keyboard #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/slow-macbook-keyboard-1-s1726.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`keyboard/laptop` (5): \"Slow iMac keyboard\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/slow-imac-keyboard-s1730.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make keyboard/laptop (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "keyboard.typing.wav: clean (the tail rises again by 34 dB (a second event, a roll or a double member))"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.176,
+				"durationSec": 1.2,
+				"lufsMomentaryMax": -16.2,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.003,
+				"spectralCentroidHz": 8897
+			},
+			"sha256": "de69d5fd3d7baaeb05c84d777a45960f8523d9d29f630decd50ded5090fb9bea",
+			"bytes": 230444,
+			"generated": "2026-12-09",
+			"configHash": "8da08c091b9e7e23"
+		},
+		"map.location": {
+			"file": "sfx/earshot/map.location.wav",
+			"source": "earshot",
+			"category": "map",
+			"type": "oneshot",
+			"description": "weicher Zungen-Ton – Ort wird enthüllt/beschriftet",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "notify/mid_tine",
+				"seed": 1,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx notify/mid_tine (Seed 0)",
+				"Pegel -1.5 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "map.location.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.003,
+				"peakSec": 0.039,
+				"durationSec": 0.425,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -2.53,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 763
+			},
+			"sha256": "7c04b89ae88f19d82961e2495ab7a10df553b6a59a876d4790505e344ba8d90c",
+			"bytes": 81644,
+			"generated": "2026-12-09",
+			"configHash": "cdd44b6e0977b23a"
+		},
+		"map.marker": {
+			"file": "sfx/earshot/map.marker.wav",
+			"source": "earshot",
+			"category": "map",
+			"type": "oneshot",
+			"description": "heller, kurzer Tink – Kartenmarker erscheint",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_pop/tink",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_pop/tink (Seed 0)",
+				"Pegel -0.1 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "map.marker.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 0.005,
+				"durationSec": 0.093,
+				"lufsMomentaryMax": -18.8,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 3462
+			},
+			"sha256": "891d680496a31b0bf58bb536b0f46ca52c0cf41a26803ae9b04ac3cc53ca9d3d",
+			"bytes": 17908,
+			"generated": "2026-12-09",
+			"configHash": "15d266e88809950d"
+		},
+		"map.region": {
+			"file": "sfx/earshot/map.region.wav",
+			"source": "earshot",
+			"category": "map",
+			"type": "oneshot",
+			"description": "weiches Schimmern – Region/Bundesland leuchtet auf",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_shimmer/m2",
+				"seed": 1097657232,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_shimmer/m2 (Seed 0)",
+				"Pegel -8.6 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "map.region.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.197,
+				"peakSec": 1.068,
+				"durationSec": 1.65,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -9.59,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 6303
+			},
+			"sha256": "b01a098732801bf16d0fd8ccd769cd24e12dc8dce3b239c4501797bcc5d799f9",
+			"bytes": 316844,
+			"generated": "2026-12-09",
+			"configHash": "84992aad46b07379"
+		},
+		"map.route": {
+			"file": "sfx/earshot/map.route.wav",
+			"source": "earshot",
+			"category": "map",
+			"type": "oneshot",
+			"description": "weicher, langer Wisch – Linie/Verbindung wird gezogen",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "swish/soft",
+				"seed": 1007119508,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx swish/soft (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "map.route.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.011,
+				"peakSec": 0.108,
+				"durationSec": 0.883,
+				"lufsMomentaryMax": -20.7,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.007,
+				"spectralCentroidHz": 1978
+			},
+			"sha256": "b0d65f59f2a7087f2f99496cbf296bb5a74be1736bbfa7353141df80803a22a6",
+			"bytes": 169512,
+			"generated": "2026-12-09",
+			"configHash": "abe3269d59872e44"
+		},
+		"map.zoom": {
+			"file": "sfx/earshot/map.zoom.wav",
+			"source": "earshot",
+			"category": "map",
+			"type": "oneshot",
+			"description": "kurzes Anschwellen – Kartenzoom/Kartenflug",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "reverse_swell/short",
+				"seed": 4304,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx reverse_swell/short (Seed 0)",
+				"Pegel -0.2 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "map.zoom.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.005,
+				"peakSec": 0.331,
+				"durationSec": 0.651,
+				"lufsMomentaryMax": -19.5,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 4921
+			},
+			"sha256": "e46542b0ca905b9a3f805fcf263ef0dcb90a4f23e65bec23b5e672f7daacce95",
+			"bytes": 124976,
+			"generated": "2026-12-09",
+			"configHash": "dc47ba5b63708e94"
+		},
+		"notify.soft": {
+			"file": "sfx/earshot/notify.soft.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "kurzer, weicher Ding – Social-Karte, Hinweis",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_notify/ding_1930",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_notify/ding_1930 (Seed 0)",
+				"Pegel -4.8 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "notify.soft.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 0.016,
+				"durationSec": 0.27,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -5.81,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 2740
+			},
+			"sha256": "e54602698e4a8f0c6cd009998201fb4c093cc92e75e0f3e8965b81e28ede22e5",
+			"bytes": 51884,
+			"generated": "2026-12-09",
+			"configHash": "db27b3a04fa439ec"
+		},
+		"number.reveal": {
+			"file": "sfx/earshot/number.reveal.wav",
+			"source": "earshot",
+			"category": "data",
+			"type": "oneshot",
+			"description": "runder Pop – Zahl erscheint",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_pop_in/round",
+				"seed": 276866903,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_pop_in/round (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "number.reveal.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.022,
+				"durationSec": 0.172,
+				"lufsMomentaryMax": -19.1,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.603,
+				"spectralCentroidHz": 1944
+			},
+			"sha256": "8f34687532bc30b33bb991a87e0a8717f899d68775d88ba7231d2549d5a45c12",
+			"bytes": 32984,
+			"generated": "2026-12-09",
+			"configHash": "cea3873793a989cf"
+		},
+		"page.turn": {
+			"file": "sfx/earshot/page.turn.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "Buchseite wird umgeblättert – Kalender, nächste Seite",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "paper/page",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-code",
+				"note": "im Code synthetisiert (Earshot-Katalog) – keine Aufnahme Dritter",
+				"designKind": "object",
+				"designSays": [
+					"a page of a book being turned, a papery swish and flap"
+				],
+				"derivedFrom": [],
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make paper/page (Seed 0)",
+				"Pegel -2.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "page.turn.wav: clean (the tail rises again by 13 dB (a second event, a roll or a double member))"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.221,
+				"durationSec": 0.511,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -4.83,
+				"lowShareBelow120Hz": 0.014,
+				"spectralCentroidHz": 5642
+			},
+			"sha256": "b0a1c800afe5dc4b6d2c8f7507f01480462233548795f01ae3383b851bdc2436",
+			"bytes": 98084,
+			"generated": "2026-12-09",
+			"configHash": "e7f720f4f66bc368"
+		},
+		"paper.move": {
+			"file": "sfx/earshot/paper.move.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "Blatt Papier gleitet über den Tisch – Nachrichtenkarte fliegt ein",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "slide/paper",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 1,
+					"recording": "recording 1 of 1"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "whoosh",
+				"designSays": [
+					"a sheet of paper sliding across a desk, short and soft"
+				],
+				"derivedFrom": [
+					"page/turn"
+				],
+				"recordings": [
+					"`page/turn` (1): \"Pages that Turn #9\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/pages-that-turn-9-s2216.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`page/turn` (2): \"Pages that Turn #5\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/pages-that-turn-5-s2212.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`page/turn` (3): \"Pages that turn #6\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/pages-that-turn-6-s2213.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make slide/paper (Seed 0)",
+				"Pegel -0.9 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "paper.move.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.004,
+				"peakSec": 0.241,
+				"durationSec": 0.316,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -1.95,
+				"lowShareBelow120Hz": 0.003,
+				"spectralCentroidHz": 3644
+			},
+			"sha256": "b1f753eb8cb1430e7d5c93ebb46ab173c090676ce948c994e4d7bd50a05e0c69",
+			"bytes": 60796,
+			"generated": "2026-12-09",
+			"configHash": "cd41c1e01c5b3faa"
+		},
+		"reveal.accent": {
+			"file": "sfx/earshot/reveal.accent.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "Luftschwall, der in einen kurzen tiefen Treffer mündet – Enthüllung/Titel",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "sting/reveal",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 2,
+					"recording": "recording 1 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "im Code synthetisiert (Earshot-Katalog) – keine Aufnahme Dritter",
+				"designKind": "stinger",
+				"designSays": [
+					"a swell of air rising into a short low hit"
+				],
+				"derivedFrom": [],
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make sting/reveal (Seed 0)",
+				"Pegel -1.9 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "reveal.accent.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.065,
+				"peakSec": 0.649,
+				"durationSec": 0.812,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -3.19,
+				"lowShareBelow120Hz": 0.363,
+				"spectralCentroidHz": 5578
+			},
+			"sha256": "7892e07ccd4aae23e6faaa96c722fde9c9023e50b45118ab890557576aa182b6",
+			"bytes": 155900,
+			"generated": "2026-12-09",
+			"configHash": "cb1f76345c9c8fde"
+		},
+		"riser.soft": {
+			"file": "sfx/earshot/riser.soft.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "Atemzug, der zu einem abrupten Stopp anwächst – Spannung vor einer Enthüllung",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "rise/breath",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 2,
+					"recording": "recording 1 of 2"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "rise",
+				"designSays": [
+					"a breath of air growing to an abrupt stop"
+				],
+				"derivedFrom": [
+					"swell/air"
+				],
+				"recordings": [
+					"`swell/air` (1): \"Hiss of steam train #1\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/hiss-of-steam-train-1-s0227.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`swell/air` (2): \"Hiss of Steam Train #2\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/hiss-of-steam-train-2-s0228.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`swell/air` (3): \"Blow on piece\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/blow-on-piece-s0748.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`swell/air` (4): \"Blow on hand\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/blow-on-hand-s0747.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")",
+					"`swell/air` (5): \"Long spray\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/long-spray-s0043.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make rise/breath (Seed 0)",
+				"Pegel -2.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "riser.soft.wav: clean (tail cut at -3 dB re peak (the stop is the design))"
+			},
+			"measured": {
+				"onsetSec": 0.005,
+				"peakSec": 1.369,
+				"durationSec": 1.5,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -6.23,
+				"lowShareBelow120Hz": 0,
+				"spectralCentroidHz": 7439
+			},
+			"sha256": "0fbfa3dc68967ccd8673ac5bc7b996efb96532c704ad00dfbbbb6d01cf4dcae2",
+			"bytes": 288044,
+			"generated": "2026-12-09",
+			"configHash": "fffff5d0ebb49741"
+		},
+		"stamp.factcheck": {
+			"file": "sfx/earshot/stamp.factcheck.wav",
+			"source": "earshot",
+			"category": "news",
+			"type": "oneshot",
+			"description": "Gummistempel auf Papier – Faktencheck/Status-Stempel",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "stamp/press",
+				"seed": 0,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-code",
+				"note": "im Code synthetisiert (Earshot-Katalog) – keine Aufnahme Dritter",
+				"designKind": "object",
+				"designSays": [
+					"a rubber stamp pressed onto paper on a desk"
+				],
+				"derivedFrom": [],
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make stamp/press (Seed 0)",
+				"Pegel +0.6 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "stamp.factcheck.wav: clean (the tail rises again by 30 dB (a second event, a roll or a double member))"
+			},
+			"measured": {
+				"onsetSec": 0,
+				"peakSec": 0.007,
+				"durationSec": 0.358,
+				"lufsMomentaryMax": -17.7,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.366,
+				"spectralCentroidHz": 1570
+			},
+			"sha256": "47d188f2ff80ab680cbc37062bc0914317e643c1ec4556610304d763f32d592c",
+			"bytes": 68764,
+			"generated": "2026-12-09",
+			"configHash": "12c278bdfd06658a"
+		},
+		"transition.sweep": {
+			"file": "sfx/earshot/transition.sweep.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "gleitender Wisch – alternativer, hellerer Schnitt-Übergang (audio.cuts.variant „sweep“)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "swipe/glide",
+				"seed": 1378931225,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx swipe/glide (Seed 0)",
+				"Pegel -0.7 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "transition.sweep.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.001,
+				"peakSec": 0.257,
+				"durationSec": 0.736,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -1.64,
+				"lowShareBelow120Hz": 0.25,
+				"spectralCentroidHz": 2254
+			},
+			"sha256": "261eb8ae74943ba60b8826315a1668a0d5bbfae8ee669f61424bec87561a19bf",
+			"bytes": 141268,
+			"generated": "2026-12-09",
+			"configHash": "f4f1be599d2c557e"
+		},
+		"whoosh.cinematic": {
+			"file": "sfx/earshot/whoosh.cinematic.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "großer, langer Whoosh mit Höhepunkt – Kapitelwechsel, große Kamerafahrt (auf den Schnitt ausrichten: align peak)",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "pro_whoosh_big/long",
+				"seed": 277758907,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx pro_whoosh_big/long (Seed 0)",
+				"Pegel -3.3 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "whoosh.cinematic.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.011,
+				"peakSec": 0.516,
+				"durationSec": 1.12,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -4.32,
+				"lowShareBelow120Hz": 0.953,
+				"spectralCentroidHz": 565
+			},
+			"sha256": "9b0d16a0dbe4b711538ad72de920b38ac09e8db0a231d0335b269062ec854799",
+			"bytes": 215068,
+			"generated": "2026-12-09",
+			"configHash": "453bc57d42fc66f1"
+		},
+		"whoosh.reverse": {
+			"file": "sfx/earshot/whoosh.reverse.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "rückwärts gesaugter Whoosh, endet auf dem Schnitt – Zoom-Through, Einsaugen",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "whoosh_fast/reverse",
+				"seed": 436489598,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx whoosh_fast/reverse (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "whoosh.reverse.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.004,
+				"peakSec": 0.299,
+				"durationSec": 0.768,
+				"lufsMomentaryMax": -16.7,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.027,
+				"spectralCentroidHz": 1331
+			},
+			"sha256": "60aa328844093e4541fffc1b5ceaf97793f4d7dfc909185bba2b798d8aa51727",
+			"bytes": 147512,
+			"generated": "2026-12-09",
+			"configHash": "5a64f7498fe1724e"
+		},
+		"whoosh.short": {
+			"file": "sfx/earshot/whoosh.short.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "kurzer, enger Whoosh – schnelle Karte/Panel fliegt ein",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot sfx render",
+				"design": "whoosh_fast/tight",
+				"seed": 1621782255,
+				"params": {},
+				"member": null,
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-bank",
+				"note": "im Code synthetisiert (Earshot-Film-Sound-Bank, als Rezept gespeichert) – keine Aufnahme Dritter",
+				"recordings": []
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot sfx whoosh_fast/tight (Seed 0)",
+				"Pegel -0.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "whoosh.short.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.002,
+				"peakSec": 0.162,
+				"durationSec": 0.536,
+				"lufsMomentaryMax": -16.7,
+				"lufsIntegrated": null,
+				"truePeakDb": -1,
+				"lowShareBelow120Hz": 0.01,
+				"spectralCentroidHz": 2031
+			},
+			"sha256": "dd0ef266a3e2c44790e10f0b8dba726d21b76abca29f1deb2f8116af1a5c3bb3",
+			"bytes": 103032,
+			"generated": "2026-12-09",
+			"configHash": "33224cc257d5bf1c"
+		},
+		"whoosh.soft": {
+			"file": "sfx/earshot/whoosh.soft.wav",
+			"source": "earshot",
+			"category": "cinematic",
+			"type": "oneshot",
+			"description": "weicher, dunkler Luftzug (Besen-Schwung) – Standard-Übergang",
+			"earshot": {
+				"version": "1.0.0",
+				"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+				"repository": "https://github.com/Leonxlnx/earshot",
+				"tool": "earshot make --sound",
+				"design": "whoosh/sweep",
+				"seed": 0,
+				"params": {},
+				"member": {
+					"n": 1,
+					"of": 1,
+					"recording": "recording 1 of 1"
+				},
+				"checks": {
+					"ok": true,
+					"warnings": []
+				}
+			},
+			"provenance": {
+				"origin": "earshot-learned",
+				"note": "neu gerendert aus Kenndaten gemeinfreier Aufnahmen (CC0/Public Domain), keine Originalaufnahme wird ausgeliefert",
+				"designKind": "whoosh",
+				"designSays": [
+					"a straw broom swept once, soft and dark: a gentle swish of air"
+				],
+				"derivedFrom": [
+					"broom/sweep"
+				],
+				"recordings": [
+					"`broom/sweep` (1): \"Straw broom\" by BigSoundBank (bigsoundbank.com), https://bigsoundbank.com/straw-broom-s0163.html, CC0 1.0 (bigsoundbank.com/licenses.html; sound page: \"CC0 (public domain): Free and royalty-free\")"
+				]
+			},
+			"license": {
+				"name": "Earshot-Ausgabe: frei nutzbar, auch kommerziell, ohne Namensnennung",
+				"url": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md#licence",
+				"toolLicense": "MIT"
+			},
+			"processing": [
+				"earshot make whoosh/sweep (Seed 0)",
+				"Pegel -2.0 dB → Momentan-Max -16 LUFS, True Peak ≤ -1.0 dBTP",
+				"48 kHz Stereo, WAV PCM 16 bit, Rand-Fades 1/8 ms"
+			],
+			"audit": {
+				"ok": true,
+				"warnings": [],
+				"summary": "whoosh.soft.wav: clean"
+			},
+			"measured": {
+				"onsetSec": 0.005,
+				"peakSec": 0.304,
+				"durationSec": 0.422,
+				"lufsMomentaryMax": -16,
+				"lufsIntegrated": null,
+				"truePeakDb": -5.51,
+				"lowShareBelow120Hz": 0.008,
+				"spectralCentroidHz": 2699
+			},
+			"sha256": "7a934ab1de4da4884dc97bf294b7c04d2cb0e33823299135ba488f7adc626210",
+			"bytes": 80988,
+			"generated": "2026-12-09",
+			"configHash": "502974bee4cc18cc"
+		}
+	}
+}

@@ -1,0 +1,1480 @@
+{
+ "$comment": "Testbilder der CI (scripts/ci-stills.mjs, EIN Bundle, EIN Browser). smoke = bei jedem PR/Push auf main: je Format/Baustein-Typ ein Vertreter + aktuelle und letzte fertige Folge. alle = vollständige Bild-Regression aller Folgen, NUR manuell (CI „Run workflow“ mit testbilder = alle). Neue Folge: in smoke die aktuelle Folge tauschen, in alle anhängen. Frames über der Länge werden auf das letzte Bild begrenzt.",
+ "smoke": [
+  {
+   "comp": "FrankfurtHeadlines",
+   "frames": [
+    30,
+    960
+   ]
+  },
+  {
+   "comp": "FrankfurtShops",
+   "frames": [
+    300
+   ]
+  },
+  {
+   "comp": "FrankfurtWorldwide-Cover"
+  },
+  {
+   "comp": "FrankfurtNov20ForecastPremium",
+   "frames": [
+    1000
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertDemoFilmen",
+   "frames": [
+    0,
+    700
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberBundesweit-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute",
+   "frames": [
+    0,
+    900
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz",
+   "frames": [
+    0,
+    600,
+    1067,
+    1342
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "AudioDemo-V1",
+   "frames": [
+    0,
+    450
+   ]
+  }
+ ],
+ "alle": [
+  {
+   "comp": "FrankfurtHeadlines",
+   "frames": [
+    30,
+    330,
+    560,
+    960,
+    1250,
+    1650
+   ]
+  },
+  {
+   "comp": "FrankfurtShops",
+   "frames": [
+    60,
+    300,
+    560,
+    1250,
+    1900,
+    2150,
+    2300
+   ]
+  },
+  {
+   "comp": "FrankfurtNextDemo",
+   "frames": [
+    60,
+    200,
+    420,
+    700,
+    1000,
+    1350,
+    1650,
+    1900
+   ]
+  },
+  {
+   "comp": "FrankfurtWorldwide",
+   "frames": [
+    0,
+    100,
+    400,
+    850,
+    1200,
+    1500,
+    1800,
+    2100,
+    2400
+   ]
+  },
+  {
+   "comp": "FrankfurtWorldwide-Cover"
+  },
+  {
+   "comp": "FrankfurtNov20Forecast",
+   "frames": [
+    0,
+    150,
+    500,
+    1000,
+    1600,
+    2200,
+    2700,
+    3000
+   ]
+  },
+  {
+   "comp": "FrankfurtNov20Forecast-Cover"
+  },
+  {
+   "comp": "FrankfurtNov20ForecastPremium",
+   "frames": [
+    0,
+    150,
+    500,
+    1000,
+    1600,
+    2200,
+    2700,
+    3000
+   ]
+  },
+  {
+   "comp": "FrankfurtNov20ForecastPremium-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil2",
+   "frames": [
+    0,
+    60,
+    250,
+    500,
+    700,
+    950,
+    1150,
+    1400,
+    1650
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil2-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil3",
+   "frames": [
+    0,
+    60,
+    250,
+    500,
+    800,
+    1050,
+    1300,
+    1550
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil3-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil3-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil4",
+   "frames": [
+    0,
+    60,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil4-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert76FragenTeil4-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAchtPolizisten",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2100,
+    2250
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAchtPolizisten-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertAchtPolizisten-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAchtPolizisten-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAchtPolizisten-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAchtPolizisten-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertExplosionBerger",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2100,
+    2250
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertExplosionBerger-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertExplosionBerger-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertExplosionBerger-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertExplosionBerger-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertExplosionBerger-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEintrachtFanzine",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEintrachtFanzine-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertEintrachtFanzine-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEintrachtFanzine-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEintrachtFanzine-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEintrachtFanzine-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZKonferenz",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2100,
+    2200
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZKonferenz-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZKonferenz-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZKonferenz-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZKonferenz-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZKonferenz-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvester",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2040
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvester-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertSilvester-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvester-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvester-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvester-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert34Staedte",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2030
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert34Staedte-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert34Staedte-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert34Staedte-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert34Staedte-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert34Staedte-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeihnachtsmaerkte",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2100,
+    2240
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeihnachtsmaerkte-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertWeihnachtsmaerkte-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeihnachtsmaerkte-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeihnachtsmaerkte-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeihnachtsmaerkte-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach",
+   "frames": [
+    0,
+    120,
+    300,
+    600,
+    900,
+    1200,
+    1450,
+    1650,
+    1850,
+    2050,
+    2200
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertEineWocheDanach-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGratisNahverkehr",
+   "frames": [
+    0,
+    60,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1900
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGratisNahverkehr-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGratisNahverkehr-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGratisNahverkehr-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGratisNahverkehr-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPlanungstreffen",
+   "frames": [
+    0,
+    60,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1900
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPlanungstreffen-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPlanungstreffen-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPlanungstreffen-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPlanungstreffen-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCondorFluege",
+   "frames": [
+    0,
+    60,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1900
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCondorFluege-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertCondorFluege-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCondorFluege-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCondorFluege-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert12DezemberAusblick",
+   "frames": [
+    0,
+    60,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert12DezemberAusblick-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert12DezemberAusblick-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert12DezemberAusblick-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert12DezemberAusblick-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberStaedte",
+   "frames": [
+    0,
+    60,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1600
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberStaedte-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberStaedte-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberStaedte-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberStaedte-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberVorbilanz",
+   "frames": [
+    0,
+    60,
+    150,
+    300,
+    450,
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1600
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberVorbilanz-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberVorbilanz-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberVorbilanz-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberVorbilanz-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert2150Kontrollen",
+   "frames": [
+    0,
+    60,
+    200,
+    330,
+    480,
+    640,
+    800,
+    960,
+    1100,
+    1250,
+    1400,
+    1550,
+    1650
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert2150Kontrollen-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert2150Kontrollen-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert2150Kontrollen-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert2150Kontrollen-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberBundesweit",
+   "frames": [
+    0,
+    90,
+    200,
+    330,
+    450,
+    600,
+    760,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1620
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberBundesweit-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberBundesweit-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberBundesweit-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberBundesweit-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberOepnv",
+   "frames": [
+    0,
+    120,
+    200,
+    300,
+    420,
+    560,
+    700,
+    860,
+    1000,
+    1150,
+    1300,
+    1450,
+    1580
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberOepnv-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberOepnv-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberOepnv-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDemoUpdate",
+   "frames": [
+    0,
+    120,
+    200,
+    300,
+    420,
+    560,
+    680,
+    820,
+    960,
+    1120,
+    1300,
+    1500,
+    1660
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDemoUpdate-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDemoUpdate-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDemoUpdate-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDreiProteste",
+   "frames": [
+    0,
+    150,
+    300,
+    460,
+    640,
+    860,
+    1040,
+    1150,
+    1290,
+    1500,
+    1640,
+    1720
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDreiProteste-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDreiProteste-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20NovemberDreiProteste-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert13Demonstranten",
+   "frames": [
+    0,
+    140,
+    220,
+    400,
+    620,
+    800,
+    1000,
+    1300,
+    1600,
+    1760
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert13Demonstranten-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert13Demonstranten-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPhase2",
+   "frames": [
+    0,
+    130,
+    250,
+    500,
+    700,
+    820,
+    950,
+    1100,
+    1400,
+    1600,
+    1740
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPhase2-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZPhase2-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert14November",
+   "frames": [
+    0,
+    90,
+    300,
+    650,
+    950,
+    1300,
+    1600,
+    1800
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert14November-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert14November-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert76Fragen",
+   "frames": [
+    0,
+    150,
+    300,
+    500,
+    650,
+    850,
+    1100,
+    1300,
+    1480,
+    1650
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert76Fragen-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertDemoFilmen",
+   "frames": [
+    0,
+    180,
+    400,
+    520,
+    700,
+    880,
+    1100,
+    1290,
+    1420,
+    1580,
+    1720
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertDemoFilmen-Cover"
+  },
+  {
+   "comp": "FrankfurtPoliceRights",
+   "frames": [
+    0,
+    200,
+    600,
+    1100,
+    1800,
+    2300,
+    2800,
+    3300,
+    3550
+   ]
+  },
+  {
+   "comp": "FrankfurtPoliceRights-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2332
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertMosydJugend-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2350
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAlkoholKlinik-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAbschiebungZeil",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2067
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAbschiebungZeil-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertAbschiebungZeil-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAbschiebungZeil-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAbschiebungZeil-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertAbschiebungZeil-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2206
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZDemoroute-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2299
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "AudioDemo-V1",
+   "frames": [
+    0,
+    150,
+    300,
+    450,
+    600,
+    760
+   ]
+  }
+ ]
+}

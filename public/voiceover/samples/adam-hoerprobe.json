@@ -1,0 +1,20 @@
+{
+	"text": "{Ewa|Eywa}, Frankfurt! Gestern fanden erneut {Gen-Z-Proteste|Dschen Zett Proteste} in Frankfurt statt. Das Ordnungsamt und die Versammlungsbehörde hatten eine Teilnehmererwartung veröffentlicht. Der hessische Verfassungsschutz warnte vor linksextremistischer Einflussnahme, im niedrigen dreistelligen Bereich. Polizeipräsidium, Polizeigroßeinsatz, Polizeibilanz, Vermummungsverbot und Pyrotechnik. {Gen Z regelt|Dschen Zett regelt} und {Gen Z FFM|Dschen Zett Eff Eff Emm}. Stand: dreizehnter Dezember. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-genz-behoerdenbilanz-12dez",
+	"provider": "elevenlabs",
+	"name": "Adam - Dominant, Firm",
+	"voiceId": "pNInz6obpgDQGcFmaJgB",
+	"category": "premade",
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"characters": 513,
+	"cacheKey": "4bcee61bf35436cf839f",
+	"durationSeconds": 30.816
+}
