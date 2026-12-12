@@ -181,8 +181,8 @@ test('Sonderausgabe: Informationsteil ≈ 70 s nach der Begrüßung (68–72 s),
 	assert.ok(String(cfg.sonderausgabe).length > 20 && String(cfg.ausnahme).length > 20);
 	assert.equal(FORMAT.editionMaxSeconds, 80);
 	assert.equal(FORMAT.editionInfoMaxSeconds, 73.5);
-	// nur ausdrücklich beauftragte Sonderausgaben: #20 (27.11.), die Christmas Edition #21 (28.11.), #24 (02.12.), #25 (03.12.), #26 (04.12.) und #28 „Frankfurts Jugend“ (07.12.)
-	assert.deepEqual(Object.entries(videos).filter(([, v]) => (v as {sonderausgabe?: string}).sonderausgabe).map(([k]) => k).sort(), ['FrankfurtErklaertAchtPolizisten', 'FrankfurtErklaertAlkoholKlinik', 'FrankfurtErklaertEineWocheDanach', 'FrankfurtErklaertExplosionBerger', 'FrankfurtErklaertGenZKonferenz', 'FrankfurtErklaertMosydJugend', 'FrankfurtErklaertWeihnachtsmaerkte'], 'keine andere Folge verlängert');
+	// nur ausdrücklich beauftragte Sonderausgaben: #20 (27.11.), die Christmas Edition #21 (28.11.), #24 (02.12.), #25 (03.12.), #26 (04.12.), #28 „Frankfurts Jugend“ (07.12.), #29 (08.12.) und #32 „Bilanz der Behörden“ (13.12.)
+	assert.deepEqual(Object.entries(videos).filter(([, v]) => (v as {sonderausgabe?: string}).sonderausgabe).map(([k]) => k).sort(), ['FrankfurtErklaertAchtPolizisten', 'FrankfurtErklaertAlkoholKlinik', 'FrankfurtErklaertEineWocheDanach', 'FrankfurtErklaertExplosionBerger', 'FrankfurtErklaertGenZBehoerdenbilanz', 'FrankfurtErklaertGenZKonferenz', 'FrankfurtErklaertMosydJugend', 'FrankfurtErklaertWeihnachtsmaerkte'], 'keine andere Folge verlängert');
 	assert.equal(FORMAT.maxSeconds, 60);
 	assert.equal(FORMAT.extendedMaxSeconds, 66);
 	const infoEnd = Math.max(...manifest.segments.filter((s) => s.id !== 'cta').map((s) => s.endMs));

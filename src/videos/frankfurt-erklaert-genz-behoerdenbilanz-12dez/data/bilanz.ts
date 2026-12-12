@@ -1,0 +1,177 @@
+/**
+ * EINE Datenquelle für #32 „Gen Z am 12. Dezember – was wurde aus den Erwartungen der Sicherheitsbehörden?“ (FrankfurtRedNews,
+ * Produktion ab Sa 12.12.2026, Veröffentlichung So 13.12.2026). Ton (script.json), Bild (Szenen, Titelbild, Bilanz-Dashboard/PNG)
+ * und Test (tests/erklaert-genz-behoerdenbilanz.test.ts) lesen dieselben Werte.
+ * Belege, Abrufzeiten, Abweichungen und „Bewusst NICHT verwendet“: references/frankfurt-erklaert-genz-behoerdenbilanz-12dez/sources.md.
+ *
+ * Grundsätze:
+ * - Erwartungen (500/300) sind behördliche ERWARTUNGEN, die 800 nur deren rechnerische Summe – keine gemessene Teilnehmerzahl.
+ * - Der Verfassungsschutz sprach laut hessenschau von einem „linksextremistischen Personenpotenzial“ im „niedrigen dreistelligen
+ *   Bereich“ (Mitteilung vom 11.12.) – Einschätzung VOR der Demo, keine Teilnehmerzahl, kein Nachweis von Straftaten, keine Einstufung
+ *   der Demonstration. Keine Zahl und kein Prozentwert daraus ableiten.
+ * - Tatsächliche Ergebnisse stehen in `ERGEBNIS` und sind bis zur Veröffentlichung belastbarer Angaben `{art: 'offen'}` –
+ *   interne Felder, die im Video nur als „NOCH NICHT VERÖFFENTLICHT“ erscheinen (Auftrag: nichts vorwegnehmen, nichts erfinden).
+ * - Kategorien der Polizei (Kräfte, Kontrollen, Platzverweise, Festnahmen, Ingewahrsamnahmen, Strafanzeigen, Ermittlungsverfahren,
+ *   Ordnungswidrigkeiten) bleiben getrennt und werden nie addiert. Ermittlungsverfahren ≠ Verurteilung.
+ * - Keine Zuordnung einer Initiative zu einer Versammlung im Video (Auftrag): neutral „Versammlung 1 (Start an der Messe)“ und
+ *   „Versammlung 2 (Start Gallusanlage)“. Die Zuordnung „Gen Z regelt“ (hessenschau) steht nur in sources.md.
+ */
+import type {BilanzStatus, Messwert, VergleichsPosten, ZahlWert} from '../../../formats/frankfurt-erklaert/visuals/erwartung-bilanz';
+
+/** Recherchestand (im Bild, nicht im Ton). `final` erst nach der Recherche am Veröffentlichungstag. */
+export const STAND = {date: '12.12.2026', time: '00:45', label: 'Vorab-Recherchestand 12.12.2026, 00:45 Uhr', short: 'Stand: 12.12.2026', final: false} as const;
+
+export const DATEN = {
+	produktion: 'Samstag, 12.12.2026',
+	veroeffentlichung: 'Sonntag, 13.12.2026',
+	veranstaltung: 'Samstag, 12.12.2026',
+	veranstaltungKurz: 'SAMSTAG · 12. DEZEMBER',
+	veroeffentlichungKurz: 'SONNTAG · 13. DEZEMBER',
+} as const;
+
+/** Quellen (Kurzlabels für die Quellenzeile; Volltitel, URL und Abrufzeit in sources.md). */
+export const QUELLEN = {
+	ordnungsamt: {kurz: 'Ordnungsamt Frankfurt, 10.12.2026', weg: 'über Radio Frankfurt (10.12.) und hessenschau (11.12.)', abrufbar: false},
+	hessenschau: {kurz: 'hessenschau, 11.12.2026 (Stand 21:06 Uhr)', abrufbar: true},
+	radioFrankfurt: {kurz: 'Radio Frankfurt, 10.12.2026', abrufbar: true},
+	polizei1526: {kurz: 'Polizei Frankfurt, Meldung 1526 vom 11.12.2026, 13:12 Uhr', abrufbar: true},
+	lfv: {kurz: 'Mitteilung LfV Hessen vom 11.12. laut hessenschau', abrufbar: false},
+	nahverkehr: {kurz: 'Stadt Frankfurt / RMV / traffiQ (Aktion Weihnachtsshopping)', abrufbar: true},
+} as const;
+
+const ERW = (wert: number): ZahlWert => ({art: 'zahl', wert, urheber: 'ordnungsamt', quelle: QUELLEN.ordnungsamt.kurz, stand: '10.12.2026', status: 'ERWARTUNG'});
+
+/** Die zwei angemeldeten Versammlungen laut Ordnungsamt (über Radio Frankfurt 10.12. / hessenschau 11.12.). */
+export const VERSAMMLUNGEN = [
+	{
+		id: 'v1',
+		nr: 1,
+		label: 'VERSAMMLUNG 1',
+		start: 'START AN DER MESSE',
+		startDetail: 'Auftakt 14 Uhr vor der Messe (Vorplatz Festhalle)',
+		erwartet: ERW(500),
+		/** Für diese Versammlung wurden keine eigenen Auflagen veröffentlicht (Stand Vorab-Recherche). */
+		auflagen: [] as AuflageId[],
+	},
+	{
+		id: 'v2',
+		nr: 2,
+		label: 'VERSAMMLUNG 2',
+		start: 'START GALLUSANLAGE',
+		startDetail: 'Start 14 Uhr Gallusanlage, Aufbruch gegen 15 Uhr (laut Radio Frankfurt)',
+		erwartet: ERW(300),
+		auflagen: ['alkohol', 'glas', 'pyro', 'laerm', 'vermummung'] as AuflageId[],
+	},
+] as const;
+
+export type VersammlungId = (typeof VERSAMMLUNGEN)[number]['id'];
+
+/** Rechnerische Summe der Erwartungen (Status ERWARTUNG, eigene Addition – keine gemessene Gesamtzahl). */
+export const ERWARTUNG_SUMME = {wert: VERSAMMLUNGEN[0].erwartet.wert + VERSAMMLUNGEN[1].erwartet.wert, hinweis: 'Summe der Erwartungen – keine Zählung'} as const;
+
+export type AuflageId = 'alkohol' | 'glas' | 'pyro' | 'laerm' | 'vermummung';
+
+/**
+ * Beschränkungsverfügung der Versammlungsbehörde – nur Versammlung 2 (Start Gallusanlage) laut Radio Frankfurt (mit Berufung auf
+ * frankfurt.de) und hessenschau. Lautstärke 75 dB(A) nur bei Radio Frankfurt; Vermummung gilt laut hessenschau ohnehin gesetzlich.
+ */
+export const AUFLAGEN: {id: AuflageId; text: string; sub?: string}[] = [
+	{id: 'alkohol', text: 'KEIN ALKOHOL'},
+	{id: 'glas', text: 'KEINE GLASFLASCHEN'},
+	{id: 'pyro', text: 'KEINE PYROTECHNIK'},
+	{id: 'laerm', text: 'MAX. 75 DB(A)', sub: 'Lautstärke'},
+	{id: 'vermummung', text: 'VERMUMMUNGSVERBOT', sub: 'gilt ohnehin gesetzlich'},
+];
+
+/** Online-Ankündigungen (hessenschau 11.12.): „zehnmal so viele“ wie die 500 erwarteten – KEINE Teilnehmerzahl, keine eigene Hochrechnung. */
+export const ONLINE = {text: '„ZEHNMAL SO VIELE“ ONLINE ANGEKÜNDIGT', bezug: 'auf der Internetseite der Initiative laut hessenschau, 11.12.', hinweis: 'ONLINE-ANKÜNDIGUNG ≠ TEILNAHME'} as const;
+
+/** Verfassungsschutz Hessen – Einschätzung VOR den Demonstrationen (laut hessenschau, Mitteilung der Behörde vom Freitag, 11.12.). */
+export const LFV = {
+	behoerde: 'VERFASSUNGSSCHUTZ HESSEN',
+	datum: '11.12.2026',
+	wochentag: 'FREITAG',
+	warnung: 'WARNUNG VOR MÖGLICHER EXTREMISTISCHER EINFLUSSNAHME',
+	bezug: 'auf die geplante Gen-Z-Demonstration in Frankfurt (laut hessenschau)',
+	zitat: ['„linksextremistisches', 'Personenpotenzial“', 'im „niedrigen dreistelligen', 'Bereich“'],
+	zitatEinzeilig: '„linksextremistisches Personenpotenzial“ im „niedrigen dreistelligen Bereich“',
+	status: 'BEHÖRDLICHE EINSCHÄTZUNG' as BilanzStatus,
+	keine: ['KEINE TEILNEHMERZAHL', 'KEIN NACHWEIS VON STRAFTATEN', 'KEINE EINSTUFUNG DER DEMO'],
+} as const;
+
+/** Polizei VOR dem Einsatztag (Meldung 1526 vom 11.12., 13:12 Uhr; hessenschau 11.12.). Keine Zahl der Einsatzkräfte veröffentlicht. */
+export const POLIZEI_VORAB = {
+	grosseinsatz: 'GROSSEINSATZ ANGEKÜNDIGT',
+	grosseinsatzText: 'Großeinsatz angekündigt',
+	kraefte: {art: 'text', text: 'zahlreiche Einsatzkräfte', urheber: 'polizei', quelle: QUELLEN.hessenschau.kurz, stand: '11.12.2026', status: 'BESTÄTIGTE PLANUNG'} as Messwert,
+	zeitfenster: 'VERSAMMLUNGEN ZWISCHEN 14:00 UND 18:30 UHR',
+	verkehr: 'GANZTÄGIG ERHEBLICHE VERKEHRSEINSCHRÄNKUNGEN ERWARTET',
+	rat: 'ÖFFENTLICHE VERKEHRSMITTEL NUTZEN',
+	quelle: QUELLEN.polizei1526.kurz,
+} as const;
+
+/** Kostenloser Nahverkehr (Aktion der Stadt zum Weihnachtsshopping; Recherche #19 vom 26.11., Gegenprobe RMV/traffiQ in sources.md). */
+export const NAHVERKEHR = {
+	tage: ['SA 12.12.', 'SA 19.12.'],
+	bereich: 'TARIFGEBIET 5000',
+	ausnahme: 'FLUGHAFEN (5090) AUSGENOMMEN',
+	hinweis: 'nächster Aktionstag: Samstag, 19. Dezember',
+} as const;
+
+/* ------------------------------------------------------------------ Ergebnisse (erst nach Veröffentlichung belastbarer Angaben) */
+
+const OFFEN: Messwert = {art: 'offen'};
+
+/** Polizeiliche Kennzahlen – getrennte Kategorien, nie addiert. `null` = Kategorie nicht veröffentlicht (nicht im Bild). */
+export type KennzahlId = 'teilnehmer' | 'kraefte' | 'kontrollen' | 'platzverweise' | 'festnahmen' | 'gewahrsam' | 'anzeigen' | 'verfahren' | 'owi' | 'verletzte';
+
+export const KENNZAHL_LABEL: Record<KennzahlId, string> = {
+	teilnehmer: 'TEILNEHMENDE',
+	kraefte: 'EINSATZKRÄFTE',
+	kontrollen: 'PERSONENKONTROLLEN',
+	platzverweise: 'PLATZVERWEISE',
+	festnahmen: 'FESTNAHMEN',
+	gewahrsam: 'INGEWAHRSAMNAHMEN',
+	anzeigen: 'STRAFANZEIGEN',
+	verfahren: 'ERMITTLUNGSVERFAHREN',
+	owi: 'ORDNUNGSWIDRIGKEITEN',
+	verletzte: 'VERLETZTE',
+};
+
+export const ERGEBNIS: {
+	/** Gesamtstatus der Bilanz: NOCH OFFEN → VORLÄUFIGER STAND → TATSÄCHLICHE BILANZ. */
+	status: BilanzStatus;
+	stand: string | null;
+	durchgefuehrt: Record<VersammlungId, boolean | null>;
+	teilnahme: Record<VersammlungId, Messwert[]>;
+	verlauf: {text: string; quelle: string} | null;
+	polizei: {id: KennzahlId; wert: Messwert}[];
+	auflagenVerstoesse: Messwert;
+	lfvNachtraeglich: Messwert;
+	verkehr: Messwert;
+	handel: Messwert;
+} = {
+	status: 'NOCH OFFEN',
+	stand: null,
+	durchgefuehrt: {v1: null, v2: null},
+	teilnahme: {v1: [], v2: []},
+	verlauf: null,
+	polizei: [],
+	auflagenVerstoesse: OFFEN,
+	lfvNachtraeglich: OFFEN,
+	verkehr: OFFEN,
+	handel: OFFEN,
+};
+
+/** Vergleichsposten für die Erwartung-⇄-Bilanz-Bühne (gleiche Skala, Basis 0). */
+export const POSTEN: VergleichsPosten[] = VERSAMMLUNGEN.map((v) => ({
+	id: v.id,
+	label: v.label,
+	sub: v.start,
+	erwartet: v.erwartet,
+	tatsaechlich: ERGEBNIS.teilnahme[v.id],
+	vergleichbar: false,
+}));
+
+/** Was nach der Bilanz offen ist (wird mit dem Recherchestand am 13.12. aktualisiert). */
+export const OFFENE_FRAGEN = ['Nachträgliche Einordnung des Verfassungsschutzes', 'Ausgang möglicher Ermittlungsverfahren'] as const;

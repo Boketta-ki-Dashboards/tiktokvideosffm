@@ -1,0 +1,39 @@
+{
+	"videoId": "frankfurt-erklaert-genz-behoerdenbilanz-12dez",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#31). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Auftrag 12.12.2026: exakt 65 s reine Informationszeit nach der Begrüßung + Intro + Follow-Outro mit Kommentarfrage (cta). ENTWURF: Abschnitte d–g werden erst nach Veröffentlichung belastbarer Ergebnisse (Polizei/Innenministerium) geschrieben – vorher keine Vollvertonung."
+	},
+	"sampleText": "Ewa, Frankfurt! Der hessische Verfassungsschutz sprach von einem linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich. Das Ordnungsamt, die Versammlungsbehörde und das Polizeipräsidium. Ein Polizeigroßeinsatz, ein Vermummungsverbot, keine Pyrotechnik. Am dreizehnten Dezember: die Bilanz der {Gen-Z-Demonstrationen|Dschen Zett Demonstrationen}. Folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "a1", "text": "Gestern gab es in Frankfurt erneut zwei Demonstrationen der jungen Protestbewegung.", "pauseAfterMs": 120},
+		{"id": "a2", "text": "Vorher hatten die Behörden klare Erwartungen veröffentlicht – doch was ist tatsächlich passiert?", "pauseAfterMs": 150},
+		{"id": "b1", "text": "Das Ordnungsamt hatte zwei Demonstrationen angekündigt.", "pauseAfterMs": 60},
+		{"id": "b2", "text": "Erwartet wurden fünfhundert Menschen bei der ersten und dreihundert bei der zweiten Versammlung.", "pauseAfterMs": 80},
+		{"id": "b3", "text": "Zusammen achthundert – eine Erwartung, keine Zählung.", "pauseAfterMs": 120},
+		{"id": "c1", "text": "Am Freitag hatte außerdem der hessische Verfassungsschutz vor möglicher extremistischer Einflussnahme gewarnt.", "pauseAfterMs": 80},
+		{"id": "c2", "text": "Laut hessenschau sprach die Behörde von einem linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich.", "pauseAfterMs": 80},
+		{"id": "c3", "text": "Das war eine Einschätzung vor den Demos – keine Teilnehmerzahl und kein Nachweis von Straftaten.", "pauseAfterMs": 120},
+		{"id": "d1", "text": "PLATZHALTER Verlauf: Wie viele Menschen laut Polizei tatsächlich gekommen sind und wie das im Vergleich zur Erwartung aussieht.", "pauseAfterMs": 80},
+		{"id": "d2", "text": "PLATZHALTER Verlauf: zweite Versammlung, Quelle und Uhrzeit der Zählung, Veranstalterangabe falls abweichend.", "pauseAfterMs": 80},
+		{"id": "d3", "text": "PLATZHALTER Verlauf: Einordnung der Polizei zum Verlauf der beiden Versammlungen.", "pauseAfterMs": 120},
+		{"id": "e1", "text": "PLATZHALTER Polizeibilanz: veröffentlichte Kennzahlen, getrennt nach Kategorien, vorläufig oder abschließend.", "pauseAfterMs": 80},
+		{"id": "e2", "text": "PLATZHALTER Auflagen für die zweite Versammlung und ob Verstöße bestätigt wurden.", "pauseAfterMs": 120},
+		{"id": "f1", "text": "Gleichzeitig lief das Weihnachtsgeschäft – und Bus und Bahn waren im Stadtgebiet kostenlos.", "pauseAfterMs": 60},
+		{"id": "f2", "text": "Am nächsten Samstag gilt das noch einmal.", "pauseAfterMs": 120},
+		{"id": "g1", "text": "PLATZHALTER Fazit: kurze sachliche Zusammenfassung des Nachrichtenstands.", "pauseAfterMs": 160},
+		{"id": "cta", "text": "Sollen wir euch auch über die weitere Aufarbeitung und neue Informationen der Behörden auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

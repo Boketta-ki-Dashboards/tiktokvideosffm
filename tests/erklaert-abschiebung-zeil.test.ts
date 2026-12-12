@@ -299,7 +299,7 @@ test('Fertige Folgen unverändert: Änderungen nur in #30, neue Bausteine als ne
 	} catch {
 		return;
 	}
-	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(abschiebung-zeil|genz-demoroute-12dez)/, `nur die neue Folge #30 geändert: ${f}`);
+	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(abschiebung-zeil|genz-demoroute-12dez|genz-behoerdenbilanz-12dez)/, `nur die neue Folge #30 geändert: ${f}`);
 	assert.match(zeilWeltSrc, /export const ZeilWelt/);
 	assert.match(legalSrc, /export const LegalTracks/);
 	assert.match(chronikSrc, /export const Chronik3D/);

@@ -399,6 +399,21 @@ import {
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {
+	calculateErklaertBehoerdenbilanzMetadata,
+	erklaertBehoerdenbilanzDefaultProps,
+	erklaertBehoerdenbilanzSchema,
+	FrankfurtErklaertGenZBehoerdenbilanz,
+} from './videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/FrankfurtErklaertGenZBehoerdenbilanz';
+import {FrankfurtErklaertGenZBehoerdenbilanzCover, FrankfurtErklaertGenZBehoerdenbilanzInfografik} from './videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/FrankfurtErklaertGenZBehoerdenbilanzCover';
+import {FrankfurtErklaertGenZBehoerdenbilanzCoverVorschau} from './videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/FrankfurtErklaertGenZBehoerdenbilanzCoverVorschau';
+import {
+	BILANZ_SOURCE_CHECK_SIZE,
+	FrankfurtErklaertGenZBehoerdenbilanzOverlayCheck,
+	FrankfurtErklaertGenZBehoerdenbilanzSourceCheck,
+	FrankfurtErklaertGenZBehoerdenbilanzSzenenbilder,
+	SZENENBILDER as BILANZ_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-behoerdenbilanz-12dez/FrankfurtErklaertGenZBehoerdenbilanzOverlayCheck';
+import {
 	calculateErklaertDemorouteMetadata,
 	erklaertDemorouteDefaultProps,
 	erklaertDemorouteSchema,
@@ -419,6 +434,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #32 – Gen Z am 12. Dezember: die Bilanz der Behörden (Veröffentlichung 13.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information 65 s nach der Begrüßung), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertGenZBehoerdenbilanz"
+					component={FrankfurtErklaertGenZBehoerdenbilanz}
+					durationInFrames={2400}
+					fps={VIDEO.fps}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					schema={erklaertBehoerdenbilanzSchema}
+					defaultProps={erklaertBehoerdenbilanzDefaultProps}
+					calculateMetadata={calculateErklaertBehoerdenbilanzMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZBehoerdenbilanz-Cover" component={FrankfurtErklaertGenZBehoerdenbilanzCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZBehoerdenbilanz-CoverVorschau" component={FrankfurtErklaertGenZBehoerdenbilanzCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZBehoerdenbilanz-OverlayCheck" component={FrankfurtErklaertGenZBehoerdenbilanzOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZBehoerdenbilanz-QuellenCheck" component={FrankfurtErklaertGenZBehoerdenbilanzSourceCheck} width={BILANZ_SOURCE_CHECK_SIZE.width} height={BILANZ_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZBehoerdenbilanz-Szenenbilder" component={FrankfurtErklaertGenZBehoerdenbilanzSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={BILANZ_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZBehoerdenbilanz-Infografik" component={FrankfurtErklaertGenZBehoerdenbilanzInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #31 – GEN Z FFM: Die Demoroute für den 12. Dezember steht! (Auskunft der Veranstaltungsleitung, Stand 10.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information ≈ 65 s nach der Begrüßung), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaertGenZDemoroute"

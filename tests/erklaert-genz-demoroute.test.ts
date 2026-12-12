@@ -201,7 +201,7 @@ test('Fertige Folgen unverändert: Änderungen nur in #31', () => {
 	} catch {
 		return;
 	}
-	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-genz-demoroute-12dez/, `nur die neue Folge #31 geändert: ${f}`);
+	for (const f of changed.split('\n').filter(Boolean)) assert.match(f, /frankfurt-erklaert-(genz-demoroute-12dez|genz-behoerdenbilanz-12dez)/, `nur #31 bzw. die neue Folge #32 geändert: ${f}`);
 });
 
 test('Untertitel: lange Wörter passen in die Untertitelbreite', async () => {
