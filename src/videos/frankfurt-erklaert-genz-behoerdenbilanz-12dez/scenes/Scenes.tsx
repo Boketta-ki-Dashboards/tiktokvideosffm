@@ -21,7 +21,7 @@ import {TramSide} from '../../frankfurt-erklaert-20nov-oepnv/visuals/Transit';
 import {P2Icon, type P2IconName, useSpring} from '../../frankfurt-erklaert-genz-phase2-2026-11-14/scenes/kit';
 import {COVER, OUTRO, STAND} from '../content';
 import {BILANZ_COVER_CAM, BILANZ_COVER_LAYOUT} from '../cover-layout';
-import {AUFLAGEN, DATEN, ERGEBNIS, ERWARTUNG_SUMME, KENNZAHL_LABEL, LFV, NAHVERKEHR, OFFENE_FRAGEN, POLIZEI_VORAB, POSTEN, VERSAMMLUNGEN} from '../data/bilanz';
+import {AUFLAGEN, DATEN, ERGEBNIS, ERWARTUNG_SUMME, KENNZAHL_LABEL, LFV, NAHVERKEHR, OFFENE_FRAGEN, POLIZEI_VORAB, POSTEN, VERLAUF_POSTEN, VERSAMMLUNGEN} from '../data/bilanz';
 
 const RED = ACCENT.brand;
 const YELLOW = COLORS.signal;
@@ -484,24 +484,26 @@ export const VerlaufScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 		EASE_IN_OUT,
 	);
 	const sp = (at: number, d = 18) => interpolate(frame, [at, at + d], [0, 1], {...clamp, easing: EASE_OUT});
+	const n = VERLAUF_POSTEN.length;
+	const tAt = (i: number) => (i === 0 ? atT1 : atT2);
 	const phase: BuehnePhase = {
-		rise: [1, 1],
-		figuren: [1, 1],
+		rise: VERLAUF_POSTEN.map(() => 1),
+		figuren: VERLAUF_POSTEN.map(() => 1),
 		saeulen: sp(atSaeulen, 26),
-		tatsaechlich: [sp(atT1, 26), sp(atT2, 26)],
+		tatsaechlich: VERLAUF_POSTEN.map((_, i) => sp(tAt(i), 26)),
 		caption: 1,
-		erwartetLabel: [1, 1],
-		tatsLabel: [sp(atT1 + 16), sp(atT2 + 16)],
+		erwartetLabel: VERLAUF_POSTEN.map(() => 1),
+		tatsLabel: VERLAUF_POSTEN.map((_, i) => sp(tAt(i) + 16)),
 		diff: sp(atVerlauf + 10),
 		skala: sp(atSaeulen + 10),
-		fokus: frame < atT2 - 6 ? 0 : frame < atVerlauf ? 1 : null,
+		fokus: n < 2 ? null : frame < atT2 - 6 ? 0 : frame < atVerlauf ? 1 : null,
 	};
 	const verlauf = ERGEBNIS.verlauf;
 	const head = useSpring(2, 14, 160);
 	const head2 = useSpring(atT1 - 6, 14, 160);
 	return (
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
-			<ErwartungBilanzBuehne posten={POSTEN} camera={cam} phase={phase} t={frame} />
+			<ErwartungBilanzBuehne posten={VERLAUF_POSTEN} camera={cam} phase={phase} t={frame} />
 			<Shade top={0.74} mid={0} bottom={0.5} />
 			<SceneTag text="4 · DER VERLAUF" color={Z.mint} icon="users" />
 			<div style={{position: 'absolute', left: LAYOUT.left, width: LAYOUT.width, top: 372, display: 'flex', justifyContent: 'center', gap: 14}}>

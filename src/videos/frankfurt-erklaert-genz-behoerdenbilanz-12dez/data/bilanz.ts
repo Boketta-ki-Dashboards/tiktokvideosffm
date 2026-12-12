@@ -144,6 +144,8 @@ export const ERGEBNIS: {
 	stand: string | null;
 	durchgefuehrt: Record<VersammlungId, boolean | null>;
 	teilnahme: Record<VersammlungId, Messwert[]>;
+	/** Nur falls eine Quelle ausschließlich eine Gesamtzahl für beide Versammlungen nennt (dann Vergleich mit der Summe 800). */
+	teilnahmeGesamt: Messwert[];
 	verlauf: {text: string; quelle: string} | null;
 	polizei: {id: KennzahlId; wert: Messwert}[];
 	auflagenVerstoesse: Messwert;
@@ -155,6 +157,7 @@ export const ERGEBNIS: {
 	stand: null,
 	durchgefuehrt: {v1: null, v2: null},
 	teilnahme: {v1: [], v2: []},
+	teilnahmeGesamt: [],
 	verlauf: null,
 	polizei: [],
 	auflagenVerstoesse: OFFEN,
@@ -172,6 +175,25 @@ export const POSTEN: VergleichsPosten[] = VERSAMMLUNGEN.map((v) => ({
 	tatsaechlich: ERGEBNIS.teilnahme[v.id],
 	vergleichbar: false,
 }));
+
+/**
+ * Posten der Verlaufs-Szene: je Versammlung, sobald für mindestens eine Versammlung eine eigene Angabe vorliegt; nennt eine Quelle nur
+ * eine Gesamtzahl, wird sie mit der SUMME der Erwartungen verglichen (ein Posten „BEIDE VERSAMMLUNGEN“). Nie beides gemischt.
+ */
+const PRO_VERSAMMLUNG = VERSAMMLUNGEN.some((v) => ERGEBNIS.teilnahme[v.id].length > 0);
+export const VERLAUF_POSTEN: VergleichsPosten[] =
+	!PRO_VERSAMMLUNG && ERGEBNIS.teilnahmeGesamt.length > 0
+		? [
+				{
+					id: 'gesamt',
+					label: 'BEIDE VERSAMMLUNGEN',
+					sub: 'SUMME DER ERWARTUNGEN',
+					erwartet: {...VERSAMMLUNGEN[0].erwartet, wert: ERWARTUNG_SUMME.wert, urheber: 'eigene-rechnung'},
+					tatsaechlich: ERGEBNIS.teilnahmeGesamt,
+					vergleichbar: false,
+				},
+			]
+		: POSTEN;
 
 /** Was nach der Bilanz offen ist (wird mit dem Recherchestand am 13.12. aktualisiert). */
 export const OFFENE_FRAGEN = ['Nachträgliche Einordnung des Verfassungsschutzes', 'Ausgang möglicher Ermittlungsverfahren'] as const;
