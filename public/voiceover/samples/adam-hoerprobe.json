@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Die Veranstaltungsleitung von {Gen Z FFM|Dschen Zett Eff Eff Emm}. Als Musikact ist {Gordie|Gordi} angekündigt. Außerdem ein {Gen-Z-Weihnachtsmann|Dschen Zett Weihnachtsmann}. Zum Eschenheimer Tor und über die Friedberger Landstraße. Gegen {14:30 Uhr|vierzehn Uhr dreißig}.",
-	"sampleFrom": "frankfurt-erklaert-genz-demoroute-12dez",
+	"text": "{Ewa|Eywa}, Frankfurt! Gestern fanden erneut {Gen-Z-Proteste|Dschen Zett Proteste} in Frankfurt statt. Das Ordnungsamt und die Versammlungsbehörde hatten eine Teilnehmererwartung veröffentlicht. Der hessische Verfassungsschutz warnte vor linksextremistischer Einflussnahme, im niedrigen dreistelligen Bereich. Polizeipräsidium, Polizeigroßeinsatz, Polizeibilanz, Vermummungsverbot und Pyrotechnik. {Gen Z regelt|Dschen Zett regelt} und {Gen Z FFM|Dschen Zett Eff Eff Emm}. Stand: dreizehnter Dezember. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"sampleFrom": "frankfurt-erklaert-genz-behoerdenbilanz-12dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 234,
-	"cacheKey": "f7115bd1b4a3de8f9307",
-	"durationSeconds": 12.816
+	"characters": 513,
+	"cacheKey": "4bcee61bf35436cf839f",
+	"durationSeconds": 30.816
 }
