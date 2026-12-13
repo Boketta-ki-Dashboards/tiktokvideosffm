@@ -76,7 +76,10 @@ Exportname: `FrankfurtRedNews_GenZ_Bundesweite_Protestbilanz_12Dezember_Veroeffe
   (`nur-stimme`, 13.12., ca. 15:25 Uhr; Begrüßung und Abo-Aufruf aus dem Cache) · Render #162 mit `stimme: vorhanden` (0 Credits).
   Spur laut Manifest 1.405 Zeichen; abgerechnet wurden nur die neuen Sätze (genaue Credits im ElevenLabs-Konto).
 - Aussprache: `{Gen Z regelt|Dschen Zett regelt}` am Satzanfang, Zahlen ausgeschrieben, `{t-online|T-Online}`, „Ewa“ → „Eywa“ (automatisch).
-- Whisper-Gegenprobe: siehe Abschnitt F.
+- **Whisper-Gegenprobe** (lokal, whisper.cpp Modell medium, gesamte Spur): wortgleich mit dem Skript; „Ewa“ → „Ey wa“ (richtig, „Eywa“),
+  „Gen Z regelt“, alle Zahlen, „dpa“, „Böllerwürfen“, „T-Online“, „Frankfurt Red News“ erkannt. Einzige Abweichung in g1 („gab“ statt „gibt“):
+  Einzelausschnitt mit medium/small zweimal „gibt“, einmal „gäbt“ → Adam spricht „gibt“ mit leicht offenem Vokal; keine Neuvertonung.
+  Eine menschliche Hörkontrolle hat nicht stattgefunden.
 
 ## D – Bild (Szenen, neue Bausteine)
 
@@ -107,7 +110,7 @@ Exportname: `FrankfurtRedNews_GenZ_Bundesweite_Protestbilanz_12Dezember_Veroeffe
 
 Engine `v1`, **`sensitive: true`** (Kessel, Pyrotechnik, Festnahmen: Riser und Menschenmengen stumm, tiefe Akzente abgeschwächt), `cuts: false`
 (Übergänge tragen die Kamerafahrten), Atmo `atmo.city` unter Einstieg (0,75) und Frankfurt (0,6). **23 `<Sfx>`-Aufrufe + 3 Marken-Akzente
-= 26 Ereignisse** (nach erster Audio-QA: Kalenderblatt-Effekt neben der Schlagzeile und Stuttgart-Marker entfernt). Frames: „relativ“ = ab Ende
+= 26 Ereignisse** (nach den Audio-QA-Läufen: Kalenderblatt-Effekt neben der Schlagzeile und Stuttgart-Marker entfernt; Karten-Marker ×0,8 und beide Dokumentkarten ×0,6, damit sie unter der Akzentschwelle −36 LUFS liegen). Frames: „relativ“ = ab Ende
 der Begrüßung (Frame 34), „Start“ = tatsächlicher Dateistart (bei `peak` liegt der Höhepunkt auf „absolut“). Faktor = Lautstärke für die
 Katalog-Ziel-Lautheit (× Szenenfaktor).
 
@@ -116,17 +119,17 @@ Katalog-Ziel-Lautheit (× Szenenfaktor).
 | 45 | 11 | 40 | einstieg · Kamerafahrt Main → Kalender | `whoosh.short` (peak) | 0,54 | motion · 0,136 |
 | 48 | 14 | 45 | Rahmen · Format-Badge | `brand.intro` | 1,30 | accent · 0,224 |
 | 136 | 102 | 136 | einstieg · „viele“ – Schlagzeile | `headline.accent` | 0,51 | accent · 0,178 × 0,8 |
-| 175 | 141 | 175 | ueberblick · Stadtmarken erscheinen | `map.marker` | 0,09 | ui · 0,138 |
+| 175 | 141 | 175 | ueberblick · Stadtmarken erscheinen | `map.marker` | 0,09 | ui · 0,138 × 0,8 |
 | 237 | 203 | 219 | ueberblick · „unterscheiden“ – Säulen wachsen | `graph.rise` (peak) | 0,60 | accent · 0,146 |
 | 287 | 253 | 277 | leipzig · Kartenflug | `map.zoom` (peak) | 0,65 | accent · 0,211 |
 | 338 | 304 | 338 | leipzig · „2.500“ – Glassäule ERWARTET | `number.reveal` | 0,17 | ui · 0,143 × 0,8 |
 | 414 | 380 | 414 | leipzig · „2.300“ – Säule GEMELDET | `impact.statistic` | 0,20 | accent · 0,288 |
 | 474 | 440 | 474 | leipzig · „friedlich“ – Verlaufs-Chips | `data.click` | 0,05 | ui · 0,243 × 0,7 |
-| 572 | 538 | 572 | leipzig · „Ermittlungsverfahren“ | `document.reveal` | 0,84 | accent · 0,158 × 0,7 |
+| 572 | 538 | 572 | leipzig · „Ermittlungsverfahren“ | `document.reveal` | 0,84 | accent · 0,158 × 0,6 |
 | 649 | 615 | 639 | hamburg · Kartenflug | `map.zoom` (peak) | 0,65 | accent · 0,211 |
 | 668 | 634 | 668 | hamburg · „2.000“ – Glassäule ANGEMELDET | `number.reveal` | 0,17 | ui · 0,143 × 0,7 |
 | 746 | 712 | 746 | hamburg · „1.300“ – Säule LAUT POLIZEI | `compare.accent` | 0,12 | ui · 0,158 |
-| 781 | 747 | 781 | hamburg · Satz d3 – Karte NACH DEM ENDE | `document.reveal` | 0,84 | accent · 0,158 × 0,7 |
+| 781 | 747 | 781 | hamburg · Satz d3 – Karte NACH DEM ENDE | `document.reveal` | 0,84 | accent · 0,158 × 0,6 |
 | 1021 | 987 | 1013 | hamburg · Satz d5 – Bild teilt sich | `transition.sweep` (peak) | 0,74 | motion · 0,126 × 0,7 |
 | 1116 | 1082 | 1114 | hamburg · „dazu“ – NICHT GEN Z · NICHT MITGEZÄHLT | `reveal.accent` | 0,81 | accent · 0,178 × 0,75 |
 | 1152 | 1118 | 1142 | sueden · Schwenk nach Bayern | `map.zoom` (peak) | 0,65 | accent · 0,211 |

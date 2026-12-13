@@ -492,7 +492,7 @@ export const UeberblickScene: React.FC<SceneProps> = ({cues, durationInFrames}) 
 				<Pill text="ZAHLEN MEIST LAUT POLIZEI · VERSCHIEDENE ZEITPUNKTE" color={Z.ist} icon="shield" size={22} />
 			</div>
 			<Legende top={1206} on={legend} />
-			<Sfx name="map" variant="marker" at={6} />
+			<Sfx name="map" variant="marker" at={6} volume={0.8} />
 			<Sfx name="data" variant="rise" at={atUnt + 4} />
 		</AbsoluteFill>
 	);
@@ -599,7 +599,7 @@ export const LeipzigScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 			<Sfx name="data" variant="number" at={at2500 + 2} volume={0.8} />
 			<Sfx name="impact" variant="statistic" at={at2300 + 2} />
 			<Sfx name="data" variant="click" at={atFried} volume={0.7} />
-			<Sfx name="news" variant="document" at={atErm + 2} volume={0.7} />
+			<Sfx name="news" variant="document" at={atErm + 2} volume={0.6} />
 		</StadtFlug>
 	);
 };
@@ -699,7 +699,7 @@ export const HamburgScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 			) : null}
 			<Sfx name="data" variant="number" at={at2000 + 2} volume={0.7} />
 			<Sfx name="data" variant="compare" at={at1300 + 2} />
-			<Sfx name="news" variant="document" at={atEnde + 6} volume={0.7} />
+			<Sfx name="news" variant="document" at={atEnde + 6} volume={0.6} />
 			<Sfx name="whoosh" variant="sweep" at={d5.from} volume={0.7} />
 			<Sfx name="reveal" variant="accent" at={atDazu} volume={0.75} />
 		</StadtFlug>
