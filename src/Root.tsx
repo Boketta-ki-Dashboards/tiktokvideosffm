@@ -399,6 +399,21 @@ import {
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {
+	calculateErklaertBundesbilanzMetadata,
+	erklaertBundesbilanzDefaultProps,
+	erklaertBundesbilanzSchema,
+	FrankfurtErklaertGenZBundesbilanz,
+} from './videos/frankfurt-erklaert-genz-bundesbilanz-12dez/FrankfurtErklaertGenZBundesbilanz';
+import {FrankfurtErklaertGenZBundesbilanzCover, FrankfurtErklaertGenZBundesbilanzInfografik} from './videos/frankfurt-erklaert-genz-bundesbilanz-12dez/FrankfurtErklaertGenZBundesbilanzCover';
+import {FrankfurtErklaertGenZBundesbilanzCoverVorschau} from './videos/frankfurt-erklaert-genz-bundesbilanz-12dez/FrankfurtErklaertGenZBundesbilanzCoverVorschau';
+import {
+	BUNDESBILANZ_SOURCE_CHECK_SIZE,
+	FrankfurtErklaertGenZBundesbilanzOverlayCheck,
+	FrankfurtErklaertGenZBundesbilanzSourceCheck,
+	FrankfurtErklaertGenZBundesbilanzSzenenbilder,
+	SZENENBILDER as BUNDESBILANZ_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-bundesbilanz-12dez/FrankfurtErklaertGenZBundesbilanzOverlayCheck';
+import {
 	calculateErklaertBehoerdenbilanzMetadata,
 	erklaertBehoerdenbilanzDefaultProps,
 	erklaertBehoerdenbilanzSchema,
@@ -434,6 +449,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #33 – Gen Z regelt: so lief der Protesttag bundesweit wirklich ab (Veröffentlichung 13.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information 70 s nach der Begrüßung), Audio Engine V1 (sensibel) */}
+				<Composition
+					id="FrankfurtErklaertGenZBundesbilanz"
+					component={FrankfurtErklaertGenZBundesbilanz}
+					durationInFrames={2400}
+					fps={VIDEO.fps}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					schema={erklaertBundesbilanzSchema}
+					defaultProps={erklaertBundesbilanzDefaultProps}
+					calculateMetadata={calculateErklaertBundesbilanzMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZBundesbilanz-Cover" component={FrankfurtErklaertGenZBundesbilanzCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZBundesbilanz-CoverVorschau" component={FrankfurtErklaertGenZBundesbilanzCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZBundesbilanz-OverlayCheck" component={FrankfurtErklaertGenZBundesbilanzOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZBundesbilanz-QuellenCheck" component={FrankfurtErklaertGenZBundesbilanzSourceCheck} width={BUNDESBILANZ_SOURCE_CHECK_SIZE.width} height={BUNDESBILANZ_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZBundesbilanz-Szenenbilder" component={FrankfurtErklaertGenZBundesbilanzSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={BUNDESBILANZ_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZBundesbilanz-Infografik" component={FrankfurtErklaertGenZBundesbilanzInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #32 – Gen Z am 12. Dezember: die Bilanz der Behörden (Veröffentlichung 13.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information 65 s nach der Begrüßung), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaertGenZBehoerdenbilanz"

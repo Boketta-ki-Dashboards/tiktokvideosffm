@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-genz-bundesbilanz-12dez",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-genz-bundesbilanz-12dez/voiceover-adam.mp3",
-	"durationMs": 72522,
+	"durationMs": 74062,
 	"segments": [
 		{
 			"id": "hook1",
@@ -19,128 +19,128 @@
 		},
 		{
 			"id": "a2",
-			"startMs": 4428,
-			"endMs": 5618,
+			"startMs": 4568,
+			"endMs": 5758,
 			"hash": "e1312f7031ff33fa6d7c"
 		},
 		{
 			"id": "b1",
-			"startMs": 5758,
-			"endMs": 9073,
+			"startMs": 5898,
+			"endMs": 9213,
 			"hash": "305da9d44087f1e065de"
 		},
 		{
 			"id": "c1",
-			"startMs": 9213,
-			"endMs": 12365,
+			"startMs": 9333,
+			"endMs": 12485,
 			"hash": "9c04b27bed3b8d392532"
 		},
 		{
 			"id": "c2",
-			"startMs": 12425,
-			"endMs": 14823,
+			"startMs": 12665,
+			"endMs": 15063,
 			"hash": "119c12d7e38de5fe59bd"
 		},
 		{
 			"id": "c3",
-			"startMs": 14903,
-			"endMs": 18637,
+			"startMs": 15263,
+			"endMs": 18997,
 			"hash": "21c931524bfc10c4df6b"
 		},
 		{
 			"id": "c4",
-			"startMs": 18697,
-			"endMs": 20793,
+			"startMs": 19137,
+			"endMs": 21233,
 			"hash": "69f69af850d834ec2242"
 		},
 		{
 			"id": "d1",
-			"startMs": 20933,
-			"endMs": 23249,
+			"startMs": 21373,
+			"endMs": 23689,
 			"hash": "5cf731ddaede284056ea"
 		},
 		{
 			"id": "d2",
-			"startMs": 23309,
-			"endMs": 25242,
+			"startMs": 23869,
+			"endMs": 25802,
 			"hash": "642b16c467385931fa09"
 		},
 		{
 			"id": "d3",
-			"startMs": 25322,
-			"endMs": 30100,
+			"startMs": 25962,
+			"endMs": 30740,
 			"hash": "80a8ffd9052b33735410"
 		},
 		{
 			"id": "d4",
-			"startMs": 30160,
-			"endMs": 33092,
+			"startMs": 30850,
+			"endMs": 33782,
 			"hash": "26c1a6a28100ca380767"
 		},
 		{
 			"id": "d5",
-			"startMs": 33192,
-			"endMs": 37041,
+			"startMs": 34022,
+			"endMs": 37871,
 			"hash": "752cd8710a709f5bee3b"
 		},
 		{
 			"id": "e1",
-			"startMs": 37181,
-			"endMs": 42678,
+			"startMs": 38161,
+			"endMs": 43658,
 			"hash": "c5fab5380606bfa2351e"
 		},
 		{
 			"id": "e2",
-			"startMs": 42758,
-			"endMs": 45330,
+			"startMs": 43878,
+			"endMs": 46450,
 			"hash": "cea879ac05e88cd249e1"
 		},
 		{
 			"id": "e3",
-			"startMs": 45410,
-			"endMs": 47982,
+			"startMs": 46610,
+			"endMs": 49182,
 			"hash": "dfc348622f76048f9c1c"
 		},
 		{
 			"id": "f1",
-			"startMs": 48122,
-			"endMs": 51030,
+			"startMs": 49472,
+			"endMs": 52380,
 			"hash": "d35312ee7594b1fc45d1"
 		},
 		{
 			"id": "f2",
-			"startMs": 51090,
-			"endMs": 54974,
+			"startMs": 52530,
+			"endMs": 56414,
 			"hash": "46f0abbbfb7f219ad96d"
 		},
 		{
 			"id": "f3",
-			"startMs": 55034,
-			"endMs": 59301,
+			"startMs": 56474,
+			"endMs": 60741,
 			"hash": "53447aa05acf9fc6bbdb"
 		},
 		{
 			"id": "f4",
-			"startMs": 59361,
-			"endMs": 63060,
+			"startMs": 60861,
+			"endMs": 64560,
 			"hash": "2381f54ad0ef55afb180"
 		},
 		{
 			"id": "g1",
-			"startMs": 63200,
-			"endMs": 66155,
+			"startMs": 64700,
+			"endMs": 67655,
 			"hash": "2b575856d1795588e6ed"
 		},
 		{
 			"id": "g2",
-			"startMs": 66215,
-			"endMs": 69402,
+			"startMs": 67755,
+			"endMs": 70942,
 			"hash": "16b3a30f98fa50c16206"
 		},
 		{
 			"id": "cta",
-			"startMs": 69602,
-			"endMs": 72522,
+			"startMs": 71142,
+			"endMs": 74062,
 			"hash": "f7a67b3208185b801db0"
 		}
 	],
@@ -224,1267 +224,1267 @@
 		},
 		{
 			"text": " Wie",
-			"startMs": 4428,
-			"endMs": 4556,
-			"timestampMs": 4492,
+			"startMs": 4568,
+			"endMs": 4696,
+			"timestampMs": 4632,
 			"confidence": 1
 		},
 		{
 			"text": " viele",
-			"startMs": 4579,
-			"endMs": 4718,
-			"timestampMs": 4649,
+			"startMs": 4719,
+			"endMs": 4858,
+			"timestampMs": 4789,
 			"confidence": 1
 		},
 		{
 			"text": " kamen",
-			"startMs": 4753,
-			"endMs": 4997,
-			"timestampMs": 4875,
+			"startMs": 4893,
+			"endMs": 5137,
+			"timestampMs": 5015,
 			"confidence": 1
 		},
 		{
 			"text": " wirklich?",
-			"startMs": 5032,
-			"endMs": 5618,
-			"timestampMs": 5404,
+			"startMs": 5172,
+			"endMs": 5758,
+			"timestampMs": 5544,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 5758,
-			"endMs": 5909,
-			"timestampMs": 5834,
+			"startMs": 5898,
+			"endMs": 6049,
+			"timestampMs": 5974,
 			"confidence": 1
 		},
 		{
 			"text": " Zahlen",
-			"startMs": 5967,
-			"endMs": 6269,
-			"timestampMs": 6118,
+			"startMs": 6107,
+			"endMs": 6409,
+			"timestampMs": 6258,
 			"confidence": 1
 		},
 		{
 			"text": " kommen",
-			"startMs": 6315,
-			"endMs": 6524,
-			"timestampMs": 6420,
+			"startMs": 6455,
+			"endMs": 6664,
+			"timestampMs": 6560,
 			"confidence": 1
 		},
 		{
 			"text": " meist",
-			"startMs": 6571,
-			"endMs": 6815,
-			"timestampMs": 6693,
+			"startMs": 6711,
+			"endMs": 6955,
+			"timestampMs": 6833,
 			"confidence": 1
 		},
 		{
 			"text": " von",
-			"startMs": 6849,
-			"endMs": 6954,
-			"timestampMs": 6902,
+			"startMs": 6989,
+			"endMs": 7094,
+			"timestampMs": 7042,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 6977,
-			"endMs": 7058,
-			"timestampMs": 7018,
+			"startMs": 7117,
+			"endMs": 7198,
+			"timestampMs": 7158,
 			"confidence": 1
 		},
 		{
 			"text": " Polizei –",
-			"startMs": 7093,
-			"endMs": 7650,
-			"timestampMs": 7372,
+			"startMs": 7233,
+			"endMs": 7790,
+			"timestampMs": 7512,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 7708,
-			"endMs": 7790,
-			"timestampMs": 7749,
+			"startMs": 7848,
+			"endMs": 7930,
+			"timestampMs": 7889,
 			"confidence": 1
 		},
 		{
 			"text": " unterscheiden",
-			"startMs": 7836,
-			"endMs": 8266,
-			"timestampMs": 8051,
+			"startMs": 7976,
+			"endMs": 8406,
+			"timestampMs": 8191,
 			"confidence": 1
 		},
 		{
 			"text": " sich",
-			"startMs": 8301,
-			"endMs": 8405,
-			"timestampMs": 8353,
+			"startMs": 8441,
+			"endMs": 8545,
+			"timestampMs": 8493,
 			"confidence": 1
 		},
 		{
 			"text": " enorm.",
-			"startMs": 8475,
-			"endMs": 9073,
-			"timestampMs": 8881,
+			"startMs": 8615,
+			"endMs": 9213,
+			"timestampMs": 9021,
 			"confidence": 1
 		},
 		{
 			"text": " In",
-			"startMs": 9213,
-			"endMs": 9399,
-			"timestampMs": 9306,
+			"startMs": 9333,
+			"endMs": 9519,
+			"timestampMs": 9426,
 			"confidence": 1
 		},
 		{
 			"text": " Leipzig",
-			"startMs": 9468,
-			"endMs": 9933,
-			"timestampMs": 9701,
+			"startMs": 9588,
+			"endMs": 10053,
+			"timestampMs": 9821,
 			"confidence": 1
 		},
 		{
 			"text": " erwartete",
-			"startMs": 9968,
-			"endMs": 10362,
-			"timestampMs": 10165,
+			"startMs": 10088,
+			"endMs": 10482,
+			"timestampMs": 10285,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 10397,
-			"endMs": 10467,
-			"timestampMs": 10432,
+			"startMs": 10517,
+			"endMs": 10587,
+			"timestampMs": 10552,
 			"confidence": 1
 		},
 		{
 			"text": " Polizei",
-			"startMs": 10502,
-			"endMs": 10885,
-			"timestampMs": 10694,
+			"startMs": 10622,
+			"endMs": 11005,
+			"timestampMs": 10814,
 			"confidence": 1
 		},
 		{
 			"text": " rund",
-			"startMs": 10920,
-			"endMs": 11047,
-			"timestampMs": 10984,
+			"startMs": 11040,
+			"endMs": 11167,
+			"timestampMs": 11104,
 			"confidence": 1
 		},
 		{
 			"text": " 2.500.",
-			"startMs": 11071,
-			"endMs": 12365,
-			"timestampMs": 11768,
+			"startMs": 11191,
+			"endMs": 12485,
+			"timestampMs": 11888,
 			"confidence": 1
 		},
 		{
 			"text": " Gestartet",
-			"startMs": 12425,
-			"endMs": 12901,
-			"timestampMs": 12663,
+			"startMs": 12665,
+			"endMs": 13141,
+			"timestampMs": 12903,
 			"confidence": 1
 		},
 		{
 			"text": " ist",
-			"startMs": 12947,
-			"endMs": 13017,
-			"timestampMs": 12982,
+			"startMs": 13187,
+			"endMs": 13257,
+			"timestampMs": 13222,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 13040,
-			"endMs": 13122,
-			"timestampMs": 13081,
+			"startMs": 13280,
+			"endMs": 13362,
+			"timestampMs": 13321,
 			"confidence": 1
 		},
 		{
 			"text": " Zug",
-			"startMs": 13168,
-			"endMs": 13342,
-			"timestampMs": 13255,
+			"startMs": 13408,
+			"endMs": 13582,
+			"timestampMs": 13495,
 			"confidence": 1
 		},
 		{
 			"text": " mit",
-			"startMs": 13389,
-			"endMs": 13482,
-			"timestampMs": 13436,
+			"startMs": 13629,
+			"endMs": 13722,
+			"timestampMs": 13676,
 			"confidence": 1
 		},
 		{
 			"text": " 2.300.",
-			"startMs": 13505,
-			"endMs": 14823,
-			"timestampMs": 14219,
+			"startMs": 13745,
+			"endMs": 15063,
+			"timestampMs": 14459,
 			"confidence": 1
 		},
 		{
 			"text": " Laut",
-			"startMs": 14903,
-			"endMs": 15124,
-			"timestampMs": 15014,
+			"startMs": 15263,
+			"endMs": 15484,
+			"timestampMs": 15374,
 			"confidence": 1
 		},
 		{
 			"text": " Polizei",
-			"startMs": 15158,
-			"endMs": 15530,
-			"timestampMs": 15344,
+			"startMs": 15518,
+			"endMs": 15890,
+			"timestampMs": 15704,
 			"confidence": 1
 		},
 		{
 			"text": " friedlich –",
-			"startMs": 15576,
-			"endMs": 16182,
-			"timestampMs": 15879,
+			"startMs": 15936,
+			"endMs": 16542,
+			"timestampMs": 16239,
 			"confidence": 1
 		},
 		{
 			"text": " vereinzelt",
-			"startMs": 16309,
-			"endMs": 16785,
-			"timestampMs": 16547,
+			"startMs": 16669,
+			"endMs": 17145,
+			"timestampMs": 16907,
 			"confidence": 1
 		},
 		{
 			"text": " aber",
-			"startMs": 16832,
-			"endMs": 17064,
-			"timestampMs": 16948,
+			"startMs": 17192,
+			"endMs": 17424,
+			"timestampMs": 17308,
 			"confidence": 1
 		},
 		{
 			"text": " mit",
-			"startMs": 17122,
-			"endMs": 17250,
-			"timestampMs": 17186,
+			"startMs": 17482,
+			"endMs": 17610,
+			"timestampMs": 17546,
 			"confidence": 1
 		},
 		{
 			"text": " Pyrotechnik",
-			"startMs": 17285,
-			"endMs": 17819,
-			"timestampMs": 17552,
+			"startMs": 17645,
+			"endMs": 18179,
+			"timestampMs": 17912,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 17865,
-			"endMs": 17935,
-			"timestampMs": 17900,
+			"startMs": 18225,
+			"endMs": 18295,
+			"timestampMs": 18260,
 			"confidence": 1
 		},
 		{
 			"text": " Vermummung.",
-			"startMs": 17981,
-			"endMs": 18637,
-			"timestampMs": 18336,
+			"startMs": 18341,
+			"endMs": 18997,
+			"timestampMs": 18696,
 			"confidence": 1
 		},
 		{
 			"text": " Ermittlungsverfahren",
-			"startMs": 18697,
-			"endMs": 19672,
-			"timestampMs": 19185,
+			"startMs": 19137,
+			"endMs": 20112,
+			"timestampMs": 19625,
 			"confidence": 1
 		},
 		{
 			"text": " wurden",
-			"startMs": 19707,
-			"endMs": 19916,
-			"timestampMs": 19812,
+			"startMs": 20147,
+			"endMs": 20356,
+			"timestampMs": 20252,
 			"confidence": 1
 		},
 		{
 			"text": " eingeleitet.",
-			"startMs": 19974,
-			"endMs": 20793,
-			"timestampMs": 20427,
+			"startMs": 20414,
+			"endMs": 21233,
+			"timestampMs": 20867,
 			"confidence": 1
 		},
 		{
 			"text": " In",
-			"startMs": 20933,
-			"endMs": 21096,
-			"timestampMs": 21015,
+			"startMs": 21373,
+			"endMs": 21536,
+			"timestampMs": 21455,
 			"confidence": 1
 		},
 		{
 			"text": " Hamburg",
-			"startMs": 21142,
-			"endMs": 21444,
-			"timestampMs": 21293,
+			"startMs": 21582,
+			"endMs": 21884,
+			"timestampMs": 21733,
 			"confidence": 1
 		},
 		{
 			"text": " waren",
-			"startMs": 21479,
-			"endMs": 21711,
-			"timestampMs": 21595,
+			"startMs": 21919,
+			"endMs": 22151,
+			"timestampMs": 22035,
 			"confidence": 1
 		},
 		{
 			"text": " 2.000",
-			"startMs": 21757,
-			"endMs": 22407,
-			"timestampMs": 22082,
+			"startMs": 22197,
+			"endMs": 22847,
+			"timestampMs": 22522,
 			"confidence": 1
 		},
 		{
 			"text": " angemeldet.",
-			"startMs": 22466,
-			"endMs": 23249,
-			"timestampMs": 22884,
+			"startMs": 22906,
+			"endMs": 23689,
+			"timestampMs": 23324,
 			"confidence": 1
 		},
 		{
 			"text": " Laut",
-			"startMs": 23309,
-			"endMs": 23495,
-			"timestampMs": 23402,
+			"startMs": 23869,
+			"endMs": 24055,
+			"timestampMs": 23962,
 			"confidence": 1
 		},
 		{
 			"text": " Polizei",
-			"startMs": 23518,
-			"endMs": 23924,
-			"timestampMs": 23721,
+			"startMs": 24078,
+			"endMs": 24484,
+			"timestampMs": 24281,
 			"confidence": 1
 		},
 		{
 			"text": " kamen",
-			"startMs": 23982,
-			"endMs": 24191,
-			"timestampMs": 24087,
+			"startMs": 24542,
+			"endMs": 24751,
+			"timestampMs": 24647,
 			"confidence": 1
 		},
 		{
 			"text": " 1.300.",
-			"startMs": 24226,
-			"endMs": 25242,
-			"timestampMs": 24836,
+			"startMs": 24786,
+			"endMs": 25802,
+			"timestampMs": 25396,
 			"confidence": 1
 		},
 		{
 			"text": " Nach",
-			"startMs": 25322,
-			"endMs": 25508,
-			"timestampMs": 25415,
+			"startMs": 25962,
+			"endMs": 26148,
+			"timestampMs": 26055,
 			"confidence": 1
 		},
 		{
 			"text": " dem",
-			"startMs": 25531,
-			"endMs": 25624,
-			"timestampMs": 25578,
+			"startMs": 26171,
+			"endMs": 26264,
+			"timestampMs": 26218,
 			"confidence": 1
 		},
 		{
 			"text": " Ende",
-			"startMs": 25694,
-			"endMs": 25902,
-			"timestampMs": 25798,
+			"startMs": 26334,
+			"endMs": 26542,
+			"timestampMs": 26438,
 			"confidence": 1
 		},
 		{
 			"text": " weigerten",
-			"startMs": 25949,
-			"endMs": 26344,
-			"timestampMs": 26147,
+			"startMs": 26589,
+			"endMs": 26984,
+			"timestampMs": 26787,
 			"confidence": 1
 		},
 		{
 			"text": " sich",
-			"startMs": 26379,
-			"endMs": 26483,
-			"timestampMs": 26431,
+			"startMs": 27019,
+			"endMs": 27123,
+			"timestampMs": 27071,
 			"confidence": 1
 		},
 		{
 			"text": " laut",
-			"startMs": 26529,
-			"endMs": 26657,
-			"timestampMs": 26593,
+			"startMs": 27169,
+			"endMs": 27297,
+			"timestampMs": 27233,
 			"confidence": 1
 		},
 		{
 			"text": " dpa",
-			"startMs": 26692,
-			"endMs": 26994,
-			"timestampMs": 26843,
+			"startMs": 27332,
+			"endMs": 27634,
+			"timestampMs": 27483,
 			"confidence": 1
 		},
 		{
 			"text": " gut",
-			"startMs": 27168,
-			"endMs": 27354,
-			"timestampMs": 27261,
+			"startMs": 27808,
+			"endMs": 27994,
+			"timestampMs": 27901,
 			"confidence": 1
 		},
 		{
 			"text": " hundert,",
-			"startMs": 27377,
-			"endMs": 27841,
-			"timestampMs": 27609,
+			"startMs": 28017,
+			"endMs": 28481,
+			"timestampMs": 28249,
 			"confidence": 1
 		},
 		{
 			"text": " teils",
-			"startMs": 27899,
-			"endMs": 28155,
-			"timestampMs": 28027,
+			"startMs": 28539,
+			"endMs": 28795,
+			"timestampMs": 28667,
 			"confidence": 1
 		},
 		{
 			"text": " vermummt,",
-			"startMs": 28201,
-			"endMs": 28689,
-			"timestampMs": 28445,
+			"startMs": 28841,
+			"endMs": 29329,
+			"timestampMs": 29085,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 28759,
-			"endMs": 28851,
-			"timestampMs": 28805,
+			"startMs": 29399,
+			"endMs": 29491,
+			"timestampMs": 29445,
 			"confidence": 1
 		},
 		{
 			"text": " Straße",
-			"startMs": 28886,
-			"endMs": 29246,
-			"timestampMs": 29066,
+			"startMs": 29526,
+			"endMs": 29886,
+			"timestampMs": 29706,
 			"confidence": 1
 		},
 		{
 			"text": " freizugeben.",
-			"startMs": 29281,
-			"endMs": 30100,
-			"timestampMs": 29717,
+			"startMs": 29921,
+			"endMs": 30740,
+			"timestampMs": 30357,
 			"confidence": 1
 		},
 		{
 			"text": " Nach",
-			"startMs": 30160,
-			"endMs": 30357,
-			"timestampMs": 30259,
+			"startMs": 30850,
+			"endMs": 31047,
+			"timestampMs": 30949,
 			"confidence": 1
 		},
 		{
 			"text": " vereinzelten",
-			"startMs": 30381,
-			"endMs": 30903,
-			"timestampMs": 30642,
+			"startMs": 31071,
+			"endMs": 31593,
+			"timestampMs": 31332,
 			"confidence": 1
 		},
 		{
 			"text": " Böllerwürfen",
-			"startMs": 30949,
-			"endMs": 31460,
-			"timestampMs": 31205,
+			"startMs": 31639,
+			"endMs": 32150,
+			"timestampMs": 31895,
 			"confidence": 1
 		},
 		{
 			"text": " kesselte",
-			"startMs": 31530,
-			"endMs": 31901,
-			"timestampMs": 31716,
+			"startMs": 32220,
+			"endMs": 32591,
+			"timestampMs": 32406,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 31948,
-			"endMs": 32018,
-			"timestampMs": 31983,
+			"startMs": 32638,
+			"endMs": 32708,
+			"timestampMs": 32673,
 			"confidence": 1
 		},
 		{
 			"text": " Polizei",
-			"startMs": 32052,
-			"endMs": 32424,
-			"timestampMs": 32238,
+			"startMs": 32742,
+			"endMs": 33114,
+			"timestampMs": 32928,
 			"confidence": 1
 		},
 		{
 			"text": " sie",
-			"startMs": 32470,
-			"endMs": 32563,
-			"timestampMs": 32517,
+			"startMs": 33160,
+			"endMs": 33253,
+			"timestampMs": 33207,
 			"confidence": 1
 		},
 		{
 			"text": " ein.",
-			"startMs": 32621,
-			"endMs": 33092,
-			"timestampMs": 32946,
+			"startMs": 33311,
+			"endMs": 33782,
+			"timestampMs": 33636,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 33192,
-			"endMs": 33331,
-			"timestampMs": 33262,
+			"startMs": 34022,
+			"endMs": 34161,
+			"timestampMs": 34092,
 			"confidence": 1
 		},
 		{
 			"text": " rund",
-			"startMs": 33366,
-			"endMs": 33505,
-			"timestampMs": 33436,
+			"startMs": 34196,
+			"endMs": 34335,
+			"timestampMs": 34266,
 			"confidence": 1
 		},
 		{
 			"text": " 25.000",
-			"startMs": 33552,
-			"endMs": 34469,
-			"timestampMs": 34011,
+			"startMs": 34382,
+			"endMs": 35299,
+			"timestampMs": 34841,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 34516,
-			"endMs": 34608,
-			"timestampMs": 34562,
+			"startMs": 35346,
+			"endMs": 35438,
+			"timestampMs": 35392,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 34632,
-			"endMs": 34725,
-			"timestampMs": 34679,
+			"startMs": 35462,
+			"endMs": 35555,
+			"timestampMs": 35509,
 			"confidence": 1
 		},
 		{
 			"text": " Demo",
-			"startMs": 34783,
-			"endMs": 35015,
-			"timestampMs": 34899,
+			"startMs": 35613,
+			"endMs": 35845,
+			"timestampMs": 35729,
 			"confidence": 1
 		},
 		{
 			"text": " gegen",
-			"startMs": 35073,
-			"endMs": 35259,
-			"timestampMs": 35166,
+			"startMs": 35903,
+			"endMs": 36089,
+			"timestampMs": 35996,
 			"confidence": 1
 		},
 		{
 			"text": " rechts",
-			"startMs": 35317,
-			"endMs": 35618,
-			"timestampMs": 35468,
+			"startMs": 36147,
+			"endMs": 36448,
+			"timestampMs": 36298,
 			"confidence": 1
 		},
 		{
 			"text": " zählen",
-			"startMs": 35746,
-			"endMs": 36222,
-			"timestampMs": 35984,
+			"startMs": 36576,
+			"endMs": 37052,
+			"timestampMs": 36814,
 			"confidence": 1
 		},
 		{
 			"text": " nicht",
-			"startMs": 36292,
-			"endMs": 36466,
-			"timestampMs": 36379,
+			"startMs": 37122,
+			"endMs": 37296,
+			"timestampMs": 37209,
 			"confidence": 1
 		},
 		{
 			"text": " dazu.",
-			"startMs": 36489,
-			"endMs": 37041,
-			"timestampMs": 36838,
+			"startMs": 37319,
+			"endMs": 37871,
+			"timestampMs": 37668,
 			"confidence": 1
 		},
 		{
 			"text": " In",
-			"startMs": 37181,
-			"endMs": 37320,
-			"timestampMs": 37251,
+			"startMs": 38161,
+			"endMs": 38300,
+			"timestampMs": 38231,
 			"confidence": 1
 		},
 		{
 			"text": " Nürnberg",
-			"startMs": 37355,
-			"endMs": 37727,
-			"timestampMs": 37541,
+			"startMs": 38335,
+			"endMs": 38707,
+			"timestampMs": 38521,
 			"confidence": 1
 		},
 		{
 			"text": " waren",
-			"startMs": 37761,
-			"endMs": 37970,
-			"timestampMs": 37866,
+			"startMs": 38741,
+			"endMs": 38950,
+			"timestampMs": 38846,
 			"confidence": 1
 		},
 		{
 			"text": " es",
-			"startMs": 37994,
-			"endMs": 38040,
-			"timestampMs": 38017,
+			"startMs": 38974,
+			"endMs": 39020,
+			"timestampMs": 38997,
 			"confidence": 1
 		},
 		{
 			"text": " laut",
-			"startMs": 38098,
-			"endMs": 38226,
-			"timestampMs": 38162,
+			"startMs": 39078,
+			"endMs": 39206,
+			"timestampMs": 39142,
 			"confidence": 1
 		},
 		{
 			"text": " Polizei",
-			"startMs": 38261,
-			"endMs": 38655,
-			"timestampMs": 38458,
+			"startMs": 39241,
+			"endMs": 39635,
+			"timestampMs": 39438,
 			"confidence": 1
 		},
 		{
 			"text": " rund",
-			"startMs": 38679,
-			"endMs": 38783,
-			"timestampMs": 38731,
+			"startMs": 39659,
+			"endMs": 39763,
+			"timestampMs": 39711,
 			"confidence": 1
 		},
 		{
 			"text": " 750,",
-			"startMs": 38818,
-			"endMs": 39747,
-			"timestampMs": 39283,
+			"startMs": 39798,
+			"endMs": 40727,
+			"timestampMs": 40263,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 39875,
-			"endMs": 39979,
-			"timestampMs": 39927,
+			"startMs": 40855,
+			"endMs": 40959,
+			"timestampMs": 40907,
 			"confidence": 1
 		},
 		{
 			"text": " München",
-			"startMs": 40014,
-			"endMs": 40292,
-			"timestampMs": 40153,
+			"startMs": 40994,
+			"endMs": 41272,
+			"timestampMs": 41133,
 			"confidence": 1
 		},
 		{
 			"text": " rund",
-			"startMs": 40339,
-			"endMs": 40467,
-			"timestampMs": 40403,
+			"startMs": 41319,
+			"endMs": 41447,
+			"timestampMs": 41383,
 			"confidence": 1
 		},
 		{
 			"text": " 500,",
-			"startMs": 40513,
-			"endMs": 41036,
-			"timestampMs": 40775,
+			"startMs": 41493,
+			"endMs": 42016,
+			"timestampMs": 41755,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 41059,
-			"endMs": 41152,
-			"timestampMs": 41106,
+			"startMs": 42039,
+			"endMs": 42132,
+			"timestampMs": 42086,
 			"confidence": 1
 		},
 		{
 			"text": " Augsburg",
-			"startMs": 41233,
-			"endMs": 41721,
-			"timestampMs": 41477,
+			"startMs": 42213,
+			"endMs": 42701,
+			"timestampMs": 42457,
 			"confidence": 1
 		},
 		{
 			"text": " gut",
-			"startMs": 41802,
-			"endMs": 42034,
-			"timestampMs": 41918,
+			"startMs": 42782,
+			"endMs": 43014,
+			"timestampMs": 42898,
 			"confidence": 1
 		},
 		{
 			"text": " 100.",
-			"startMs": 42080,
-			"endMs": 42678,
-			"timestampMs": 42440,
+			"startMs": 43060,
+			"endMs": 43658,
+			"timestampMs": 43420,
 			"confidence": 1
 		},
 		{
 			"text": " In",
-			"startMs": 42758,
-			"endMs": 42909,
-			"timestampMs": 42834,
+			"startMs": 43878,
+			"endMs": 44029,
+			"timestampMs": 43954,
 			"confidence": 1
 		},
 		{
 			"text": " Stuttgart",
-			"startMs": 42944,
-			"endMs": 43304,
-			"timestampMs": 43124,
+			"startMs": 44064,
+			"endMs": 44424,
+			"timestampMs": 44244,
 			"confidence": 1
 		},
 		{
 			"text": " rund",
-			"startMs": 43327,
-			"endMs": 43455,
-			"timestampMs": 43391,
+			"startMs": 44447,
+			"endMs": 44575,
+			"timestampMs": 44511,
 			"confidence": 1
 		},
 		{
 			"text": " 400,",
-			"startMs": 43501,
-			"endMs": 43919,
-			"timestampMs": 43710,
+			"startMs": 44621,
+			"endMs": 45039,
+			"timestampMs": 44830,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 44012,
-			"endMs": 44128,
-			"timestampMs": 44070,
+			"startMs": 45132,
+			"endMs": 45248,
+			"timestampMs": 45190,
 			"confidence": 1
 		},
 		{
 			"text": " Erfurt",
-			"startMs": 44221,
-			"endMs": 44616,
-			"timestampMs": 44419,
+			"startMs": 45341,
+			"endMs": 45736,
+			"timestampMs": 45539,
 			"confidence": 1
 		},
 		{
 			"text": " rund",
-			"startMs": 44639,
-			"endMs": 44767,
-			"timestampMs": 44703,
+			"startMs": 45759,
+			"endMs": 45887,
+			"timestampMs": 45823,
 			"confidence": 1
 		},
 		{
 			"text": " 100.",
-			"startMs": 44801,
-			"endMs": 45330,
-			"timestampMs": 45219,
+			"startMs": 45921,
+			"endMs": 46450,
+			"timestampMs": 46339,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 45410,
-			"endMs": 45607,
-			"timestampMs": 45509,
+			"startMs": 46610,
+			"endMs": 46807,
+			"timestampMs": 46709,
 			"confidence": 1
 		},
 		{
 			"text": " Köln",
-			"startMs": 45631,
-			"endMs": 45863,
-			"timestampMs": 45747,
+			"startMs": 46831,
+			"endMs": 47063,
+			"timestampMs": 46947,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 45909,
-			"endMs": 45979,
-			"timestampMs": 45944,
+			"startMs": 47109,
+			"endMs": 47179,
+			"timestampMs": 47144,
 			"confidence": 1
 		},
 		{
 			"text": " Dresden",
-			"startMs": 46002,
-			"endMs": 46374,
-			"timestampMs": 46188,
+			"startMs": 47202,
+			"endMs": 47574,
+			"timestampMs": 47388,
 			"confidence": 1
 		},
 		{
 			"text": " fanden",
-			"startMs": 46420,
-			"endMs": 46629,
-			"timestampMs": 46525,
+			"startMs": 47620,
+			"endMs": 47829,
+			"timestampMs": 47725,
 			"confidence": 1
 		},
 		{
 			"text": " wir",
-			"startMs": 46652,
-			"endMs": 46734,
-			"timestampMs": 46693,
+			"startMs": 47852,
+			"endMs": 47934,
+			"timestampMs": 47893,
 			"confidence": 1
 		},
 		{
 			"text": " keine",
-			"startMs": 46780,
-			"endMs": 47001,
-			"timestampMs": 46891,
+			"startMs": 47980,
+			"endMs": 48201,
+			"timestampMs": 48091,
 			"confidence": 1
 		},
 		{
 			"text": " belegte",
-			"startMs": 47035,
-			"endMs": 47372,
-			"timestampMs": 47204,
+			"startMs": 48235,
+			"endMs": 48572,
+			"timestampMs": 48404,
 			"confidence": 1
 		},
 		{
 			"text": " Zahl.",
-			"startMs": 47442,
-			"endMs": 47982,
-			"timestampMs": 47750,
+			"startMs": 48642,
+			"endMs": 49182,
+			"timestampMs": 48950,
 			"confidence": 1
 		},
 		{
 			"text": " In",
-			"startMs": 48122,
-			"endMs": 48273,
-			"timestampMs": 48198,
+			"startMs": 49472,
+			"endMs": 49623,
+			"timestampMs": 49548,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 48319,
-			"endMs": 48656,
-			"timestampMs": 48488,
+			"startMs": 49669,
+			"endMs": 50006,
+			"timestampMs": 49838,
 			"confidence": 1
 		},
 		{
 			"text": " waren",
-			"startMs": 48691,
-			"endMs": 48970,
-			"timestampMs": 48831,
+			"startMs": 50041,
+			"endMs": 50320,
+			"timestampMs": 50181,
 			"confidence": 1
 		},
 		{
 			"text": " 500",
-			"startMs": 49062,
-			"endMs": 49608,
-			"timestampMs": 49335,
+			"startMs": 50412,
+			"endMs": 50958,
+			"timestampMs": 50685,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 49666,
-			"endMs": 49736,
-			"timestampMs": 49701,
+			"startMs": 51016,
+			"endMs": 51086,
+			"timestampMs": 51051,
 			"confidence": 1
 		},
 		{
 			"text": " 300",
-			"startMs": 49771,
-			"endMs": 50316,
-			"timestampMs": 50044,
+			"startMs": 51121,
+			"endMs": 51666,
+			"timestampMs": 51394,
 			"confidence": 1
 		},
 		{
 			"text": " erwartet.",
-			"startMs": 50363,
-			"endMs": 51030,
-			"timestampMs": 50822,
+			"startMs": 51713,
+			"endMs": 52380,
+			"timestampMs": 52172,
 			"confidence": 1
 		},
 		{
 			"text": " Berichtet",
-			"startMs": 51090,
-			"endMs": 51462,
-			"timestampMs": 51276,
+			"startMs": 52530,
+			"endMs": 52902,
+			"timestampMs": 52716,
 			"confidence": 1
 		},
 		{
 			"text": " werden",
-			"startMs": 51485,
-			"endMs": 51670,
-			"timestampMs": 51578,
+			"startMs": 52925,
+			"endMs": 53110,
+			"timestampMs": 53018,
 			"confidence": 1
 		},
 		{
 			"text": " etwa",
-			"startMs": 51717,
-			"endMs": 51903,
-			"timestampMs": 51810,
+			"startMs": 53157,
+			"endMs": 53343,
+			"timestampMs": 53250,
 			"confidence": 1
 		},
 		{
 			"text": " 60",
-			"startMs": 51938,
-			"endMs": 52251,
-			"timestampMs": 52095,
+			"startMs": 53378,
+			"endMs": 53691,
+			"timestampMs": 53535,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 52286,
-			"endMs": 52379,
-			"timestampMs": 52333,
+			"startMs": 53726,
+			"endMs": 53819,
+			"timestampMs": 53773,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 52402,
-			"endMs": 52483,
-			"timestampMs": 52443,
+			"startMs": 53842,
+			"endMs": 53923,
+			"timestampMs": 53883,
 			"confidence": 1
 		},
 		{
 			"text": " einen",
-			"startMs": 52530,
-			"endMs": 52808,
-			"timestampMs": 52669,
+			"startMs": 53970,
+			"endMs": 54248,
+			"timestampMs": 54109,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 52901,
-			"endMs": 53052,
-			"timestampMs": 52977,
+			"startMs": 54341,
+			"endMs": 54492,
+			"timestampMs": 54417,
 			"confidence": 1
 		},
 		{
 			"text": " mehrere",
-			"startMs": 53122,
-			"endMs": 53470,
-			"timestampMs": 53296,
+			"startMs": 54562,
+			"endMs": 54910,
+			"timestampMs": 54736,
 			"confidence": 1
 		},
 		{
 			"text": " hundert",
-			"startMs": 53493,
-			"endMs": 53749,
-			"timestampMs": 53621,
+			"startMs": 54933,
+			"endMs": 55189,
+			"timestampMs": 55061,
 			"confidence": 1
 		},
 		{
 			"text": " bei",
-			"startMs": 53795,
-			"endMs": 53876,
-			"timestampMs": 53836,
+			"startMs": 55235,
+			"endMs": 55316,
+			"timestampMs": 55276,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 53900,
-			"endMs": 53969,
-			"timestampMs": 53935,
+			"startMs": 55340,
+			"endMs": 55409,
+			"timestampMs": 55375,
 			"confidence": 1
 		},
 		{
 			"text": " anderen",
-			"startMs": 54016,
-			"endMs": 54341,
-			"timestampMs": 54179,
+			"startMs": 55456,
+			"endMs": 55781,
+			"timestampMs": 55619,
 			"confidence": 1
 		},
 		{
 			"text": " Demo.",
-			"startMs": 54399,
-			"endMs": 54974,
-			"timestampMs": 54811,
+			"startMs": 55839,
+			"endMs": 56414,
+			"timestampMs": 56251,
 			"confidence": 1
 		},
 		{
 			"text": " Welche",
-			"startMs": 55034,
-			"endMs": 55336,
-			"timestampMs": 55185,
+			"startMs": 56474,
+			"endMs": 56776,
+			"timestampMs": 56625,
 			"confidence": 1
 		},
 		{
 			"text": " Zahl",
-			"startMs": 55417,
-			"endMs": 55673,
-			"timestampMs": 55545,
+			"startMs": 56857,
+			"endMs": 57113,
+			"timestampMs": 56985,
 			"confidence": 1
 		},
 		{
 			"text": " wohin",
-			"startMs": 55719,
-			"endMs": 55951,
-			"timestampMs": 55835,
+			"startMs": 57159,
+			"endMs": 57391,
+			"timestampMs": 57275,
 			"confidence": 1
 		},
 		{
 			"text": " gehört,",
-			"startMs": 55998,
-			"endMs": 56532,
-			"timestampMs": 56265,
+			"startMs": 57438,
+			"endMs": 57972,
+			"timestampMs": 57705,
 			"confidence": 1
 		},
 		{
 			"text": " berichten",
-			"startMs": 56636,
-			"endMs": 56984,
-			"timestampMs": 56810,
+			"startMs": 58076,
+			"endMs": 58424,
+			"timestampMs": 58250,
 			"confidence": 1
 		},
 		{
 			"text": " hessenschau",
-			"startMs": 57019,
-			"endMs": 57426,
-			"timestampMs": 57223,
+			"startMs": 58459,
+			"endMs": 58866,
+			"timestampMs": 58663,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 57484,
-			"endMs": 57565,
-			"timestampMs": 57525,
+			"startMs": 58924,
+			"endMs": 59005,
+			"timestampMs": 58965,
 			"confidence": 1
 		},
 		{
 			"text": " t-online",
-			"startMs": 57611,
-			"endMs": 58320,
-			"timestampMs": 57966,
+			"startMs": 59051,
+			"endMs": 59760,
+			"timestampMs": 59406,
 			"confidence": 1
 		},
 		{
 			"text": " unterschiedlich.",
-			"startMs": 58378,
-			"endMs": 59301,
-			"timestampMs": 59005,
+			"startMs": 59818,
+			"endMs": 60741,
+			"timestampMs": 60445,
 			"confidence": 1
 		},
 		{
 			"text": " Laut",
-			"startMs": 59361,
-			"endMs": 59558,
-			"timestampMs": 59460,
+			"startMs": 60861,
+			"endMs": 61058,
+			"timestampMs": 60960,
 			"confidence": 1
 		},
 		{
 			"text": " hessenschau",
-			"startMs": 59605,
-			"endMs": 60116,
-			"timestampMs": 59861,
+			"startMs": 61105,
+			"endMs": 61616,
+			"timestampMs": 61361,
 			"confidence": 1
 		},
 		{
 			"text": " wechselten",
-			"startMs": 60185,
-			"endMs": 60580,
-			"timestampMs": 60383,
+			"startMs": 61685,
+			"endMs": 62080,
+			"timestampMs": 61883,
 			"confidence": 1
 		},
 		{
 			"text": " einige",
-			"startMs": 60638,
-			"endMs": 60952,
-			"timestampMs": 60795,
+			"startMs": 62138,
+			"endMs": 62452,
+			"timestampMs": 62295,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 60986,
-			"endMs": 61056,
-			"timestampMs": 61021,
+			"startMs": 62486,
+			"endMs": 62556,
+			"timestampMs": 62521,
 			"confidence": 1
 		},
 		{
 			"text": " Demo –",
-			"startMs": 61114,
-			"endMs": 61661,
-			"timestampMs": 61388,
+			"startMs": 62614,
+			"endMs": 63161,
+			"timestampMs": 62888,
 			"confidence": 1
 		},
 		{
 			"text": " zusammenzählen",
-			"startMs": 61800,
-			"endMs": 62392,
-			"timestampMs": 62096,
+			"startMs": 63300,
+			"endMs": 63892,
+			"timestampMs": 63596,
 			"confidence": 1
 		},
 		{
 			"text": " geht",
-			"startMs": 62439,
-			"endMs": 62601,
-			"timestampMs": 62520,
+			"startMs": 63939,
+			"endMs": 64101,
+			"timestampMs": 64020,
 			"confidence": 1
 		},
 		{
 			"text": " nicht.",
-			"startMs": 62659,
-			"endMs": 63060,
-			"timestampMs": 62921,
+			"startMs": 64159,
+			"endMs": 64560,
+			"timestampMs": 64421,
 			"confidence": 1
 		},
 		{
 			"text": " Eine",
-			"startMs": 63200,
-			"endMs": 63374,
-			"timestampMs": 63287,
+			"startMs": 64700,
+			"endMs": 64874,
+			"timestampMs": 64787,
 			"confidence": 1
 		},
 		{
 			"text": " belastbare",
-			"startMs": 63397,
-			"endMs": 63862,
-			"timestampMs": 63630,
+			"startMs": 64897,
+			"endMs": 65362,
+			"timestampMs": 65130,
 			"confidence": 1
 		},
 		{
 			"text": " bundesweite",
-			"startMs": 63885,
-			"endMs": 64349,
-			"timestampMs": 64117,
+			"startMs": 65385,
+			"endMs": 65849,
+			"timestampMs": 65617,
 			"confidence": 1
 		},
 		{
 			"text": " Gesamtzahl",
-			"startMs": 64373,
-			"endMs": 64918,
-			"timestampMs": 64646,
+			"startMs": 65873,
+			"endMs": 66418,
+			"timestampMs": 66146,
 			"confidence": 1
 		},
 		{
 			"text": " gibt",
-			"startMs": 64988,
-			"endMs": 65197,
-			"timestampMs": 65093,
+			"startMs": 66488,
+			"endMs": 66697,
+			"timestampMs": 66593,
 			"confidence": 1
 		},
 		{
 			"text": " es",
-			"startMs": 65255,
-			"endMs": 65301,
-			"timestampMs": 65278,
+			"startMs": 66755,
+			"endMs": 66801,
+			"timestampMs": 66778,
 			"confidence": 1
 		},
 		{
 			"text": " bislang",
-			"startMs": 65359,
-			"endMs": 65673,
-			"timestampMs": 65516,
+			"startMs": 66859,
+			"endMs": 67173,
+			"timestampMs": 67016,
 			"confidence": 1
 		},
 		{
 			"text": " nicht.",
-			"startMs": 65731,
-			"endMs": 66155,
-			"timestampMs": 66021,
+			"startMs": 67231,
+			"endMs": 67655,
+			"timestampMs": 67521,
 			"confidence": 1
 		},
 		{
 			"text": " Eine",
-			"startMs": 66215,
-			"endMs": 66389,
-			"timestampMs": 66302,
+			"startMs": 67755,
+			"endMs": 67929,
+			"timestampMs": 67842,
 			"confidence": 1
 		},
 		{
 			"text": " Polizeimeldung",
-			"startMs": 66424,
-			"endMs": 67121,
-			"timestampMs": 66773,
+			"startMs": 67964,
+			"endMs": 68661,
+			"timestampMs": 68313,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 67179,
-			"endMs": 67283,
-			"timestampMs": 67231,
+			"startMs": 68719,
+			"endMs": 68823,
+			"timestampMs": 68771,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 67353,
-			"endMs": 67759,
-			"timestampMs": 67556,
+			"startMs": 68893,
+			"endMs": 69299,
+			"timestampMs": 69096,
 			"confidence": 1
 		},
 		{
 			"text": " zu",
-			"startMs": 67782,
-			"endMs": 67875,
-			"timestampMs": 67829,
+			"startMs": 69322,
+			"endMs": 69415,
+			"timestampMs": 69369,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 67922,
-			"endMs": 68026,
-			"timestampMs": 67974,
+			"startMs": 69462,
+			"endMs": 69566,
+			"timestampMs": 69514,
 			"confidence": 1
 		},
 		{
 			"text": " Demos",
-			"startMs": 68096,
-			"endMs": 68456,
-			"timestampMs": 68276,
+			"startMs": 69636,
+			"endMs": 69996,
+			"timestampMs": 69816,
 			"confidence": 1
 		},
 		{
 			"text": " fanden",
-			"startMs": 68514,
-			"endMs": 68734,
-			"timestampMs": 68624,
+			"startMs": 70054,
+			"endMs": 70274,
+			"timestampMs": 70164,
 			"confidence": 1
 		},
 		{
 			"text": " wir",
-			"startMs": 68769,
-			"endMs": 68839,
-			"timestampMs": 68804,
+			"startMs": 70309,
+			"endMs": 70379,
+			"timestampMs": 70344,
 			"confidence": 1
 		},
 		{
 			"text": " noch",
-			"startMs": 68862,
-			"endMs": 68978,
-			"timestampMs": 68920,
+			"startMs": 70402,
+			"endMs": 70518,
+			"timestampMs": 70460,
 			"confidence": 1
 		},
 		{
 			"text": " nicht.",
-			"startMs": 69025,
-			"endMs": 69402,
-			"timestampMs": 69222,
+			"startMs": 70565,
+			"endMs": 70942,
+			"timestampMs": 70762,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 69602,
-			"endMs": 69730,
-			"timestampMs": 69666,
+			"startMs": 71142,
+			"endMs": 71270,
+			"timestampMs": 71206,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 69753,
-			"endMs": 69869,
-			"timestampMs": 69811,
+			"startMs": 71293,
+			"endMs": 71409,
+			"timestampMs": 71351,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 69904,
-			"endMs": 70287,
-			"timestampMs": 70096,
+			"startMs": 71444,
+			"endMs": 71827,
+			"timestampMs": 71636,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 70322,
-			"endMs": 70403,
-			"timestampMs": 70363,
+			"startMs": 71862,
+			"endMs": 71943,
+			"timestampMs": 71903,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 70438,
-			"endMs": 70740,
-			"timestampMs": 70589,
+			"startMs": 71978,
+			"endMs": 72280,
+			"timestampMs": 72129,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 70775,
-			"endMs": 70995,
-			"timestampMs": 70885,
+			"startMs": 72315,
+			"endMs": 72535,
+			"timestampMs": 72425,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 71030,
-			"endMs": 72522,
-			"timestampMs": 71802,
+			"startMs": 72570,
+			"endMs": 74062,
+			"timestampMs": 73342,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-13T14:27:47.875Z",
+	"generatedAt": "2026-12-13T14:35:48.054Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1501,5 +1501,5 @@
 		"seed": 20261104,
 		"characters": 1405
 	},
-	"measuredLufsBeforeMaster": -13.92
+	"measuredLufsBeforeMaster": -13.91
 }

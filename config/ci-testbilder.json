@@ -43,29 +43,29 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertGenZDemoroute",
+   "comp": "FrankfurtErklaertGenZBehoerdenbilanz",
    "frames": [
     0,
     900
    ]
   },
   {
-   "comp": "FrankfurtErklaertGenZDemoroute-Cover"
-  },
-  {
-   "comp": "FrankfurtErklaertGenZBehoerdenbilanz",
-   "frames": [
-    0,
-    600,
-    1067,
-    1342
-   ]
-  },
-  {
    "comp": "FrankfurtErklaertGenZBehoerdenbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZBehoerdenbilanz-OverlayCheck",
+   "comp": "FrankfurtErklaertGenZBundesbilanz",
+   "frames": [
+    0,
+    700,
+    1200,
+    1700
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-OverlayCheck",
    "frames": [
     0
    ]
@@ -1461,6 +1461,61 @@
   },
   {
    "comp": "FrankfurtErklaertGenZBehoerdenbilanz-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2266
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZBundesbilanz-Infografik",
    "frames": [
     0
    ]
