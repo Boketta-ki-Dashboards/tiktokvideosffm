@@ -163,4 +163,15 @@ Katalog-Ziel-Lautheit (× Szenenfaktor).
 
 - **Lauf #162** (`aktion: video`, `stimme: vorhanden`, 0 Credits): erfolgreich – 75,541 s = 2.266 Frames, 25,67 MB, −14,5 LUFS, Technikbericht
   BESTANDEN, Audio-QA ohne Fehler (15 Akzente ≙ 13,9 je 70 s), `blackdetect` ohne Befund. Ersetzt durch Lauf #163 wegen der Frankfurt-Säulen (D).
-- **Lauf #163**: Ergebnis wird nach dem Lauf ergänzt (Stand dieser Datei im Artefakt: vor dem Render; maßgeblich ist die Fassung im Repository).
+- **Lauf #163** (`aktion: video`, `stimme: vorhanden`, 0 ElevenLabs-Credits), nur diese Komposition, kostenloser Standard-Runner `ubuntu-24.04`,
+  Artefakt-Aufbewahrung 7 Tage (bis 20.12.2026): **erfolgreich** – https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/49129938392
+- MP4 `FrankfurtRedNews_GenZ_Bundesweite_Protestbilanz_12Dezember_Veroeffentlichung_13Dez2026.mp4`: 1080 × 1920 (9:16), 30 fps konstant, H.264 High,
+  yuv420p, BT.709, AAC 48 kHz 189 kbit/s, Faststart · **75,541 s = 2.266 Frames** (Grenze Sonderausgabe 80 s; Information 70,00 s = 2.100 Frames,
+  Begrüßung 1,14 s, Abo-Aufruf + Nachlauf ≈ 4,4 s) · 25,56 MB · −14,5 LUFS, LRA 1,9 LU · Technikbericht **BESTANDEN**.
+- Audio-QA (Artefakt): **keine Fehler, keine Hinweise** – 26 Effekte, davon 15 Akzente ≙ 13,9 je 70 s, Abstand zur Stimme ≥ 16,6 dB, Effekte
+  −37,2 LUFS, kein Clipping. **True Peak −1,1 dBTP liegt 0,4 dB über der Exportnorm (−1,5 dBTP)**; die Spitzen stammen aus der Sprecherspur, das
+  Mastering der Pipeline wurde wie bei #30–#32 bewusst nicht geändert (würde alle Folgen betreffen).
+- `blackdetect` (0,3 s, pix_th 0,08): keine dunklen Abschnitte. Kontaktbögen aus dem fertigen MP4 (24 + 6 Zeitpunkte), Titelbild, Infografik,
+  Prüfbögen und 9 Szenenbilder angesehen: Texte lesbar, Kopfzeile unter der Suchleiste, Quellenzeile unter den Untertiteln, keine Überdeckung.
+- Letzte Nachkontrolle der Quellen ca. 16:30 Uhr (Presseportal Polizei Frankfurt, hessenschau, t-online): unverändert.
+- Eine menschliche Hörkontrolle des fertigen Videos hat nicht stattgefunden (nur Whisper-Gegenprobe und Pegelmessung).

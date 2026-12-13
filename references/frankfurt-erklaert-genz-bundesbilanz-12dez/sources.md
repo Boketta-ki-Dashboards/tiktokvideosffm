@@ -184,6 +184,9 @@ Quellenzeile und Städte-Infografik lesen dieselbe Datei.
   - Presseportal Polizei Köln (nr/12415): Meldungen vom 12.12. (17:13, 16:43, 13:10 Uhr) ohne Bezug zu den Versammlungen; keine vom 13.12.
   - Polizeidirektion Leipzig: keine neuere Medieninformation als Nr. 443|26 auf der Übersichtsseite.
   - Ergebnis: keine Änderung an Zahlen, Ton oder Bild; Render ohne neue Vertonung (`stimme: vorhanden`).
+- **Letzte Nachkontrolle ca. 16:30 Uhr MEZ** (während Render #162/#163): Presseportal Polizei Frankfurt weiter nur Nr. 1535 vom 13.12. ohne Bezug;
+  hessenschau unverändert („Veröffentlicht am 12.12.26 um 17:35 Uhr“, Messe etwa 60 laut Polizei, Gallusanlage rund 400 ohne Urheber, Teilnehmende
+  stießen von der Messe hinzu); t-online unverändert („Aktualisiert am 13.12.2026 - 10:01 Uhr“, etwa 350 bzw. rund 60 laut Polizei).
 
 ## Bewusst NICHT verwendet
 
