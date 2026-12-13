@@ -1,0 +1,44 @@
+{
+	"videoId": "frankfurt-erklaert-genz-bundesbilanz-12dez",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#32). „Ewa“ automatisch „Eywa“; Begrüßung und Abo-Aufruf aus dem Cache. #33 Bundesbilanz (Veröffentlichung So 13.12.2026): ≈ 70 s reine Informationszeit nach der Begrüßung (verlängerte Sonderausgabe, edition) + Intro + Follow-Outro. „Gen Z regelt“ nur am Satzanfang (#12/#16/#19). Alle Zahlen mit Urheber; Frankfurt ohne Zuordnung (hessenschau ↔ t-online widersprechen sich)."
+	},
+	"sampleText": "Ewa, Frankfurt! {Gen Z regelt|Dschen Zett regelt} hatte gestern bundesweit zu Protesten aufgerufen. In Nürnberg waren es laut Polizei rund {750|siebenhundertfünfzig}, in Augsburg gut {100|hundert}. Welche Zahl wohin gehört, berichten hessenschau und {t-online|T-Online} unterschiedlich. Nach vereinzelten Böllerwürfen kesselte die Polizei sie ein. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "a1", "text": "{Gen Z regelt|Dschen Zett regelt} hatte gestern bundesweit zu Protesten aufgerufen.", "pauseAfterMs": 60},
+		{"id": "a2", "text": "Wie viele kamen wirklich?", "pauseAfterMs": 140},
+		{"id": "b1", "text": "Die Zahlen kommen meist von der Polizei – und unterscheiden sich enorm.", "pauseAfterMs": 140},
+		{"id": "c1", "text": "In Leipzig erwartete die Polizei rund {2.500|zweitausendfünfhundert}.", "pauseAfterMs": 60},
+		{"id": "c2", "text": "Gestartet ist der Zug mit {2.300|zweitausenddreihundert}.", "pauseAfterMs": 80},
+		{"id": "c3", "text": "Laut Polizei friedlich – vereinzelt aber mit Pyrotechnik und Vermummung.", "pauseAfterMs": 60},
+		{"id": "c4", "text": "Ermittlungsverfahren wurden eingeleitet.", "pauseAfterMs": 140},
+		{"id": "d1", "text": "In Hamburg waren {2.000|zweitausend} angemeldet.", "pauseAfterMs": 60},
+		{"id": "d2", "text": "Laut Polizei kamen {1.300|tausenddreihundert}.", "pauseAfterMs": 80},
+		{"id": "d3", "text": "Nach dem Ende weigerten sich laut dpa gut hundert, teils vermummt, die Straße freizugeben.", "pauseAfterMs": 60},
+		{"id": "d4", "text": "Nach vereinzelten Böllerwürfen kesselte die Polizei sie ein.", "pauseAfterMs": 100},
+		{"id": "d5", "text": "Die rund {25.000|fünfundzwanzigtausend} bei der Demo gegen rechts zählen nicht dazu.", "pauseAfterMs": 140},
+		{"id": "e1", "text": "In Nürnberg waren es laut Polizei rund {750|siebenhundertfünfzig}, in München rund {500|fünfhundert}, in Augsburg gut {100|hundert}.", "pauseAfterMs": 80},
+		{"id": "e2", "text": "In Stuttgart rund {400|vierhundert}, in Erfurt rund {100|hundert}.", "pauseAfterMs": 80},
+		{"id": "e3", "text": "Für Köln und Dresden fanden wir keine belegte Zahl.", "pauseAfterMs": 140},
+		{"id": "f1", "text": "In Frankfurt waren {500|fünfhundert} und {300|dreihundert} erwartet.", "pauseAfterMs": 60},
+		{"id": "f2", "text": "Berichtet werden etwa {60|sechzig} bei der einen und mehrere hundert bei der anderen Demo.", "pauseAfterMs": 60},
+		{"id": "f3", "text": "Welche Zahl wohin gehört, berichten hessenschau und {t-online|T-Online} unterschiedlich.", "pauseAfterMs": 60},
+		{"id": "f4", "text": "Laut hessenschau wechselten einige die Demo – zusammenzählen geht nicht.", "pauseAfterMs": 140},
+		{"id": "g1", "text": "Eine belastbare bundesweite Gesamtzahl gibt es bislang nicht.", "pauseAfterMs": 60},
+		{"id": "g2", "text": "Eine Polizeimeldung aus Frankfurt zu den Demos fanden wir noch nicht.", "pauseAfterMs": 200},
+		{"id": "cta", "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}
