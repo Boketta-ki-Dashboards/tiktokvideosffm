@@ -828,7 +828,7 @@ export const FrankfurtScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 	const hs = interpolate(frame, [atHs, atHs + 12], [0, 1], {...clamp, easing: EASE_OUT});
 	const to = interpolate(frame, [atTo, atTo + 12], [0, 1], {...clamp, easing: EASE_OUT});
 	const wech = interpolate(frame, [atWech, atWech + 16], [0, 1], {...clamp, easing: EASE_IN_OUT});
-	const H = 300;
+	const H = 260;
 	const bottom = 900;
 	const vers = FRANKFURT.versammlungen;
 	const x1 = 100;

@@ -103,7 +103,8 @@ Exportname: `FrankfurtRedNews_GenZ_Bundesweite_Protestbilanz_12Dezember_Veroeffe
   unter den Untertiteln, `subtitleFit`.
 - Visuelle Kontrolle: 51 Standbilder mit echten Adam-Zeiten (alle 45 Frames) + gezielte Nachrenderings; korrigiert u. a. Prozent-Plakette über den
   Zahlen, Legende über München, hohe Säulen über dem Titel BAYERN, Frankfurt-Szene zu dunkel, Chip „ERMITTLUNGSVERFAHREN“ zu breit, Titelbild-Säulen
-  zu hoch, Doppelbelichtung beim Übergang Titelbild → Datum, Köln-Wahrzeichen über der Beschriftung, Infografik mit Leerfläche. Prüfbögen
+  zu hoch, Doppelbelichtung beim Übergang Titelbild → Datum, Köln-Wahrzeichen über der Beschriftung, Infografik mit Leerfläche; nach Lauf #162 (Kontaktbogen aus dem fertigen MP4)
+  Frankfurt-Säulen 300 → 260 px (gleiche Skala), weil die „500“ nur ≈ 8 px unter der Unterzeile stand. Prüfbögen
   (Cover-Vorschau, Overlay-, Quellen-Check) in allen Ansichten lesbar.
 
 ## E – Audio Engine V1 (Cue-Plan)
@@ -160,4 +161,6 @@ Katalog-Ziel-Lautheit (× Szenenfaktor).
 
 ## G – Render und Prüfung des fertigen Videos
 
-- Wird nach dem Render-Lauf ergänzt (Stand dieser Datei im Artefakt: vor dem Render; maßgeblich ist die Fassung im Repository).
+- **Lauf #162** (`aktion: video`, `stimme: vorhanden`, 0 Credits): erfolgreich – 75,541 s = 2.266 Frames, 25,67 MB, −14,5 LUFS, Technikbericht
+  BESTANDEN, Audio-QA ohne Fehler (15 Akzente ≙ 13,9 je 70 s), `blackdetect` ohne Befund. Ersetzt durch Lauf #163 wegen der Frankfurt-Säulen (D).
+- **Lauf #163**: Ergebnis wird nach dem Lauf ergänzt (Stand dieser Datei im Artefakt: vor dem Render; maßgeblich ist die Fassung im Repository).
