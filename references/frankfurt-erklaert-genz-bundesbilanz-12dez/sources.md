@@ -3,7 +3,7 @@
 FrankfurtRedNews · Format B „Frankfurt erklärt in 60 Sekunden“ · Komposition `FrankfurtErklaertGenZBundesbilanz`
 Versammlungen: **Samstag, 12.12.2026** · Produktion und Veröffentlichung: **Sonntag, 13.12.2026**
 
-**Recherchestand: 13.12.2026, 15:20 Uhr.** Nachkontrolle Köln und Polizei Frankfurt ca. 16:10 Uhr: keine Änderung der Zahlen
+**Recherchestand: 13.12.2026, 15:20 Uhr (MEZ).** Nachkontrolle Köln und Polizei Frankfurt ca. 15:35 Uhr, zweite Nachkontrolle vor dem Render ca. 16:05 Uhr (Abschnitt F): keine Änderung der Zahlen
 (Polizei Frankfurt weiter ohne Meldung zu den Versammlungen, Polizei Köln ohne Meldung). Vor dem finalen Render wird das Presseportal der Polizei
 Frankfurt erneut geprüft (Abschnitt F).
 
@@ -124,12 +124,12 @@ Quellenzeile und Städte-Infografik lesen dieselbe Datei.
 
 - Polizei Köln, POL-K: 261210-4-K, 10.12.2026, 14:41 Uhr: https://www.presseportal.de/blaulicht/pm/12415/6407808 – „Drei Privatpersonen haben
   Aufzüge durch das Kölner Stadtgebiet angemeldet“ (Verkehrshinweis).
-- antenne.nrw, 12.12.2026 (ohne Uhrzeit), abgerufen 13.12.2026 ca. 16:05 Uhr, HTTP 200:
+- antenne.nrw, 12.12.2026 (ohne Uhrzeit), abgerufen 13.12.2026 ca. 15:35 Uhr, HTTP 200:
   https://antenne.nrw/blaulicht/gen-z-regelt-in-koeln-zwei-demos-sorgen-fuer-verkehrschaos-und-kurze-rangeleien/ – zwei Demos, angemeldet 200
   (Deutz) und 500 (Abenddemo) ohne genannten Urheber; Start in Deutz mit „mehreren hundert Teilnehmenden“ (eigene Formulierung, ohne Urheber);
   „verlief in weiten Teilen friedlich, auch wenn es am Ende zu kurzen Spannungen mit der Polizei kam“; „Festnahmen gab es laut einem
   Polizeisprecher nach ersten Angaben aber nicht.“ Der Artikel beruft sich auf express.de (nicht abgerufen).
-- Presseportal Polizei Köln am 13.12.2026, ca. 16:05 Uhr: keine Meldung zu den Versammlungen vom 12.12.
+- Presseportal Polizei Köln am 13.12.2026, ca. 15:35 Uhr und ca. 16:05 Uhr: keine Meldung zu den Versammlungen vom 12.12.
 - Verwendung: **keine belegte Zahl** (Ton „Für Köln und Dresden fanden wir keine belegte Zahl.“). Die Anmeldezahlen stehen nur in einem
   Medienbericht ohne Urheber, „mehrere hundert“ ist keine Zahl.
 
@@ -168,7 +168,7 @@ Quellenzeile und Städte-Infografik lesen dieselbe Datei.
 
 ### E4 Polizeipräsidium Frankfurt – Presseportal
 
-- URL: https://www.presseportal.de/blaulicht/nr/4970 – Abruf 13.12.2026, 15:18 Uhr und ca. 16:05 Uhr.
+- URL: https://www.presseportal.de/blaulicht/nr/4970 – Abruf 13.12.2026, 15:18 Uhr, ca. 15:35 Uhr und ca. 16:05 Uhr.
 - Neueste Meldung: POL-F 261213-1535 (13.12., 09:51 Uhr, Fechenheim/Bahnhofsviertel, ohne Bezug). Am 12.12. nur Nr. 1532–1534 ohne Bezug.
   Einzige Meldung zu den Versammlungen: Verkehrshinweis POL-F 261211-1526 vom 11.12.2026.
 - Verwendung: „Eine Polizeimeldung aus Frankfurt zu den Demos fanden wir noch nicht.“ (Ton, g2) und „FRANKFURT: POLIZEIMELDUNG STEHT NOCH AUS“.
@@ -177,6 +177,13 @@ Quellenzeile und Städte-Infografik lesen dieselbe Datei.
 
 - Vor dem Render-Auftrag wird das Presseportal der Polizei Frankfurt erneut geprüft. Liegt eine Meldung zu den Versammlungen vor, werden Satz g2
   und die Frankfurt-Szene angepasst und neu vertont (neue Sätze kosten Credits).
+- **Durchgeführt 13.12.2026, ca. 16:05 Uhr MEZ** (alle Seiten HTTP 200, Listen neueste zuerst):
+  - Presseportal Polizei Frankfurt (nr/4970): neueste Meldung weiter POL-F 261213-1535 (09:51 Uhr, ohne Bezug); am 12.12. nur Nr. 1532–1534 ohne
+    Bezug. Keine Meldung zu den Versammlungen → g2 bleibt gültig.
+  - Presseportal Polizei Hamburg (nr/6337): neueste Meldung 11.12.2026, 13:24 Uhr (Verkehrshinweis) – keine Bilanz zum 12.12.
+  - Presseportal Polizei Köln (nr/12415): Meldungen vom 12.12. (17:13, 16:43, 13:10 Uhr) ohne Bezug zu den Versammlungen; keine vom 13.12.
+  - Polizeidirektion Leipzig: keine neuere Medieninformation als Nr. 443|26 auf der Übersichtsseite.
+  - Ergebnis: keine Änderung an Zahlen, Ton oder Bild; Render ohne neue Vertonung (`stimme: vorhanden`).
 
 ## Bewusst NICHT verwendet
 

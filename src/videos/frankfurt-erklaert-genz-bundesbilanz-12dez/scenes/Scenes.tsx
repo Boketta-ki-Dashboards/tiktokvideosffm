@@ -455,7 +455,6 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 				</>
 			) : null}
 			<Sfx name="whoosh" variant="short" at={morphAt + 6} />
-			<Sfx name="news" variant="page" at={atViele + 4} />
 			<Sfx name="news" variant="headline" at={atViele} volume={0.8} />
 		</AbsoluteFill>
 	);
@@ -771,7 +770,6 @@ export const SuedenScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<Illu top={358} left={LAYOUT.left} text="WAHRZEICHEN: ILLUSTRATION" opacity={Math.min(1, southOn + furtherOn)} />
 			<Sfx name="map" variant="zoom" at={14} />
 			<Sfx name="data" variant="number" at={at750 + 2} volume={0.8} />
-			<Sfx name="map" variant="marker" at={atStu + 4} volume={0.8} />
 			<Sfx name="data" variant="click" at={atKoe + 2} volume={0.7} />
 		</AbsoluteFill>
 	);
