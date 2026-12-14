@@ -2,7 +2,7 @@
 
 Komposition `FrankfurtErklaertGenZRueckgang` · Produktion und Veröffentlichung **Mo 14.12.2026** · **Recherchestand 14.12.2026, 09:20 Uhr (MEZ)**
 (Hauptrecherche vor 08:45 Uhr, Nachkontrolle 09:15–09:20 Uhr, `sources.md`) · Kanal FrankfurtRedNews (@frankfurtrednews), Profilbild/Logo unverändert
-(`BRAND.logoFile`), keine Folgennummer im Bild oder Ton.
+(`BRAND.logoFile`). Keine Folgennummer in Titel, Titelbild/Thumbnail oder Ton; das kleine Serien-Badge oben rechts zeigt wie bei #30–#33 „#34“.
 
 Exportname: `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026.mp4` (+ `_THUMBNAIL.png`, `_COVER_VORSCHAU.png`, `_OVERLAY_PRUEFUNG.png`,
 `_QUELLEN_PRUEFUNG.png`, 12 × `_SZENE_*.png`, Übersichts-Infografik `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Uebersicht_14Dez2026.png`, `_AUDIO_QA.md`,
@@ -155,5 +155,16 @@ Atmo `atmo.city` unter Einstieg (0,75) und Wetter → Fazit (0,55). **21 `<Sfx>`
 
 ## G – Render und Prüfung des fertigen Videos
 
-Siehe Abschlussbericht im Chat bzw. Lauf-Zusammenfassung des Workflows „Video produzieren (ElevenLabs Adam)“ (Auftrag Nr. 167, `aktion: video`,
-`stimme: vorhanden`, 0 ElevenLabs-Credits, nur diese Komposition, Standard-Runner `ubuntu-24.04`, Artefakt-Aufbewahrung 7 Tage).
+- **Lauf Nr. 167** (Workflow „Video produzieren (ElevenLabs Adam)“, `aktion: video`, `stimme: vorhanden`, **0 ElevenLabs-Credits**), nur diese Komposition,
+  kostenloser Standard-Runner `ubuntu-24.04`, Artefakt-Aufbewahrung 7 Tage (bis 21.12.2026): **erfolgreich** –
+  https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/49246542972
+- MP4 `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026.mp4`: 1080 × 1920 (9:16), 30 fps konstant, H.264 High, yuv420p, BT.709,
+  AAC 48 kHz 189 kbit/s · **82,048 s = 2.461 Frames** (Grenze lange Sonderausgabe 86 s; Information 76,00 s = 2.280 Frames, Begrüßung 1,64 s,
+  Abo-Aufruf 2,92 s + Nachlauf) · 33,79 MB (32,2 MiB) · Technikbericht: **alle Prüfungen bestanden**.
+- Audio-QA (Artefakt): **keine Fehler, keine Hinweise** – 23 Effekte, 17 Akzente ≙ 14,5 je 70 s, kleinster Abstand zur Stimme 15,7 dB, Mix −14,5 LUFS,
+  **True Peak −1,6 dBTP** (Exportnorm −1,5 dBTP eingehalten), kein Clipping.
+- `blackdetect` (0,3 s, pix_th 0,08): keine dunklen Abschnitte. Kontaktbogen aus dem fertigen MP4 (24 Zeitpunkte), Titelbild, Infografik, Prüfbögen und
+  12 Szenenbilder angesehen: Texte lesbar, Kopfzeile unter der Suchleiste, Quellenzeile unter den Untertiteln. Beim Kamerawechsel zwischen den
+  Frankfurter Tagen steht die Plattform für < 1 s ohne Karte (bewegte Kamera), dann erscheinen die Karten am Wort.
+- Nachkontrolle ca. 09:50 Uhr (Presseportal Polizei Frankfurt): weiterhin keine Bilanz der Versammlungen vom 12.12. (neueste Meldung Nr. 1535).
+- Eine menschliche Hörkontrolle des fertigen Videos hat nicht stattgefunden (nur Whisper-Gegenprobe und Pegelmessung).
