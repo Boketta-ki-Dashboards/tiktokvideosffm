@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! {Gen Z regelt|Dschen Zett regelt} hatte gestern bundesweit zu Protesten aufgerufen. In Nürnberg waren es laut Polizei rund {750|siebenhundertfünfzig}, in Augsburg gut {100|hundert}. Welche Zahl wohin gehört, berichten hessenschau und {t-online|T-Online} unterschiedlich. Nach vereinzelten Böllerwürfen kesselte die Polizei sie ein. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
-	"sampleFrom": "frankfurt-erklaert-genz-bundesbilanz-12dez",
+	"text": "{Ewa|Eywa}, {Bras|Brahs} und Schwestern! Am {20. November|zwanzigsten November} kamen zur Weseler Werft laut Innenministerium nur rund {30|dreißig}. Gewaltforscher Andreas Zick sagte im November: Die Ausschreitungen haben der Bewegung enorm geschadet. Jugendforscherin Nina Kolleck sah eine zerstrittene Organisationsstruktur. An der Gallusanlage laut hessenschau rund {400|vierhundert}. Die Innenbehörde verweist auf konkrete Anhaltspunkte für Störungen.",
+	"sampleFrom": "frankfurt-erklaert-genz-rueckgang-14dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 372,
-	"cacheKey": "7d90b624943e4728aed9",
-	"durationSeconds": 20.28
+	"characters": 416,
+	"cacheKey": "39cd62b4557afb4eaf0e",
+	"durationSeconds": 24.696
 }
