@@ -31,6 +31,13 @@ export const FORMAT = {
 	 */
 	editionMaxSeconds: 80,
 	editionInfoMaxSeconds: 73.5,
+	/**
+	 * Lange Sonderausgabe (nur mit ausdrücklichem Auftrag des Kanalbetreibers je Folge, `sonderausgabeLang` in config/videos.json; erstmals #34
+	 * „Gen Z regelt – warum kommen immer weniger?“, 14.12.2026: ≈ 75 s reine Informationszeit nach der Begrüßung, zulässig 70–80 s, + Intro +
+	 * Abo-Aufruf): Informationsteil bis 80 s ab Frame 0, gesamt bis 86 s; Episode setzt `edition: 'lang'`. Alle anderen Folgen unverändert.
+	 */
+	longEditionMaxSeconds: 86,
+	longEditionInfoMaxSeconds: 80,
 } as const;
 
 /** Akzentfarben des Formats (konsistent über alle Folgen). */

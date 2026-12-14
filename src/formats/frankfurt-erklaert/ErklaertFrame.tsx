@@ -75,9 +75,10 @@ export type ErklaertEpisode = {
 	maxSeconds?: number;
 	/**
 	 * Verlängerte Sonderausgabe (`sonderausgabe` in config/videos.json): Timeline-Obergrenze FORMAT.editionMaxSeconds (80 s) statt 75 s.
+	 * `'lang'` (`sonderausgabeLang`, ab #34): FORMAT.longEditionMaxSeconds (86 s).
 	 * Erstmals #25 (Info 70 s nach der Begrüßung + Intro + Kommentarfrage/Abo-Aufruf). Fertige Folgen ohne Feld bleiben unverändert.
 	 */
-	edition?: boolean;
+	edition?: boolean | 'lang';
 	/**
 	 * Quellenzeile UNTER den Untertiteln (dauerhaft ab #12 für alle NEUEN Folgen): kurze Quellen-Labels, die jeweils mit dem genannten
 	 * Sprechersegment wechseln (`from` = Segment-ID). Szenen zeichnen dann KEINE eigene `SourceBar` mehr. Fertige Folgen ohne Feld bleiben unverändert.

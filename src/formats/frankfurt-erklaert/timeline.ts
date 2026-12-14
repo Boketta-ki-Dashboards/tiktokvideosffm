@@ -34,10 +34,14 @@ export const erklaertTimelineFor = (
 	manifest: VoiceoverManifest,
 	fps: number,
 	maxSeconds: number = FORMAT.maxSeconds,
-	/** Nur verlängerte Sonderausgaben, die es ausdrücklich setzen (ab #25): Obergrenze `FORMAT.editionMaxSeconds` statt 75 s – fertige Folgen unverändert. */
-	edition = false,
+	/**
+	 * Nur verlängerte Sonderausgaben, die es ausdrücklich setzen (ab #25): Obergrenze `FORMAT.editionMaxSeconds` statt 75 s; `'lang'` (lange
+	 * Sonderausgabe, ab #34) `FORMAT.longEditionMaxSeconds` – fertige Folgen unverändert.
+	 */
+	edition: boolean | 'lang' = false,
 ) => {
-	const max = Math.min(maxSeconds, edition ? FORMAT.editionMaxSeconds : FORMAT.specialMaxSeconds);
+	const cap = edition === 'lang' ? FORMAT.longEditionMaxSeconds : edition ? FORMAT.editionMaxSeconds : FORMAT.specialMaxSeconds;
+	const max = Math.min(maxSeconds, cap);
 	return enforceMaxFrames(
 		buildTimeline({scenes, manifest, fps, tailMs: script.tailMs, maxDurationMs: Math.min(script.maxDurationMs ?? max * 1000, max * 1000)}),
 		manifest,
