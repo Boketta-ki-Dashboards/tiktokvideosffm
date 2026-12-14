@@ -174,12 +174,17 @@ Atmo `atmo.city` unter Einstieg (0,75) und Wetter → Fazit (0,55). **21 `<Sfx>`
 - **Fehler in Lauf #167:** Der erste Satz lautete „Ewa, Bras und Schwestern!“ (aus dem Vorschlag im Auftrag übernommen). Die feste Begrüßung jeder
   FrankfurtRedNews-Folge ist aber **„Ewa, Frankfurt!“** (sichtbar, Untertitel) bzw. **„Eywa, Frankfurt!“** (gesprochen) – unabhängig vom Thema.
 - **Korrektur nur der Begrüßung:** `script.json` hook1 → `Ewa, Frankfurt!`; die bereits bezahlte und Whisper-geprüfte Adam-Aufnahme „Eywa, Frankfurt!“
-  (Cache-Schlüssel `f50850868202c0738f23`, speed 1.2, seed 20261104 – dieselbe wie #29–#33) in den Cache dieser Folge kopiert, Spur offline neu gebaut:
+  (Cache-Schlüssel `f50850868202c0738f23`, speed 1.2, seed 20261104, **SHA-256 220af927…** – dieselbe Datei wie #06–#31) in den Cache dieser Folge kopiert, Spur offline neu gebaut:
   **0 ElevenLabs-Credits**, alle anderen 22 Sätze byte-gleich. Informationsteil unverändert **76,00 s** (Szenen, Untertitel und Effekte hängen an den
-  Satz-Zeitstempeln und rücken um 0,5 s nach vorn), Sprecherspur 80,06 s, längste Pause 381 ms. Begrüßung genau einmal, Untertitel „Ewa,“ „Frankfurt!“.
+  Satz-Zeitstempeln und rücken nach vorn), Sprecherspur 79,92 s, Begrüßung 0,12–1,00 s, längste Pause 342 ms. Begrüßung genau einmal, Untertitel „Ewa,“ „Frankfurt!“.
   Alle Bilder, Animationen, Inhalte, Quellen, Musik, Effekte und Outro unverändert. Hörprobe-Text (`sampleText`) ebenfalls auf die feste Begrüßung.
 - **Dauerhaft:** `config/brand-intro.json` (einzige Quelle: `displayText`/`subtitleText` „Ewa, Frankfurt!“, `spokenText` „Eywa, Frankfurt!“, Adam
   `pNInz6obpgDQGcFmaJgB`, Profil `kurzformat-60` = speed 1.2, verbotene Alternativen, eingefrorene Ausnahmen), gespiegelt als `BRAND_INTRO` in
   `src/theme/brand.ts`; Prüfung `scripts/lib/brand-intro.mjs` + `scripts/voice/check-intro.mjs` im Workflow vor der Vertonung und vor dem Render;
   Test `tests/brand-intro.test.ts` (alle 41 Kompositionen, Fehlbeispiele, keine Nachbeschleunigung); Regel in CLAUDE.md.
-- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 168, `stimme: vorhanden`).
+- **Render Nr. 168 ersetzt (Whisper-Gegenprobe):** Zunächst war die Begrüßung aus dem Cache von #33 kopiert. Unter demselben Cache-Schlüssel liegt dort
+  aber eine in #32 neu erzeugte Aufnahme (SHA-256 f93768a3…), die Whisper (small und medium) als **„Eva Frankfurt“** hört. Die seit #06 verwendete
+  geprüfte Aufnahme (220af927…) hört Whisper als **„Ey, war Frankfurt!“**. Deshalb diese Datei eingesetzt (0 Credits) und den SHA-256 als Referenz
+  in `config/brand-intro.json` festgelegt; `check-intro.mjs` lehnt seither jede neue Folge mit abweichender Begrüßungsaufnahme ab (#02–#04, #32, #33
+  als fertige Videos unter `ausnahmen.andereAufnahme` eingefroren).
+- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 169, `stimme: vorhanden`).

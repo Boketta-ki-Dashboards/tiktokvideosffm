@@ -85,3 +85,19 @@ test('Workflow prüft die Begrüßung vor der Vertonung und vor dem Render', () 
 	assert.ok(vor > 0 && vor < tts, 'vor der bezahlten Vertonung');
 	assert.ok(voll > 0 && voll < render, 'vor dem Render');
 });
+
+test('Referenzaufnahme per SHA-256 festgelegt; #34 nutzt sie, abweichende Fassungen nur bei eingefrorenen Folgen', async () => {
+	const {createHash} = await import('node:crypto');
+	const sha = (p: string) => createHash('sha256').update(readFileSync(new URL(p, import.meta.url))).digest('hex');
+	assert.match(intro.referenzAufnahme.sha256, /^[0-9a-f]{64}$/);
+	assert.equal(sha(`../${intro.referenzAufnahme.vorlage}`), intro.referenzAufnahme.sha256, 'Vorlage = geprüfte Aufnahme');
+	assert.equal(
+		sha(`../voice-cache/elevenlabs/frankfurt-erklaert-genz-rueckgang-14dez/${intro.referenzAufnahme.cacheKey}.mp3`),
+		intro.referenzAufnahme.sha256,
+		'#34: geprüfte Aufnahme („Ey, war Frankfurt!“), nicht die #32/#33-Fassung',
+	);
+	assert.ok(!intro.ausnahmen.andereAufnahme.includes('FrankfurtErklaertGenZRueckgang'));
+	for (const c of intro.ausnahmen.andereAufnahme) assert.ok(videos[c], `${c} existiert`);
+	const bad = checkBrandIntro({comp: 'Neu', videoId: 'frankfurt-erklaert-genz-bundesbilanz-12dez'});
+	assert.ok(bad.errors.some((e: string) => /nicht die geprüfte Referenz/.test(e)), 'neue Folge mit abweichender Aufnahme wird abgelehnt');
+});

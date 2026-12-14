@@ -5,9 +5,9 @@ export interface BrandIntro {
 	subtitleText: string;
 	spokenText: string;
 	voice: {name: string; voiceId: string; profile: string; speed: number};
-	referenzAufnahme: {cacheKey: string};
+	referenzAufnahme: {cacheKey: string; sha256?: string; vorlage?: string};
 	verboteneBegruessungen: string[];
-	ausnahmen: {ohneBegruessung: string[]; altesTempo: string[]};
+	ausnahmen: {ohneBegruessung: string[]; altesTempo: string[]; andereAufnahme?: string[]};
 }
 export function loadBrandIntro(): BrandIntro;
 export function loadVoiceConfig(): Record<string, unknown>;

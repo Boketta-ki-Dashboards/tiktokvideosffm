@@ -3,6 +3,7 @@
  * Geschrieben/angezeigt/Untertitel: „Ewa, Frankfurt!“ · gesprochen (ElevenLabs Adam): „Eywa, Frankfurt!“ · genau einmal ·
  * Adam mit speed 1.2, einmal als ElevenLabs-Parameter gesetzt. Genutzt von scripts/voice/check-intro.mjs und tests/brand-intro.test.ts.
  */
+import {createHash} from 'node:crypto';
 import {existsSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {applyAussprache, ausspracheFor, voiceSettingsFor} from './aussprache.mjs';
@@ -95,7 +96,14 @@ export const checkBrandIntro = ({comp, videoId, intro = loadBrandIntro(), voiceC
 			const c = JSON.parse(readFileSync(cacheJson, 'utf8'));
 			if (c.text !== intro.spokenText) errors.push(`Aufnahme der Begrüßung spricht „${c.text}“ ≠ „${intro.spokenText}“.`);
 			if (c.voiceSettings?.speed !== intro.voice.speed) errors.push(`Aufnahme der Begrüßung: speed ${c.voiceSettings?.speed}.`);
-			if (h.hash === intro.referenzAufnahme?.cacheKey) infos.push(`Aufnahme: geprüfte Referenz ${h.hash} (wiederverwendet)`);
+			const mp3 = cacheJson.replace(/\.json$/, '.mp3');
+			const ref = intro.referenzAufnahme ?? {};
+			if (h.hash === ref.cacheKey && ref.sha256 && existsSync(mp3)) {
+				const sha = createHash('sha256').update(readFileSync(mp3)).digest('hex');
+				if (sha === ref.sha256) infos.push(`Aufnahme: geprüfte Referenz ${h.hash} (SHA-256 ${sha.slice(0, 8)}, wiederverwendet)`);
+				else if ((intro.ausnahmen?.andereAufnahme ?? []).includes(comp)) infos.push(`Aufnahme: ältere Fassung ${sha.slice(0, 8)} (fertiges Video, eingefroren)`);
+				else errors.push(`Aufnahme der Begrüßung ist nicht die geprüfte Referenz (SHA-256 ${sha.slice(0, 8)} ≠ ${ref.sha256.slice(0, 8)}) – Datei aus ${ref.vorlage} kopieren.`);
+			}
 		}
 	}
 	if ((man.captions ?? []).some((w) => /Eywa/.test(w.text))) errors.push('Untertitel zeigen „Eywa“ – sichtbar muss „Ewa“ stehen.');
