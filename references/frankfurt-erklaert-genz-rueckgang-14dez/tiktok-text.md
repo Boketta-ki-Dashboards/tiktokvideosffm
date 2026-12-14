@@ -3,7 +3,7 @@
 Hinweis: Das Video wird **nicht automatisch veröffentlicht** – Upload nur manuell durch den Kanalbetreiber. Fassung für **Montag, 14.12.2026**,
 Recherchestand **14.12.2026, 09:20 Uhr** (siehe `sources.md`). Alle Zahlen stammen aus `data/verlauf.ts` (dieselbe Quelle wie Ton und Bild).
 Keine Links, keine Summe, keine Frankfurter Verlaufslinie, genau fünf Hashtags. Zeichen programmgesteuert gezählt (ohne abschließenden Zeilenumbruch):
-Caption **3.890 Unicode-Zeichen (Codepoints) / 3.908 UTF-16-Einheiten**, Titel **56 / 60** (Codepoints / UTF-16).
+Caption **3.881 Unicode-Zeichen (Codepoints) / 3.899 UTF-16-Einheiten**, Titel **56 / 60** (Codepoints / UTF-16).
 Vor dem Upload kurz prüfen, ob die Polizei Frankfurt inzwischen eine Bilanz der Versammlungen vom 12.12. veröffentlicht hat – dann nur die Caption ergänzen.
 
 ## Titel (≤ 90 Zeichen, je zwei Emojis vorn und hinten)
@@ -17,7 +17,7 @@ Vor dem Upload kurz prüfen, ob die Polizei Frankfurt inzwischen eine Bilanz der
 ```
 GEN Z REGELT – WARUM KOMMEN IMMER WENIGER MENSCHEN? 📉
 
-Ewa, Bras und Schwestern! 👋 An Halloween waren die Straßen voll, seitdem sind es bei vielen Gen-Z-Demos deutlich weniger. Was zeigen die Zahlen wirklich – und welche Gründe werden diskutiert?
+Ewa, Frankfurt! 👋 An Halloween waren die Straßen voll, seitdem sind es bei vielen Gen-Z-Demos deutlich weniger. Was zeigen die Zahlen wirklich – und welche Gründe werden diskutiert?
 
 🕒 Recherchestand: Montag, 14.12.2026, 09:20 Uhr.
 

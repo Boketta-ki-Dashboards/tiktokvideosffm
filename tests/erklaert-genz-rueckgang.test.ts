@@ -146,7 +146,8 @@ test('Sprechertext: Adam kurzformat-60 (1,20 einmal), Ewa→Eywa, Pausen ≤ 400
 	assert.equal(script.voice?.profile, 'kurzformat-60');
 	assert.equal(voiceSettingsFor(voice, script).speed, 1.2);
 	assert.equal(voice.voice_settings?.speed ?? voice.settings?.speed ?? 1.16, 1.16, 'config/voice.json unverändert (Profil setzt 1,20)');
-	assert.equal(seg('hook1'), 'Ewa, Bras und Schwestern!');
+	assert.equal(seg('hook1'), 'Ewa, Frankfurt!', 'feste Begrüßung (config/brand-intro.json, Korrektur 14.12.)');
+	assert.doesNotMatch(all, /Bras und Schwestern/);
 	assert.match(applyAussprache(seg('hook1'), ausspracheFor(voice, script.videoId)), /^\{Ewa\|Eywa\}/);
 	assert.doesNotMatch(all, /Eywa|Gen Z|Gen-Z/);
 	assert.match(segText('cta'), /\{FrankfurtRedNews\|Frankfurt Rett News\}/);
@@ -187,8 +188,9 @@ test('Audio Engine V1: #34 nicht Legacy, sensibel, dezente Akzente, keine Alarm-
 test('FrankfurtRedNews, Prüfbögen, Szenenbilder, Export-Namen, Titelbild nach COVER_ZONE, Quellenzeile', () => {
 	assert.match(scenesSrc, /BrandLogo/);
 	assert.ok(handleWithAt('news').includes('frankfurtrednews'));
-	assert.equal(cfg.outputName, 'FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026');
-	assert.equal(cfg.thumbnailName, `${cfg.outputName}_THUMBNAIL`);
+	// Lauf #168 (Korrektur der Begrüßung): Video mit „_Final“, Titelbild/Prüfbögen behalten ihren Namen.
+	assert.equal(cfg.outputName, 'FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final');
+	assert.equal(cfg.thumbnailName, 'FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_THUMBNAIL');
 	assert.equal(cfg.infografikName, 'FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Uebersicht_14Dez2026');
 	assert.equal(cfg.szenenbilder.length, 12);
 	for (const n of cfg.szenenbilder) assert.match(overlay, new RegExp(`name: '${n}'`), `Szenenbild ${n}`);

@@ -15,9 +15,9 @@
 		},
 		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#33) – Tempo wird nur einmal bei ElevenLabs gesetzt, keine Nachbearbeitung. „Ewa“ automatisch „Eywa“. #34 Teilnehmerrückgang (Veröffentlichung Mo 14.12.2026): ≈ 75 s reine Informationszeit nach der Begrüßung (lange Sonderausgabe) + Intro + Follow-Outro. Alle Zahlen mit Urheber; Forscheraussagen nur aus abrufbaren ZDF-Beiträgen."
 	},
-	"sampleText": "Ewa, {Bras|Brahs} und Schwestern! Am {20. November|zwanzigsten November} kamen zur Weseler Werft laut Innenministerium nur rund {30|dreißig}. Gewaltforscher Andreas Zick sagte im November: Die Ausschreitungen haben der Bewegung enorm geschadet. Jugendforscherin Nina Kolleck sah eine zerstrittene Organisationsstruktur. An der Gallusanlage laut hessenschau rund {400|vierhundert}. Die Innenbehörde verweist auf konkrete Anhaltspunkte für Störungen.",
+	"sampleText": "Ewa, Frankfurt! Am {20. November|zwanzigsten November} kamen zur Weseler Werft laut Innenministerium nur rund {30|dreißig}. Gewaltforscher Andreas Zick sagte im November: Die Ausschreitungen haben der Bewegung enorm geschadet. Jugendforscherin Nina Kolleck sah eine zerstrittene Organisationsstruktur. An der Gallusanlage laut hessenschau rund {400|vierhundert}. Die Innenbehörde verweist auf konkrete Anhaltspunkte für Störungen.",
 	"segments": [
-		{"id": "hook1", "text": "Ewa, {Bras|Brahs} und Schwestern!", "pauseAfterMs": 110},
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 110},
 		{"id": "a1", "text": "An Halloween waren in Frankfurt laut Polizei rund {8.000|achttausend} auf der Straße.", "pauseAfterMs": 40},
 		{"id": "a2", "text": "Seitdem kommen deutlich weniger – aber warum?", "pauseAfterMs": 90},
 		{"id": "b1", "text": "Am {20. November|zwanzigsten November} kamen zur Weseler Werft laut Innenministerium rund {30|dreißig}.", "pauseAfterMs": 40},

@@ -197,6 +197,12 @@ jobs:
         # Probesatz: „sampleText“ aus dem Skript des gewählten Videos, sonst der Standardsatz aus config/voice.json
         run: node scripts/voice/elevenlabs-tts.mjs --sample --sample-from "${{ steps.job.outputs.video_id }}" $FORCE
 
+      # FRANKFURTREDNEWS BRAND INTRO LOCK (config/brand-intro.json): „Ewa, Frankfurt!“ sichtbar, „Eywa, Frankfurt!“ gesprochen, genau
+      # einmal, Adam speed 1.2 – VOR der bezahlten Vertonung, damit keine Credits für eine falsche Begrüßung anfallen.
+      - name: Feste Begrüßung prüfen (vor der Vertonung)
+        if: steps.job.outputs.aktion != 'hoerprobe'
+        run: node scripts/voice/check-intro.mjs --comp "${{ steps.job.outputs.video }}" --vor-vertonung
+
       - name: Sprecherspur mit Adam erzeugen bzw. wiederverwenden
         if: steps.job.outputs.aktion != 'hoerprobe' && steps.job.outputs.stimme != 'vorhanden'
         env:
@@ -269,6 +275,10 @@ jobs:
       - name: Soundbibliothek prüfen (Audio Engine V1)
         if: steps.job.outputs.aktion == 'video'
         run: node scripts/audio/verify-sfx.mjs
+
+      - name: Feste Begrüßung prüfen (Skript, Untertitel, Aufnahme – vor dem Render)
+        if: steps.job.outputs.aktion == 'video'
+        run: node scripts/voice/check-intro.mjs --comp "${{ steps.job.outputs.video }}"
 
       - name: Video rendern (H.264, 1080×1920, 30 fps)
         if: steps.job.outputs.aktion == 'video'

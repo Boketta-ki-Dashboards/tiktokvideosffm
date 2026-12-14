@@ -47,7 +47,7 @@ Format-B-Folgen heißen `FrankfurtErklaert…` (Prüfbögen, Workflow-Optionen, 
 
 | Segment | Text (Anzeige) | Start (s) |
 |---|---|---:|
-| hook1 | Ewa, Bras und Schwestern! | 0,12 |
+| hook1 | Ewa, Frankfurt! (gesprochen „Eywa, Frankfurt!“, feste Begrüßung) | 0,12 |
 | a1 | An Halloween waren in Frankfurt laut Polizei rund 8.000 auf der Straße. | 1,79 |
 | a2 | Seitdem kommen deutlich weniger – aber warum? | 5,33 |
 | b1 | Am 20. November kamen zur Weseler Werft laut Innenministerium rund 30. | 7,68 |
@@ -71,13 +71,13 @@ Format-B-Folgen heißen `FrankfurtErklaert…` (Prüfbögen, Workflow-Optionen, 
 | h3 | Was glaubt ihr: Woran liegt es? | 75,68 |
 | cta | Für mehr Nachrichten aus Frankfurt folgt FrankfurtRedNews! | 77,64–80,56 |
 
-- **Informationszeit nach der Begrüßung: 76,00 s = 2.280 Frames** (Ende „Ewa, Bras und Schwestern!“ 1,64 s → Beginn Abo-Aufruf 77,64 s). Auftrag:
+- **Informationszeit nach der Begrüßung: 76,00 s = 2.280 Frames** (Ende „Ewa, Frankfurt!“ 1,142 s → Beginn Abo-Aufruf 77,142 s; erste Fassung mit falscher Begrüßung: 1,64 s → 77,64 s). Auftrag:
   ideal 75 s, zulässig 70–80 s. Reine Sprechzeit nach zwei Kürzungsrunden 74,67 s – für exakt 75,0 s wären Satzpausen von ≈ 15 ms nötig gewesen
   (abgehackt); mit natürlichen 40/90-ms-Pausen ergibt sich 76,00 s. Stimme **nicht** beschleunigt.
 - Abschnitte (bis zum nächsten Abschnitt, inkl. Pausen): Einstieg 6,04 s · Frankfurt 16,08 s · Leipzig/München 12,57 s · Gewaltbilder 8,72 s ·
   Organisation/Themen 13,62 s · Sicherheit 7,08 s · Wetter 3,39 s · Einordnung + Frage 8,50 s = 76,00 s (Vorgabe 6/17/12/6/9/7/5/13 s – Organisation
   länger, weil Streit und Themenbreite zwei Belege brauchen; die Schlussfrage steht im Informationsteil).
-- Begrüßung 1,64 s · Abo-Aufruf 2,92 s + Nachlauf 1,5 s · Sprecherspur 80,56 s · Timeline ≈ 82 s (neue Stufe „lange Sonderausgabe“, Grenze 86 s).
+- Begrüßung 1,14 s · Abo-Aufruf 2,92 s + Nachlauf 1,5 s · Sprecherspur 80,06 s (erste Fassung 80,56 s) · Timeline ≈ 82 s (neue Stufe „lange Sonderausgabe“, Grenze 86 s).
 - Pausenprüfung (`check-pauses`, −40 dB): längste Pause 381 ms (Grenze 400 ms).
 
 ## C – Stimme (ElevenLabs Adam)
@@ -88,7 +88,7 @@ Format-B-Folgen heißen `FrankfurtErklaert…` (Prüfbögen, Workflow-Optionen, 
 - Läufe: **Hörprobe #164** (Begriffe: „Bras“, „Weseler Werft“, „Gallusanlage“, „Andreas Zick“, „Nina Kolleck“, „hessenschau“, Zahlen) ·
   **Stimme #165** (`nur-stimme`) · **Stimme #166** (nur die sieben gekürzten Sätze) · Pausen danach offline aus dem Cache (0 Credits).
   Abgerechnet wurden nur neu erzeugte Sätze; genaue Credits im ElevenLabs-Konto.
-- Aussprache: `{Bras|Brahs}`, `{FrankfurtRedNews|Frankfurt Rett News}`, Zahlen ausgeschrieben, „Ewa“ → „Eywa“ (automatisch).
+- Aussprache: `{FrankfurtRedNews|Frankfurt Rett News}`, Zahlen ausgeschrieben, „Ewa“ → „Eywa“ (automatisch).
 - **Whisper-Gegenprobe** (whisper.cpp medium): Gesamtspur nahezu wortgleich; zwei Gesamtspur-Aussetzer („1300 im Dezember“, fehlender f1-Anfang)
   im Einzelausschnitt geprüft: c1 „2.300 im Dezember“ und f1 vollständig richtig gesprochen. „Ewa“ wird wie in früheren Folgen teils als „Eva“
   transkribiert (bekannt). Eine menschliche Hörkontrolle hat nicht stattgefunden.
@@ -168,3 +168,18 @@ Atmo `atmo.city` unter Einstieg (0,75) und Wetter → Fazit (0,55). **21 `<Sfx>`
   Frankfurter Tagen steht die Plattform für < 1 s ohne Karte (bewegte Kamera), dann erscheinen die Karten am Wort.
 - Nachkontrolle ca. 09:50 Uhr (Presseportal Polizei Frankfurt): weiterhin keine Bilanz der Versammlungen vom 12.12. (neueste Meldung Nr. 1535).
 - Eine menschliche Hörkontrolle des fertigen Videos hat nicht stattgefunden (nur Whisper-Gegenprobe und Pegelmessung).
+
+## H – Korrektur der Begrüßung (Kanalbetreiber, 14.12.2026) und Brand Intro Lock
+
+- **Fehler in Lauf #167:** Der erste Satz lautete „Ewa, Bras und Schwestern!“ (aus dem Vorschlag im Auftrag übernommen). Die feste Begrüßung jeder
+  FrankfurtRedNews-Folge ist aber **„Ewa, Frankfurt!“** (sichtbar, Untertitel) bzw. **„Eywa, Frankfurt!“** (gesprochen) – unabhängig vom Thema.
+- **Korrektur nur der Begrüßung:** `script.json` hook1 → `Ewa, Frankfurt!`; die bereits bezahlte und Whisper-geprüfte Adam-Aufnahme „Eywa, Frankfurt!“
+  (Cache-Schlüssel `f50850868202c0738f23`, speed 1.2, seed 20261104 – dieselbe wie #29–#33) in den Cache dieser Folge kopiert, Spur offline neu gebaut:
+  **0 ElevenLabs-Credits**, alle anderen 22 Sätze byte-gleich. Informationsteil unverändert **76,00 s** (Szenen, Untertitel und Effekte hängen an den
+  Satz-Zeitstempeln und rücken um 0,5 s nach vorn), Sprecherspur 80,06 s, längste Pause 381 ms. Begrüßung genau einmal, Untertitel „Ewa,“ „Frankfurt!“.
+  Alle Bilder, Animationen, Inhalte, Quellen, Musik, Effekte und Outro unverändert. Hörprobe-Text (`sampleText`) ebenfalls auf die feste Begrüßung.
+- **Dauerhaft:** `config/brand-intro.json` (einzige Quelle: `displayText`/`subtitleText` „Ewa, Frankfurt!“, `spokenText` „Eywa, Frankfurt!“, Adam
+  `pNInz6obpgDQGcFmaJgB`, Profil `kurzformat-60` = speed 1.2, verbotene Alternativen, eingefrorene Ausnahmen), gespiegelt als `BRAND_INTRO` in
+  `src/theme/brand.ts`; Prüfung `scripts/lib/brand-intro.mjs` + `scripts/voice/check-intro.mjs` im Workflow vor der Vertonung und vor dem Render;
+  Test `tests/brand-intro.test.ts` (alle 41 Kompositionen, Fehlbeispiele, keine Nachbeschleunigung); Regel in CLAUDE.md.
+- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 168, `stimme: vorhanden`).

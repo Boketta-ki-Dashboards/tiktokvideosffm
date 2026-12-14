@@ -1,0 +1,25 @@
+{
+	"$comment": "FRANKFURTREDNEWS BRAND INTRO LOCK (Kanalbetreiber, 14.12.2026) – EINZIGE Quelle für die feste Begrüßung. Jede FrankfurtRedNews-KI-Video-Episode beginnt mit dieser Begrüßung, unabhängig von Thema, Ort und Datum. Geschrieben/angezeigt/Untertitel: displayText; gesprochen von ElevenLabs Adam: spokenText (Lautschrift, beabsichtigt – kein Rechtschreibfehler). Schlägt ein Auftrag eine andere Begrüßung vor (z. B. „Ewa, Bras und Schwestern“, „Hallo Frankfurt“, „Ewa Deutschland“), hat diese Regel Vorrang; ändern nur auf ausdrückliche Anweisung des Kanalbetreibers zur Markenidentität. Geprüft von scripts/voice/check-intro.mjs (Workflow vor Vertonung und vor Render) und tests/brand-intro.test.ts.",
+	"locked": true,
+	"segmentId": "hook1",
+	"displayText": "Ewa, Frankfurt!",
+	"subtitleText": "Ewa, Frankfurt!",
+	"spokenText": "Eywa, Frankfurt!",
+	"voice": {
+		"name": "Adam",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"profile": "kurzformat-60",
+		"speed": 1.2,
+		"$comment": "Tempo wird genau EINMAL als ElevenLabs-Parameter gesetzt (config/voice-regeln.json → profiles.kurzformat-60). Keine Nachbeschleunigung der Audiodatei (kein atempo/playbackRate) → nie 1,44×."
+	},
+	"referenzAufnahme": {
+		"cacheKey": "f50850868202c0738f23",
+		"$comment": "Bezahlte, Whisper-geprüfte Aufnahme „Eywa, Frankfurt!“ (Adam, speed 1.2, seed 20261104) – liegt in voice-cache/elevenlabs/<video>/<cacheKey>.mp3|json. Für eine neue Folge VOR der Vertonung in deren Cache-Ordner kopieren (0 Credits)."
+	},
+	"verboteneBegruessungen": ["Bras und Schwestern", "Hallo Frankfurt", "Hey Frankfurt", "Ewa Deutschland", "Ewa Leute", "Ewa, Deutschland", "Ewa, Leute", "Eywa"],
+	"ausnahmen": {
+		"$comment": "Fertige Videos, die NICHT verändert werden: ohne Begrüßung (Format A) bzw. vor dem Kurzformat-Tempo 1.20 vertont (gesprochen „Ewa“, speed 1.16, byte-gleiche Spur aus dem Cache).",
+		"ohneBegruessung": ["FrankfurtHeadlines", "FrankfurtShops", "FrankfurtNextDemo", "FrankfurtWorldwide", "FrankfurtNov20Forecast", "FrankfurtNov20ForecastPremium"],
+		"altesTempo": ["FrankfurtErklaertDemoFilmen", "FrankfurtErklaert76Fragen", "FrankfurtPoliceRights"]
+	}
+}

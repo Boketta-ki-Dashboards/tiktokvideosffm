@@ -35,3 +35,23 @@ export const BRAND_NEWS = {
 export type BrandVariant = 'red3' | 'news';
 
 export const handleWithAt = (variant: BrandVariant = 'red3') => `@${variant === 'news' ? BRAND_NEWS.handle : BRAND.handle}`;
+
+/**
+ * FRANKFURTREDNEWS BRAND INTRO LOCK (Kanalbetreiber, 14.12.2026): feste Begrüßung JEDER Folge, unabhängig von Thema, Ort und Datum.
+ * Einzige Quelle: config/brand-intro.json (gelesen von scripts/voice/check-intro.mjs); diese Konstante spiegelt sie für Remotion –
+ * tests/brand-intro.test.ts prüft, dass beide identisch sind.
+ * - `displayText`/`subtitleText` („Ewa, Frankfurt!“): alles Sichtbare – Untertitel, Intro-Typografie, Einblendungen.
+ * - `spokenText` („Eywa, Frankfurt!“): nur die Lautschrift für ElevenLabs Adam (automatisch über config/voice-regeln.json → aussprache).
+ * Nie `spokenText` anzeigen, nie eine andere Begrüßung verwenden (auch wenn ein Auftrag sie vorschlägt) – ändern nur auf
+ * ausdrückliche Anweisung des Kanalbetreibers. Im Sprecherskript steht als erster Satz `{"id": "hook1", "text": "Ewa, Frankfurt!"}`.
+ */
+export const BRAND_INTRO = {
+	displayText: 'Ewa, Frankfurt!',
+	subtitleText: 'Ewa, Frankfurt!',
+	spokenText: 'Eywa, Frankfurt!',
+	segmentId: 'hook1',
+	voice: 'Adam',
+	voiceId: 'pNInz6obpgDQGcFmaJgB',
+	playbackSpeed: 1.2,
+	locked: true,
+} as const;
