@@ -191,4 +191,6 @@ Atmo `atmo.city` unter Einstieg (0,75) und Wetter → Fazit (0,55). **21 `<Sfx>`
   normalisiert. Der Zahl-Akzent `impact.statistic` auf „8.000“ lag dadurch exakt auf Adams lautester Stelle → Mix-True-Peak −0,1 dBTP (Fehler).
   Korrektur nur dieses einen Effekts: 3 Frames nach dem Wortanfang, Lautstärke 0,8. Lokale Audio-QA danach ohne Fehler (True Peak −1,1 dBTP,
   15,5 Akzente je 70 s, kleinster Abstand zur Stimme 15 dB).
-- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 170, `stimme: vorhanden`).
+- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 170, `stimme: vorhanden`): 81,41 s = 1080 × 1920, 30 fps, 33,7 MB, −14,5 LUFS, True Peak −1,1 dBTP, keine schwarzen
+  Abschnitte, Technikbericht bestanden, Audio-QA ohne Fehler; beide Begrüßungsprüfungen im Workflow grün; Whisper (medium) am fertigen MP4:
+  „Ey, war Frankfurt! An Halloween waren in Frankfurt laut Polizei rund 8000 …“. Eine menschliche Hörkontrolle hat nicht stattgefunden.
