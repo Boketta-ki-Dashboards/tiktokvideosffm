@@ -10,7 +10,7 @@
  * - Ursachen: DOKUMENTIERT · FACHLICHE EINSCHÄTZUNG · MÖGLICHER EINFLUSS – keine Rangfolge, keine Anteile.
  */
 
-export const STAND = 'Recherchestand 14.12.2026, 10:30 Uhr';
+export const STAND = 'Recherchestand 14.12.2026, 09:20 Uhr';
 export const STAND_KURZ = 'Stand 14.12.2026';
 
 export type Art = 'erwartet' | 'angemeldet' | 'gemeldet' | 'spitze';
@@ -43,7 +43,7 @@ export const FRANKFURT: Protesttag[] = [
 				name: 'Gen-Z-Demo',
 				ort: 'Innenstadt',
 				zuordnung: 'Gen Z regelt (bundesweiter Aktionstag)',
-				gemeldet: {wert: 8000, art: 'gemeldet', urheber: 'Polizei (laut hessenschau)', zeit: 'am Nachmittag', ca: true},
+				gemeldet: {wert: 8000, art: 'gemeldet', urheber: 'Polizei · via hessenschau', zeit: 'am Nachmittag', ca: true},
 				hinweis: 'Ausschreitungen auf der Zeil erst NACH der Demo',
 			},
 		],
@@ -83,7 +83,7 @@ export const FRANKFURT: Protesttag[] = [
 				ort: 'Messe/Festhalle',
 				zuordnung: 'Aufruf u. a. Gen Z regelt (laut hessenschau)',
 				vorab: {wert: 500, art: 'erwartet', urheber: 'Ordnungsamt', ca: true},
-				gemeldet: {wert: 60, art: 'gemeldet', urheber: 'Polizei (laut hessenschau)', ca: true},
+				gemeldet: {wert: 60, art: 'gemeldet', urheber: 'Polizei · via hessenschau', ca: true},
 				hinweis: 'Demozug setzte sich nicht in Bewegung',
 				strittig: true,
 			},
@@ -136,6 +136,13 @@ export const URSACHEN: Ursache[] = [
 	{id: 'polizei', titel: 'SICHERHEITSMASSNAHMEN', kategorie: 'MÖGLICHER EINFLUSS', kern: 'Kritik ⇄ Begründung', quelle: 'taz 13.12. (Hamburg)'},
 	{id: 'regen', titel: 'DAUERREGEN', kategorie: 'DOKUMENTIERT', kern: '20.11.: „Dauerregen“', quelle: 'hessenschau 21.11.'},
 ];
+
+/**
+ * Themen der Initiative laut ihrer Website, Abschnitt „Was wir fordern“ (sechs Themen, Stand 19.11.2026 – Beleg:
+ * references/frankfurt-erklaert-20nov-bundesweit/sources.md, Abschnitt 8). Im Video gleich groß, ohne Rangfolge, als Beispiel für
+ * Zicks „große Themenbreite“ – keine Bewertung der Forderungen.
+ */
+export const THEMEN = ['SCHULEN, SUCHTHILFE, THERAPIE', 'BEZAHLBARES LEBEN', 'NEIN ZUR WEHRPFLICHT', 'GERECHTE LASTEN-VERTEILUNG', 'GRUNDRECHTE / ÜBERWACHUNG', 'KLIMASCHUTZ'] as const;
 
 export const ZITATE = {
 	zickSchaden: {text: 'Die Ausschreitungen haben der Bewegung enorm geschadet.', wer: 'Andreas Zick · Gewaltforscher, Uni Bielefeld', quelle: 'ZDFheute, 20.11.2026'},

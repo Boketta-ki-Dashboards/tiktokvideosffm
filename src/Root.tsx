@@ -399,6 +399,21 @@ import {
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {
+	calculateErklaertRueckgangMetadata,
+	erklaertRueckgangDefaultProps,
+	erklaertRueckgangSchema,
+	FrankfurtErklaertGenZRueckgang,
+} from './videos/frankfurt-erklaert-genz-rueckgang-14dez/FrankfurtErklaertGenZRueckgang';
+import {FrankfurtErklaertGenZRueckgangCover, FrankfurtErklaertGenZRueckgangInfografik} from './videos/frankfurt-erklaert-genz-rueckgang-14dez/FrankfurtErklaertGenZRueckgangCover';
+import {FrankfurtErklaertGenZRueckgangCoverVorschau} from './videos/frankfurt-erklaert-genz-rueckgang-14dez/FrankfurtErklaertGenZRueckgangCoverVorschau';
+import {
+	FrankfurtErklaertGenZRueckgangOverlayCheck,
+	FrankfurtErklaertGenZRueckgangSourceCheck,
+	FrankfurtErklaertGenZRueckgangSzenenbilder,
+	RUECKGANG_SOURCE_CHECK_SIZE,
+	SZENENBILDER as RUECKGANG_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-rueckgang-14dez/FrankfurtErklaertGenZRueckgangOverlayCheck';
+import {
 	calculateErklaertBundesbilanzMetadata,
 	erklaertBundesbilanzDefaultProps,
 	erklaertBundesbilanzSchema,
@@ -449,6 +464,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #34 – Gen Z regelt: warum kommen immer weniger Menschen? (Veröffentlichung 14.12.2026), FrankfurtRedNews; lange Sonderausgabe ≤ 86 s (Information 76 s nach der Begrüßung), Audio Engine V1 (sensibel) */}
+				<Composition
+					id="FrankfurtErklaertGenZRueckgang"
+					component={FrankfurtErklaertGenZRueckgang}
+					durationInFrames={2500}
+					fps={VIDEO.fps}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					schema={erklaertRueckgangSchema}
+					defaultProps={erklaertRueckgangDefaultProps}
+					calculateMetadata={calculateErklaertRueckgangMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZRueckgang-Cover" component={FrankfurtErklaertGenZRueckgangCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZRueckgang-CoverVorschau" component={FrankfurtErklaertGenZRueckgangCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZRueckgang-OverlayCheck" component={FrankfurtErklaertGenZRueckgangOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZRueckgang-QuellenCheck" component={FrankfurtErklaertGenZRueckgangSourceCheck} width={RUECKGANG_SOURCE_CHECK_SIZE.width} height={RUECKGANG_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZRueckgang-Szenenbilder" component={FrankfurtErklaertGenZRueckgangSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={RUECKGANG_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZRueckgang-Infografik" component={FrankfurtErklaertGenZRueckgangInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #33 – Gen Z regelt: so lief der Protesttag bundesweit wirklich ab (Veröffentlichung 13.12.2026), FrankfurtRedNews; verlängerte Sonderausgabe ≤ 80 s (Information 70 s nach der Begrüßung), Audio Engine V1 (sensibel) */}
 				<Composition
 					id="FrankfurtErklaertGenZBundesbilanz"

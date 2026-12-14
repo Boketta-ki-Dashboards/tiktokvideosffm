@@ -12,6 +12,7 @@ export const COVER = {
 	kicker: 'GEN Z REGELT',
 	big: ['WARUM KOMMEN', 'IMMER WENIGER?'],
 	datum: 'HALLOWEEN → 20.11. → 12.12.',
+	quelle: {top: 'MÖGLICHE GRÜNDE IM CHECK', sub: 'Gewaltbilder · Streit · Themen · Polizei · Regen'},
 	thumb: `ZAHLEN MIT QUELLE · URSACHEN NICHT ABSCHLIESSEND GEKLÄRT · ${STAND_KURZ.toUpperCase()}`,
 } as const;
 

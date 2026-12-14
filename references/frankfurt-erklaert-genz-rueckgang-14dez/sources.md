@@ -2,7 +2,10 @@
 
 FrankfurtRedNews · Format B „Frankfurt erklärt in 60 Sekunden“ · Komposition `FrankfurtErklaertGenZRueckgang` · Veröffentlichung Mo 14.12.2026
 
-**Recherchestand: 14.12.2026, 10:30 Uhr (MEZ).** Alle Zahlen im Video stammen aus
+**Recherchestand: 14.12.2026, 09:20 Uhr (MEZ)** – Hauptrecherche 14.12. vor 08:45 Uhr, Nachkontrolle 09:15–09:20 Uhr: Presseportal
+Polizeipräsidium Frankfurt erneut abgerufen (neueste Meldung Nr. 1535 vom 13.12., 09:51 Uhr, „Fechenheim / Bahnhofsviertel: Widerstände gegen polizeiliche
+Maßnahmen“ – kein Bezug zu den Versammlungen; keine Bilanz der Versammlungen vom 12.12.). Eine frühere Fassung dieser Datei nannte irrtümlich „10:30 Uhr“
+(eine Uhrzeit nach dem tatsächlichen Abruf) – korrigiert, bevor das Video gerendert wurde. Alle Zahlen im Video stammen aus
 `src/videos/frankfurt-erklaert-genz-rueckgang-14dez/data/verlauf.ts`; Ton, Szenen, Titelbild und Infografik lesen nur diese Datei.
 
 ## Redaktionelle Leitlinien dieser Folge
@@ -99,6 +102,12 @@ Eigene Rechnung: (7.000 − 2.300) / 7.000 = 67,1 % → „rund zwei Drittel wen
 - hessenschau 21.11. (B2): „Grund dürften Dauerregen und Streit unter den Organisatoren gewesen sein.“ → g1 „… nennt die hessenschau auch Dauerregen als
   wahrscheinlichen Grund“.
 - Termine/nachlassende Mobilisierung: **MÖGLICHER EINFLUSS, nicht belegt** – im Video nur als offene Frage im Bild (kein Ton).
+
+### D5 Themenbreite – Beispiel im Bild (FACHLICHE EINSCHÄTZUNG Zick + Website der Initiative)
+- Die sechs Themenflächen im Bild (Schulen/Suchthilfe/Therapie · bezahlbares Leben · Nein zur Wehrpflicht · gerechte Lastenverteilung · Grundrechte/Überwachung ·
+  Klimaschutz) stammen aus dem Abschnitt „Was wir fordern“ der Website der Initiative (Stand 19.11.2026; Beleg mit Wortlaut in
+  `references/frankfurt-erklaert-20nov-bundesweit/sources.md`, Abschnitt 8). Gleich groß, ohne Rangfolge, keine Bewertung der Forderungen; im Bild
+  „Sechs Themen laut Website der Initiative (Stand 19.11.)“. Fridays for Future nur als „1 Anliegen“ laut Zick (kein Thema benannt).
 
 ## E. Bewusst NICHT verwendet
 
