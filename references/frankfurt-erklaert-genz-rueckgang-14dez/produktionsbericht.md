@@ -187,4 +187,8 @@ Atmo `atmo.city` unter Einstieg (0,75) und Wetter → Fazit (0,55). **21 `<Sfx>`
   geprüfte Aufnahme (220af927…) hört Whisper als **„Ey, war Frankfurt!“**. Deshalb diese Datei eingesetzt (0 Credits) und den SHA-256 als Referenz
   in `config/brand-intro.json` festgelegt; `check-intro.mjs` lehnt seither jede neue Folge mit abweichender Begrüßungsaufnahme ab (#02–#04, #32, #33
   als fertige Videos unter `ausnahmen.andereAufnahme` eingefroren).
-- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 169, `stimme: vorhanden`).
+- **Render Nr. 169 ersetzt (Audio-QA):** Mit der geprüften Aufnahme rücken alle Sätze um 0,14 s nach vorn, und die Spur wird minimal anders
+  normalisiert. Der Zahl-Akzent `impact.statistic` auf „8.000“ lag dadurch exakt auf Adams lautester Stelle → Mix-True-Peak −0,1 dBTP (Fehler).
+  Korrektur nur dieses einen Effekts: 3 Frames nach dem Wortanfang, Lautstärke 0,8. Lokale Audio-QA danach ohne Fehler (True Peak −1,1 dBTP,
+  15,5 Akzente je 70 s, kleinster Abstand zur Stimme 15 dB).
+- Export jetzt `FrankfurtRedNews_GenZ_Teilnehmerrueckgang_Ursachen_14Dez2026_Final.mp4` (Render Nr. 170, `stimme: vorhanden`).

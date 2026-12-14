@@ -318,7 +318,8 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 				</>
 			) : null}
 			<Sfx name="whoosh.short" at={morphAt + 6} />
-			<Sfx name="impact.statistic" at={at8} />
+			{/* 3 Frames nach dem Wortanfang: nicht auf Adams lautester Stelle („8.000“) – True Peak im Mix */}
+			<Sfx name="impact.statistic" at={at8 + 3} volume={0.8} />
 			<Sfx name="headline.accent" at={atWarum} volume={0.8} />
 		</AbsoluteFill>
 	);
