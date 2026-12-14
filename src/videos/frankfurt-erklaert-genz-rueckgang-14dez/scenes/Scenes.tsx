@@ -540,7 +540,7 @@ export const FrankfurtScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 				<Pill text="MASSIV = GEMELDET" color={Z.ist} size={18} />
 			</In>
 			<Illu text="SYMBOLISCHE DARSTELLUNG · GLEICHE SKALA" top={1226} opacity={interpolate(frame, [0, 10], [0, 1], clamp)} />
-			<Sfx name="whoosh.short" at={b1.from + 8} volume={0.8} />
+			<Sfx name="whoosh.short" at={b1.from + 8} volume={0.55} />
 			<Sfx name="number.reveal" at={at30} />
 			<Sfx name="number.reveal" at={at1000} volume={0.75} />
 			<Sfx name="compare.accent" at={at400} />
@@ -777,7 +777,7 @@ export const BilderScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 				</Panel>
 			</In>
 			<Illu text="SYMBOLISCHE DARSTELLUNG · KEINE ECHTEN BILDER" top={1226} />
-			<Sfx name="paper.move" at={Math.max(2, d1.from)} volume={0.8} />
+			<Sfx name="paper.move" at={Math.max(2, d1.from)} volume={0.55} />
 			<Sfx name="headline.accent" at={atZick + 4} />
 		</AbsoluteFill>
 	);

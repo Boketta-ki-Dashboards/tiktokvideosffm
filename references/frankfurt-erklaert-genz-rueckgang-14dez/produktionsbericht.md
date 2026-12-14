@@ -139,7 +139,9 @@ Atmo `atmo.city` unter Einstieg (0,75) und Wetter → Fazit (0,55). **21 `<Sfx>`
 
 - Nur vorhandene, lizenzgeprüfte Assets (Earshot MIT, Commit 7a7f7c5; Atmo CC0 über Openverse). **Keine neuen Sounds**, keine ElevenLabs-Effekte,
   keine Sirenen, Menschenmengen, Schüsse/Explosionen, kein `impact.deep`.
-- Nach der ersten Audio-QA (16,2 Akzente je 70 s, Richtwert ≤ 16) `map.marker` (München) und der Whoosh der ersten Perspektive entfernt.
+- Nach der ersten Audio-QA (19 Akzente ≙ 16,2 je 70 s, Richtwert ≤ 16) `map.marker` (München) und der Whoosh der ersten Perspektive entfernt sowie
+  zwei Effekte genau an der Akzentschwelle leiser (Whoosh zur Weseler Werft, Papier in der Medienwelt: ×0,8 → ×0,55). **Audio-QA lokal danach: keine
+  Fehler, keine Hinweise** – 23 Effekte, 17 Akzente ≙ 14,5 je 70 s, kleinster Abstand zur Stimme 15,7 dB, Mix −14,5 LUFS, True Peak −1,6 dBTP, kein Clipping.
 - Musikbett `ambient-bed`, Ducking/Mastering der Format-B-Pipeline unverändert.
 
 ## F – Qualitätskontrolle
