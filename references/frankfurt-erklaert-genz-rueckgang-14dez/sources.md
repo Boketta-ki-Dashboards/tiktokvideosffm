@@ -99,8 +99,8 @@ Eigene Rechnung: (7.000 − 2.300) / 7.000 = 67,1 % → „rund zwei Drittel wen
   - Verwendung: f1/f2, im Bild „EINFLUSS AUF TEILNEHMERZAHLEN NICHT GEMESSEN“.
 
 ### D4 Wetter – DOKUMENTIERT (für den 20.11.)
-- hessenschau 21.11. (B2): „Grund dürften Dauerregen und Streit unter den Organisatoren gewesen sein.“ → g1 „… nennt die hessenschau auch Dauerregen als
-  wahrscheinlichen Grund“.
+- hessenschau 21.11. (B2): „Grund dürften Dauerregen und Streit unter den Organisatoren gewesen sein.“ → g1 „Am 20. November spielte laut hessenschau wohl auch
+  Dauerregen mit.“
 - Termine/nachlassende Mobilisierung: **MÖGLICHER EINFLUSS, nicht belegt** – im Video nur als offene Frage im Bild (kein Ton).
 
 ### D5 Themenbreite – Beispiel im Bild (FACHLICHE EINSCHÄTZUNG Zick + Website der Initiative)

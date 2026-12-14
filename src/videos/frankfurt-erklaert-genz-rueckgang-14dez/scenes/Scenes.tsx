@@ -682,7 +682,6 @@ export const StaedteScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 			<Sfx name="map.zoom" at={Math.max(14, c1.from + 10)} />
 			<Sfx name="graph.rise" at={atL[0] - 6} volume={0.8} />
 			<Sfx name="impact.statistic" at={atDrittel + 4} />
-			<Sfx name="map.marker" at={c3.from + 18} volume={0.8} />
 		</AbsoluteFill>
 	);
 };
@@ -979,7 +978,6 @@ export const SicherheitScene: React.FC<SceneProps> = ({cues, durationInFrames}) 
 				<Pill text="WIRKUNG NICHT GEMESSEN" color={Z.offen} size={20} dashed />
 			</In>
 			<Illu text="SYMBOLISCHE DARSTELLUNG" top={1226} />
-			<Sfx name="whoosh.short" at={atLinke} volume={0.7} />
 			<Sfx name="whoosh.short" at={atBehoerde} volume={0.7} />
 		</AbsoluteFill>
 	);
