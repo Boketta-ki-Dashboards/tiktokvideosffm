@@ -399,6 +399,21 @@ import {
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {
+	calculateErklaert20EuroMetadata,
+	erklaert20EuroDefaultProps,
+	erklaert20EuroSchema,
+	FrankfurtErklaert20EuroSchein,
+} from './videos/frankfurt-erklaert-20euro-schein-15dez/FrankfurtErklaert20EuroSchein';
+import {FrankfurtErklaert20EuroScheinCover, FrankfurtErklaert20EuroScheinInfografik} from './videos/frankfurt-erklaert-20euro-schein-15dez/FrankfurtErklaert20EuroScheinCover';
+import {FrankfurtErklaert20EuroScheinCoverVorschau} from './videos/frankfurt-erklaert-20euro-schein-15dez/FrankfurtErklaert20EuroScheinCoverVorschau';
+import {
+	FrankfurtErklaert20EuroScheinOverlayCheck,
+	FrankfurtErklaert20EuroScheinSourceCheck,
+	FrankfurtErklaert20EuroScheinSzenenbilder,
+	SCHEIN_SOURCE_CHECK_SIZE,
+	SZENENBILDER as SCHEIN_SZENENBILDER,
+} from './videos/frankfurt-erklaert-20euro-schein-15dez/FrankfurtErklaert20EuroScheinOverlayCheck';
+import {
 	calculateErklaertRueckgangMetadata,
 	erklaertRueckgangDefaultProps,
 	erklaertRueckgangSchema,
@@ -464,6 +479,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #35 – Frankfurt kommt auf den neuen 20-Euro-Schein! (Veröffentlichung 15.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information ≈ 63,7 s nach der Begrüßung), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaert20EuroSchein"
+					component={FrankfurtErklaert20EuroSchein}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaert20EuroSchema}
+					defaultProps={erklaert20EuroDefaultProps}
+					calculateMetadata={calculateErklaert20EuroMetadata}
+				/>
+				<Still id="FrankfurtErklaert20EuroSchein-Cover" component={FrankfurtErklaert20EuroScheinCover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaert20EuroSchein-CoverVorschau" component={FrankfurtErklaert20EuroScheinCoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaert20EuroSchein-OverlayCheck" component={FrankfurtErklaert20EuroScheinOverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaert20EuroSchein-QuellenCheck" component={FrankfurtErklaert20EuroScheinSourceCheck} width={SCHEIN_SOURCE_CHECK_SIZE.width} height={SCHEIN_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaert20EuroSchein-Szenenbilder" component={FrankfurtErklaert20EuroScheinSzenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={SCHEIN_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaert20EuroSchein-Infografik" component={FrankfurtErklaert20EuroScheinInfografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #34 – Gen Z regelt: warum kommen immer weniger Menschen? (Veröffentlichung 14.12.2026), FrankfurtRedNews; lange Sonderausgabe ≤ 86 s (Information 76 s nach der Begrüßung), Audio Engine V1 (sensibel) */}
 				<Composition
 					id="FrankfurtErklaertGenZRueckgang"

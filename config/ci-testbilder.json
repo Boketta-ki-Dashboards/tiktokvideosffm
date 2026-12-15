@@ -53,19 +53,19 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZRueckgang",
+   "comp": "FrankfurtErklaert20EuroSchein",
    "frames": [
     0,
-    700,
+    600,
     1200,
     1700
    ]
   },
   {
-   "comp": "FrankfurtErklaertGenZRueckgang-Cover"
+   "comp": "FrankfurtErklaert20EuroSchein-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZRueckgang-OverlayCheck",
+   "comp": "FrankfurtErklaert20EuroSchein-OverlayCheck",
    "frames": [
     0
    ]
@@ -1575,6 +1575,63 @@
   },
   {
    "comp": "FrankfurtErklaertGenZRueckgang-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2000
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaert20EuroSchein-Infografik",
    "frames": [
     0
    ]

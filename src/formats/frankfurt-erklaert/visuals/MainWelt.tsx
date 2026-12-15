@@ -22,7 +22,7 @@ import {projectWorld, type WorldCam, worldPolygon, worldToCam} from './Waldstadi
 type V3 = [number, number, number];
 type V2 = [number, number];
 type Poly = {d: string; depth: number; fill: string; stroke?: string; sw?: number; dash?: string};
-type Obj = {depth: number; node: React.ReactNode};
+export type Obj = {depth: number; node: React.ReactNode};
 
 export const MAIN_COLORS = {
 	sky0: '#040716',
@@ -683,6 +683,10 @@ export type MainWeltProps = {
 	skyline?: number;
 	width?: number;
 	height?: number;
+	/** Ab #35 (optional, Standard: nichts ausgeblendet): Hochhäuser aus MAIN_TOWERS ausblenden, z. B. ['ezb'], wenn ein Detailmodell eingesetzt wird. */
+	ausblenden?: readonly string[];
+	/** Ab #35 (optional): zusätzliche tiefensortierte Modelle in denselben Weltkoordinaten (z. B. `ezbModell`); ym = −1 liefert die Spiegelung. */
+	zusatz?: (camera: WorldCam, ym: 1 | -1) => Obj[];
 };
 
 /** Stadtteppich: ferne Lichter der übrigen Stadt (Wohnviertel nördlich der Altstadt, Sachsenhausen, Ostend) – nur Lichtpunkte, stilisiert. */
@@ -750,7 +754,7 @@ const GARLANDS: [V3, V3][] = (() => {
 	return out;
 })();
 
-export const MainWelt: React.FC<MainWeltProps> = ({camera: c, t = 0, lights = 1, markt = 1, reflexe = 1, nebel = 0.55, skyline = 1, width = 1080, height = 1920}) => {
+export const MainWelt: React.FC<MainWeltProps> = ({camera: c, t = 0, lights = 1, markt = 1, reflexe = 1, nebel = 0.55, skyline = 1, width = 1080, height = 1920, ausblenden, zusatz}) => {
 	const D2R = Math.PI / 180;
 	const f = c.f ?? 1000;
 	const horizon = (c.cy ?? 960) - f * Math.tan(c.pitch * D2R);
@@ -793,6 +797,7 @@ export const MainWelt: React.FC<MainWeltProps> = ({camera: c, t = 0, lights = 1,
 	const reflObjs: Obj[] = [];
 	if (skyline > 0.01) {
 		for (const s of MAIN_TOWERS) {
+			if (ausblenden?.includes(s.id)) continue;
 			const o = solidNode(c, s, lights, t);
 			if (o) objs.push({depth: o.depth, node: <g key={`sky-${s.id}`} opacity={skyline}>{o.node}</g>});
 			if (reflexe > 0.01) {
@@ -808,6 +813,10 @@ export const MainWelt: React.FC<MainWeltProps> = ({camera: c, t = 0, lights = 1,
 			const r = solidNode(c, s, lights, t, -1);
 			if (r) reflObjs.push(r);
 		}
+	}
+	if (zusatz) {
+		for (const o of zusatz(c, 1)) objs.push(o);
+		if (reflexe > 0.01) for (const o of zusatz(c, -1)) reflObjs.push(o);
 	}
 	const dom = domTurm(c, lights);
 	if (dom) objs.push(dom);
