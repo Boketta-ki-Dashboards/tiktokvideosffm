@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-20euro-schein-15dez",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-20euro-schein-15dez/voiceover-adam.mp3",
-	"durationMs": 69941,
+	"durationMs": 67963,
 	"segments": [
 		{
 			"id": "hook1",
@@ -68,49 +68,49 @@
 		{
 			"id": "d3",
 			"startMs": 34556,
-			"endMs": 42448,
-			"hash": "4509b709b7605426ac0b"
+			"endMs": 40510,
+			"hash": "aff0d19fe34cd126fb78"
 		},
 		{
 			"id": "e1",
-			"startMs": 42538,
-			"endMs": 47781,
+			"startMs": 40600,
+			"endMs": 45843,
 			"hash": "a9356fcf874d7d75e027"
 		},
 		{
 			"id": "e2",
-			"startMs": 47821,
-			"endMs": 51730,
+			"startMs": 45883,
+			"endMs": 49792,
 			"hash": "4288a5445a3f5733ac70"
 		},
 		{
 			"id": "f1",
-			"startMs": 51820,
-			"endMs": 57214,
+			"startMs": 49882,
+			"endMs": 55276,
 			"hash": "cfadbb8061b68738e9f1"
 		},
 		{
 			"id": "f2",
-			"startMs": 57254,
-			"endMs": 60801,
+			"startMs": 55316,
+			"endMs": 58863,
 			"hash": "98418037bd8efff634f8"
 		},
 		{
 			"id": "f3",
-			"startMs": 60841,
-			"endMs": 63773,
+			"startMs": 58903,
+			"endMs": 61835,
 			"hash": "41c1b949572348ec77fb"
 		},
 		{
 			"id": "g1",
-			"startMs": 63863,
-			"endMs": 66911,
+			"startMs": 61925,
+			"endMs": 64973,
 			"hash": "128e6578c47d33d99ed8"
 		},
 		{
 			"id": "cta",
-			"startMs": 67021,
-			"endMs": 69941,
+			"startMs": 65043,
+			"endMs": 67963,
 			"hash": "f7a67b3208185b801db0"
 		}
 	],
@@ -692,615 +692,587 @@
 		{
 			"text": " Entschieden",
 			"startMs": 34556,
-			"endMs": 35032,
-			"timestampMs": 34794,
+			"endMs": 35067,
+			"timestampMs": 34812,
 			"confidence": 1
 		},
 		{
 			"text": " hat",
-			"startMs": 35078,
-			"endMs": 35183,
-			"timestampMs": 35131,
+			"startMs": 35113,
+			"endMs": 35229,
+			"timestampMs": 35171,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 35206,
-			"endMs": 35322,
-			"timestampMs": 35264,
+			"startMs": 35253,
+			"endMs": 35345,
+			"timestampMs": 35299,
 			"confidence": 1
 		},
 		{
 			"text": " EZB-Rat:",
-			"startMs": 35404,
-			"endMs": 36797,
-			"timestampMs": 36101,
+			"startMs": 35415,
+			"endMs": 36367,
+			"timestampMs": 35891,
 			"confidence": 1
 		},
 		{
 			"text": " für",
-			"startMs": 36937,
-			"endMs": 37088,
-			"timestampMs": 37013,
+			"startMs": 36543,
+			"endMs": 36694,
+			"timestampMs": 36619,
 			"confidence": 1
 		},
 		{
 			"text": " Entwurf",
-			"startMs": 37134,
-			"endMs": 37668,
-			"timestampMs": 37401,
+			"startMs": 36717,
+			"endMs": 37182,
+			"timestampMs": 36950,
 			"confidence": 1
 		},
 		{
-			"text": " H –",
-			"startMs": 37842,
-			"endMs": 38412,
-			"timestampMs": 38127,
+			"text": " H",
+			"startMs": 37414,
+			"endMs": 37832,
+			"timestampMs": 37623,
 			"confidence": 1
 		},
 		{
 			"text": " von",
-			"startMs": 38540,
-			"endMs": 38668,
-			"timestampMs": 38604,
+			"startMs": 38112,
+			"endMs": 38275,
+			"timestampMs": 38194,
 			"confidence": 1
 		},
 		{
 			"text": " einem",
-			"startMs": 38726,
-			"endMs": 38900,
-			"timestampMs": 38813,
+			"startMs": 38333,
+			"endMs": 38518,
+			"timestampMs": 38426,
 			"confidence": 1
 		},
 		{
 			"text": " Atelier",
-			"startMs": 38946,
-			"endMs": 39480,
-			"timestampMs": 39213,
+			"startMs": 38576,
+			"endMs": 39238,
+			"timestampMs": 38907,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 39550,
-			"endMs": 39724,
-			"timestampMs": 39637,
+			"startMs": 39378,
+			"endMs": 39552,
+			"timestampMs": 39465,
 			"confidence": 1
 		},
 		{
-			"text": " Regensburg,",
-			"startMs": 39805,
-			"endMs": 40665,
-			"timestampMs": 40235,
-			"confidence": 1
-		},
-		{
-			"text": " auf",
-			"startMs": 40805,
-			"endMs": 40944,
-			"timestampMs": 40875,
-			"confidence": 1
-		},
-		{
-			"text": " Basis",
-			"startMs": 41014,
-			"endMs": 41385,
-			"timestampMs": 41200,
-			"confidence": 1
-		},
-		{
-			"text": " von",
-			"startMs": 41432,
-			"endMs": 41536,
-			"timestampMs": 41484,
-			"confidence": 1
-		},
-		{
-			"text": " Aquarellen.",
-			"startMs": 41606,
-			"endMs": 42448,
-			"timestampMs": 42198,
+			"text": " Regensburg.",
+			"startMs": 39633,
+			"endMs": 40510,
+			"timestampMs": 40179,
 			"confidence": 1
 		},
 		{
 			"text": " Auf",
-			"startMs": 42538,
-			"endMs": 42654,
-			"timestampMs": 42596,
+			"startMs": 40600,
+			"endMs": 40716,
+			"timestampMs": 40658,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 42689,
-			"endMs": 42770,
-			"timestampMs": 42730,
+			"startMs": 40751,
+			"endMs": 40832,
+			"timestampMs": 40792,
 			"confidence": 1
 		},
 		{
 			"text": " anderen",
-			"startMs": 42828,
-			"endMs": 43177,
-			"timestampMs": 43003,
+			"startMs": 40890,
+			"endMs": 41239,
+			"timestampMs": 41065,
 			"confidence": 1
 		},
 		{
 			"text": " Scheinen:",
-			"startMs": 43211,
-			"endMs": 43734,
-			"timestampMs": 43473,
+			"startMs": 41273,
+			"endMs": 41796,
+			"timestampMs": 41535,
 			"confidence": 1
 		},
 		{
 			"text": " etwa",
-			"startMs": 43909,
-			"endMs": 44141,
-			"timestampMs": 44025,
+			"startMs": 41971,
+			"endMs": 42203,
+			"timestampMs": 42087,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 44176,
-			"endMs": 44257,
-			"timestampMs": 44217,
+			"startMs": 42238,
+			"endMs": 42319,
+			"timestampMs": 42279,
 			"confidence": 1
 		},
 		{
 			"text": " EU-Kommission",
-			"startMs": 44292,
-			"endMs": 45058,
-			"timestampMs": 44675,
+			"startMs": 42354,
+			"endMs": 43120,
+			"timestampMs": 42737,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 45105,
-			"endMs": 45151,
-			"timestampMs": 45128,
+			"startMs": 43167,
+			"endMs": 43213,
+			"timestampMs": 43190,
 			"confidence": 1
 		},
 		{
 			"text": " Brüssel",
-			"startMs": 45209,
-			"endMs": 45546,
-			"timestampMs": 45378,
+			"startMs": 43271,
+			"endMs": 43608,
+			"timestampMs": 43440,
 			"confidence": 1
 		},
 		{
 			"text": " oder",
-			"startMs": 45615,
-			"endMs": 45801,
-			"timestampMs": 45708,
+			"startMs": 43677,
+			"endMs": 43863,
+			"timestampMs": 43770,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 45836,
-			"endMs": 45929,
-			"timestampMs": 45883,
+			"startMs": 43898,
+			"endMs": 43991,
+			"timestampMs": 43945,
 			"confidence": 1
 		},
 		{
 			"text": " EU-Gerichtshof",
-			"startMs": 45975,
-			"endMs": 46823,
-			"timestampMs": 46399,
+			"startMs": 44037,
+			"endMs": 44885,
+			"timestampMs": 44461,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 46881,
-			"endMs": 46927,
-			"timestampMs": 46904,
+			"startMs": 44943,
+			"endMs": 44989,
+			"timestampMs": 44966,
 			"confidence": 1
 		},
 		{
 			"text": " Luxemburg.",
-			"startMs": 46985,
-			"endMs": 47781,
-			"timestampMs": 47508,
+			"startMs": 45047,
+			"endMs": 45843,
+			"timestampMs": 45570,
 			"confidence": 1
 		},
 		{
 			"text": " Größe",
-			"startMs": 47821,
-			"endMs": 48227,
-			"timestampMs": 48024,
+			"startMs": 45883,
+			"endMs": 46289,
+			"timestampMs": 46086,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 48262,
-			"endMs": 48343,
-			"timestampMs": 48303,
+			"startMs": 46324,
+			"endMs": 46405,
+			"timestampMs": 46365,
 			"confidence": 1
 		},
 		{
 			"text": " Hauptfarben",
-			"startMs": 48401,
-			"endMs": 49005,
-			"timestampMs": 48703,
+			"startMs": 46463,
+			"endMs": 47067,
+			"timestampMs": 46765,
 			"confidence": 1
 		},
 		{
 			"text": " sollen",
-			"startMs": 49052,
-			"endMs": 49261,
-			"timestampMs": 49157,
+			"startMs": 47114,
+			"endMs": 47323,
+			"timestampMs": 47219,
 			"confidence": 1
 		},
 		{
 			"text": " gleich",
-			"startMs": 49307,
-			"endMs": 49562,
-			"timestampMs": 49435,
+			"startMs": 47369,
+			"endMs": 47624,
+			"timestampMs": 47497,
 			"confidence": 1
 		},
 		{
 			"text": " bleiben –",
-			"startMs": 49609,
-			"endMs": 50086,
-			"timestampMs": 49848,
+			"startMs": 47671,
+			"endMs": 48148,
+			"timestampMs": 47910,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 50226,
-			"endMs": 50319,
-			"timestampMs": 50273,
+			"startMs": 48288,
+			"endMs": 48381,
+			"timestampMs": 48335,
 			"confidence": 1
 		},
 		{
 			"text": " Zwanziger",
-			"startMs": 50365,
-			"endMs": 50772,
-			"timestampMs": 50569,
+			"startMs": 48427,
+			"endMs": 48834,
+			"timestampMs": 48631,
 			"confidence": 1
 		},
 		{
 			"text": " bleibt",
-			"startMs": 50795,
-			"endMs": 51027,
-			"timestampMs": 50911,
+			"startMs": 48857,
+			"endMs": 49089,
+			"timestampMs": 48973,
 			"confidence": 1
 		},
 		{
 			"text": " also",
-			"startMs": 51062,
-			"endMs": 51236,
-			"timestampMs": 51149,
+			"startMs": 49124,
+			"endMs": 49298,
+			"timestampMs": 49211,
 			"confidence": 1
 		},
 		{
 			"text": " blau.",
-			"startMs": 51283,
-			"endMs": 51730,
-			"timestampMs": 51689,
+			"startMs": 49345,
+			"endMs": 49792,
+			"timestampMs": 49751,
 			"confidence": 1
 		},
 		{
 			"text": " Aber",
-			"startMs": 51820,
-			"endMs": 52075,
-			"timestampMs": 51948,
+			"startMs": 49882,
+			"endMs": 50137,
+			"timestampMs": 50010,
 			"confidence": 1
 		},
 		{
 			"text": " Geduld:",
-			"startMs": 52099,
-			"endMs": 52656,
-			"timestampMs": 52378,
+			"startMs": 50161,
+			"endMs": 50718,
+			"timestampMs": 50440,
 			"confidence": 1
 		},
 		{
 			"text": " Die",
-			"startMs": 52843,
-			"endMs": 52959,
-			"timestampMs": 52901,
+			"startMs": 50905,
+			"endMs": 51021,
+			"timestampMs": 50963,
 			"confidence": 1
 		},
 		{
 			"text": " ersten",
-			"startMs": 53005,
-			"endMs": 53284,
-			"timestampMs": 53145,
+			"startMs": 51067,
+			"endMs": 51346,
+			"timestampMs": 51207,
 			"confidence": 1
 		},
 		{
 			"text": " neuen",
-			"startMs": 53319,
-			"endMs": 53563,
-			"timestampMs": 53441,
+			"startMs": 51381,
+			"endMs": 51625,
+			"timestampMs": 51503,
 			"confidence": 1
 		},
 		{
 			"text": " Scheine",
-			"startMs": 53621,
-			"endMs": 53946,
-			"timestampMs": 53784,
+			"startMs": 51683,
+			"endMs": 52008,
+			"timestampMs": 51846,
 			"confidence": 1
 		},
 		{
 			"text": " kommen",
-			"startMs": 53992,
-			"endMs": 54201,
-			"timestampMs": 54097,
+			"startMs": 52054,
+			"endMs": 52263,
+			"timestampMs": 52159,
 			"confidence": 1
 		},
 		{
 			"text": " voraussichtlich",
-			"startMs": 54236,
-			"endMs": 55060,
-			"timestampMs": 54648,
+			"startMs": 52298,
+			"endMs": 53122,
+			"timestampMs": 52710,
 			"confidence": 1
 		},
 		{
 			"text": " Anfang",
-			"startMs": 55153,
-			"endMs": 55525,
-			"timestampMs": 55339,
+			"startMs": 53215,
+			"endMs": 53587,
+			"timestampMs": 53401,
 			"confidence": 1
 		},
 		{
 			"text": " der",
-			"startMs": 55571,
-			"endMs": 55687,
-			"timestampMs": 55629,
+			"startMs": 53633,
+			"endMs": 53749,
+			"timestampMs": 53691,
 			"confidence": 1
 		},
 		{
 			"text": " 2030er-Jahre.",
-			"startMs": 55745,
-			"endMs": 57214,
-			"timestampMs": 56576,
+			"startMs": 53807,
+			"endMs": 55276,
+			"timestampMs": 54638,
 			"confidence": 1
 		},
 		{
 			"text": " Vorher",
-			"startMs": 57254,
-			"endMs": 57626,
-			"timestampMs": 57440,
+			"startMs": 55316,
+			"endMs": 55688,
+			"timestampMs": 55502,
 			"confidence": 1
 		},
 		{
 			"text": " müssen",
-			"startMs": 57649,
-			"endMs": 57823,
-			"timestampMs": 57736,
+			"startMs": 55711,
+			"endMs": 55885,
+			"timestampMs": 55798,
 			"confidence": 1
 		},
 		{
 			"text": " Sicherheitsmerkmale",
-			"startMs": 57846,
-			"endMs": 58659,
-			"timestampMs": 58253,
+			"startMs": 55908,
+			"endMs": 56721,
+			"timestampMs": 56315,
 			"confidence": 1
 		},
 		{
 			"text": " entwickelt",
-			"startMs": 58682,
-			"endMs": 59065,
-			"timestampMs": 58874,
+			"startMs": 56744,
+			"endMs": 57127,
+			"timestampMs": 56936,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 59123,
-			"endMs": 59193,
-			"timestampMs": 59158,
+			"startMs": 57185,
+			"endMs": 57255,
+			"timestampMs": 57220,
 			"confidence": 1
 		},
 		{
 			"text": " Automaten",
-			"startMs": 59274,
-			"endMs": 59797,
-			"timestampMs": 59536,
+			"startMs": 57336,
+			"endMs": 57859,
+			"timestampMs": 57598,
 			"confidence": 1
 		},
 		{
 			"text": " angepasst",
-			"startMs": 59855,
-			"endMs": 60273,
-			"timestampMs": 60064,
+			"startMs": 57917,
+			"endMs": 58335,
+			"timestampMs": 58126,
 			"confidence": 1
 		},
 		{
 			"text": " werden.",
-			"startMs": 60307,
-			"endMs": 60801,
-			"timestampMs": 60615,
+			"startMs": 58369,
+			"endMs": 58863,
+			"timestampMs": 58677,
 			"confidence": 1
 		},
 		{
 			"text": " Und",
-			"startMs": 60841,
-			"endMs": 61015,
-			"timestampMs": 60928,
+			"startMs": 58903,
+			"endMs": 59077,
+			"timestampMs": 58990,
 			"confidence": 1
 		},
 		{
 			"text": " keine",
-			"startMs": 61062,
-			"endMs": 61282,
-			"timestampMs": 61172,
+			"startMs": 59124,
+			"endMs": 59344,
+			"timestampMs": 59234,
 			"confidence": 1
 		},
 		{
 			"text": " Sorge:",
-			"startMs": 61317,
-			"endMs": 61747,
-			"timestampMs": 61532,
+			"startMs": 59379,
+			"endMs": 59809,
+			"timestampMs": 59594,
 			"confidence": 1
 		},
 		{
 			"text": " Eure",
-			"startMs": 61945,
-			"endMs": 62130,
-			"timestampMs": 62038,
+			"startMs": 60007,
+			"endMs": 60192,
+			"timestampMs": 60100,
 			"confidence": 1
 		},
 		{
 			"text": " jetzigen",
-			"startMs": 62177,
-			"endMs": 62444,
-			"timestampMs": 62311,
+			"startMs": 60239,
+			"endMs": 60506,
+			"timestampMs": 60373,
 			"confidence": 1
 		},
 		{
 			"text": " Scheine",
-			"startMs": 62467,
-			"endMs": 62723,
-			"timestampMs": 62595,
+			"startMs": 60529,
+			"endMs": 60785,
+			"timestampMs": 60657,
 			"confidence": 1
 		},
 		{
 			"text": " behalten",
-			"startMs": 62757,
-			"endMs": 63059,
-			"timestampMs": 62908,
+			"startMs": 60819,
+			"endMs": 61121,
+			"timestampMs": 60970,
 			"confidence": 1
 		},
 		{
 			"text": " ihren",
-			"startMs": 63094,
-			"endMs": 63257,
-			"timestampMs": 63176,
+			"startMs": 61156,
+			"endMs": 61319,
+			"timestampMs": 61238,
 			"confidence": 1
 		},
 		{
 			"text": " Wert.",
-			"startMs": 63291,
-			"endMs": 63773,
-			"timestampMs": 63605,
+			"startMs": 61353,
+			"endMs": 61835,
+			"timestampMs": 61667,
 			"confidence": 1
 		},
 		{
 			"text": " Wie",
-			"startMs": 63863,
-			"endMs": 64049,
-			"timestampMs": 63956,
+			"startMs": 61925,
+			"endMs": 62111,
+			"timestampMs": 62018,
 			"confidence": 1
 		},
 		{
 			"text": " findet",
-			"startMs": 64095,
-			"endMs": 64316,
-			"timestampMs": 64206,
+			"startMs": 62157,
+			"endMs": 62378,
+			"timestampMs": 62268,
 			"confidence": 1
 		},
 		{
 			"text": " ihr",
-			"startMs": 64351,
-			"endMs": 64432,
-			"timestampMs": 64392,
+			"startMs": 62413,
+			"endMs": 62494,
+			"timestampMs": 62454,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 64467,
-			"endMs": 64780,
-			"timestampMs": 64624,
+			"startMs": 62529,
+			"endMs": 62842,
+			"timestampMs": 62686,
 			"confidence": 1
 		},
 		{
 			"text": " auf",
-			"startMs": 64815,
-			"endMs": 64896,
-			"timestampMs": 64856,
+			"startMs": 62877,
+			"endMs": 62958,
+			"timestampMs": 62918,
 			"confidence": 1
 		},
 		{
 			"text": " dem",
-			"startMs": 64931,
-			"endMs": 65047,
-			"timestampMs": 64989,
+			"startMs": 62993,
+			"endMs": 63109,
+			"timestampMs": 63051,
 			"confidence": 1
 		},
 		{
 			"text": " Zwanziger?",
-			"startMs": 65105,
-			"endMs": 65639,
-			"timestampMs": 65372,
+			"startMs": 63167,
+			"endMs": 63701,
+			"timestampMs": 63434,
 			"confidence": 1
 		},
 		{
 			"text": " Ab",
-			"startMs": 65767,
-			"endMs": 65918,
-			"timestampMs": 65843,
+			"startMs": 63829,
+			"endMs": 63980,
+			"timestampMs": 63905,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 65976,
-			"endMs": 66022,
-			"timestampMs": 65999,
+			"startMs": 64038,
+			"endMs": 64084,
+			"timestampMs": 64061,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 66057,
-			"endMs": 66127,
-			"timestampMs": 66092,
+			"startMs": 64119,
+			"endMs": 64189,
+			"timestampMs": 64154,
 			"confidence": 1
 		},
 		{
 			"text": " Kommentare!",
-			"startMs": 66150,
-			"endMs": 66911,
-			"timestampMs": 66586,
+			"startMs": 64212,
+			"endMs": 64973,
+			"timestampMs": 64648,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 67021,
-			"endMs": 67149,
-			"timestampMs": 67085,
+			"startMs": 65043,
+			"endMs": 65171,
+			"timestampMs": 65107,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 67172,
-			"endMs": 67288,
-			"timestampMs": 67230,
+			"startMs": 65194,
+			"endMs": 65310,
+			"timestampMs": 65252,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 67323,
-			"endMs": 67706,
-			"timestampMs": 67515,
+			"startMs": 65345,
+			"endMs": 65728,
+			"timestampMs": 65537,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 67741,
-			"endMs": 67822,
-			"timestampMs": 67782,
+			"startMs": 65763,
+			"endMs": 65844,
+			"timestampMs": 65804,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 67857,
-			"endMs": 68159,
-			"timestampMs": 68008,
+			"startMs": 65879,
+			"endMs": 66181,
+			"timestampMs": 66030,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 68194,
-			"endMs": 68414,
-			"timestampMs": 68304,
+			"startMs": 66216,
+			"endMs": 66436,
+			"timestampMs": 66326,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 68449,
-			"endMs": 69941,
-			"timestampMs": 69221,
+			"startMs": 66471,
+			"endMs": 67963,
+			"timestampMs": 67243,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-15T11:10:05.465Z",
+	"generatedAt": "2026-12-15T11:14:20.152Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1315,7 +1287,7 @@
 			"speed": 1.2
 		},
 		"seed": 20261104,
-		"characters": 1248
+		"characters": 1220
 	},
-	"measuredLufsBeforeMaster": -13.85
+	"measuredLufsBeforeMaster": -13.86
 }
