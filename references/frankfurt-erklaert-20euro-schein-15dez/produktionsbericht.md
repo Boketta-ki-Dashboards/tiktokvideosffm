@@ -127,4 +127,15 @@ True Peak **−1,5 dBTP**, Clipping 0, keine Hinweise (vorher 17,2 je 70 s → Z
 
 ## G – Render und Prüfung des fertigen Videos
 
-(wird nach dem Render-Lauf ergänzt)
+- **Render Lauf Nr. 175** (Workflow „Video produzieren (ElevenLabs Adam)“, `stimme: vorhanden`, kein ElevenLabs-Aufruf, nur diese Folge, Standard-Runner
+  `ubuntu-24.04`), Run-ID 49535013403, Ergebnis **success**; CI Lauf Nr. 255 für denselben Commit grün.
+- MP4 `FrankfurtRedNews_Neuer_20EuroSchein_EZB_Frankfurt_15Dez2026.mp4`: **69,25 s = 2.077 Frames**, 1080 × 1920, 30 fps, H.264 High, yuv420p, BT.709,
+  AAC 48 kHz 192 kbit/s, Faststart, 31,1 MB; Prüfbericht des Workflows: alle Punkte ✓.
+- Eigene Nachprüfung am heruntergeladenen MP4: `blackdetect` ohne schwarze Bilder; EBU R128 **−14,5 LUFS**, LRA 2,0 LU; Audio-QA im Workflow True Peak
+  −1,6 dBTP, Clipping 0, 15,2 Akzente je 70 s, kleinster Abstand zur Stimme 16,5 dB.
+- Whisper (whisper.cpp, Modell medium) auf dem fertigen Ton: Anfang „Ey wa Frankfurt! Krass! Frankfurt kommt auf den künftigen 20-Euro-Schein. Die
+  Europäische Zentralbank hat gestern das Design der nächsten Euro-Scheine ausgewählt.“ – Ende „… Ab in die Kommentare! Für mehr Nachrichten aus Frankfurt
+  folgt Frankfurt Red News.“ → Begrüßung genau einmal und richtig gesprochen, sichtbar und im Untertitel „Ewa, Frankfurt!“.
+- Artefakt (7 Tage): Video, Titelbild (`…_THUMBNAIL.png`), Cover-Vorschau, Overlay- und Quellen-Prüfung, Übersicht
+  `FrankfurtRedNews_Neuer_20EuroSchein_Ueberblick_15Dez2026.png`, 12 Szenenbilder, Audio-QA, Quellen-, Produktionsbericht und TikTok-Text;
+  separat Technikbericht und Adam-Sprecherspur. 12 Szenenbilder als Kontaktbogen angesehen – keine Überlappungen, alle EZB-Abbildungen gekennzeichnet.
