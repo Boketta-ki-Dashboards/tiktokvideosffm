@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, {Bras|Brahs} und Schwestern! Am {20. November|zwanzigsten November} kamen zur Weseler Werft laut Innenministerium nur rund {30|dreißig}. Gewaltforscher Andreas Zick sagte im November: Die Ausschreitungen haben der Bewegung enorm geschadet. Jugendforscherin Nina Kolleck sah eine zerstrittene Organisationsstruktur. An der Gallusanlage laut hessenschau rund {400|vierhundert}. Die Innenbehörde verweist auf konkrete Anhaltspunkte für Störungen.",
-	"sampleFrom": "frankfurt-erklaert-genz-rueckgang-14dez",
+	"text": "{Ewa|Eywa}, Frankfurt! Krass: Frankfurt kommt auf den neuen {20-Euro-Schein|Zwanzig-Euro-Schein}! Auf der Rückseite: das {EZB-Hochhaus|E-Zett-Be-Hochhaus} im Frankfurter Ostend. Vorne: drei Bienenfresser auf einem Ast. Auf den anderen Scheinen: etwa der EU-Gerichtshof in Luxemburg. Entschieden hat der {EZB-Rat|E-Zett-Be-Rat}: für Entwurf {H|Ha}. Die ersten neuen Scheine kommen voraussichtlich Anfang der {2030er-Jahre|zwanzig-dreißiger Jahre}.",
+	"sampleFrom": "frankfurt-erklaert-20euro-schein-15dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 416,
-	"cacheKey": "39cd62b4557afb4eaf0e",
-	"durationSeconds": 24.696
+	"characters": 379,
+	"cacheKey": "b61b1a75127d29eb985b",
+	"durationSeconds": 21.816
 }
