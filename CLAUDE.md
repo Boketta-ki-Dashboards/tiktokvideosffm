@@ -20,6 +20,9 @@ Cloudbasiertes Produktionssystem für animierte TikTok-Erklärvideos (Nachrichte
    - Fällt ElevenLabs aus, bricht der Workflow mit Erklärung ab. **Kein** automatischer Wechsel zu Chatterbox/Piper;
      diese bleiben nur als manueller Fallback (`npm run voice:chatterbox` / `voice:piper`).
    - Keine weiteren bezahlten Dienste/API-Keys ohne ausdrückliche Freigabe. Videos werden nie automatisch veröffentlicht.
+   - **Übergabe im Chat (dauerhaft ab #36, 16.12.2026, Wunsch des Kanalbetreibers):** fertiges MP4, Thumbnail-PNG und TikTok-Überschrift +
+     Caption (als `.txt`) nach dem Render IMMER direkt im Chat als Dateien senden (Artefakt herunterladen, nach `output/uebergabe-<NN>/` kopieren,
+     `SendUserFile`) und Überschrift/Caption zusätzlich als Text in die Antwort schreiben – nicht nur als Link zum GitHub-Artefakt. MP4 nie committen.
 2. **Fakten nur mit Beleg.** Jede Zahl, jedes Zitat, jede Schlagzeile steht mit Quelle und Abrufdatum in
    `references/<video-id>/sources.md` und im `content.ts` des Videos. Nichts erfinden, nichts zuspitzen.
    - Zahlen immer mit Urheber („laut Polizei“, „laut Veranstalter“, „laut Innenminister …“).
