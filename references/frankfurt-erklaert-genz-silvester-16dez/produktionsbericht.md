@@ -61,6 +61,12 @@ keine Fehler. Keine Explosionen, Sirenen, Böller- oder Menschenmengen-Geräusch
 - `npm run check` (Typecheck, ESLint, 529 Tests), `npm run sfx:verify`, `check-intro`, `check-pauses`, Test `tests/erklaert-genz-silvester.test.ts`.
 - Zwei Aktualitätsprüfungen (vor der Vertonung und 18:20 Uhr vor dem Render) – keine inhaltliche Änderung.
 
+## Render
+
+GitHub Actions „Video produzieren (ElevenLabs Adam)“, **Lauf #178** (Run 49858269978, `stimme: vorhanden`, Standard-Runner): **erfolgreich**.
+MP4 65,28 s = 1.958 Frames · 24,41 MB · H.264 High yuv420p BT.709 · AAC 48 kHz · −14,6 LUFS · True Peak −1,5 dBTP · Faststart · Technikbericht BESTANDEN.
+Nachkontrolle am fertigen MP4: `blackdetect` ohne Treffer, Whisper-Gegenprobe der Begrüßung „Ey, war Frankfurt“ (= „Eywa“), Kontaktbogen ohne Auffälligkeiten.
+
 ## Vermiedene Wiederholungsarbeit
 
 Vorhandene Bausteine (`MainWelt`, `Chronik3D`, `DatenRaum`, Zonenkarte und Uhr aus #23, Kit aus #35, Prüfbögen) wiederverwendet statt neu gebaut;
