@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! Krass: Frankfurt kommt auf den neuen {20-Euro-Schein|Zwanzig-Euro-Schein}! Auf der Rückseite: das {EZB-Hochhaus|E-Zett-Be-Hochhaus} im Frankfurter Ostend. Vorne: drei Bienenfresser auf einem Ast. Auf den anderen Scheinen: etwa der EU-Gerichtshof in Luxemburg. Entschieden hat der {EZB-Rat|E-Zett-Be-Rat}: für Entwurf {H|Ha}. Die ersten neuen Scheine kommen voraussichtlich Anfang der {2030er-Jahre|zwanzig-dreißiger Jahre}.",
-	"sampleFrom": "frankfurt-erklaert-20euro-schein-15dez",
+	"text": "{Ewa|Eywa}, Frankfurt! {Gen Z regelt|Dschen Zett regelt} an Silvester? Am {13.|dreizehnten} berichtete {t-online|T-Online} über einen Aufruf. Am {14.|vierzehnten} kündigte der bundesweite Instagram-Account eine {Phase 3|Phase drei} an. Auf der zentralen Aktionsseite steht dagegen bis heute: „Datum folgt“. Von {20|zwanzig} bis {6 Uhr|sechs Uhr} sind dort Raketen und Böller verboten.",
+	"sampleFrom": "frankfurt-erklaert-genz-silvester-16dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 379,
-	"cacheKey": "b61b1a75127d29eb985b",
-	"durationSeconds": 21.816
+	"characters": 317,
+	"cacheKey": "44fd91f657d7df95afa4",
+	"durationSeconds": 20.568
 }
