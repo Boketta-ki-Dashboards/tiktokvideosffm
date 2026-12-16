@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertGenZSilvester2026
           - FrankfurtErklaert20EuroSchein
           - FrankfurtErklaertGenZRueckgang
           - FrankfurtErklaertGenZBundesbilanz
