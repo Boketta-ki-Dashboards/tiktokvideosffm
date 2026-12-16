@@ -399,6 +399,21 @@ import {
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {
+	calculateErklaertGenZSilvesterMetadata,
+	erklaertGenZSilvesterDefaultProps,
+	erklaertGenZSilvesterSchema,
+	FrankfurtErklaertGenZSilvester2026,
+} from './videos/frankfurt-erklaert-genz-silvester-16dez/FrankfurtErklaertGenZSilvester2026';
+import {FrankfurtErklaertGenZSilvester2026Cover, FrankfurtErklaertGenZSilvester2026Infografik} from './videos/frankfurt-erklaert-genz-silvester-16dez/FrankfurtErklaertGenZSilvester2026Cover';
+import {FrankfurtErklaertGenZSilvester2026CoverVorschau} from './videos/frankfurt-erklaert-genz-silvester-16dez/FrankfurtErklaertGenZSilvester2026CoverVorschau';
+import {
+	FrankfurtErklaertGenZSilvester2026OverlayCheck,
+	FrankfurtErklaertGenZSilvester2026SourceCheck,
+	FrankfurtErklaertGenZSilvester2026Szenenbilder,
+	GENZ_SILVESTER_SOURCE_CHECK_SIZE,
+	SZENENBILDER as GENZ_SILVESTER_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-silvester-16dez/FrankfurtErklaertGenZSilvester2026OverlayCheck';
+import {
 	calculateErklaert20EuroMetadata,
 	erklaert20EuroDefaultProps,
 	erklaert20EuroSchema,
@@ -479,6 +494,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #36 – Gen Z regelt an Silvester? Das ist der aktuelle Stand (Veröffentlichung 16.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information ≈ 60 s nach der Begrüßung), Audio Engine V1 (sensibel) */}
+				<Composition
+					id="FrankfurtErklaertGenZSilvester2026"
+					component={FrankfurtErklaertGenZSilvester2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertGenZSilvesterSchema}
+					defaultProps={erklaertGenZSilvesterDefaultProps}
+					calculateMetadata={calculateErklaertGenZSilvesterMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZSilvester2026-Cover" component={FrankfurtErklaertGenZSilvester2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZSilvester2026-CoverVorschau" component={FrankfurtErklaertGenZSilvester2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZSilvester2026-OverlayCheck" component={FrankfurtErklaertGenZSilvester2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZSilvester2026-QuellenCheck" component={FrankfurtErklaertGenZSilvester2026SourceCheck} width={GENZ_SILVESTER_SOURCE_CHECK_SIZE.width} height={GENZ_SILVESTER_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZSilvester2026-Szenenbilder" component={FrankfurtErklaertGenZSilvester2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={GENZ_SILVESTER_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZSilvester2026-Infografik" component={FrankfurtErklaertGenZSilvester2026Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #35 – Frankfurt kommt auf den neuen 20-Euro-Schein! (Veröffentlichung 15.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information ≈ 63,7 s nach der Begrüßung), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaert20EuroSchein"
