@@ -15,7 +15,7 @@
 | Vertonung | Hörprobe Nr. 179 · Stimme Nr. 180 (Information 57,57 s, sechs Pausen > 400 ms) · Nr. 181 nur Satz e4 „Tickets gibt's mit festem Zeitfenster.“ (inhaltlicher Satz statt künstlicher Stille) · Pausen danach offline auf exakt 60,000 s verteilt (0 Credits), alle ≤ 400 ms (`check-pauses`) |
 | Sounddesign | Audio Engine V1, nicht sensibel, `cuts: false`, Atmo `atmo.city` (Einstieg/Markt, Abschluss). Audio-QA: 19 Effekte, 9 Akzente ≙ **9,1 je 70 s**, kleinster Abstand zur Stimme **17,1 dB**, Clipping 0, keine Fehler |
 | Kein Glockenklang | Die V1-Bibliothek enthält keinen lizenzierten Glockenklang; ein nachgebauter Klang würde wie Originalton wirken → Schallwellen nur grafisch, im Bild „KEIN ORIGINALTON“ |
-| Render | GitHub Actions „Video produzieren (ElevenLabs Adam)“ **Nr. 182** mit `stimme: vorhanden` (Ergebnis im Workflow-Bericht/Artefakt) |
+| Render | GitHub Actions „Video produzieren (ElevenLabs Adam)“ mit `stimme: vorhanden`: Nr. 182 technisch bestanden (68,91 s, 36,95 MB, −14,6 LUFS), aber bei der Sichtkontrolle ersetzt – Einstiegs-Überschrift „FRANKFURT 2026“ war breiter als das Bild (116 → 96 px; „BIS 22. DEZEMBER“, „25. & 26. DEZEMBER“, „DER KALENDER IST KOMPLETT“ mit mehr Seitenrand; Kalenderübersicht „am Historischen Museum“). **Finaler Render Nr. 183** (Werte siehe unten) |
 | Tests | `tests/erklaert-winterkalender.test.ts` + Gesamtlauf `npm test`: 537 bestanden, 0 fehlgeschlagen |
 
 ## Bildkonzept „Frankfurts Winterkalender 2026“
