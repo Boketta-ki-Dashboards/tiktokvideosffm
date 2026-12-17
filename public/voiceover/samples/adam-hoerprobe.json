@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa}, Frankfurt! {Gen Z regelt|Dschen Zett regelt} an Silvester? Am {13.|dreizehnten} berichtete {t-online|T-Online} über einen Aufruf. Am {14.|vierzehnten} kündigte der bundesweite Instagram-Account eine {Phase 3|Phase drei} an. Auf der zentralen Aktionsseite steht dagegen bis heute: „Datum folgt“. Von {20|zwanzig} bis {6 Uhr|sechs Uhr} sind dort Raketen und Böller verboten.",
-	"sampleFrom": "frankfurt-erklaert-genz-silvester-16dez",
+	"text": "{Ewa|Eywa,} Frankfurt! Am ersten und zweiten Weihnachtsfeiertag sind die Ausstellungen im {DFF|D F F} am Museumsufer von {11|elf} bis {18 Uhr|achtzehn Uhr} geöffnet. Die Bürgerglocke der Paulskirche macht den Anfang, die Gloriosa im Kaiserdom den Abschluss. Extra-Tipp am Mainkai: Von {17:05|siebzehn Uhr fünf} bis {21:05 Uhr|einundzwanzig Uhr fünf} öffnet sich stündlich ein Türchen.",
+	"sampleFrom": "frankfurt-erklaert-winterkalender-17dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 317,
-	"cacheKey": "44fd91f657d7df95afa4",
-	"durationSeconds": 20.568
+	"characters": 338,
+	"cacheKey": "6434bc2dad379526f2b8",
+	"durationSeconds": 19.968
 }
