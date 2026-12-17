@@ -1,0 +1,1252 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-winterkalender-17dez",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-winterkalender-17dez/voiceover-adam.mp3",
+	"durationMs": 64986,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "a1",
+			"startMs": 1112,
+			"endMs": 2964,
+			"hash": "fb7e281a5ed534fd6a8f"
+		},
+		{
+			"id": "a2",
+			"startMs": 3024,
+			"endMs": 4504,
+			"hash": "98feb926d75d18fbe456"
+		},
+		{
+			"id": "b1",
+			"startMs": 4704,
+			"endMs": 8843,
+			"hash": "5fb4b49163f95be36f43"
+		},
+		{
+			"id": "b2",
+			"startMs": 8963,
+			"endMs": 14869,
+			"hash": "d77e25f5ba29b6cceb5f"
+		},
+		{
+			"id": "b3",
+			"startMs": 14949,
+			"endMs": 19983,
+			"hash": "a19bbdc1f2c312e4460a"
+		},
+		{
+			"id": "c1",
+			"startMs": 20183,
+			"endMs": 21884,
+			"hash": "22d4d07d87c544324f37"
+		},
+		{
+			"id": "c2",
+			"startMs": 21944,
+			"endMs": 28231,
+			"hash": "97ac8e0c7e7758127e73"
+		},
+		{
+			"id": "c3",
+			"startMs": 28351,
+			"endMs": 32850,
+			"hash": "a36d872acb2b578bf41d"
+		},
+		{
+			"id": "c4",
+			"startMs": 32970,
+			"endMs": 37144,
+			"hash": "aa132ecf24067f4fa8fb"
+		},
+		{
+			"id": "d1",
+			"startMs": 37344,
+			"endMs": 44385,
+			"hash": "2a2258046cf32ded8b71"
+		},
+		{
+			"id": "e1",
+			"startMs": 44585,
+			"endMs": 50643,
+			"hash": "80a4816fbbe839c3c843"
+		},
+		{
+			"id": "e2",
+			"startMs": 50723,
+			"endMs": 53376,
+			"hash": "7a665ce44bceb3af5744"
+		},
+		{
+			"id": "e3",
+			"startMs": 53436,
+			"endMs": 56031,
+			"hash": "ce6b26ccae1b17545583"
+		},
+		{
+			"id": "e4",
+			"startMs": 56091,
+			"endMs": 58477,
+			"hash": "3c9d94d32c0fa29a60a1"
+		},
+		{
+			"id": "q1",
+			"startMs": 58677,
+			"endMs": 62190,
+			"hash": "78770789c7fd759573a3"
+		},
+		{
+			"id": "cta",
+			"startMs": 62310,
+			"endMs": 64986,
+			"hash": "f7a67b3208185b801db0"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Du",
+			"startMs": 1112,
+			"endMs": 1263,
+			"timestampMs": 1188,
+			"confidence": 1
+		},
+		{
+			"text": " hast",
+			"startMs": 1298,
+			"endMs": 1414,
+			"timestampMs": 1356,
+			"confidence": 1
+		},
+		{
+			"text": " vor",
+			"startMs": 1437,
+			"endMs": 1518,
+			"timestampMs": 1478,
+			"confidence": 1
+		},
+		{
+			"text": " dem",
+			"startMs": 1542,
+			"endMs": 1634,
+			"timestampMs": 1588,
+			"confidence": 1
+		},
+		{
+			"text": " Jahreswechsel",
+			"startMs": 1681,
+			"endMs": 2169,
+			"timestampMs": 1925,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 2192,
+			"endMs": 2285,
+			"timestampMs": 2239,
+			"confidence": 1
+		},
+		{
+			"text": " nichts",
+			"startMs": 2308,
+			"endMs": 2470,
+			"timestampMs": 2389,
+			"confidence": 1
+		},
+		{
+			"text": " vor?",
+			"startMs": 2494,
+			"endMs": 2964,
+			"timestampMs": 2778,
+			"confidence": 1
+		},
+		{
+			"text": " Hier",
+			"startMs": 3024,
+			"endMs": 3198,
+			"timestampMs": 3111,
+			"confidence": 1
+		},
+		{
+			"text": " kommen",
+			"startMs": 3233,
+			"endMs": 3384,
+			"timestampMs": 3309,
+			"confidence": 1
+		},
+		{
+			"text": " vier",
+			"startMs": 3419,
+			"endMs": 3523,
+			"timestampMs": 3471,
+			"confidence": 1
+		},
+		{
+			"text": " Tipps",
+			"startMs": 3570,
+			"endMs": 3755,
+			"timestampMs": 3663,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 3779,
+			"endMs": 3872,
+			"timestampMs": 3826,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt.",
+			"startMs": 3895,
+			"endMs": 4504,
+			"timestampMs": 4203,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 4704,
+			"endMs": 4867,
+			"timestampMs": 4786,
+			"confidence": 1
+		},
+		{
+			"text": " zentrale",
+			"startMs": 4901,
+			"endMs": 5296,
+			"timestampMs": 5099,
+			"confidence": 1
+		},
+		{
+			"text": " Weihnachtsmarkt",
+			"startMs": 5343,
+			"endMs": 6062,
+			"timestampMs": 5703,
+			"confidence": 1
+		},
+		{
+			"text": " läuft",
+			"startMs": 6237,
+			"endMs": 6422,
+			"timestampMs": 6330,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 6457,
+			"endMs": 6562,
+			"timestampMs": 6510,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 6585,
+			"endMs": 6689,
+			"timestampMs": 6637,
+			"confidence": 1
+		},
+		{
+			"text": " Dienstag,",
+			"startMs": 6736,
+			"endMs": 7305,
+			"timestampMs": 7021,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 7328,
+			"endMs": 7467,
+			"timestampMs": 7398,
+			"confidence": 1
+		},
+		{
+			"text": " 22.",
+			"startMs": 7502,
+			"endMs": 8187,
+			"timestampMs": 7845,
+			"confidence": 1
+		},
+		{
+			"text": " Dezember.",
+			"startMs": 8233,
+			"endMs": 8843,
+			"timestampMs": 8675,
+			"confidence": 1
+		},
+		{
+			"text": " Extra-Tipp",
+			"startMs": 8963,
+			"endMs": 9811,
+			"timestampMs": 9387,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 10020,
+			"endMs": 10182,
+			"timestampMs": 10101,
+			"confidence": 1
+		},
+		{
+			"text": " Mainkai:",
+			"startMs": 10228,
+			"endMs": 10983,
+			"timestampMs": 10606,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 11124,
+			"endMs": 11217,
+			"timestampMs": 11171,
+			"confidence": 1
+		},
+		{
+			"text": " Fassade",
+			"startMs": 11264,
+			"endMs": 11647,
+			"timestampMs": 11456,
+			"confidence": 1
+		},
+		{
+			"text": " des",
+			"startMs": 11682,
+			"endMs": 11786,
+			"timestampMs": 11734,
+			"confidence": 1
+		},
+		{
+			"text": " Historischen",
+			"startMs": 11821,
+			"endMs": 12343,
+			"timestampMs": 12082,
+			"confidence": 1
+		},
+		{
+			"text": " Museums",
+			"startMs": 12378,
+			"endMs": 12831,
+			"timestampMs": 12605,
+			"confidence": 1
+		},
+		{
+			"text": " wird",
+			"startMs": 12889,
+			"endMs": 13040,
+			"timestampMs": 12965,
+			"confidence": 1
+		},
+		{
+			"text": " zum",
+			"startMs": 13075,
+			"endMs": 13191,
+			"timestampMs": 13133,
+			"confidence": 1
+		},
+		{
+			"text": " leuchtenden",
+			"startMs": 13272,
+			"endMs": 13737,
+			"timestampMs": 13505,
+			"confidence": 1
+		},
+		{
+			"text": " Adventskalender.",
+			"startMs": 13806,
+			"endMs": 14869,
+			"timestampMs": 14474,
+			"confidence": 1
+		},
+		{
+			"text": " Von",
+			"startMs": 14949,
+			"endMs": 15123,
+			"timestampMs": 15036,
+			"confidence": 1
+		},
+		{
+			"text": " 17:05",
+			"startMs": 15158,
+			"endMs": 16180,
+			"timestampMs": 15669,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 16226,
+			"endMs": 16319,
+			"timestampMs": 16273,
+			"confidence": 1
+		},
+		{
+			"text": " 21:05",
+			"startMs": 16365,
+			"endMs": 16899,
+			"timestampMs": 16632,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr",
+			"startMs": 16899,
+			"endMs": 17619,
+			"timestampMs": 17259,
+			"confidence": 1
+		},
+		{
+			"text": " öffnet",
+			"startMs": 17899,
+			"endMs": 18236,
+			"timestampMs": 18068,
+			"confidence": 1
+		},
+		{
+			"text": " sich",
+			"startMs": 18271,
+			"endMs": 18410,
+			"timestampMs": 18341,
+			"confidence": 1
+		},
+		{
+			"text": " stündlich",
+			"startMs": 18445,
+			"endMs": 19002,
+			"timestampMs": 18724,
+			"confidence": 1
+		},
+		{
+			"text": " ein",
+			"startMs": 19072,
+			"endMs": 19211,
+			"timestampMs": 19142,
+			"confidence": 1
+		},
+		{
+			"text": " Türchen.",
+			"startMs": 19269,
+			"endMs": 19983,
+			"timestampMs": 19780,
+			"confidence": 1
+		},
+		{
+			"text": " An",
+			"startMs": 20183,
+			"endMs": 20334,
+			"timestampMs": 20259,
+			"confidence": 1
+		},
+		{
+			"text": " Heiligabend",
+			"startMs": 20380,
+			"endMs": 20868,
+			"timestampMs": 20624,
+			"confidence": 1
+		},
+		{
+			"text": " wird's",
+			"startMs": 20914,
+			"endMs": 21100,
+			"timestampMs": 21007,
+			"confidence": 1
+		},
+		{
+			"text": " besonders:",
+			"startMs": 21147,
+			"endMs": 21884,
+			"timestampMs": 21548,
+			"confidence": 1
+		},
+		{
+			"text": " Von",
+			"startMs": 21944,
+			"endMs": 22176,
+			"timestampMs": 22060,
+			"confidence": 1
+		},
+		{
+			"text": " 17",
+			"startMs": 22234,
+			"endMs": 22664,
+			"timestampMs": 22449,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr",
+			"startMs": 22757,
+			"endMs": 23001,
+			"timestampMs": 22879,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 23059,
+			"endMs": 23186,
+			"timestampMs": 23123,
+			"confidence": 1
+		},
+		{
+			"text": " 17:30",
+			"startMs": 23209,
+			"endMs": 23790,
+			"timestampMs": 23500,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr",
+			"startMs": 23790,
+			"endMs": 24638,
+			"timestampMs": 24214,
+			"confidence": 1
+		},
+		{
+			"text": " erklingen",
+			"startMs": 24905,
+			"endMs": 25369,
+			"timestampMs": 25137,
+			"confidence": 1
+		},
+		{
+			"text": " 50",
+			"startMs": 25439,
+			"endMs": 25903,
+			"timestampMs": 25671,
+			"confidence": 1
+		},
+		{
+			"text": " Glocken",
+			"startMs": 25938,
+			"endMs": 26321,
+			"timestampMs": 26130,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 26391,
+			"endMs": 26553,
+			"timestampMs": 26472,
+			"confidence": 1
+		},
+		{
+			"text": " 10",
+			"startMs": 26658,
+			"endMs": 27006,
+			"timestampMs": 26832,
+			"confidence": 1
+		},
+		{
+			"text": " Innenstadtkirchen.",
+			"startMs": 27110,
+			"endMs": 28231,
+			"timestampMs": 27801,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 28351,
+			"endMs": 28490,
+			"timestampMs": 28421,
+			"confidence": 1
+		},
+		{
+			"text": " Bürgerglocke",
+			"startMs": 28525,
+			"endMs": 28978,
+			"timestampMs": 28752,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 29001,
+			"endMs": 29071,
+			"timestampMs": 29036,
+			"confidence": 1
+		},
+		{
+			"text": " Paulskirche",
+			"startMs": 29117,
+			"endMs": 29721,
+			"timestampMs": 29419,
+			"confidence": 1
+		},
+		{
+			"text": " macht",
+			"startMs": 29756,
+			"endMs": 29895,
+			"timestampMs": 29826,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 29918,
+			"endMs": 30023,
+			"timestampMs": 29971,
+			"confidence": 1
+		},
+		{
+			"text": " Anfang,",
+			"startMs": 30081,
+			"endMs": 30476,
+			"timestampMs": 30279,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 30499,
+			"endMs": 30569,
+			"timestampMs": 30534,
+			"confidence": 1
+		},
+		{
+			"text": " Gloriosa",
+			"startMs": 30592,
+			"endMs": 31207,
+			"timestampMs": 30900,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 31277,
+			"endMs": 31346,
+			"timestampMs": 31312,
+			"confidence": 1
+		},
+		{
+			"text": " Kaiserdom",
+			"startMs": 31416,
+			"endMs": 31962,
+			"timestampMs": 31689,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 32020,
+			"endMs": 32136,
+			"timestampMs": 32078,
+			"confidence": 1
+		},
+		{
+			"text": " Abschluss.",
+			"startMs": 32182,
+			"endMs": 32850,
+			"timestampMs": 32658,
+			"confidence": 1
+		},
+		{
+			"text": " Zuhören",
+			"startMs": 32970,
+			"endMs": 33469,
+			"timestampMs": 33220,
+			"confidence": 1
+		},
+		{
+			"text": " kannst",
+			"startMs": 33516,
+			"endMs": 33713,
+			"timestampMs": 33615,
+			"confidence": 1
+		},
+		{
+			"text": " du",
+			"startMs": 33736,
+			"endMs": 33794,
+			"timestampMs": 33765,
+			"confidence": 1
+		},
+		{
+			"text": " zum",
+			"startMs": 33876,
+			"endMs": 33992,
+			"timestampMs": 33934,
+			"confidence": 1
+		},
+		{
+			"text": " Beispiel",
+			"startMs": 34038,
+			"endMs": 34363,
+			"timestampMs": 34201,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 34398,
+			"endMs": 34456,
+			"timestampMs": 34427,
+			"confidence": 1
+		},
+		{
+			"text": " Paulsplatz",
+			"startMs": 34514,
+			"endMs": 35246,
+			"timestampMs": 34880,
+			"confidence": 1
+		},
+		{
+			"text": " oder",
+			"startMs": 35513,
+			"endMs": 35780,
+			"timestampMs": 35647,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 35826,
+			"endMs": 35919,
+			"timestampMs": 35873,
+			"confidence": 1
+		},
+		{
+			"text": " dem",
+			"startMs": 35954,
+			"endMs": 36058,
+			"timestampMs": 36006,
+			"confidence": 1
+		},
+		{
+			"text": " Eisernen",
+			"startMs": 36151,
+			"endMs": 36546,
+			"timestampMs": 36349,
+			"confidence": 1
+		},
+		{
+			"text": " Steg.",
+			"startMs": 36581,
+			"endMs": 37144,
+			"timestampMs": 36982,
+			"confidence": 1
+		},
+		{
+			"text": " Am",
+			"startMs": 37344,
+			"endMs": 37507,
+			"timestampMs": 37426,
+			"confidence": 1
+		},
+		{
+			"text": " ersten",
+			"startMs": 37565,
+			"endMs": 37785,
+			"timestampMs": 37675,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 37843,
+			"endMs": 37913,
+			"timestampMs": 37878,
+			"confidence": 1
+		},
+		{
+			"text": " zweiten",
+			"startMs": 37936,
+			"endMs": 38226,
+			"timestampMs": 38081,
+			"confidence": 1
+		},
+		{
+			"text": " Weihnachtsfeiertag",
+			"startMs": 38261,
+			"endMs": 39190,
+			"timestampMs": 38726,
+			"confidence": 1
+		},
+		{
+			"text": " sind",
+			"startMs": 39225,
+			"endMs": 39364,
+			"timestampMs": 39295,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 39399,
+			"endMs": 39480,
+			"timestampMs": 39440,
+			"confidence": 1
+		},
+		{
+			"text": " Ausstellungen",
+			"startMs": 39538,
+			"endMs": 40165,
+			"timestampMs": 39852,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 40223,
+			"endMs": 40281,
+			"timestampMs": 40252,
+			"confidence": 1
+		},
+		{
+			"text": " DFF",
+			"startMs": 40351,
+			"endMs": 40908,
+			"timestampMs": 40630,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 41001,
+			"endMs": 41117,
+			"timestampMs": 41059,
+			"confidence": 1
+		},
+		{
+			"text": " Museumsufer",
+			"startMs": 41140,
+			"endMs": 42000,
+			"timestampMs": 41570,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 42232,
+			"endMs": 42429,
+			"timestampMs": 42331,
+			"confidence": 1
+		},
+		{
+			"text": " 11",
+			"startMs": 42522,
+			"endMs": 42754,
+			"timestampMs": 42638,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 42801,
+			"endMs": 42917,
+			"timestampMs": 42859,
+			"confidence": 1
+		},
+		{
+			"text": " 18",
+			"startMs": 42998,
+			"endMs": 43393,
+			"timestampMs": 43196,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr",
+			"startMs": 43474,
+			"endMs": 43625,
+			"timestampMs": 43550,
+			"confidence": 1
+		},
+		{
+			"text": " geöffnet.",
+			"startMs": 43660,
+			"endMs": 44385,
+			"timestampMs": 44101,
+			"confidence": 1
+		},
+		{
+			"text": " Und",
+			"startMs": 44585,
+			"endMs": 44748,
+			"timestampMs": 44667,
+			"confidence": 1
+		},
+		{
+			"text": " danach,",
+			"startMs": 44771,
+			"endMs": 45340,
+			"timestampMs": 45056,
+			"confidence": 1
+		},
+		{
+			"text": " etwa",
+			"startMs": 45480,
+			"endMs": 45736,
+			"timestampMs": 45608,
+			"confidence": 1
+		},
+		{
+			"text": " vom",
+			"startMs": 45782,
+			"endMs": 45922,
+			"timestampMs": 45852,
+			"confidence": 1
+		},
+		{
+			"text": " 27.",
+			"startMs": 45980,
+			"endMs": 46711,
+			"timestampMs": 46346,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 46746,
+			"endMs": 46839,
+			"timestampMs": 46793,
+			"confidence": 1
+		},
+		{
+			"text": " 30.",
+			"startMs": 46862,
+			"endMs": 47338,
+			"timestampMs": 47100,
+			"confidence": 1
+		},
+		{
+			"text": " Dezember,",
+			"startMs": 47384,
+			"endMs": 48023,
+			"timestampMs": 47704,
+			"confidence": 1
+		},
+		{
+			"text": " bieten",
+			"startMs": 48164,
+			"endMs": 48489,
+			"timestampMs": 48327,
+			"confidence": 1
+		},
+		{
+			"text": " sich",
+			"startMs": 48536,
+			"endMs": 48663,
+			"timestampMs": 48600,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 48710,
+			"endMs": 48780,
+			"timestampMs": 48745,
+			"confidence": 1
+		},
+		{
+			"text": " Winterlichter",
+			"startMs": 48814,
+			"endMs": 49302,
+			"timestampMs": 49058,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 49337,
+			"endMs": 49395,
+			"timestampMs": 49366,
+			"confidence": 1
+		},
+		{
+			"text": " Palmengarten",
+			"startMs": 49465,
+			"endMs": 50150,
+			"timestampMs": 49808,
+			"confidence": 1
+		},
+		{
+			"text": " an.",
+			"startMs": 50231,
+			"endMs": 50643,
+			"timestampMs": 50516,
+			"confidence": 1
+		},
+		{
+			"text": " Sie",
+			"startMs": 50723,
+			"endMs": 50862,
+			"timestampMs": 50793,
+			"confidence": 1
+		},
+		{
+			"text": " leuchten",
+			"startMs": 50897,
+			"endMs": 51245,
+			"timestampMs": 51071,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 51292,
+			"endMs": 51443,
+			"timestampMs": 51368,
+			"confidence": 1
+		},
+		{
+			"text": " 17",
+			"startMs": 51489,
+			"endMs": 51977,
+			"timestampMs": 51733,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 52035,
+			"endMs": 52139,
+			"timestampMs": 52087,
+			"confidence": 1
+		},
+		{
+			"text": " 21",
+			"startMs": 52221,
+			"endMs": 52824,
+			"timestampMs": 52523,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr.",
+			"startMs": 52871,
+			"endMs": 53376,
+			"timestampMs": 53283,
+			"confidence": 1
+		},
+		{
+			"text": " Einlass",
+			"startMs": 53436,
+			"endMs": 53854,
+			"timestampMs": 53645,
+			"confidence": 1
+		},
+		{
+			"text": " ab",
+			"startMs": 53912,
+			"endMs": 54016,
+			"timestampMs": 53964,
+			"confidence": 1
+		},
+		{
+			"text": " 16,",
+			"startMs": 54075,
+			"endMs": 54504,
+			"timestampMs": 54290,
+			"confidence": 1
+		},
+		{
+			"text": " spätestens",
+			"startMs": 54527,
+			"endMs": 55003,
+			"timestampMs": 54765,
+			"confidence": 1
+		},
+		{
+			"text": " um",
+			"startMs": 55061,
+			"endMs": 55131,
+			"timestampMs": 55096,
+			"confidence": 1
+		},
+		{
+			"text": " 20",
+			"startMs": 55177,
+			"endMs": 55537,
+			"timestampMs": 55357,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr.",
+			"startMs": 55584,
+			"endMs": 56031,
+			"timestampMs": 55903,
+			"confidence": 1
+		},
+		{
+			"text": " An",
+			"startMs": 56091,
+			"endMs": 56265,
+			"timestampMs": 56178,
+			"confidence": 1
+		},
+		{
+			"text": " Heiligabend",
+			"startMs": 56323,
+			"endMs": 56950,
+			"timestampMs": 56637,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 57020,
+			"endMs": 57089,
+			"timestampMs": 57055,
+			"confidence": 1
+		},
+		{
+			"text": " Silvester",
+			"startMs": 57124,
+			"endMs": 57577,
+			"timestampMs": 57351,
+			"confidence": 1
+		},
+		{
+			"text": " bleibt",
+			"startMs": 57600,
+			"endMs": 57821,
+			"timestampMs": 57711,
+			"confidence": 1
+		},
+		{
+			"text": " geschlossen.",
+			"startMs": 57856,
+			"endMs": 58477,
+			"timestampMs": 58344,
+			"confidence": 1
+		},
+		{
+			"text": " Welchen",
+			"startMs": 58677,
+			"endMs": 59049,
+			"timestampMs": 58863,
+			"confidence": 1
+		},
+		{
+			"text": " dieser",
+			"startMs": 59130,
+			"endMs": 59408,
+			"timestampMs": 59269,
+			"confidence": 1
+		},
+		{
+			"text": " Tipps",
+			"startMs": 59478,
+			"endMs": 59734,
+			"timestampMs": 59606,
+			"confidence": 1
+		},
+		{
+			"text": " nehmt",
+			"startMs": 59803,
+			"endMs": 59977,
+			"timestampMs": 59890,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 60024,
+			"endMs": 60093,
+			"timestampMs": 60059,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 60117,
+			"endMs": 60233,
+			"timestampMs": 60175,
+			"confidence": 1
+		},
+		{
+			"text": " mit?",
+			"startMs": 60279,
+			"endMs": 60662,
+			"timestampMs": 60471,
+			"confidence": 1
+		},
+		{
+			"text": " Schreibt's",
+			"startMs": 60803,
+			"endMs": 61128,
+			"timestampMs": 60966,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 61151,
+			"endMs": 61197,
+			"timestampMs": 61174,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 61220,
+			"endMs": 61290,
+			"timestampMs": 61255,
+			"confidence": 1
+		},
+		{
+			"text": " Kommentare!",
+			"startMs": 61325,
+			"endMs": 62190,
+			"timestampMs": 62213,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 62310,
+			"endMs": 62449,
+			"timestampMs": 62380,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 62473,
+			"endMs": 62577,
+			"timestampMs": 62525,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 62612,
+			"endMs": 63007,
+			"timestampMs": 62810,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 63041,
+			"endMs": 63111,
+			"timestampMs": 63076,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 63158,
+			"endMs": 63471,
+			"timestampMs": 63315,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 63506,
+			"endMs": 63692,
+			"timestampMs": 63599,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 63715,
+			"endMs": 64986,
+			"timestampMs": 64383,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-17T15:17:45.102Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 1168
+	},
+	"measuredLufsBeforeMaster": -14.1
+}
