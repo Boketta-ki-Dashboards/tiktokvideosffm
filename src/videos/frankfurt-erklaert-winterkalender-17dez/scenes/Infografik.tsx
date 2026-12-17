@@ -49,12 +49,13 @@ export const WinterInfografik: React.FC = () => {
 		<AbsoluteFill style={{backgroundColor: COLORS.night, overflow: 'hidden'}}>
 			<MainWelt camera={{...MAIN_CAMS.weit, y: 110, pitch: 4}} t={0} markt={1} nebel={0.6} />
 			<AbsoluteFill style={{background: 'linear-gradient(rgba(4,6,20,0.8) 0%, rgba(4,6,20,0.9) 100%)'}} />
-			<div style={{position: 'absolute', left: 64, right: 64, top: 70, display: 'flex', flexDirection: 'column', gap: 18}}>
+			<div style={{position: 'absolute', left: 64, right: 64, top: 70, bottom: 70, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 22}}>
 				<div style={{display: 'flex', alignItems: 'center', gap: 16}}>
 					<BrandLogo size={64} />
 					<div style={{display: 'flex', flexDirection: 'column'}}>
 						<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 46, lineHeight: 1.05, color: W.gold}}>{UEBERSICHT.titel}</span>
-						<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 26, color: W.eis}}>4 TIPPS BIS JAHRESENDE · {STAND.toUpperCase()}</span>
+						<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 28, color: W.eis}}>4 TIPPS BIS JAHRESENDE</span>
+						<span style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 24, color: COLORS.textMuted}}>{STAND}</span>
 					</div>
 				</div>
 				{blatt(
@@ -62,7 +63,7 @@ export const WinterInfografik: React.FC = () => {
 					'pin',
 					<>
 						{zeile('MARKT', `${MARKT.name}: ${MARKT.zeitraum} (bis ${MARKT.wochentag.charAt(0) + MARKT.wochentag.slice(1).toLowerCase()}, 22.12.) · Mo–Sa 10–21, So 11–21 Uhr`)}
-						{zeile('EXTRA', `Adventskalender am ${KALENDER.ort} (Mainseite): Türchen stündlich ${KALENDER.zeiten[0]}–${KALENDER.zeiten[KALENDER.zeiten.length - 1]} Uhr, ${KALENDER.laufzeit}`, W.goldHell)}
+						{zeile('EXTRA', `Adventskalender am Historischen Museum (Mainseite): Türchen stündlich ${KALENDER.zeiten[0]}–${KALENDER.zeiten[KALENDER.zeiten.length - 1]} Uhr, ${KALENDER.laufzeit}`, W.goldHell)}
 					</>,
 					`${MARKT.quelle}; ${KALENDER.quelle}`,
 				)}
@@ -81,7 +82,7 @@ export const WinterInfografik: React.FC = () => {
 					'info',
 					<>
 						{zeile('WANN', `${DFF.feiertage} (25./26.12.), ${DFF.zeit.replace(' UHR', ' Uhr')}`)}
-						{zeile('WAS', `Ausstellungen im ${DFF.lang}, ${DFF.ort} · ${DFF.geschlossen}`)}
+						{zeile('WAS', `Ausstellungen im DFF – ${DFF.lang}, ${DFF.ort} · ${DFF.geschlossen}`)}
 					</>,
 					DFF.quelle,
 				)}

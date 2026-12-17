@@ -170,7 +170,7 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 					<SceneTag text="WINTERKALENDER 2026" color={W.gold} icon="clock" />
 					<div style={{position: 'absolute', left: 0, right: 0, top: 392, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: 1 - push}}>
 						<div style={{opacity: Math.min(1, title * 1.6), scale: String(0.6 + 0.4 * title), translate: `0 ${(1 - title) * 50}px`}}>
-							<Raum text="FRANKFURT 2026" size={116} color={W.gold} side={W.goldSeite} depth={14} glow={0.45} />
+							<Raum text="FRANKFURT 2026" size={96} color={W.gold} side={W.goldSeite} depth={14} glow={0.45} />
 						</div>
 						<div style={{marginTop: 10, opacity: Math.min(1, sub * 1.6), translate: `0 ${(1 - sub) * 26}px`}}>
 							<Raum text="DAS KANNST DU NOCH MACHEN" size={56} color="#FFFFFF" depth={8} glow={0.2} />
@@ -219,7 +219,7 @@ export const MarktScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<SceneTag text="TIPP 1 · WEIHNACHTSMARKT" color={W.gold} icon="pin" />
 			<div style={{position: 'absolute', left: 0, right: 0, top: 384, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
 				<div style={{opacity: Math.min(1, big * 1.6), scale: String(0.7 + 0.3 * big), translate: `0 ${(1 - big) * 40}px`}}>
-					<Raum text={MARKT.endeLang} size={98} color={W.gold} side={W.goldSeite} depth={13} glow={0.4} shine={interpolate(frame, [at22, at22 + 30], [0, 1], clamp)} />
+					<Raum text={MARKT.endeLang} size={90} color={W.gold} side={W.goldSeite} depth={13} glow={0.4} shine={interpolate(frame, [at22, at22 + 30], [0, 1], clamp)} />
 				</div>
 				<In at={Math.max(4, atMarkt)} dy={16} style={{position: 'relative'}}>
 					<Pill text={MARKT.name.toUpperCase()} color={W.eis} icon="pin" size={30} />
@@ -329,7 +329,7 @@ const KIRCHEN_ANCHOR: [number, number] = [540, 960];
 /** Glocken einer Kirche als kleine Reihe (Anzahl laut Programm) + Zahl. */
 const GlockenGruppe: React.FC<{n: number; on: number; t: number; gross?: boolean; name?: string}> = ({n, on, t, gross, name}) => {
 	const size = gross ? 24 : 19;
-	const perRow = Math.min(n, 5);
+	const perRow = n <= 6 ? n : Math.ceil(n / 2);
 	return (
 		<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: on, scale: String(0.6 + 0.4 * on), transformOrigin: '50% 100%'}}>
 			{name ? <span style={{marginBottom: 2, padding: '2px 8px', borderRadius: 8, background: 'rgba(8,10,28,0.92)', border: `2px solid ${W.gold}`, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 20, color: COLORS.text, whiteSpace: 'nowrap'}}>{name}</span> : null}
@@ -601,7 +601,7 @@ export const DffScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<SceneTag text="TIPP 3 · MUSEUMSUFER" color={W.eis} icon="pin" />
 			<div style={{position: 'absolute', left: 0, right: 0, top: 384, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8}}>
 				<div style={{opacity: Math.min(1, head * 1.6), scale: String(0.7 + 0.3 * head)}}>
-					<Raum text={DFF.tage} size={88} color={W.eis} side={Z.stahlSeite} depth={12} glow={0.35} />
+					<Raum text={DFF.tage} size={82} color={W.eis} side={Z.stahlSeite} depth={12} glow={0.35} />
 				</div>
 				<In at={Math.max(6, atFeier - 6)} dy={14} style={{position: 'relative'}}>
 					<Pill text={DFF.feiertage.toUpperCase()} color={W.gold} icon="clock" size={24} />
@@ -755,7 +755,7 @@ export const FazitScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<Schnee t={frame + 1700} n={60} seed={8} />
 			<SceneTag text="WINTERKALENDER 2026" color={W.gold} icon="check" />
 			<div style={{position: 'absolute', left: 0, right: 0, top: 388, display: 'flex', justifyContent: 'center', opacity: ease(frame, 0, 10)}}>
-				<Raum text={UEBERSICHT.komplett} size={60} color={W.gold} side={W.goldSeite} depth={10} glow={0.35} />
+				<Raum text={UEBERSICHT.komplett} size={54} color={W.gold} side={W.goldSeite} depth={10} glow={0.35} />
 			</div>
 			<div style={{position: 'absolute', left: 0, right: 0, top: interpolate(hoch, [0, 1], [520, 480]), scale: String(1 - 0.16 * hoch), transformOrigin: '50% 0%'}}>
 				<KartenReihe t={frame} on={kartenOn} stempel={stempel} lit={(i) => (i === 3 ? 0.6 * (1 - hoch) : 0)} />
