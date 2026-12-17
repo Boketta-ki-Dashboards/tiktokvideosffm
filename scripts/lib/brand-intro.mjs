@@ -41,12 +41,16 @@ export const checkBrandIntro = ({comp, videoId, intro = loadBrandIntro(), voiceC
 	const scriptData = script ?? readJson(`src/videos/${videoId}/script.json`);
 	const segs = scriptData.segments ?? [];
 	const first = segs[0];
+	// Sichtbare Schreibweise: Standard displayText/subtitleText; nur ausdrücklich gelistete Folgen ohne Komma (anzeigeOhneKomma)
+	const ohneKomma = (intro.anzeigeOhneKomma?.kompositionen ?? []).includes(comp) ? intro.anzeigeOhneKomma.text : null;
+	const expectShown = ohneKomma ?? intro.displayText;
+	const expectSubtitle = ohneKomma ?? intro.subtitleText;
 
 	// 1. Erste Zeile = feste Begrüßung (Anzeige und Aussprache getrennt)
 	if (!first || first.id !== intro.segmentId) errors.push(`Erster Satz muss „${intro.segmentId}“ sein (ist „${first?.id}“).`);
 	else {
 		const shown = displayOf(first.text);
-		if (shown !== intro.displayText) errors.push(`Sichtbare Begrüßung „${shown}“ ≠ „${intro.displayText}“.`);
+		if (shown !== expectShown) errors.push(`Sichtbare Begrüßung „${shown}“ ≠ „${expectShown}“.`);
 		const spoken = spokenOf(first.text, voiceConfig, videoId);
 		if (spoken !== intro.spokenText) errors.push(`Gesprochene Begrüßung „${spoken}“ ≠ „${intro.spokenText}“.`);
 		else infos.push(`Begrüßung: geschrieben „${shown}“ · gesprochen „${spoken}“`);
@@ -89,7 +93,7 @@ export const checkBrandIntro = ({comp, videoId, intro = loadBrandIntro(), voiceC
 	else {
 		const words = (man.captions ?? []).filter((w) => w.startMs >= h.startMs - 1 && w.endMs <= h.endMs + 1);
 		const shown = words.map((w) => w.text).join('').trim();
-		if (shown !== intro.subtitleText) errors.push(`Untertitel der Begrüßung „${shown}“ ≠ „${intro.subtitleText}“.`);
+		if (shown !== expectSubtitle) errors.push(`Untertitel der Begrüßung „${shown}“ ≠ „${expectSubtitle}“.`);
 		else infos.push(`Untertitel: „${shown}“`);
 		const cacheJson = path.join(ROOT, 'voice-cache', 'elevenlabs', videoId, `${h.hash}.json`);
 		if (existsSync(cacheJson)) {
