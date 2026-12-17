@@ -36,7 +36,7 @@ export type BadgePlacement = 'top-left' | 'top-right';
  * Wiedererkennungsmerkmal des Kurzformats. `placement` verschiebt NUR die Position (Aussehen, Timer, Animation unverändert):
  * `top-left` = fertige Folgen #01–#08, `top-right` = ab #09 rechtsbündig unter der TikTok-Suchleiste (LAYOUT.badgeTopRight).
  */
-export const FormatBadge: React.FC<{episode: string; totalFrames: number; hideFrom?: number; showFrom?: number; placement?: BadgePlacement}> = ({episode, totalFrames, hideFrom, showFrom = 2, placement = 'top-left'}) => {
+export const FormatBadge: React.FC<{episode: string; totalFrames: number; hideFrom?: number; showFrom?: number; placement?: BadgePlacement; hideNumber?: boolean}> = ({episode, totalFrames, hideFrom, showFrom = 2, placement = 'top-left', hideNumber = false}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const appear = springIn({frame, fps, delay: showFrom, damping: 16, stiffness: 160});
@@ -57,7 +57,7 @@ export const FormatBadge: React.FC<{episode: string; totalFrames: number; hideFr
 			<div style={{display: 'flex', flexDirection: 'column', lineHeight: 1}}>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 25, letterSpacing: 2, color: COLORS.text}}>{FORMAT.name}</span>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 22, letterSpacing: 2.5, color: ACCENT.brand, marginTop: 4}}>
-					{FORMAT.sub} · {episode}
+					{hideNumber ? FORMAT.sub : `${FORMAT.sub} · ${episode}`}
 				</span>
 			</div>
 		</div>

@@ -90,6 +90,8 @@ export type ErklaertEpisode = {
 	subtitleFit?: boolean;
 	/** Audio Engine (ab #30): ohne Angabe #01–#29 `legacy`, neue Folgen `v1` (siehe `ErklaertAudio`). */
 	audio?: ErklaertAudio;
+	/** Ab #37 (Auftrag „keine sichtbare Folgennummer“): Serien-Badge ohne „· #NN“; `episode` bleibt intern (Audio Engine, Tests). Ohne Angabe wie bisher. */
+	hideEpisodeNumber?: boolean;
 };
 
 /** Engine einer Folge (für Tests, Prüfbögen und das Audio-QA-Skript). */
@@ -129,7 +131,7 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 					})}
 				</TransitionSeries>
 
-				<FormatBadge episode={ep.episode} totalFrames={tl.durationInFrames} hideFrom={outro ? outro.cutFrame - 4 : undefined} showFrom={ep.badgeFrom} placement={ep.badgePlacement} />
+				<FormatBadge episode={ep.episode} totalFrames={tl.durationInFrames} hideFrom={outro ? outro.cutFrame - 4 : undefined} showFrom={ep.badgeFrom} placement={ep.badgePlacement} hideNumber={ep.hideEpisodeNumber} />
 				<GrainOverlay opacity={0.04} vignette={0.38} />
 				{subtitles ? <TikTokSubtitles captions={voiceover.captions} bottom={LAYOUT.subtitleBottomPad} fitLongWords={ep.subtitleFit ?? false} /> : null}
 				{ep.sourceLine ? <SourceLine entries={resolveSourceLine(ep.sourceLine, voiceover, fps, {start: ep.badgeFrom ?? 0, end: tl.durationInFrames})} /> : null}

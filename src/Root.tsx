@@ -399,6 +399,21 @@ import {
 	SZENENBILDER as KLINIK_SZENENBILDER,
 } from './videos/frankfurt-erklaert-alkohol-klinikfaelle/FrankfurtErklaertAlkoholKlinikOverlayCheck';
 import {
+	calculateErklaertWinterkalenderMetadata,
+	erklaertWinterkalenderDefaultProps,
+	erklaertWinterkalenderSchema,
+	FrankfurtErklaertWinterkalender2026,
+} from './videos/frankfurt-erklaert-winterkalender-17dez/FrankfurtErklaertWinterkalender2026';
+import {FrankfurtErklaertWinterkalender2026Cover, FrankfurtErklaertWinterkalender2026Infografik} from './videos/frankfurt-erklaert-winterkalender-17dez/FrankfurtErklaertWinterkalender2026Cover';
+import {FrankfurtErklaertWinterkalender2026CoverVorschau} from './videos/frankfurt-erklaert-winterkalender-17dez/FrankfurtErklaertWinterkalender2026CoverVorschau';
+import {
+	FrankfurtErklaertWinterkalender2026OverlayCheck,
+	FrankfurtErklaertWinterkalender2026SourceCheck,
+	FrankfurtErklaertWinterkalender2026Szenenbilder,
+	WINTER_SOURCE_CHECK_SIZE,
+	SZENENBILDER as WINTER_SZENENBILDER,
+} from './videos/frankfurt-erklaert-winterkalender-17dez/FrankfurtErklaertWinterkalender2026OverlayCheck';
+import {
 	calculateErklaertGenZSilvesterMetadata,
 	erklaertGenZSilvesterDefaultProps,
 	erklaertGenZSilvesterSchema,
@@ -494,6 +509,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #37 – Frankfurts Winterkalender 2026: 4 Tipps bis Jahresende (Veröffentlichung 17.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertWinterkalender2026"
+					component={FrankfurtErklaertWinterkalender2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertWinterkalenderSchema}
+					defaultProps={erklaertWinterkalenderDefaultProps}
+					calculateMetadata={calculateErklaertWinterkalenderMetadata}
+				/>
+				<Still id="FrankfurtErklaertWinterkalender2026-Cover" component={FrankfurtErklaertWinterkalender2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertWinterkalender2026-CoverVorschau" component={FrankfurtErklaertWinterkalender2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWinterkalender2026-OverlayCheck" component={FrankfurtErklaertWinterkalender2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWinterkalender2026-QuellenCheck" component={FrankfurtErklaertWinterkalender2026SourceCheck} width={WINTER_SOURCE_CHECK_SIZE.width} height={WINTER_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWinterkalender2026-Szenenbilder" component={FrankfurtErklaertWinterkalender2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={WINTER_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertWinterkalender2026-Infografik" component={FrankfurtErklaertWinterkalender2026Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #36 – Gen Z regelt an Silvester? Das ist der aktuelle Stand (Veröffentlichung 16.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information ≈ 60 s nach der Begrüßung), Audio Engine V1 (sensibel) */}
 				<Composition
 					id="FrankfurtErklaertGenZSilvester2026"

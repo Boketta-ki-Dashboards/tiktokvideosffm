@@ -53,18 +53,6 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaert20EuroSchein",
-   "frames": [
-    0,
-    600,
-    1200,
-    1700
-   ]
-  },
-  {
-   "comp": "FrankfurtErklaert20EuroSchein-Cover"
-  },
-  {
    "comp": "FrankfurtErklaertGenZSilvester2026",
    "frames": [
     0,
@@ -78,6 +66,24 @@
   },
   {
    "comp": "FrankfurtErklaertGenZSilvester2026-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026",
+   "frames": [
+    0,
+    600,
+    1200,
+    1700
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-OverlayCheck",
    "frames": [
     0
    ]
@@ -1698,6 +1704,61 @@
   },
   {
    "comp": "FrankfurtErklaertGenZSilvester2026-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    1950
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWinterkalender2026-Infografik",
    "frames": [
     0
    ]
