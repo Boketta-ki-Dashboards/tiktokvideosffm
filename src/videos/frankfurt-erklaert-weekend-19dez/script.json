@@ -30,22 +30,22 @@
     {
       "id": "a2",
       "text": "Hier kommen zwei Tipps für Frankfurt – einer sogar mit freiem Eintritt.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 180
     },
     {
       "id": "b1",
       "text": "Samstag geht's in den Deutsche Bank Park.",
-      "pauseAfterMs": 100
+      "pauseAfterMs": 150
     },
     {
       "id": "b2",
       "text": "Beim {hr3|ha err drei} Weihnachtssingen singt das Publikum mit Alec und Sascha von The BossHoss, der StreetLive Family und rund {500|fünfhundert} Musikern von The Grand Jam.",
-      "pauseAfterMs": 160
+      "pauseAfterMs": 140
     },
     {
       "id": "b3",
       "text": "Einlass ist ab {16 Uhr|sechzehn Uhr}, los geht's um {18 Uhr|achtzehn Uhr}.",
-      "pauseAfterMs": 120
+      "pauseAfterMs": 170
     },
     {
       "id": "b4",
@@ -55,12 +55,12 @@
     {
       "id": "b5",
       "text": "Checkt vorher die Verfügbarkeit und aktiviert euer Kombiticket für Bus und Bahn vor der Fahrt.",
-      "pauseAfterMs": 240
+      "pauseAfterMs": 210
     },
     {
       "id": "c1",
       "text": "Sonntag geht's ins Gutleutviertel.",
-      "pauseAfterMs": 100
+      "pauseAfterMs": 130
     },
     {
       "id": "c2",
@@ -75,22 +75,22 @@
     {
       "id": "c4",
       "text": "Einlass und Radioübertragung starten um {19 Uhr|neunzehn Uhr}, die Bühnenshow um halb acht.",
-      "pauseAfterMs": 160
+      "pauseAfterMs": 75
     },
     {
       "id": "c5",
       "text": "Der Eintritt ist frei – freie Plätze sind allerdings nicht garantiert.",
-      "pauseAfterMs": 120
+      "pauseAfterMs": 141
     },
     {
       "id": "c6",
       "text": "Wer zu Hause bleibt, hört die Show live bei {radio x|Radio Ix}.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 180
     },
     {
       "id": "d1",
       "text": "Samstag mitsingen, Sonntag live feiern – euer Wochenende steht.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 135
     },
     {
       "id": "q1",
