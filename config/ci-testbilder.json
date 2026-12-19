@@ -71,7 +71,7 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertWinterkalender2026",
+   "comp": "FrankfurtErklaertWeekend19Dez2026",
    "frames": [
     0,
     600,
@@ -80,10 +80,10 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertWinterkalender2026-Cover"
+   "comp": "FrankfurtErklaertWeekend19Dez2026-Cover"
   },
   {
-   "comp": "FrankfurtErklaertWinterkalender2026-OverlayCheck",
+   "comp": "FrankfurtErklaertWeekend19Dez2026-OverlayCheck",
    "frames": [
     0
    ]
@@ -1759,6 +1759,63 @@
   },
   {
    "comp": "FrankfurtErklaertWinterkalender2026-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    1980
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertWeekend19Dez2026-Infografik",
    "frames": [
     0
    ]

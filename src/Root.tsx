@@ -414,6 +414,21 @@ import {
 	SZENENBILDER as WINTER_SZENENBILDER,
 } from './videos/frankfurt-erklaert-winterkalender-17dez/FrankfurtErklaertWinterkalender2026OverlayCheck';
 import {
+	calculateErklaertWeekendMetadata,
+	erklaertWeekendDefaultProps,
+	erklaertWeekendSchema,
+	FrankfurtErklaertWeekend19Dez2026,
+} from './videos/frankfurt-erklaert-weekend-19dez/FrankfurtErklaertWeekend19Dez2026';
+import {FrankfurtErklaertWeekend19Dez2026Cover, FrankfurtErklaertWeekend19Dez2026Infografik} from './videos/frankfurt-erklaert-weekend-19dez/FrankfurtErklaertWeekend19Dez2026Cover';
+import {FrankfurtErklaertWeekend19Dez2026CoverVorschau} from './videos/frankfurt-erklaert-weekend-19dez/FrankfurtErklaertWeekend19Dez2026CoverVorschau';
+import {
+	FrankfurtErklaertWeekend19Dez2026OverlayCheck,
+	FrankfurtErklaertWeekend19Dez2026SourceCheck,
+	FrankfurtErklaertWeekend19Dez2026Szenenbilder,
+	WEEKEND_SOURCE_CHECK_SIZE,
+	SZENENBILDER as WEEKEND_SZENENBILDER,
+} from './videos/frankfurt-erklaert-weekend-19dez/FrankfurtErklaertWeekend19Dez2026OverlayCheck';
+import {
 	calculateErklaertGenZSilvesterMetadata,
 	erklaertGenZSilvesterDefaultProps,
 	erklaertGenZSilvesterSchema,
@@ -509,6 +524,24 @@ export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #38 – Was geht am Wochenende in Frankfurt? (Veröffentlichung 19.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertWeekend19Dez2026"
+					component={FrankfurtErklaertWeekend19Dez2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertWeekendSchema}
+					defaultProps={erklaertWeekendDefaultProps}
+					calculateMetadata={calculateErklaertWeekendMetadata}
+				/>
+				<Still id="FrankfurtErklaertWeekend19Dez2026-Cover" component={FrankfurtErklaertWeekend19Dez2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertWeekend19Dez2026-CoverVorschau" component={FrankfurtErklaertWeekend19Dez2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWeekend19Dez2026-OverlayCheck" component={FrankfurtErklaertWeekend19Dez2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWeekend19Dez2026-QuellenCheck" component={FrankfurtErklaertWeekend19Dez2026SourceCheck} width={WEEKEND_SOURCE_CHECK_SIZE.width} height={WEEKEND_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWeekend19Dez2026-Szenenbilder" component={FrankfurtErklaertWeekend19Dez2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={WEEKEND_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertWeekend19Dez2026-Infografik" component={FrankfurtErklaertWeekend19Dez2026Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #37 – Frankfurts Winterkalender 2026: 4 Tipps bis Jahresende (Veröffentlichung 17.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaertWinterkalender2026"
