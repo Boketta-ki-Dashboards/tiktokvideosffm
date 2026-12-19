@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertWeekend19Dez2026
           - FrankfurtErklaertWinterkalender2026
           - FrankfurtErklaertGenZSilvester2026
           - FrankfurtErklaert20EuroSchein

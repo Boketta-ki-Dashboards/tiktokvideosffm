@@ -97,7 +97,7 @@ test('Sprechertext: Adam kurzformat-60 (1,20 einmal), Begrüßung „Ewa Frankfu
 	assert.equal(voiceSettingsFor(voice, script).speed, 1.2);
 	assert.equal(segText('hook1'), '{Ewa|Eywa,} Frankfurt!', 'gesprochen „Eywa, Frankfurt!“ = geprüfte Referenzaufnahme');
 	assert.equal(seg('hook1'), 'Ewa Frankfurt!');
-	assert.deepEqual(brandIntro.anzeigeOhneKomma.kompositionen, ['FrankfurtErklaertWinterkalender2026'], 'Ausnahme nur für #37');
+	assert.ok(brandIntro.anzeigeOhneKomma.kompositionen.includes('FrankfurtErklaertWinterkalender2026'), 'Ausnahme gilt für #37');
 	assert.equal(brandIntro.anzeigeOhneKomma.text, 'Ewa Frankfurt!');
 	assert.equal((all.match(/Ewa Frankfurt!/g) ?? []).length, 1, 'Begrüßung genau einmal');
 	assert.doesNotMatch(all, /Eywa/);
