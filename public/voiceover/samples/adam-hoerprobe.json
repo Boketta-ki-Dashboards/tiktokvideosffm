@@ -1,6 +1,6 @@
 {
-	"text": "{Ewa|Eywa,} Frankfurt! Am ersten und zweiten Weihnachtsfeiertag sind die Ausstellungen im {DFF|D F F} am Museumsufer von {11|elf} bis {18 Uhr|achtzehn Uhr} geöffnet. Die Bürgerglocke der Paulskirche macht den Anfang, die Gloriosa im Kaiserdom den Abschluss. Extra-Tipp am Mainkai: Von {17:05|siebzehn Uhr fünf} bis {21:05 Uhr|einundzwanzig Uhr fünf} öffnet sich stündlich ein Türchen.",
-	"sampleFrom": "frankfurt-erklaert-winterkalender-17dez",
+	"text": "Beim {hr3|ha err drei} Weihnachtssingen singt das Publikum mit Alec und Sascha von The BossHoss, der StreetLive Family und The Grand Jam. In den Landungsbrücken, Gutleutstraße {294|zweihundertvierundneunzig}, steigt die {VirusMusikRadio|Virus-Musik-Radio}-Jahresshow. Wer zu Hause bleibt, hört die Show live bei {radio x|Radio Ix}.",
+	"sampleFrom": "frankfurt-erklaert-weekend-19dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 338,
-	"cacheKey": "6434bc2dad379526f2b8",
-	"durationSeconds": 19.968
+	"characters": 291,
+	"cacheKey": "1a950ac52af2104c973f",
+	"durationSeconds": 17.088
 }
