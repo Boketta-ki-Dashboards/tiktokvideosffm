@@ -1,0 +1,77 @@
+{
+	"segmentId": "d1",
+	"text": "Woran liegt das?",
+	"voice": {
+		"id": "pNInz6obpgDQGcFmaJgB",
+		"name": "Adam - Dominant, Firm",
+		"category": "premade"
+	},
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"outputFormat": "mp3_44100_128",
+	"requestId": "ndC3WK3sBldF91wjIQ8C",
+	"createdAt": "2026-12-14T07:52:01.869Z",
+	"alignment": {
+		"characters": [
+			"W",
+			"o",
+			"r",
+			"a",
+			"n",
+			" ",
+			"l",
+			"i",
+			"e",
+			"g",
+			"t",
+			" ",
+			"d",
+			"a",
+			"s",
+			"?"
+		],
+		"character_start_times_seconds": [
+			0,
+			0.093,
+			0.151,
+			0.197,
+			0.244,
+			0.267,
+			0.302,
+			0.337,
+			0.372,
+			0.406,
+			0.453,
+			0.488,
+			0.511,
+			0.534,
+			0.627,
+			0.72
+		],
+		"character_end_times_seconds": [
+			0.093,
+			0.151,
+			0.197,
+			0.244,
+			0.267,
+			0.302,
+			0.337,
+			0.372,
+			0.406,
+			0.453,
+			0.488,
+			0.511,
+			0.534,
+			0.627,
+			0.72,
+			0.975
+		]
+	}
+}

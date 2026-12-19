@@ -1,0 +1,39 @@
+{
+	"videoId": "frankfurt-erklaert-genz-demoroute-12dez",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 75000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#30). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#29/#30, Schlüssel f50850868202c0738f23). Auftrag 10.12.2026: ≈ 65 s Information nach der Begrüßung + Intro + Follow-Outro mit Kommentarfrage (cta). Alle Angaben laut Veranstaltungsleitung (eigene Anfrage, 09./10.12.2026). „Eschersheimer Tor“ aus der Auskunft = Platz Eschenheimer Tor (Lage zwischen Grüneburgweg und Bleichstraße, siehe sources.md)."
+	},
+	"sampleText": "Ewa, Frankfurt! Die Veranstaltungsleitung von {Gen Z FFM|Dschen Zett Eff Eff Emm}. Als Musikact ist {Gordie|Gordi} angekündigt. Außerdem ein {Gen-Z-Weihnachtsmann|Dschen Zett Weihnachtsmann}. Zum Eschenheimer Tor und über die Friedberger Landstraße. Gegen {14:30 Uhr|vierzehn Uhr dreißig}.",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "a1", "text": "Die Demoroute für Samstag, den {12. Dezember|zwölften Dezember}, steht!", "pauseAfterMs": 150},
+		{"id": "a2", "text": "Das hat uns die Veranstaltungsleitung von {Gen Z FFM|Dschen Zett Eff Eff Emm} auf direkte Anfrage geschrieben.", "pauseAfterMs": 120},
+		{"id": "b1", "text": "Los geht es laut Veranstaltungsleitung um {14 Uhr|vierzehn Uhr} mit einer Auftaktkundgebung am Messeturm – auf dem Vorplatz der Festhalle, neben dem Maritim.", "pauseAfterMs": 120},
+		{"id": "b2", "text": "Gegen {14:30 Uhr|vierzehn Uhr dreißig} soll der Demonstrationszug starten.", "pauseAfterMs": 120},
+		{"id": "c1", "text": "Die Route führt über die Friedrich-Ebert-Anlage und den Platz der Republik in die Mainzer Landstraße.", "pauseAfterMs": 60},
+		{"id": "c2", "text": "Von dort geht es weiter zur Alten Oper.", "pauseAfterMs": 120},
+		{"id": "c3", "text": "Zwischenstraßen wurden nicht genannt – den Verlauf zeigen wir deshalb schematisch.", "pauseAfterMs": 100},
+		{"id": "d1", "text": "Danach zieht der Zug über den Reuterweg und den Grüneburgweg zum Eschenheimer Tor.", "pauseAfterMs": 100},
+		{"id": "d1b", "text": "Dort steht der mittelalterliche Eschenheimer Turm.", "pauseAfterMs": 80},
+		{"id": "d2", "text": "Dann über die Bleichstraße und die Friedberger Landstraße bis zum Friedberger Platz.", "pauseAfterMs": 150},
+		{"id": "e1", "text": "Dort ist die Abschlusskundgebung geplant – laut Veranstaltungsleitung mit Musik bis {18:30 Uhr|achtzehn Uhr dreißig}.", "pauseAfterMs": 100},
+		{"id": "e2", "text": "Als Musikact ist {Gordie|Gordi} angekündigt.", "pauseAfterMs": 80},
+		{"id": "e3", "text": "Außerdem soll ein Weihnachtsmann von {Gen Z FFM|Dschen Zett Eff Eff Emm} dabei sein und Sticker verteilen.", "pauseAfterMs": 120},
+		{"id": "f1", "text": "Wichtig: Die Angaben kommen direkt von der Anmelderin.", "pauseAfterMs": 80},
+		{"id": "f2", "text": "Eine zusätzliche Bestätigung der Behörden liegt uns bislang nicht vor.", "pauseAfterMs": 120},
+		{"id": "f3", "text": "Vielen Dank an die Veranstaltungsleitung für die ausführliche Auskunft!", "pauseAfterMs": 160},
+		{"id": "cta", "text": "Sollen wir euch auch am Samstag über die weiteren Entwicklungen in Frankfurt auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

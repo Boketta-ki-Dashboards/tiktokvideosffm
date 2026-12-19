@@ -1,0 +1,1357 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-weekend-19dez",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-weekend-19dez/voiceover-adam.mp3",
+	"durationMs": 67610,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "a1",
+			"startMs": 1112,
+			"endMs": 2691,
+			"hash": "026aeb0cc95733b02b64"
+		},
+		{
+			"id": "a2",
+			"startMs": 2851,
+			"endMs": 6562,
+			"hash": "60dd30ca4a480a7a3c8c"
+		},
+		{
+			"id": "b1",
+			"startMs": 6742,
+			"endMs": 8710,
+			"hash": "cd2b1b0ed73390712be2"
+		},
+		{
+			"id": "b2",
+			"startMs": 8860,
+			"endMs": 18688,
+			"hash": "4a2d3f82a5247f550be9"
+		},
+		{
+			"id": "b3",
+			"startMs": 18828,
+			"endMs": 21655,
+			"hash": "3b1c83f0ebc08278035f"
+		},
+		{
+			"id": "b4",
+			"startMs": 21825,
+			"endMs": 29855,
+			"hash": "6cc90587f6dc0ff17c34"
+		},
+		{
+			"id": "b5",
+			"startMs": 29975,
+			"endMs": 34091,
+			"hash": "fbc929784c48ad7f29ec"
+		},
+		{
+			"id": "c1",
+			"startMs": 34301,
+			"endMs": 35805,
+			"hash": "8d488caf5001cd00089e"
+		},
+		{
+			"id": "c2",
+			"startMs": 35935,
+			"endMs": 42129,
+			"hash": "c7924530ee882097e023"
+		},
+		{
+			"id": "c3",
+			"startMs": 42269,
+			"endMs": 46596,
+			"hash": "09100f1a9f7bac20b42b"
+		},
+		{
+			"id": "c4",
+			"startMs": 46716,
+			"endMs": 51250,
+			"hash": "2df8a48406a5a6dc4994"
+		},
+		{
+			"id": "c5",
+			"startMs": 51325,
+			"endMs": 54467,
+			"hash": "2c5e63c88b5f25ab2399"
+		},
+		{
+			"id": "c6",
+			"startMs": 54608,
+			"endMs": 57423,
+			"hash": "b3bf1f494512d8f9c145"
+		},
+		{
+			"id": "d1",
+			"startMs": 57603,
+			"endMs": 60977,
+			"hash": "9fbd159a54e260362ef7"
+		},
+		{
+			"id": "q1",
+			"startMs": 61112,
+			"endMs": 64834,
+			"hash": "4cb125eb7b83e14b1c43"
+		},
+		{
+			"id": "cta",
+			"startMs": 64934,
+			"endMs": 67610,
+			"hash": "f7a67b3208185b801db0"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Noch",
+			"startMs": 1112,
+			"endMs": 1309,
+			"timestampMs": 1211,
+			"confidence": 1
+		},
+		{
+			"text": " keine",
+			"startMs": 1344,
+			"endMs": 1588,
+			"timestampMs": 1466,
+			"confidence": 1
+		},
+		{
+			"text": " Pläne",
+			"startMs": 1634,
+			"endMs": 1878,
+			"timestampMs": 1756,
+			"confidence": 1
+		},
+		{
+			"text": " fürs",
+			"startMs": 1901,
+			"endMs": 2029,
+			"timestampMs": 1965,
+			"confidence": 1
+		},
+		{
+			"text": " Wochenende?",
+			"startMs": 2076,
+			"endMs": 2691,
+			"timestampMs": 2384,
+			"confidence": 1
+		},
+		{
+			"text": " Hier",
+			"startMs": 2851,
+			"endMs": 3060,
+			"timestampMs": 2956,
+			"confidence": 1
+		},
+		{
+			"text": " kommen",
+			"startMs": 3106,
+			"endMs": 3304,
+			"timestampMs": 3205,
+			"confidence": 1
+		},
+		{
+			"text": " zwei",
+			"startMs": 3385,
+			"endMs": 3629,
+			"timestampMs": 3507,
+			"confidence": 1
+		},
+		{
+			"text": " Tipps",
+			"startMs": 3687,
+			"endMs": 3873,
+			"timestampMs": 3780,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 3896,
+			"endMs": 3989,
+			"timestampMs": 3943,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt –",
+			"startMs": 4012,
+			"endMs": 4698,
+			"timestampMs": 4355,
+			"confidence": 1
+		},
+		{
+			"text": " einer",
+			"startMs": 4745,
+			"endMs": 5047,
+			"timestampMs": 4896,
+			"confidence": 1
+		},
+		{
+			"text": " sogar",
+			"startMs": 5082,
+			"endMs": 5349,
+			"timestampMs": 5216,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 5383,
+			"endMs": 5476,
+			"timestampMs": 5430,
+			"confidence": 1
+		},
+		{
+			"text": " freiem",
+			"startMs": 5511,
+			"endMs": 5801,
+			"timestampMs": 5656,
+			"confidence": 1
+		},
+		{
+			"text": " Eintritt.",
+			"startMs": 5871,
+			"endMs": 6562,
+			"timestampMs": 6405,
+			"confidence": 1
+		},
+		{
+			"text": " Samstag",
+			"startMs": 6742,
+			"endMs": 7230,
+			"timestampMs": 6986,
+			"confidence": 1
+		},
+		{
+			"text": " geht's",
+			"startMs": 7253,
+			"endMs": 7450,
+			"timestampMs": 7352,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 7485,
+			"endMs": 7531,
+			"timestampMs": 7508,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 7555,
+			"endMs": 7671,
+			"timestampMs": 7613,
+			"confidence": 1
+		},
+		{
+			"text": " Deutsche",
+			"startMs": 7717,
+			"endMs": 7961,
+			"timestampMs": 7839,
+			"confidence": 1
+		},
+		{
+			"text": " Bank",
+			"startMs": 8019,
+			"endMs": 8193,
+			"timestampMs": 8106,
+			"confidence": 1
+		},
+		{
+			"text": " Park.",
+			"startMs": 8251,
+			"endMs": 8710,
+			"timestampMs": 8495,
+			"confidence": 1
+		},
+		{
+			"text": " Beim",
+			"startMs": 8860,
+			"endMs": 9092,
+			"timestampMs": 8976,
+			"confidence": 1
+		},
+		{
+			"text": " hr3",
+			"startMs": 9173,
+			"endMs": 10091,
+			"timestampMs": 9632,
+			"confidence": 1
+		},
+		{
+			"text": " Weihnachtssingen",
+			"startMs": 10172,
+			"endMs": 10822,
+			"timestampMs": 10497,
+			"confidence": 1
+		},
+		{
+			"text": " singt",
+			"startMs": 10869,
+			"endMs": 11043,
+			"timestampMs": 10956,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 11066,
+			"endMs": 11170,
+			"timestampMs": 11118,
+			"confidence": 1
+		},
+		{
+			"text": " Publikum",
+			"startMs": 11228,
+			"endMs": 11716,
+			"timestampMs": 11472,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 11890,
+			"endMs": 12041,
+			"timestampMs": 11966,
+			"confidence": 1
+		},
+		{
+			"text": " Alec",
+			"startMs": 12111,
+			"endMs": 12355,
+			"timestampMs": 12233,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 12424,
+			"endMs": 12506,
+			"timestampMs": 12465,
+			"confidence": 1
+		},
+		{
+			"text": " Sascha",
+			"startMs": 12564,
+			"endMs": 12935,
+			"timestampMs": 12750,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 13074,
+			"endMs": 13376,
+			"timestampMs": 13225,
+			"confidence": 1
+		},
+		{
+			"text": " The",
+			"startMs": 13411,
+			"endMs": 13527,
+			"timestampMs": 13469,
+			"confidence": 1
+		},
+		{
+			"text": " BossHoss,",
+			"startMs": 13620,
+			"endMs": 14398,
+			"timestampMs": 14009,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 14491,
+			"endMs": 14642,
+			"timestampMs": 14567,
+			"confidence": 1
+		},
+		{
+			"text": " StreetLive",
+			"startMs": 14700,
+			"endMs": 15315,
+			"timestampMs": 15008,
+			"confidence": 1
+		},
+		{
+			"text": " Family",
+			"startMs": 15362,
+			"endMs": 15838,
+			"timestampMs": 15600,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 16012,
+			"endMs": 16174,
+			"timestampMs": 16093,
+			"confidence": 1
+		},
+		{
+			"text": " rund",
+			"startMs": 16221,
+			"endMs": 16418,
+			"timestampMs": 16320,
+			"confidence": 1
+		},
+		{
+			"text": " 500",
+			"startMs": 16465,
+			"endMs": 16917,
+			"timestampMs": 16691,
+			"confidence": 1
+		},
+		{
+			"text": " Musikern",
+			"startMs": 16964,
+			"endMs": 17405,
+			"timestampMs": 17185,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 17451,
+			"endMs": 17602,
+			"timestampMs": 17527,
+			"confidence": 1
+		},
+		{
+			"text": " The",
+			"startMs": 17626,
+			"endMs": 17695,
+			"timestampMs": 17661,
+			"confidence": 1
+		},
+		{
+			"text": " Grand",
+			"startMs": 17753,
+			"endMs": 18067,
+			"timestampMs": 17910,
+			"confidence": 1
+		},
+		{
+			"text": " Jam.",
+			"startMs": 18136,
+			"endMs": 18688,
+			"timestampMs": 18630,
+			"confidence": 1
+		},
+		{
+			"text": " Einlass",
+			"startMs": 18828,
+			"endMs": 19223,
+			"timestampMs": 19026,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 19281,
+			"endMs": 19397,
+			"timestampMs": 19339,
+			"confidence": 1
+		},
+		{
+			"text": " ab",
+			"startMs": 19432,
+			"endMs": 19501,
+			"timestampMs": 19467,
+			"confidence": 1
+		},
+		{
+			"text": " 16",
+			"startMs": 19536,
+			"endMs": 19850,
+			"timestampMs": 19693,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr,",
+			"startMs": 19943,
+			"endMs": 20314,
+			"timestampMs": 20129,
+			"confidence": 1
+		},
+		{
+			"text": " los",
+			"startMs": 20407,
+			"endMs": 20581,
+			"timestampMs": 20494,
+			"confidence": 1
+		},
+		{
+			"text": " geht's",
+			"startMs": 20628,
+			"endMs": 20802,
+			"timestampMs": 20715,
+			"confidence": 1
+		},
+		{
+			"text": " um",
+			"startMs": 20825,
+			"endMs": 20871,
+			"timestampMs": 20848,
+			"confidence": 1
+		},
+		{
+			"text": " 18",
+			"startMs": 20941,
+			"endMs": 21196,
+			"timestampMs": 21069,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr.",
+			"startMs": 21266,
+			"endMs": 21655,
+			"timestampMs": 21510,
+			"confidence": 1
+		},
+		{
+			"text": " Laut",
+			"startMs": 21825,
+			"endMs": 22057,
+			"timestampMs": 21941,
+			"confidence": 1
+		},
+		{
+			"text": " Preisliste",
+			"startMs": 22115,
+			"endMs": 22812,
+			"timestampMs": 22464,
+			"confidence": 1
+		},
+		{
+			"text": " kostet",
+			"startMs": 22870,
+			"endMs": 23207,
+			"timestampMs": 23039,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 23230,
+			"endMs": 23323,
+			"timestampMs": 23277,
+			"confidence": 1
+		},
+		{
+			"text": " Oberrang",
+			"startMs": 23416,
+			"endMs": 23950,
+			"timestampMs": 23683,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 23996,
+			"endMs": 24101,
+			"timestampMs": 24049,
+			"confidence": 1
+		},
+		{
+			"text": " Erwachsene",
+			"startMs": 24147,
+			"endMs": 24553,
+			"timestampMs": 24350,
+			"confidence": 1
+		},
+		{
+			"text": " 19,90",
+			"startMs": 24611,
+			"endMs": 25262,
+			"timestampMs": 24937,
+			"confidence": 1
+		},
+		{
+			"text": " Euro,",
+			"startMs": 25262,
+			"endMs": 25923,
+			"timestampMs": 25593,
+			"confidence": 1
+		},
+		{
+			"text": " Jugendliche",
+			"startMs": 26145,
+			"endMs": 26587,
+			"timestampMs": 26366,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 26633,
+			"endMs": 26772,
+			"timestampMs": 26703,
+			"confidence": 1
+		},
+		{
+			"text": " 12",
+			"startMs": 26807,
+			"endMs": 27028,
+			"timestampMs": 26918,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 27063,
+			"endMs": 27190,
+			"timestampMs": 27127,
+			"confidence": 1
+		},
+		{
+			"text": " 17",
+			"startMs": 27214,
+			"endMs": 27748,
+			"timestampMs": 27481,
+			"confidence": 1
+		},
+		{
+			"text": " zahlen",
+			"startMs": 27922,
+			"endMs": 28305,
+			"timestampMs": 28114,
+			"confidence": 1
+		},
+		{
+			"text": " 17,90.",
+			"startMs": 28363,
+			"endMs": 29855,
+			"timestampMs": 29292,
+			"confidence": 1
+		},
+		{
+			"text": " Checkt",
+			"startMs": 29975,
+			"endMs": 30207,
+			"timestampMs": 30091,
+			"confidence": 1
+		},
+		{
+			"text": " vorher",
+			"startMs": 30230,
+			"endMs": 30428,
+			"timestampMs": 30329,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 30451,
+			"endMs": 30521,
+			"timestampMs": 30486,
+			"confidence": 1
+		},
+		{
+			"text": " Verfügbarkeit",
+			"startMs": 30555,
+			"endMs": 31171,
+			"timestampMs": 30863,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 31217,
+			"endMs": 31287,
+			"timestampMs": 31252,
+			"confidence": 1
+		},
+		{
+			"text": " aktiviert",
+			"startMs": 31357,
+			"endMs": 31705,
+			"timestampMs": 31531,
+			"confidence": 1
+		},
+		{
+			"text": " euer",
+			"startMs": 31740,
+			"endMs": 31891,
+			"timestampMs": 31816,
+			"confidence": 1
+		},
+		{
+			"text": " Kombiticket",
+			"startMs": 31949,
+			"endMs": 32506,
+			"timestampMs": 32228,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 32541,
+			"endMs": 32669,
+			"timestampMs": 32605,
+			"confidence": 1
+		},
+		{
+			"text": " Bus",
+			"startMs": 32703,
+			"endMs": 32866,
+			"timestampMs": 32785,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 32947,
+			"endMs": 33017,
+			"timestampMs": 32982,
+			"confidence": 1
+		},
+		{
+			"text": " Bahn",
+			"startMs": 33063,
+			"endMs": 33284,
+			"timestampMs": 33174,
+			"confidence": 1
+		},
+		{
+			"text": " vor",
+			"startMs": 33354,
+			"endMs": 33470,
+			"timestampMs": 33412,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 33493,
+			"endMs": 33562,
+			"timestampMs": 33528,
+			"confidence": 1
+		},
+		{
+			"text": " Fahrt.",
+			"startMs": 33597,
+			"endMs": 34091,
+			"timestampMs": 33876,
+			"confidence": 1
+		},
+		{
+			"text": " Sonntag",
+			"startMs": 34301,
+			"endMs": 34661,
+			"timestampMs": 34481,
+			"confidence": 1
+		},
+		{
+			"text": " geht's",
+			"startMs": 34684,
+			"endMs": 34847,
+			"timestampMs": 34766,
+			"confidence": 1
+		},
+		{
+			"text": " ins",
+			"startMs": 34870,
+			"endMs": 34940,
+			"timestampMs": 34905,
+			"confidence": 1
+		},
+		{
+			"text": " Gutleutviertel.",
+			"startMs": 34963,
+			"endMs": 35805,
+			"timestampMs": 35422,
+			"confidence": 1
+		},
+		{
+			"text": " In",
+			"startMs": 35935,
+			"endMs": 36063,
+			"timestampMs": 35999,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 36086,
+			"endMs": 36190,
+			"timestampMs": 36138,
+			"confidence": 1
+		},
+		{
+			"text": " Landungsbrücken,",
+			"startMs": 36248,
+			"endMs": 37096,
+			"timestampMs": 36672,
+			"confidence": 1
+		},
+		{
+			"text": " Gutleutstraße",
+			"startMs": 37142,
+			"endMs": 37978,
+			"timestampMs": 37560,
+			"confidence": 1
+		},
+		{
+			"text": " 294,",
+			"startMs": 38025,
+			"endMs": 39290,
+			"timestampMs": 38658,
+			"confidence": 1
+		},
+		{
+			"text": " steigt",
+			"startMs": 39430,
+			"endMs": 39743,
+			"timestampMs": 39587,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 39766,
+			"endMs": 39859,
+			"timestampMs": 39813,
+			"confidence": 1
+		},
+		{
+			"text": " VirusMusikRadio",
+			"startMs": 39917,
+			"endMs": 41206,
+			"timestampMs": 40562,
+			"confidence": 1
+		},
+		{
+			"text": " -Jahresshow.",
+			"startMs": 41206,
+			"endMs": 42129,
+			"timestampMs": 41914,
+			"confidence": 1
+		},
+		{
+			"text": " Sieben",
+			"startMs": 42269,
+			"endMs": 42617,
+			"timestampMs": 42443,
+			"confidence": 1
+		},
+		{
+			"text": " Bands",
+			"startMs": 42664,
+			"endMs": 42977,
+			"timestampMs": 42821,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 43024,
+			"endMs": 43093,
+			"timestampMs": 43059,
+			"confidence": 1
+		},
+		{
+			"text": " Solo-Acts",
+			"startMs": 43140,
+			"endMs": 43697,
+			"timestampMs": 43419,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 43743,
+			"endMs": 43860,
+			"timestampMs": 43802,
+			"confidence": 1
+		},
+		{
+			"text": " zwei",
+			"startMs": 43918,
+			"endMs": 44115,
+			"timestampMs": 44017,
+			"confidence": 1
+		},
+		{
+			"text": " Bühnen –",
+			"startMs": 44161,
+			"endMs": 44650,
+			"timestampMs": 44406,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 44790,
+			"endMs": 44930,
+			"timestampMs": 44860,
+			"confidence": 1
+		},
+		{
+			"text": " Funkrock",
+			"startMs": 44988,
+			"endMs": 45429,
+			"timestampMs": 45209,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 45510,
+			"endMs": 45626,
+			"timestampMs": 45568,
+			"confidence": 1
+		},
+		{
+			"text": " House",
+			"startMs": 45696,
+			"endMs": 45951,
+			"timestampMs": 45824,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 45975,
+			"endMs": 46091,
+			"timestampMs": 46033,
+			"confidence": 1
+		},
+		{
+			"text": " Punk.",
+			"startMs": 46160,
+			"endMs": 46596,
+			"timestampMs": 46457,
+			"confidence": 1
+		},
+		{
+			"text": " Einlass",
+			"startMs": 46716,
+			"endMs": 47146,
+			"timestampMs": 46931,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 47215,
+			"endMs": 47285,
+			"timestampMs": 47250,
+			"confidence": 1
+		},
+		{
+			"text": " Radioübertragung",
+			"startMs": 47343,
+			"endMs": 48167,
+			"timestampMs": 47755,
+			"confidence": 1
+		},
+		{
+			"text": " starten",
+			"startMs": 48190,
+			"endMs": 48457,
+			"timestampMs": 48324,
+			"confidence": 1
+		},
+		{
+			"text": " um",
+			"startMs": 48504,
+			"endMs": 48574,
+			"timestampMs": 48539,
+			"confidence": 1
+		},
+		{
+			"text": " 19",
+			"startMs": 48620,
+			"endMs": 48992,
+			"timestampMs": 48806,
+			"confidence": 1
+		},
+		{
+			"text": " Uhr,",
+			"startMs": 49084,
+			"endMs": 49444,
+			"timestampMs": 49264,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 49526,
+			"endMs": 49618,
+			"timestampMs": 49572,
+			"confidence": 1
+		},
+		{
+			"text": " Bühnenshow",
+			"startMs": 49642,
+			"endMs": 50211,
+			"timestampMs": 49927,
+			"confidence": 1
+		},
+		{
+			"text": " um",
+			"startMs": 50385,
+			"endMs": 50501,
+			"timestampMs": 50443,
+			"confidence": 1
+		},
+		{
+			"text": " halb",
+			"startMs": 50559,
+			"endMs": 50698,
+			"timestampMs": 50629,
+			"confidence": 1
+		},
+		{
+			"text": " acht.",
+			"startMs": 50791,
+			"endMs": 51250,
+			"timestampMs": 51122,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 51325,
+			"endMs": 51488,
+			"timestampMs": 51407,
+			"confidence": 1
+		},
+		{
+			"text": " Eintritt",
+			"startMs": 51522,
+			"endMs": 51801,
+			"timestampMs": 51662,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 51836,
+			"endMs": 51917,
+			"timestampMs": 51877,
+			"confidence": 1
+		},
+		{
+			"text": " frei –",
+			"startMs": 51952,
+			"endMs": 52430,
+			"timestampMs": 52191,
+			"confidence": 1
+		},
+		{
+			"text": " freie",
+			"startMs": 52499,
+			"endMs": 52743,
+			"timestampMs": 52621,
+			"confidence": 1
+		},
+		{
+			"text": " Plätze",
+			"startMs": 52789,
+			"endMs": 53091,
+			"timestampMs": 52940,
+			"confidence": 1
+		},
+		{
+			"text": " sind",
+			"startMs": 53138,
+			"endMs": 53265,
+			"timestampMs": 53202,
+			"confidence": 1
+		},
+		{
+			"text": " allerdings",
+			"startMs": 53300,
+			"endMs": 53567,
+			"timestampMs": 53434,
+			"confidence": 1
+		},
+		{
+			"text": " nicht",
+			"startMs": 53602,
+			"endMs": 53753,
+			"timestampMs": 53678,
+			"confidence": 1
+		},
+		{
+			"text": " garantiert.",
+			"startMs": 53788,
+			"endMs": 54467,
+			"timestampMs": 54154,
+			"confidence": 1
+		},
+		{
+			"text": " Wer",
+			"startMs": 54608,
+			"endMs": 54794,
+			"timestampMs": 54701,
+			"confidence": 1
+		},
+		{
+			"text": " zu",
+			"startMs": 54840,
+			"endMs": 54910,
+			"timestampMs": 54875,
+			"confidence": 1
+		},
+		{
+			"text": " Hause",
+			"startMs": 54945,
+			"endMs": 55188,
+			"timestampMs": 55067,
+			"confidence": 1
+		},
+		{
+			"text": " bleibt,",
+			"startMs": 55212,
+			"endMs": 55525,
+			"timestampMs": 55369,
+			"confidence": 1
+		},
+		{
+			"text": " hört",
+			"startMs": 55548,
+			"endMs": 55734,
+			"timestampMs": 55641,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 55757,
+			"endMs": 55839,
+			"timestampMs": 55798,
+			"confidence": 1
+		},
+		{
+			"text": " Show",
+			"startMs": 55897,
+			"endMs": 56117,
+			"timestampMs": 56007,
+			"confidence": 1
+		},
+		{
+			"text": " live",
+			"startMs": 56187,
+			"endMs": 56442,
+			"timestampMs": 56315,
+			"confidence": 1
+		},
+		{
+			"text": " bei",
+			"startMs": 56477,
+			"endMs": 56605,
+			"timestampMs": 56541,
+			"confidence": 1
+		},
+		{
+			"text": " radio",
+			"startMs": 56663,
+			"endMs": 56942,
+			"timestampMs": 56803,
+			"confidence": 1
+		},
+		{
+			"text": " x.",
+			"startMs": 57011,
+			"endMs": 57423,
+			"timestampMs": 57249,
+			"confidence": 1
+		},
+		{
+			"text": " Samstag",
+			"startMs": 57603,
+			"endMs": 58067,
+			"timestampMs": 57835,
+			"confidence": 1
+		},
+		{
+			"text": " mitsingen,",
+			"startMs": 58114,
+			"endMs": 58555,
+			"timestampMs": 58335,
+			"confidence": 1
+		},
+		{
+			"text": " Sonntag",
+			"startMs": 58578,
+			"endMs": 58915,
+			"timestampMs": 58747,
+			"confidence": 1
+		},
+		{
+			"text": " live",
+			"startMs": 58985,
+			"endMs": 59182,
+			"timestampMs": 59084,
+			"confidence": 1
+		},
+		{
+			"text": " feiern –",
+			"startMs": 59217,
+			"endMs": 59787,
+			"timestampMs": 59502,
+			"confidence": 1
+		},
+		{
+			"text": " euer",
+			"startMs": 59833,
+			"endMs": 60031,
+			"timestampMs": 59932,
+			"confidence": 1
+		},
+		{
+			"text": " Wochenende",
+			"startMs": 60066,
+			"endMs": 60472,
+			"timestampMs": 60269,
+			"confidence": 1
+		},
+		{
+			"text": " steht.",
+			"startMs": 60495,
+			"endMs": 60977,
+			"timestampMs": 60896,
+			"confidence": 1
+		},
+		{
+			"text": " Stadion",
+			"startMs": 61112,
+			"endMs": 61518,
+			"timestampMs": 61315,
+			"confidence": 1
+		},
+		{
+			"text": " oder",
+			"startMs": 61553,
+			"endMs": 61692,
+			"timestampMs": 61623,
+			"confidence": 1
+		},
+		{
+			"text": " Live-Show –",
+			"startMs": 61751,
+			"endMs": 62366,
+			"timestampMs": 62059,
+			"confidence": 1
+		},
+		{
+			"text": " was",
+			"startMs": 62494,
+			"endMs": 62645,
+			"timestampMs": 62570,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 62691,
+			"endMs": 62772,
+			"timestampMs": 62732,
+			"confidence": 1
+		},
+		{
+			"text": " euer",
+			"startMs": 62795,
+			"endMs": 62946,
+			"timestampMs": 62871,
+			"confidence": 1
+		},
+		{
+			"text": " Plan?",
+			"startMs": 62981,
+			"endMs": 63399,
+			"timestampMs": 63190,
+			"confidence": 1
+		},
+		{
+			"text": " Schreibt's",
+			"startMs": 63586,
+			"endMs": 63865,
+			"timestampMs": 63726,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 63900,
+			"endMs": 63946,
+			"timestampMs": 63923,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 63981,
+			"endMs": 64051,
+			"timestampMs": 64016,
+			"confidence": 1
+		},
+		{
+			"text": " Kommentare!",
+			"startMs": 64085,
+			"endMs": 64834,
+			"timestampMs": 64492,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 64934,
+			"endMs": 65073,
+			"timestampMs": 65004,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 65097,
+			"endMs": 65201,
+			"timestampMs": 65149,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 65236,
+			"endMs": 65631,
+			"timestampMs": 65434,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 65665,
+			"endMs": 65735,
+			"timestampMs": 65700,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 65782,
+			"endMs": 66095,
+			"timestampMs": 65939,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 66130,
+			"endMs": 66316,
+			"timestampMs": 66223,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 66339,
+			"endMs": 67610,
+			"timestampMs": 67007,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-19T12:44:18.525Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 1228
+	},
+	"measuredLufsBeforeMaster": -13.66
+}

@@ -1,0 +1,39 @@
+{
+	"videoId": "frankfurt-erklaert-genz-behoerdenbilanz-12dez",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#31). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache. Kanalbetreiber 12.12.2026: Veröffentlichung HEUTE – Fassung ZEITBEZUG 'heute' (Lage am Versammlungstag, Bilanz ausdrücklich noch offen), ≈ 65 s reine Informationszeit nach der Begrüßung + Intro + Follow-Outro mit Kommentarfrage (cta). „Gen Z“ nie mitten im Satz (Whisper-Probe #156)."
+	},
+	"sampleText": "Ewa, Frankfurt! Heute gehen in Frankfurt erneut junge Menschen auf die Straße. Laut hessenschau sprach die Behörde von einem linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich. Zahlen der Polizei lagen bei Redaktionsschluss noch nicht vor. Mitten im Weihnachtsgeschäft rechnet die Polizei ganztägig mit erheblichen Verkehrseinschränkungen. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "a1", "text": "Heute gehen in Frankfurt erneut junge Menschen auf die Straße.", "pauseAfterMs": 100},
+		{"id": "a2", "text": "Was erwarten die Behörden – und was ist noch offen?", "pauseAfterMs": 150},
+		{"id": "b1", "text": "Angemeldet sind laut Ordnungsamt zwei Demonstrationen.", "pauseAfterMs": 60},
+		{"id": "b2", "text": "Erwartet werden fünfhundert Menschen bei der ersten und dreihundert bei der zweiten.", "pauseAfterMs": 80},
+		{"id": "b3", "text": "Zusammen rund achthundert – eine Erwartung, keine Zählung.", "pauseAfterMs": 120},
+		{"id": "c1", "text": "Gestern warnte außerdem der hessische Verfassungsschutz vor möglicher extremistischer Einflussnahme.", "pauseAfterMs": 80},
+		{"id": "c2", "text": "Laut hessenschau sprach die Behörde von einem linksextremistischen Personenpotenzial im niedrigen dreistelligen Bereich.", "pauseAfterMs": 80},
+		{"id": "c3", "text": "Eine Einschätzung – keine Teilnehmerzahl und kein Nachweis von Straftaten.", "pauseAfterMs": 60},
+		{"id": "d1", "text": "Wie viele tatsächlich kommen, ist noch offen.", "pauseAfterMs": 60},
+		{"id": "d2", "text": "Online kündigten laut hessenschau deutlich mehr ihr Kommen an – das ist aber keine Teilnehmerzahl.", "pauseAfterMs": 80},
+		{"id": "d3", "text": "Zahlen der Polizei lagen bei Redaktionsschluss noch nicht vor.", "pauseAfterMs": 120},
+		{"id": "e1", "text": "Die Polizei will bis in den späten Abend mit zahlreichen Einsatzkräften vor Ort sein – eine Zahl nennt sie nicht.", "pauseAfterMs": 80},
+		{"id": "e2", "text": "Für die zweite Versammlung gelten Auflagen: kein Alkohol, keine Pyrotechnik, begrenzte Lautstärke.", "pauseAfterMs": 120},
+		{"id": "f1", "text": "Mitten im Weihnachtsgeschäft rechnet die Polizei ganztägig mit erheblichen Verkehrseinschränkungen.", "pauseAfterMs": 60},
+		{"id": "f2", "text": "Bus und Bahn sind heute im Stadtgebiet kostenlos – auch am nächsten Samstag.", "pauseAfterMs": 120},
+		{"id": "g1", "text": "Die Erwartungen sind bekannt – die Bilanz steht noch aus.", "pauseAfterMs": 160},
+		{"id": "cta", "text": "Sollen wir euch über die Bilanz und neue Informationen der Behörden auf dem Laufenden halten? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

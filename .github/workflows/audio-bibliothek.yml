@@ -1,0 +1,232 @@
+name: Audio-Bibliothek (Audio Engine V1)
+
+# Pflege der zentralen Soundbibliothek – getrennt von der Videoproduktion (die braucht weder Earshot noch Openverse:
+# alle freigegebenen Sounds liegen fertig im Repository unter public/sfx/earshot und public/sfx/openverse).
+#
+# Aktionen:
+#   pruefen          – Soundbibliothek prüfen (Lizenzen, Pfade, Prüfsummen, Pegel, Altbestand) + TypeScript/Lint/Tests
+#   earshot          – fehlende Earshot-Sounds aus config/sfx-earshot.json erzeugen (vorhandene bleiben unverändert)
+#   openverse-suche  – Openverse nach CC0-Kandidaten durchsuchen → references/audio-engine/openverse-kandidaten.json
+#   openverse-import – NUR die in config/sfx-openverse.json → approved freigegebenen CC0-Aufnahmen übernehmen
+#   demo             – Audio-Demo rendern: AudioDemo-Legacy + AudioDemo-V1 (MP4) + Audio-QA-Berichte als Artefakt
+#   alles            – earshot + openverse-import + demo
+#
+# Start: audio-jobs/auftrag.json ändern und pushen (läuft auf dem gepushten Branch) oder – sobald der Workflow auf main liegt –
+# Actions → „Audio-Bibliothek (Audio Engine V1)“ → Run workflow.
+# Kosten: keine. Es werden KEINE ElevenLabs-Effekte erzeugt und keine Secrets benötigt (Openverse optional mit eigenen,
+# kostenlosen Zugangsdaten OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET, falls als Secret vorhanden – sonst anonym).
+# Fällt Openverse aus (z. B. HTTP 429), endet der Schritt mit Hinweis ohne Fehler – vorhandene Sounds bleiben nutzbar.
+
+on:
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: "pruefen · earshot · openverse-suche · openverse-import · demo · alles"
+        required: true
+        default: pruefen
+        type: choice
+        options:
+          - pruefen
+          - earshot
+          - openverse-suche
+          - openverse-import
+          - demo
+          - alles
+      nur:
+        description: "earshot: nur diese IDs (Komma-getrennt), leer = alle fehlenden"
+        required: false
+        default: ''
+        type: string
+      speichern:
+        description: Neue/aktualisierte Sounds ins Repository committen
+        required: true
+        default: true
+        type: boolean
+  push:
+    paths:
+      - audio-jobs/auftrag.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-library-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    name: Soundbibliothek
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Auftrag bestimmen
+        id: job
+        env:
+          IN_AKTION: ${{ inputs.aktion }}
+          IN_NUR: ${{ inputs.nur }}
+          IN_SPEICHERN: ${{ inputs.speichern }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            AKTION="$IN_AKTION"; NUR="$IN_NUR"; SPEICHERN="$IN_SPEICHERN"
+          else
+            AKTION=$(jq -r '.aktion // "pruefen"' audio-jobs/auftrag.json)
+            NUR=$(jq -r '.nur // ""' audio-jobs/auftrag.json)
+            SPEICHERN=$(jq -r 'if has("speichern") then .speichern else true end' audio-jobs/auftrag.json)
+          fi
+          [[ "$AKTION" =~ ^(pruefen|earshot|openverse-suche|openverse-import|demo|alles)$ ]] || { echo "::error::Unbekannte aktion: $AKTION"; exit 1; }
+          [[ "$NUR" =~ ^[a-z0-9.,-]*$ ]] || { echo "::error::Ungültige IDs in nur: $NUR"; exit 1; }
+          echo "aktion=$AKTION" >> "$GITHUB_OUTPUT"
+          echo "nur=$NUR" >> "$GITHUB_OUTPUT"
+          echo "speichern=$SPEICHERN" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Audio-Bibliothek: $AKTION"
+            echo "- IDs: ${NUR:-alle fehlenden} · speichern: $SPEICHERN"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: FFmpeg installieren
+        timeout-minutes: 15
+        run: |
+          set -o pipefail
+          . /etc/os-release
+          printf 'deb http://archive.ubuntu.com/ubuntu %s main universe\ndeb http://archive.ubuntu.com/ubuntu %s-updates main universe\ndeb http://security.ubuntu.com/ubuntu %s-security main universe\n' "$VERSION_CODENAME" "$VERSION_CODENAME" "$VERSION_CODENAME" > /tmp/ubuntu-only.list
+          ONLY="-o Dir::Etc::sourcelist=/tmp/ubuntu-only.list -o Dir::Etc::sourceparts=-"
+          for i in 1 2 3; do
+            OPTS="-o Acquire::Retries=3"; [ "$i" -eq 2 ] && OPTS="$OPTS $ONLY"
+            if timeout 180 bash -c "sudo apt-get update -qq $OPTS && sudo apt-get install -y -qq --no-install-recommends $OPTS ffmpeg"; then
+              break
+            fi
+            echo "::warning::FFmpeg-Installation Versuch $i fehlgeschlagen – neuer Versuch"
+            sleep 20
+          done
+          command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null || { echo "::error::FFmpeg ließ sich nicht installieren"; exit 1; }
+          ffmpeg -version | head -1
+
+      - name: Abhängigkeiten installieren
+        run: npm ci
+
+      # ---------------------------------------------------------------- Earshot (nur hier – nie im Render-Workflow)
+      - name: Python für Earshot einrichten
+        if: steps.job.outputs.aktion == 'earshot' || steps.job.outputs.aktion == 'alles'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Earshot-Umgebung aus dem Cache
+        if: steps.job.outputs.aktion == 'earshot' || steps.job.outputs.aktion == 'alles'
+        uses: actions/cache@v4
+        with:
+          path: .cache/earshot-venv
+          key: earshot-venv-${{ runner.os }}-py312-${{ hashFiles('config/sfx-earshot.json', 'scripts/audio/setup-earshot.sh') }}
+
+      - name: Earshot installieren (offizielles GitHub-Repository, fester Commit, ohne Modelle)
+        if: steps.job.outputs.aktion == 'earshot' || steps.job.outputs.aktion == 'alles'
+        run: bash scripts/audio/setup-earshot.sh
+
+      - name: Fehlende Earshot-Sounds erzeugen
+        if: steps.job.outputs.aktion == 'earshot' || steps.job.outputs.aktion == 'alles'
+        env:
+          NUR: ${{ steps.job.outputs.nur }}
+        run: |
+          ARGS=()
+          if [ -n "$NUR" ]; then IFS=',' read -ra IDS <<< "$NUR"; ARGS+=(--only "${IDS[@]}"); fi
+          .cache/earshot-venv/bin/python -I scripts/audio/generate-earshot-sfx.py "${ARGS[@]}"
+
+      # ---------------------------------------------------------------- Openverse (nur geprüfte CC0-Aufnahmen)
+      - name: Openverse durchsuchen (Kandidaten, kein Import)
+        if: steps.job.outputs.aktion == 'openverse-suche'
+        env:
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
+        run: node scripts/audio/import-openverse.mjs --search
+
+      - name: Freigegebene Openverse-Aufnahmen importieren
+        if: steps.job.outputs.aktion == 'openverse-import' || steps.job.outputs.aktion == 'alles'
+        env:
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
+        run: node scripts/audio/import-openverse.mjs --import
+
+      # ---------------------------------------------------------------- Prüfung (immer)
+      - name: Soundbibliothek prüfen (Lizenzen, Pfade, Prüfsummen, Pegel, Altbestand)
+        run: node scripts/audio/verify-sfx.mjs --json output/soundbibliothek.json
+
+      - name: TypeScript, Lint und Tests
+        run: npm run check
+
+      - name: Neue Sounds ins Repository übernehmen
+        if: steps.job.outputs.speichern == 'true' && steps.job.outputs.aktion != 'pruefen' && steps.job.outputs.aktion != 'demo'
+        run: |
+          PATHS=()
+          for p in public/sfx/earshot public/sfx/openverse references/audio-engine src/lib/sfx-v1-files.ts; do
+            if [ -e "$p" ]; then PATHS+=("$p"); fi
+          done
+          git add -A -- "${PATHS[@]}"
+          if git diff --cached --quiet; then
+            echo "Keine neuen Sounds." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Audio Engine V1: Soundbibliothek aktualisiert (${{ steps.job.outputs.aktion }}) [skip ci]"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break
+            sleep $((i * 5))
+          done
+          echo "✔ Soundbibliothek committet: $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+      # ---------------------------------------------------------------- Audio-Demo (Legacy vs. V1)
+      - name: Chrome Headless Shell für Remotion bereitstellen
+        if: steps.job.outputs.aktion == 'demo' || steps.job.outputs.aktion == 'alles'
+        run: npx remotion browser ensure
+
+      - name: Audio-Demo rendern (gleiche Bilder, bisheriger Klang vs. Audio Engine V1)
+        if: steps.job.outputs.aktion == 'demo' || steps.job.outputs.aktion == 'alles'
+        run: |
+          node scripts/render.mjs AudioDemo-Legacy --out output/demo/FrankfurtRedNews_AudioDemo_LEGACY.mp4 --max 30
+          node scripts/render.mjs AudioDemo-V1 --out output/demo/FrankfurtRedNews_AudioDemo_ENGINE_V1.mp4 --max 30
+
+      - name: Audio-QA der Demos (Stimme ↔ Effekte, Lautheit, True Peak, Akzente)
+        if: steps.job.outputs.aktion == 'demo' || steps.job.outputs.aktion == 'alles'
+        run: |
+          node scripts/audio/audio-qa.mjs --comp AudioDemo-Legacy --video output/demo/FrankfurtRedNews_AudioDemo_LEGACY.mp4 --out output/demo/qa-legacy
+          node scripts/audio/audio-qa.mjs --comp AudioDemo-V1 --video output/demo/FrankfurtRedNews_AudioDemo_ENGINE_V1.mp4 --out output/demo/qa-v1
+          cp output/demo/qa-legacy/audio-qa.md output/demo/FrankfurtRedNews_AudioDemo_LEGACY_AUDIO_QA.md
+          cp output/demo/qa-v1/audio-qa.md output/demo/FrankfurtRedNews_AudioDemo_ENGINE_V1_AUDIO_QA.md
+          for f in LEGACY ENGINE_V1; do
+            node scripts/tech-report.mjs "output/demo/FrankfurtRedNews_AudioDemo_${f}.mp4" --max-seconds 30 --title "AudioDemo ${f}" \
+              --md "output/demo/FrankfurtRedNews_AudioDemo_${f}_TECHNIK.md" --json "output/demo/FrankfurtRedNews_AudioDemo_${f}_TECHNIK.json"
+          done
+
+      - name: Audio-Demo als Artefakt bereitstellen
+        if: steps.job.outputs.aktion == 'demo' || steps.job.outputs.aktion == 'alles'
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrankfurtRedNews_AudioEngineV1_Demo-run${{ github.run_number }}
+          path: |
+            output/demo/*.mp4
+            output/demo/*_AUDIO_QA.md
+            output/demo/*_TECHNIK.md
+            output/demo/qa-*/audio-qa.json
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Prüfbericht der Soundbibliothek als Artefakt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Soundbibliothek-Pruefung-run${{ github.run_number }}
+          path: |
+            output/soundbibliothek.json
+            references/audio-engine/openverse-kandidaten.json
+            references/audio-engine/LICENSES.md
+          if-no-files-found: warn
+          retention-days: 7
