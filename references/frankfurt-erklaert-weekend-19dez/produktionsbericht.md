@@ -8,8 +8,8 @@
   So 20.12. VirusMusikRadio-Jahresshow (Landungsbrücken, Gutleutstraße 294, Einlass/Radio 19 Uhr, Bühne 19:30 Uhr, Eintritt frei).
 - **Freitagsspiel gestrichen:** Eintracht Frankfurt Frauen – SC Freiburg (18.12., 18:30 Uhr) lag beim Produktionsbeginn bereits zurück → weder im Ton noch im Bild.
 - Recherchestand **19.12.2026, 13:35 Uhr MEZ** (Quellen und „Bewusst NICHT verwendet“: `sources.md`).
-- Zeitkritische Prüfung: Produktionsbeginn Samstag ca. 13:30 Uhr, Render-Start ca. 14:30 Uhr MEZ – deutlich vor Einlass (16 Uhr) und Beginn (18 Uhr).
-  Die zweite Prüfung unmittelbar vor der Übergabe steht im Abschlussbericht im Chat.
+- Zeitkritische Prüfung: Produktionsbeginn Samstag ca. 13:30 Uhr, Render-Start 14:19 Uhr, **zweite Prüfung bei der Übergabe 19.12.2026, 14:37 Uhr MEZ**
+  – vor Einlass (16 Uhr) und Beginn (18 Uhr) → Hauptfassung Samstag + Sonntag bleibt gültig, keine Sonntagsfassung nötig.
 
 ## Stimme und Länge
 
@@ -35,6 +35,17 @@
 
 - Audio Engine V1 (nicht sensibel, `cuts: false`), 13 Szenen-Akzente + 3 Marken-Akzente, Atmo `atmo.city` unter Einstieg/Stadion und Fazit; keine
   Publikums-, Chor- oder Konzertgeräusche (kein vorgetäuschter Originalton). Ergebnis der Audio-QA: `*_AUDIO_QA.md` im Artefakt.
+
+## Render
+
+- Lauf #186 brach im Testschritt ab, bevor gerendert wurde (neue Folge fehlte in der Kopfzeilen-Prüfung `tests/erklaert-20nov-drei-proteste.test.ts`;
+  0 Credits) → ergänzt, lokal alle 545 Tests grün.
+- **Lauf #187** (`stimme: vorhanden`, Run 50492254711): **69,12 s = 2.073 Frames, 27,05 MB**, 1080 × 1920, 30 fps, H.264 High, yuv420p, BT.709,
+  AAC 48 kHz, Faststart; **−14,5 LUFS, True Peak −1,7 dBTP**; Technikbericht BESTANDEN; keine Schwarzbilder (`blackdetect`).
+- Audio-QA im Lauf: 16 Effekte, **10 Akzente ≙ 10,1 je 70 s**, kleinster Abstand zu Adam 16,4 dB, keine Fehler, keine Hinweise
+  (lokal vorher 7,1 je 70 s → Stadion-Zoom lauter, „18 Uhr“ als `impact.subtle`, Ortsmarke Landungsbrücken als `map.location`).
+- Wochenendübersicht (PNG, nicht Teil des Videos) nach dem Lauf korrigiert (Tagesbeschriftung lief über, Groß-/Kleinschreibung) und lokal mit
+  demselben Code in 1080 × 1920 neu gerendert; Video unverändert.
 
 ## Prüfungen
 

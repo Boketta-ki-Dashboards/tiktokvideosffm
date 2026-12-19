@@ -25,11 +25,11 @@ export const WeekendInfografik: React.FC = () => {
 	const block = (tag: string, datum: string, titel: string, motiv: WeekendMotiv, color: string, icon: P2IconName, inhalt: React.ReactNode, quelle: string) => (
 		<div style={{display: 'flex', flexDirection: 'column', gap: 10, padding: '18px 20px', borderRadius: 26, background: 'rgba(8,10,30,0.93)', border: `3px solid ${color}`, boxShadow: `0 16px 40px rgba(0,0,0,0.5), 0 0 26px ${withAlpha(color, 0.18)}`}}>
 			<div style={{display: 'flex', gap: 18, alignItems: 'center'}}>
-				<div style={{width: 210, flexShrink: 0, borderRadius: 16, overflow: 'hidden', border: `2px solid ${withAlpha(color, 0.7)}`}}>
-					<div style={{height: 40, background: color, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 22, letterSpacing: 1.5, color: '#0A0E24'}}>
-						{tag} · {datum}
+				<div style={{width: 240, flexShrink: 0, borderRadius: 16, overflow: 'hidden', border: `2px solid ${withAlpha(color, 0.7)}`}}>
+					<div style={{height: 40, background: color, display: 'flex', alignItems: 'center', justifyContent: 'center', whiteSpace: 'nowrap', fontFamily: FONTS.heading, fontWeight: 900, fontSize: 19, letterSpacing: 1, color: '#0A0E24'}}>
+						{`${tag} · ${datum}`}
 					</div>
-					<div style={{width: 210, height: 122, background: '#0B0F2E'}}>
+					<div style={{width: 240, height: 128, background: '#0B0F2E'}}>
 						<MiniWeekend kind={motiv} t={20} />
 					</div>
 				</div>
@@ -71,7 +71,7 @@ export const WeekendInfografik: React.FC = () => {
 						{zeile('ZEITEN', `Einlass ${SAMSTAG.einlass} Uhr · Beginn ${SAMSTAG.beginn} Uhr · Ende ${SAMSTAG.ende}`)}
 						{zeile('PROGRAMM', `Alec & Sascha von The BossHoss, StreetLIVE family, The Grand Jam (rund ${SAMSTAG.musiker} Musikerinnen und Musiker)`)}
 						{zeile('PREISE', `laut Preisliste: ${ober.rang} (${ober.kat}) ${ober.vollzahler} Erwachsene · ${ober.jugend} Jugendliche ${SAMSTAG.jugendAlter} · ${unter.rang} (${unter.kat}) ${unter.vollzahler} · Kinder ${SAMSTAG.kindAlter} ${ober.kind}`, F.goldHell)}
-						{zeile('HINWEISE', `${SAMSTAG.verfuegbarkeit} · ${SAMSTAG.kombi} ${SAMSTAG.kombiRegel}, ${SAMSTAG.kombiHinweis.toLowerCase()} · ${SAMSTAG.taschen} · ${SAMSTAG.liederbuch}`)}
+						{zeile('HINWEISE', `${SAMSTAG.verfuegbarkeit} · ${SAMSTAG.kombi} ${SAMSTAG.kombiRegel}, ${SAMSTAG.kombiHinweis.charAt(0).toLowerCase()}${SAMSTAG.kombiHinweis.slice(1)} · ${SAMSTAG.taschen} · ${SAMSTAG.liederbuch}`)}
 					</>,
 					`${QUELLEN.stadion}; ${QUELLEN.besucher}`,
 				)}
@@ -86,7 +86,7 @@ export const WeekendInfografik: React.FC = () => {
 						{zeile('WO', `${SONNTAG.ort}, ${SONNTAG.adresse} (${SONNTAG.gelaende})`)}
 						{zeile('ZEITEN', `Einlass & Radio ${SONNTAG.einlass} Uhr · Bühnenshow ${SONNTAG.buehne} Uhr · ${SONNTAG.titel}`)}
 						{zeile('PROGRAMM', `${SONNTAG.acts.length} Acts auf ${SONNTAG.buehnen} Bühnen: ${SONNTAG.acts.map((a) => a.name).join(', ')}`)}
-						{zeile('EINTRITT', `frei – ${SONNTAG.keineGarantie.toLowerCase()}`, F.cyan)}
+						{zeile('EINTRITT', `frei – ${SONNTAG.keineGarantie.charAt(0).toLowerCase()}${SONNTAG.keineGarantie.slice(1)}`, F.cyan)}
 						{zeile('RADIO', `${SONNTAG.sender} ${SONNTAG.frequenz} · ${SONNTAG.stream} · ${SONNTAG.sendezeit}`)}
 						{zeile('ANREISE', `${SONNTAG.bus} · ${SONNTAG.sbahn}`)}
 					</>,
