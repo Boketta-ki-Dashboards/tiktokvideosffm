@@ -1,6 +1,6 @@
 {
-	"text": "Beim {hr3|ha err drei} Weihnachtssingen singt das Publikum mit Alec und Sascha von The BossHoss, der StreetLive Family und The Grand Jam. In den Landungsbrücken, Gutleutstraße {294|zweihundertvierundneunzig}, steigt die {VirusMusikRadio|Virus-Musik-Radio}-Jahresshow. Wer zu Hause bleibt, hört die Show live bei {radio x|Radio Ix}.",
-	"sampleFrom": "frankfurt-erklaert-weekend-19dez",
+	"text": "Laut {RND|Er En De} macht die bundesweite Initiative an Silvester nicht mit. Als Autor steht dort {Gen-Z regelt Frankfurt|Dschen Zett regelt Frankfurt}. Die Bundeswebsite nennt jetzt Samstag, den {16. Januar|sechzehnten Januar}.",
+	"sampleFrom": "frankfurt-erklaert-genz-silvester-januar-20dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 291,
-	"cacheKey": "1a950ac52af2104c973f",
-	"durationSeconds": 17.088
+	"characters": 184,
+	"cacheKey": "37886c3c0dc9f881ab21",
+	"durationSeconds": 11.64
 }
