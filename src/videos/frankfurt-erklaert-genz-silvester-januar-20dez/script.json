@@ -24,13 +24,13 @@
     },
     {
       "id": "a1",
-      "text": "Ist der Frankfurter {Gen-Z|Dschen Zett}-Aufruf für Silvester jetzt abgesagt?",
-      "pauseAfterMs": 140
+      "text": "Ist der Frankfurter {Gen-Z-Aufruf|Dschen Zett-Aufruf} für Silvester jetzt abgesagt?",
+      "pauseAfterMs": 240
     },
     {
       "id": "a2",
       "text": "So einfach ist es nicht: zwei Termine, zwei Absender.",
-      "pauseAfterMs": 180
+      "pauseAfterMs": 120
     },
     {
       "id": "b1",
@@ -45,7 +45,7 @@
     {
       "id": "b3",
       "text": "Das zeigt, was der Absender veröffentlicht – nicht, ob die Aktion stattfindet.",
-      "pauseAfterMs": 170
+      "pauseAfterMs": 120
     },
     {
       "id": "c1",
@@ -65,7 +65,7 @@
     {
       "id": "c4",
       "text": "Laut ihrer Website organisieren Gruppen die Demos vor Ort selbst.",
-      "pauseAfterMs": 170
+      "pauseAfterMs": 165
     },
     {
       "id": "d1",
@@ -80,17 +80,17 @@
     {
       "id": "d3",
       "text": "Wo und wann genau? Dort steht: Standort folgt, Uhrzeit folgt.",
-      "pauseAfterMs": 170
+      "pauseAfterMs": 290
     },
     {
       "id": "e1",
       "text": "Eine öffentliche Bestätigung von Stadt oder Polizei fanden wir für beide Termine nicht.",
-      "pauseAfterMs": 90
+      "pauseAfterMs": 137
     },
     {
       "id": "e2",
       "text": "Das heißt nicht, dass nichts angemeldet ist.",
-      "pauseAfterMs": 170
+      "pauseAfterMs": 290
     },
     {
       "id": "f1",

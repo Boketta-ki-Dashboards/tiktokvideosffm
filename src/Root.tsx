@@ -518,12 +518,45 @@ import {
 	SOURCE_CHECK_SIZE as DEMOROUTE_SOURCE_CHECK_SIZE,
 	SZENENBILDER as DEMOROUTE_SZENENBILDER,
 } from './videos/frankfurt-erklaert-genz-demoroute-12dez/FrankfurtErklaertGenZDemorouteOverlayCheck';
+import {
+	calculateErklaertGenZSilvesterJanuarMetadata,
+	erklaertGenZSilvesterJanuarDefaultProps,
+	erklaertGenZSilvesterJanuarSchema,
+	FrankfurtErklaertGenZSilvesterJanuar2026,
+} from './videos/frankfurt-erklaert-genz-silvester-januar-20dez/FrankfurtErklaertGenZSilvesterJanuar2026';
+import {FrankfurtErklaertGenZSilvesterJanuar2026Cover, FrankfurtErklaertGenZSilvesterJanuar2026Infografik} from './videos/frankfurt-erklaert-genz-silvester-januar-20dez/FrankfurtErklaertGenZSilvesterJanuar2026Cover';
+import {FrankfurtErklaertGenZSilvesterJanuar2026CoverVorschau} from './videos/frankfurt-erklaert-genz-silvester-januar-20dez/FrankfurtErklaertGenZSilvesterJanuar2026CoverVorschau';
+import {
+	FrankfurtErklaertGenZSilvesterJanuar2026OverlayCheck,
+	FrankfurtErklaertGenZSilvesterJanuar2026SourceCheck,
+	FrankfurtErklaertGenZSilvesterJanuar2026Szenenbilder,
+	JANUAR_SOURCE_CHECK_SIZE,
+	SZENENBILDER as JANUAR_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-silvester-januar-20dez/FrankfurtErklaertGenZSilvesterJanuar2026OverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #39 – Gen Z in Frankfurt: Was gilt an Silvester, was am 16. Januar? (Veröffentlichung 20.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertGenZSilvesterJanuar2026"
+					component={FrankfurtErklaertGenZSilvesterJanuar2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertGenZSilvesterJanuarSchema}
+					defaultProps={erklaertGenZSilvesterJanuarDefaultProps}
+					calculateMetadata={calculateErklaertGenZSilvesterJanuarMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZSilvesterJanuar2026-Cover" component={FrankfurtErklaertGenZSilvesterJanuar2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZSilvesterJanuar2026-CoverVorschau" component={FrankfurtErklaertGenZSilvesterJanuar2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZSilvesterJanuar2026-OverlayCheck" component={FrankfurtErklaertGenZSilvesterJanuar2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZSilvesterJanuar2026-QuellenCheck" component={FrankfurtErklaertGenZSilvesterJanuar2026SourceCheck} width={JANUAR_SOURCE_CHECK_SIZE.width} height={JANUAR_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZSilvesterJanuar2026-Szenenbilder" component={FrankfurtErklaertGenZSilvesterJanuar2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={JANUAR_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZSilvesterJanuar2026-Infografik" component={FrankfurtErklaertGenZSilvesterJanuar2026Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #38 – Was geht am Wochenende in Frankfurt? (Veröffentlichung 19.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaertWeekend19Dez2026"
