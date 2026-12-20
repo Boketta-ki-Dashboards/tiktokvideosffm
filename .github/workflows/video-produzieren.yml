@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertGenZSilvesterJanuar2026
           - FrankfurtErklaertWeekend19Dez2026
           - FrankfurtErklaertWinterkalender2026
           - FrankfurtErklaertGenZSilvester2026

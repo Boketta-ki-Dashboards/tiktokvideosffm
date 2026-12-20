@@ -1,0 +1,116 @@
+{
+  "videoId": "frankfurt-erklaert-genz-silvester-januar-20dez",
+  "language": "de-DE",
+  "format": "frankfurt-erklaert-60",
+  "leadInMs": 120,
+  "tailMs": 1500,
+  "maxDurationMs": 75000,
+  "maxPauseMs": 400,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "#39 „Gen Z in Frankfurt: Was gilt an Silvester, was am 16. Januar?“ (Veröffentlichung So 20.12.2026): exakt 60 s reine Informationszeit von a1 bis zur Kommentarfrage q1, danach Kommentarfrage + Abo-Aufruf als Outro. Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json) – Tempo nur einmal bei ElevenLabs. Feste Begrüßung sichtbar ohne Komma „Ewa Frankfurt!“ (config/brand-intro.json → anzeigeOhneKomma), gesprochen „Eywa, Frankfurt!“ = geprüfte Referenzaufnahme f50850868202c0738f23 (SHA-256 220af927…) aus dem Cache; Abo-Aufruf aus dem #38-Cache. Fakten in data/fakten.ts, Belege in references/frankfurt-erklaert-genz-silvester-januar-20dez/sources.md."
+  },
+  "sampleText": "Laut {RND|Er En De} macht die bundesweite Initiative an Silvester nicht mit. Als Autor steht dort {Gen-Z regelt Frankfurt|Dschen Zett regelt Frankfurt}. Die Bundeswebsite nennt jetzt Samstag, den {16. Januar|sechzehnten Januar}.",
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "{Ewa|Eywa,} Frankfurt!",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "a1",
+      "text": "Ist der Frankfurter {Gen-Z|Dschen Zett}-Aufruf für Silvester jetzt abgesagt?",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "a2",
+      "text": "So einfach ist es nicht: zwei Termine, zwei Absender.",
+      "pauseAfterMs": 200
+    },
+    {
+      "id": "b1",
+      "text": "Für den {31. Dezember|einunddreißigsten Dezember} steht weiter ein Aufruf auf Frankfurter Info.",
+      "pauseAfterMs": 130
+    },
+    {
+      "id": "b2",
+      "text": "Als Autor steht dort {„Gen-Z regelt Frankfurt“|Dschen Zett regelt Frankfurt}, als Ort nur Frankfurt – ohne Treffpunkt und Uhrzeit.",
+      "pauseAfterMs": 130
+    },
+    {
+      "id": "b3",
+      "text": "Das zeigt, was dieser Absender veröffentlicht – nicht, dass die Aktion stattfindet.",
+      "pauseAfterMs": 200
+    },
+    {
+      "id": "c1",
+      "text": "Die bundesweite Initiative sagt dagegen laut {RND|Er En De}: Sie macht an Silvester nicht mit.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "c2",
+      "text": "Als Grund nennt sie Sicherheitsbedenken.",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "c3",
+      "text": "Das ist ihre Entscheidung – keine Absage des Frankfurter Aufrufs.",
+      "pauseAfterMs": 130
+    },
+    {
+      "id": "c4",
+      "text": "Ihre Website sagt: Demos vor Ort organisieren Gruppen selbst.",
+      "pauseAfterMs": 200
+    },
+    {
+      "id": "d1",
+      "text": "Neu seit unserem letzten Check: Die Bundeswebsite nennt jetzt den {16. Januar|sechzehnten Januar}.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "d2",
+      "text": "Frankfurt am Main steht auf der Liste.",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "d3",
+      "text": "Wo und wann genau? Dort steht: Standort folgt, Uhrzeit folgt.",
+      "pauseAfterMs": 200
+    },
+    {
+      "id": "e1",
+      "text": "Eine öffentliche Bestätigung von Stadt oder Polizei haben wir für beide Termine nicht gefunden.",
+      "pauseAfterMs": 100
+    },
+    {
+      "id": "e2",
+      "text": "Das heißt nicht, dass nichts angemeldet ist.",
+      "pauseAfterMs": 200
+    },
+    {
+      "id": "f1",
+      "text": "Also: Silvester steht im lokalen Aufruf, der {16. Januar|sechzehnte Januar} in der bundesweiten Ankündigung.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "f2",
+      "text": "Was davon stattfindet, ist offen.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "q1",
+      "text": "War euch der Unterschied zwischen lokalem Aufruf und Bundesinitiative klar? Schreibt's in die Kommentare!",
+      "pauseAfterMs": 100
+    },
+    {
+      "id": "cta",
+      "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+      "pauseAfterMs": 0
+    }
+  ]
+}
