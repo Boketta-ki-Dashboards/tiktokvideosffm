@@ -28,8 +28,10 @@ export const DatumBlatt: React.FC<{
 	on?: number;
 	glow?: number;
 	open?: number;
+	/** kleine Blätter (z. B. Faktencheck-PNG): Ringbindung proportional, damit sie Monat/Jahr nicht verdeckt */
+	ringeKlein?: boolean;
 	style?: React.CSSProperties;
-}> = ({tag, monat, jahr, color, w, label, icon = 'doc', rotY = 0, rotX = 6, on = 1, glow = 0.5, open = 0, style}) => {
+}> = ({tag, monat, jahr, color, w, label, icon = 'doc', rotY = 0, rotX = 6, on = 1, glow = 0.5, open = 0, ringeKlein = false, style}) => {
 	const h = w * 0.98;
 	const band = h * 0.24;
 	const depth = 9;
@@ -54,7 +56,7 @@ export const DatumBlatt: React.FC<{
 				</div>
 				{/* Ringbindung */}
 				{[0.3, 0.7].map((x) => (
-					<div key={x} style={{position: 'absolute', left: w * x - 7, top: -14, width: 14, height: 32, borderRadius: 7, background: 'linear-gradient(90deg, #8A93A8, #F1F3F8 50%, #8A93A8)', transform: 'translateZ(2px)', boxShadow: '0 3px 6px rgba(0,0,0,0.4)'}} />
+					<div key={x} style={{position: 'absolute', ...(ringeKlein ? {left: w * x - w * 0.035, top: -w * 0.085, width: w * 0.07, height: w * 0.12, borderRadius: w * 0.035} : {left: w * x - 7, top: -14, width: 14, height: 32, borderRadius: 7}), background: 'linear-gradient(90deg, #8A93A8, #F1F3F8 50%, #8A93A8)', transform: 'translateZ(2px)', boxShadow: '0 3px 6px rgba(0,0,0,0.4)'}} />
 				))}
 				{/* Blatt klappt nach oben weg (Öffnen) */}
 				{open > 0 ? (

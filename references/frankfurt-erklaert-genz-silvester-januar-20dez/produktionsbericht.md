@@ -10,5 +10,6 @@
 - Audio Engine V1: nicht sensibel, `cuts: false`, 20 Szenen-Effekte + Marken-Akzente, Atmo `atmo.city`
   - Audio-QA: keine Fehler, 12 Akzente ≙ 11,8 je 70 s, Abstand Stimme ↔ Effekt ≥ 16,1 dB, Mix vor Normalisierung −14,6 LUFS / −1,3 dBTP
 - Prüfungen: Typecheck, ESLint, `npm test` (553 bestanden, 0 Fehler), `sfx:verify`, `check-intro`, `check-pauses`, Prüfbögen (Cover, Overlay, Quellenzeile, 9 Szenenbilder) angesehen
-- Finaler Render: Workflow „Video produzieren (ElevenLabs Adam)“, Lauf #191, `stimme: vorhanden` (keine Credits)
+- Finaler Render: Workflow „Video produzieren (ElevenLabs Adam)“, Lauf #191, `stimme: vorhanden` (keine Credits) → **71,21 s = 2.136 Frames, 27,73 MB**, H.264 High, yuv420p, BT.709, AAC 48 kHz, Faststart, −14,6 LUFS, True Peak −1,4 dBTP, keine Schwarzbilder (blackdetect), `check-sync` bestanden
+- Faktencheck-PNG nach dem Lauf lokal neu erzeugt (Kalenderringe verdeckten Monat/Jahr → `DatumBlatt ringeKlein`); das Video ist davon nicht betroffen
 - Einschränkungen: RND/KN-Artikel HTTP 403 (Schlagzeile und Anriss über Aggregator wörtlich geprüft); genz-regelt.de ab 16:14 Uhr HTTP 403 (Abruf 15:44 Uhr maßgeblich); frankfurt.de HTTP 403 – nichts davon umgangen

@@ -59,7 +59,7 @@ export const JanuarFaktencheck: React.FC = () => {
 					sub: `TERMINKALENDER ${LOKAL.plattform.toUpperCase()} · „${LOKAL.titel}“`,
 					color: F.lokal,
 					icon: 'doc',
-					links: <DatumBlatt tag={DATUM.silvester.tag} monat={DATUM.silvester.monat} jahr={DATUM.silvester.jahr} color={F.lokal} w={130} rotY={10} rotX={6} glow={0.3} />,
+					links: <DatumBlatt tag={DATUM.silvester.tag} monat={DATUM.silvester.monat} jahr={DATUM.silvester.jahr} color={F.lokal} w={130} rotY={10} rotX={6} glow={0.3} ringeKlein />,
 					inhalt: (
 						<>
 							{zeile('AUTOR', LOKAL.autor)}
@@ -91,7 +91,7 @@ export const JanuarFaktencheck: React.FC = () => {
 					sub: 'BUNDESWEITE ANKÜNDIGUNG · NEU SEIT UNSEREM CHECK AM 16.12.',
 					color: F.bund,
 					icon: 'clock',
-					links: <DatumBlatt tag={DATUM.januar.tag} monat={DATUM.januar.monat} jahr={DATUM.januar.jahr} color={F.bund} w={130} rotY={-10} rotX={6} glow={0.3} />,
+					links: <DatumBlatt tag={DATUM.januar.tag} monat={DATUM.januar.monat} jahr={DATUM.januar.jahr} color={F.bund} w={130} rotY={-10} rotX={6} glow={0.3} ringeKlein />,
 					inhalt: (
 						<>
 							{zeile('DATUM', `${WEBSITE.aktionstag} (früher: ${WEBSITE.frueher})`)}
