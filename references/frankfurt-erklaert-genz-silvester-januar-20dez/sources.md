@@ -28,7 +28,7 @@ oder Absage abgeleitet; keine Teilnehmerzahlen, Zähler, Prognosen, Treffpunkte,
 - Frankfurter Info (Q1): Eintrag weiterhin online, Kopfzeile unverändert („zuletzt geändert 18.12.2026“).
 - genz-regelt.de (Q3/Q4): HTTP 403 (Bot-Schutz, wie schon bei früheren Folgen) – **nicht umgangen**; maßgeblich bleibt der Abruf 15:44 Uhr, im Bild als „Abruf 20.12., 15:44 Uhr“ gekennzeichnet.
 - Presseportal Polizei Frankfurt (Q6): weiterhin bis Nr. 1575, keine neue Meldung zum Thema.
-- Vor dem finalen Render erneut geprüft: siehe `produktionsbericht.md`.
+- **Vor dem finalen Render erneut geprüft (20.12.2026, 16:31 Uhr):** Frankfurter Info unverändert online („zuletzt geändert 18.12.2026“, „Wann 31.12.2026“, „Wo Frankfurt“); genz-regelt.de weiter HTTP 403 (nicht umgangen); Presseportal Polizei Frankfurt ohne Meldung zu Silvester/„Gen Z“/16.01. → keine Änderung an Ton oder Bild. Recherchestand im Video bleibt 16:15 Uhr.
 
 ## Bewusst NICHT verwendet
 

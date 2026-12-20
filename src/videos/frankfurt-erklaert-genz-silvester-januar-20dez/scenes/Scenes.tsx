@@ -307,7 +307,7 @@ export const BundScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<AbsoluteFill style={{background: `radial-gradient(ellipse 70% 40% at 62% 50%, ${withAlpha(F.bund, 0.13)}, rgba(0,0,0,0) 70%)`}} />
 			<SceneTag text="BUNDESINITIATIVE" color={F.bund} icon="line" />
 			{/* lokale Quelle bleibt räumlich sichtbar (links hinten) */}
-			<DokEbene color={F.lokal} typ="LOKALER AUFRUF" icon="doc" w={360} rotY={26 + 4 * t} rotX={6} z={-200} on={1} dim={0.45} style={{left: 70 - 20 * blau, top: 392}}>
+			<DokEbene color={F.lokal} typ="LOKALER AUFRUF" icon="doc" w={360} rotY={26 + 4 * t} rotX={6} z={-200} on={1} dim={0.45} style={{left: 112 - 12 * blau, top: 392}}>
 				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 30, color: COLORS.text}}>31.12. · Frankfurt</span>
 				<div style={{fontFamily: FONTS.body, fontWeight: 700, fontSize: 19, color: withAlpha('#FFFFFF', 0.6)}}>Frankfurter Info</div>
 			</DokEbene>
