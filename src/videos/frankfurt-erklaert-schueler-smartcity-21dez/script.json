@@ -25,77 +25,77 @@
     {
       "id": "a1",
       "text": "Was passiert mit einer Schüleridee, wenn das Kurzvideo dazu fertig ist?",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 300
     },
     {
       "id": "a2",
       "text": "Darum geht es in einem Projekt von Stadt und {DigitalSchoolStory|Digital School Story}.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 145
     },
     {
       "id": "b1",
       "text": "Angekündigt am {17. Dezember|siebzehnten Dezember}, Start geplant: Anfang {2027|zweitausendsiebenundzwanzig}.",
-      "pauseAfterMs": 90
+      "pauseAfterMs": 290
     },
     {
       "id": "b2",
       "text": "Der Projektpartner nennt Februar.",
-      "pauseAfterMs": 150
+      "pauseAfterMs": 130
     },
     {
       "id": "c1",
       "text": "Jugendliche sollen mit echten Stadtdaten arbeiten, etwa zu Verkehr, Klima oder Luftqualität.",
-      "pauseAfterMs": 110
+      "pauseAfterMs": 290
     },
     {
       "id": "c2",
       "text": "Am Gymnasium Riedberg könnten sie untersuchen, wie kleine Stadtwälder das Klima beeinflussen.",
-      "pauseAfterMs": 150
+      "pauseAfterMs": 145
     },
     {
       "id": "d1",
       "text": "Sie vergleichen Daten mit eigenen Beobachtungen und entwickeln Lösungen.",
-      "pauseAfterMs": 90
+      "pauseAfterMs": 290
     },
     {
       "id": "d2",
       "text": "Erklärt wird das in Videos von {60 bis 90|sechzig bis neunzig} Sekunden – auch KI und Datenschutz sind Thema.",
-      "pauseAfterMs": 150
+      "pauseAfterMs": 100
     },
     {
       "id": "e1",
       "text": "Vier Schulen sind vorgesehen: das Gymnasium Riedberg, die Fürstenbergerschule, die berufliche Anni-Albers-Schule –",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 180
     },
     {
       "id": "e2",
       "text": "und eine Gesamtschule, die noch dazukommen soll.",
-      "pauseAfterMs": 160
+      "pauseAfterMs": 65
     },
     {
       "id": "f1",
       "text": "Und danach? Die Ergebnisse sollen zurück an die Stadtverwaltung und in bestehende Beteiligungsprozesse.",
-      "pauseAfterMs": 100
+      "pauseAfterMs": 300
     },
     {
       "id": "f2",
       "text": "Fachleute, Politik und Stadtgesellschaft sollen die Ideen diskutieren.",
-      "pauseAfterMs": 150
+      "pauseAfterMs": 105
     },
     {
       "id": "g1",
       "text": "Das heißt aber nicht, dass Vorschläge automatisch beschlossen oder umgesetzt werden.",
-      "pauseAfterMs": 100
+      "pauseAfterMs": 302
     },
     {
       "id": "g2",
       "text": "Mitreden ist nicht entscheiden – was daraus wird, ist offen.",
-      "pauseAfterMs": 160
+      "pauseAfterMs": 115
     },
     {
       "id": "q1",
       "text": "Was würdet ihr an eurem Schulweg oder in eurem Viertel zuerst ändern? Schreibt's in die Kommentare!",
-      "pauseAfterMs": 100
+      "pauseAfterMs": 60
     },
     {
       "id": "cta",

@@ -533,12 +533,45 @@ import {
 	JANUAR_SOURCE_CHECK_SIZE,
 	SZENENBILDER as JANUAR_SZENENBILDER,
 } from './videos/frankfurt-erklaert-genz-silvester-januar-20dez/FrankfurtErklaertGenZSilvesterJanuar2026OverlayCheck';
+import {
+	calculateErklaertSchuelerSmartCityMetadata,
+	erklaertSchuelerSmartCityDefaultProps,
+	erklaertSchuelerSmartCitySchema,
+	FrankfurtErklaertSchuelerSmartCity2027,
+} from './videos/frankfurt-erklaert-schueler-smartcity-21dez/FrankfurtErklaertSchuelerSmartCity2027';
+import {FrankfurtErklaertSchuelerSmartCity2027Cover, FrankfurtErklaertSchuelerSmartCity2027Infografik} from './videos/frankfurt-erklaert-schueler-smartcity-21dez/FrankfurtErklaertSchuelerSmartCity2027Cover';
+import {FrankfurtErklaertSchuelerSmartCity2027CoverVorschau} from './videos/frankfurt-erklaert-schueler-smartcity-21dez/FrankfurtErklaertSchuelerSmartCity2027CoverVorschau';
+import {
+	FrankfurtErklaertSchuelerSmartCity2027OverlayCheck,
+	FrankfurtErklaertSchuelerSmartCity2027SourceCheck,
+	FrankfurtErklaertSchuelerSmartCity2027Szenenbilder,
+	SMART_SOURCE_CHECK_SIZE,
+	SZENENBILDER as SMART_SZENENBILDER,
+} from './videos/frankfurt-erklaert-schueler-smartcity-21dez/FrankfurtErklaertSchuelerSmartCity2027OverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
 	return (
 		<>
 			<Folder name="Videos">
+				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertSchuelerSmartCity2027"
+					component={FrankfurtErklaertSchuelerSmartCity2027}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertSchuelerSmartCitySchema}
+					defaultProps={erklaertSchuelerSmartCityDefaultProps}
+					calculateMetadata={calculateErklaertSchuelerSmartCityMetadata}
+				/>
+				<Still id="FrankfurtErklaertSchuelerSmartCity2027-Cover" component={FrankfurtErklaertSchuelerSmartCity2027Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertSchuelerSmartCity2027-CoverVorschau" component={FrankfurtErklaertSchuelerSmartCity2027CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSchuelerSmartCity2027-OverlayCheck" component={FrankfurtErklaertSchuelerSmartCity2027OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSchuelerSmartCity2027-QuellenCheck" component={FrankfurtErklaertSchuelerSmartCity2027SourceCheck} width={SMART_SOURCE_CHECK_SIZE.width} height={SMART_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSchuelerSmartCity2027-Szenenbilder" component={FrankfurtErklaertSchuelerSmartCity2027Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={SMART_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertSchuelerSmartCity2027-Infografik" component={FrankfurtErklaertSchuelerSmartCity2027Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				{/* Format B #39 – Gen Z in Frankfurt: Was gilt an Silvester, was am 16. Januar? (Veröffentlichung 20.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
 				<Composition
 					id="FrankfurtErklaertGenZSilvesterJanuar2026"

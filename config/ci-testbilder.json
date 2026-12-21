@@ -53,7 +53,7 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZSilvesterJanuar2026",
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027",
    "frames": [
     0,
     600,
@@ -62,10 +62,10 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertGenZSilvesterJanuar2026-Cover"
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZSilvesterJanuar2026-OverlayCheck",
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-OverlayCheck",
    "frames": [
     0
    ]
@@ -1881,6 +1881,60 @@
   },
   {
    "comp": "FrankfurtErklaertGenZSilvesterJanuar2026-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2000
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSchuelerSmartCity2027-Infografik",
    "frames": [
     0
    ]
