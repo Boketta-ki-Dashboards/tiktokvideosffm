@@ -12,5 +12,5 @@
 - Bild: Stills alle 45 Frames mit echten Adam-Zeiten geprüft; abgeschnittene Ortsbeschriftungen (Riedberg, Schulkarte) und gedrängte Saal-Beschriftungen korrigiert;
   Titelbild, Cover-Vorschau (Profilraster mit #39/#38), Overlay-Prüfung, Quellenzeilen-Prüfung und Projektübersicht-PNG angesehen
 - Prüfungen: Typecheck, ESLint, `npm test`, `sfx:verify`, `check-intro`, `check-pauses`
-- Finaler Render: Workflow „Video produzieren (ElevenLabs Adam)“, Lauf #194, `stimme: vorhanden` (keine Credits)
+- Finaler Render: Workflow „Video produzieren (ElevenLabs Adam)“, Lauf #194, `stimme: vorhanden` (keine Credits) → **70,04 s = 2.101 Frames, 26,17 MB**, H.264 High, yuv420p, BT.709, AAC 48 kHz 189 kbit/s, Faststart, −14,6 LUFS, True Peak −1,7 dBTP, keine Schwarzbilder (blackdetect), `check-sync` bestanden, Whisper der Begrüßung im MP4: „Ey wa, Frankfurt“; Audio-QA im Workflow: keine Fehler, 13 Akzente je 70 s, Abstand ≥ 16,2 dB
 - Einschränkungen: frankfurt.de HTTP 403 (Bot-Schutz) – nicht umgangen; Inhalt der städtischen Mitteilung über Radio Frankfurt und die gemeinsame Projektmitteilung belegt
