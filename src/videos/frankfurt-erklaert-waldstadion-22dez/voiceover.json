@@ -1,0 +1,1336 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-waldstadion-22dez",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-waldstadion-22dez/voiceover-adam.mp3",
+	"durationMs": 66991,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "a1",
+			"startMs": 1112,
+			"endMs": 4171,
+			"hash": "e2d6e07dff345b48dce0"
+		},
+		{
+			"id": "a2",
+			"startMs": 4371,
+			"endMs": 9649,
+			"hash": "6653c7b24ae658c03d12"
+		},
+		{
+			"id": "b1",
+			"startMs": 9809,
+			"endMs": 12415,
+			"hash": "af4ba48541843a1c22e7"
+		},
+		{
+			"id": "b2",
+			"startMs": 12575,
+			"endMs": 20093,
+			"hash": "d69f4969fab9aaef245e"
+		},
+		{
+			"id": "c1",
+			"startMs": 20253,
+			"endMs": 22291,
+			"hash": "4dec852274979a6988d3"
+		},
+		{
+			"id": "c2",
+			"startMs": 22451,
+			"endMs": 29030,
+			"hash": "8aecb46351955ecc9de4"
+		},
+		{
+			"id": "d1",
+			"startMs": 29190,
+			"endMs": 33563,
+			"hash": "13ad6c79ab586e7196d8"
+		},
+		{
+			"id": "e1",
+			"startMs": 33723,
+			"endMs": 37758,
+			"hash": "42d4cd4ca63e35bcd24e"
+		},
+		{
+			"id": "f1",
+			"startMs": 37918,
+			"endMs": 40490,
+			"hash": "0837d760fb6274b91443"
+		},
+		{
+			"id": "f2",
+			"startMs": 40650,
+			"endMs": 47343,
+			"hash": "788a72e727a7b1aa7a04"
+		},
+		{
+			"id": "f3",
+			"startMs": 47503,
+			"endMs": 49471,
+			"hash": "ef6d22ee834bc46cbe99"
+		},
+		{
+			"id": "f4",
+			"startMs": 49631,
+			"endMs": 53015,
+			"hash": "1ca81eda730c80b7bd6a"
+		},
+		{
+			"id": "g1",
+			"startMs": 53175,
+			"endMs": 58198,
+			"hash": "44b285cce66d4ce4fffe"
+		},
+		{
+			"id": "g2",
+			"startMs": 58358,
+			"endMs": 60076,
+			"hash": "f59ebf95189515aa9768"
+		},
+		{
+			"id": "q1",
+			"startMs": 60196,
+			"endMs": 64255,
+			"hash": "1e8ce708b0b767095a27"
+		},
+		{
+			"id": "cta",
+			"startMs": 64315,
+			"endMs": 66991,
+			"hash": "f7a67b3208185b801db0"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Bis",
+			"startMs": 1112,
+			"endMs": 1321,
+			"timestampMs": 1217,
+			"confidence": 1
+		},
+		{
+			"text": " zu",
+			"startMs": 1367,
+			"endMs": 1472,
+			"timestampMs": 1420,
+			"confidence": 1
+		},
+		{
+			"text": " 80.000",
+			"startMs": 1542,
+			"endMs": 2238,
+			"timestampMs": 1890,
+			"confidence": 1
+		},
+		{
+			"text": " Fans",
+			"startMs": 2319,
+			"endMs": 2633,
+			"timestampMs": 2476,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 2668,
+			"endMs": 2749,
+			"timestampMs": 2709,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurter",
+			"startMs": 2807,
+			"endMs": 3190,
+			"timestampMs": 2999,
+			"confidence": 1
+		},
+		{
+			"text": " Waldstadion?",
+			"startMs": 3225,
+			"endMs": 4171,
+			"timestampMs": 3748,
+			"confidence": 1
+		},
+		{
+			"text": " Erst",
+			"startMs": 4371,
+			"endMs": 4603,
+			"timestampMs": 4487,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 4638,
+			"endMs": 4684,
+			"timestampMs": 4661,
+			"confidence": 1
+		},
+		{
+			"text": " August",
+			"startMs": 4731,
+			"endMs": 5033,
+			"timestampMs": 4882,
+			"confidence": 1
+		},
+		{
+			"text": " kamen",
+			"startMs": 5079,
+			"endMs": 5288,
+			"timestampMs": 5184,
+			"confidence": 1
+		},
+		{
+			"text": " 600",
+			"startMs": 5311,
+			"endMs": 5695,
+			"timestampMs": 5503,
+			"confidence": 1
+		},
+		{
+			"text": " Plätze",
+			"startMs": 5741,
+			"endMs": 6020,
+			"timestampMs": 5881,
+			"confidence": 1
+		},
+		{
+			"text": " dazu.",
+			"startMs": 6054,
+			"endMs": 6519,
+			"timestampMs": 6287,
+			"confidence": 1
+		},
+		{
+			"text": " Trotzdem",
+			"startMs": 6706,
+			"endMs": 7089,
+			"timestampMs": 6898,
+			"confidence": 1
+		},
+		{
+			"text": " will",
+			"startMs": 7124,
+			"endMs": 7252,
+			"timestampMs": 7188,
+			"confidence": 1
+		},
+		{
+			"text": " Eintracht-Chef",
+			"startMs": 7310,
+			"endMs": 7855,
+			"timestampMs": 7583,
+			"confidence": 1
+		},
+		{
+			"text": " Axel",
+			"startMs": 7925,
+			"endMs": 8192,
+			"timestampMs": 8059,
+			"confidence": 1
+		},
+		{
+			"text": " Hellmann",
+			"startMs": 8227,
+			"endMs": 8680,
+			"timestampMs": 8454,
+			"confidence": 1
+		},
+		{
+			"text": " neu",
+			"startMs": 8819,
+			"endMs": 9039,
+			"timestampMs": 8929,
+			"confidence": 1
+		},
+		{
+			"text": " bauen.",
+			"startMs": 9098,
+			"endMs": 9649,
+			"timestampMs": 9458,
+			"confidence": 1
+		},
+		{
+			"text": " Heute",
+			"startMs": 9809,
+			"endMs": 10111,
+			"timestampMs": 9960,
+			"confidence": 1
+		},
+		{
+			"text": " passen",
+			"startMs": 10146,
+			"endMs": 10389,
+			"timestampMs": 10268,
+			"confidence": 1
+		},
+		{
+			"text": " 60.100",
+			"startMs": 10424,
+			"endMs": 11516,
+			"timestampMs": 10970,
+			"confidence": 1
+		},
+		{
+			"text": " Zuschauer",
+			"startMs": 11539,
+			"endMs": 11968,
+			"timestampMs": 11754,
+			"confidence": 1
+		},
+		{
+			"text": " rein.",
+			"startMs": 12003,
+			"endMs": 12415,
+			"timestampMs": 12253,
+			"confidence": 1
+		},
+		{
+			"text": " Hellmann",
+			"startMs": 12575,
+			"endMs": 13016,
+			"timestampMs": 12796,
+			"confidence": 1
+		},
+		{
+			"text": " möchte",
+			"startMs": 13063,
+			"endMs": 13272,
+			"timestampMs": 13168,
+			"confidence": 1
+		},
+		{
+			"text": " 70.000",
+			"startMs": 13306,
+			"endMs": 13922,
+			"timestampMs": 13614,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 13945,
+			"endMs": 14049,
+			"timestampMs": 13997,
+			"confidence": 1
+		},
+		{
+			"text": " 80.000,",
+			"startMs": 14108,
+			"endMs": 14734,
+			"timestampMs": 14421,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 14758,
+			"endMs": 14862,
+			"timestampMs": 14810,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 14920,
+			"endMs": 15048,
+			"timestampMs": 14984,
+			"confidence": 1
+		},
+		{
+			"text": " Stehplätzen",
+			"startMs": 15083,
+			"endMs": 15686,
+			"timestampMs": 15385,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 15861,
+			"endMs": 16012,
+			"timestampMs": 15937,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 16070,
+			"endMs": 16186,
+			"timestampMs": 16128,
+			"confidence": 1
+		},
+		{
+			"text": " Platz",
+			"startMs": 16221,
+			"endMs": 16418,
+			"timestampMs": 16320,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 16441,
+			"endMs": 16522,
+			"timestampMs": 16482,
+			"confidence": 1
+		},
+		{
+			"text": " Familien.",
+			"startMs": 16546,
+			"endMs": 17103,
+			"timestampMs": 16825,
+			"confidence": 1
+		},
+		{
+			"text": " Das",
+			"startMs": 17277,
+			"endMs": 17405,
+			"timestampMs": 17341,
+			"confidence": 1
+		},
+		{
+			"text": " wären",
+			"startMs": 17440,
+			"endMs": 17672,
+			"timestampMs": 17556,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 17707,
+			"endMs": 17811,
+			"timestampMs": 17759,
+			"confidence": 1
+		},
+		{
+			"text": " zu",
+			"startMs": 17881,
+			"endMs": 17985,
+			"timestampMs": 17933,
+			"confidence": 1
+		},
+		{
+			"text": " 19.900",
+			"startMs": 18078,
+			"endMs": 19564,
+			"timestampMs": 18821,
+			"confidence": 1
+		},
+		{
+			"text": " mehr.",
+			"startMs": 19634,
+			"endMs": 20093,
+			"timestampMs": 20006,
+			"confidence": 1
+		},
+		{
+			"text": " Aber",
+			"startMs": 20253,
+			"endMs": 20497,
+			"timestampMs": 20375,
+			"confidence": 1
+		},
+		{
+			"text": " warum",
+			"startMs": 20520,
+			"endMs": 20741,
+			"timestampMs": 20631,
+			"confidence": 1
+		},
+		{
+			"text": " nicht",
+			"startMs": 20775,
+			"endMs": 20915,
+			"timestampMs": 20845,
+			"confidence": 1
+		},
+		{
+			"text": " einfach",
+			"startMs": 20984,
+			"endMs": 21391,
+			"timestampMs": 21188,
+			"confidence": 1
+		},
+		{
+			"text": " aufstocken?",
+			"startMs": 21484,
+			"endMs": 22291,
+			"timestampMs": 22053,
+			"confidence": 1
+		},
+		{
+			"text": " Ein",
+			"startMs": 22451,
+			"endMs": 22648,
+			"timestampMs": 22550,
+			"confidence": 1
+		},
+		{
+			"text": " dritter",
+			"startMs": 22718,
+			"endMs": 23020,
+			"timestampMs": 22869,
+			"confidence": 1
+		},
+		{
+			"text": " Rang",
+			"startMs": 23066,
+			"endMs": 23240,
+			"timestampMs": 23153,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 23299,
+			"endMs": 23403,
+			"timestampMs": 23351,
+			"confidence": 1
+		},
+		{
+			"text": " 20.000",
+			"startMs": 23426,
+			"endMs": 24018,
+			"timestampMs": 23722,
+			"confidence": 1
+		},
+		{
+			"text": " Plätzen",
+			"startMs": 24053,
+			"endMs": 24378,
+			"timestampMs": 24216,
+			"confidence": 1
+		},
+		{
+			"text": " könnte",
+			"startMs": 24425,
+			"endMs": 24610,
+			"timestampMs": 24518,
+			"confidence": 1
+		},
+		{
+			"text": " laut",
+			"startMs": 24645,
+			"endMs": 24796,
+			"timestampMs": 24721,
+			"confidence": 1
+		},
+		{
+			"text": " Hellmann",
+			"startMs": 24831,
+			"endMs": 25214,
+			"timestampMs": 25023,
+			"confidence": 1
+		},
+		{
+			"text": " knapp",
+			"startMs": 25353,
+			"endMs": 25597,
+			"timestampMs": 25475,
+			"confidence": 1
+		},
+		{
+			"text": " 500",
+			"startMs": 25655,
+			"endMs": 26085,
+			"timestampMs": 25870,
+			"confidence": 1
+		},
+		{
+			"text": " Millionen",
+			"startMs": 26120,
+			"endMs": 26514,
+			"timestampMs": 26317,
+			"confidence": 1
+		},
+		{
+			"text": " Euro",
+			"startMs": 26584,
+			"endMs": 26851,
+			"timestampMs": 26718,
+			"confidence": 1
+		},
+		{
+			"text": " kosten.",
+			"startMs": 26909,
+			"endMs": 27408,
+			"timestampMs": 27159,
+			"confidence": 1
+		},
+		{
+			"text": " Das",
+			"startMs": 27619,
+			"endMs": 27770,
+			"timestampMs": 27695,
+			"confidence": 1
+		},
+		{
+			"text": " hält",
+			"startMs": 27805,
+			"endMs": 27933,
+			"timestampMs": 27869,
+			"confidence": 1
+		},
+		{
+			"text": " er",
+			"startMs": 27956,
+			"endMs": 28003,
+			"timestampMs": 27980,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 28026,
+			"endMs": 28119,
+			"timestampMs": 28073,
+			"confidence": 1
+		},
+		{
+			"text": " unwirtschaftlich.",
+			"startMs": 28165,
+			"endMs": 29030,
+			"timestampMs": 28647,
+			"confidence": 1
+		},
+		{
+			"text": " Seine",
+			"startMs": 29190,
+			"endMs": 29457,
+			"timestampMs": 29324,
+			"confidence": 1
+		},
+		{
+			"text": " Idee:",
+			"startMs": 29503,
+			"endMs": 29968,
+			"timestampMs": 29736,
+			"confidence": 1
+		},
+		{
+			"text": " Am",
+			"startMs": 30167,
+			"endMs": 30283,
+			"timestampMs": 30225,
+			"confidence": 1
+		},
+		{
+			"text": " selben",
+			"startMs": 30329,
+			"endMs": 30527,
+			"timestampMs": 30428,
+			"confidence": 1
+		},
+		{
+			"text": " Standort",
+			"startMs": 30550,
+			"endMs": 31142,
+			"timestampMs": 30846,
+			"confidence": 1
+		},
+		{
+			"text": " Tribüne",
+			"startMs": 31374,
+			"endMs": 32001,
+			"timestampMs": 31688,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 32141,
+			"endMs": 32315,
+			"timestampMs": 32228,
+			"confidence": 1
+		},
+		{
+			"text": " Tribüne",
+			"startMs": 32338,
+			"endMs": 32756,
+			"timestampMs": 32547,
+			"confidence": 1
+		},
+		{
+			"text": " neu",
+			"startMs": 32826,
+			"endMs": 32988,
+			"timestampMs": 32907,
+			"confidence": 1
+		},
+		{
+			"text": " bauen.",
+			"startMs": 33046,
+			"endMs": 33563,
+			"timestampMs": 33447,
+			"confidence": 1
+		},
+		{
+			"text": " Währenddessen",
+			"startMs": 33723,
+			"endMs": 34303,
+			"timestampMs": 34013,
+			"confidence": 1
+		},
+		{
+			"text": " könnten",
+			"startMs": 34350,
+			"endMs": 34617,
+			"timestampMs": 34484,
+			"confidence": 1
+		},
+		{
+			"text": " laut",
+			"startMs": 34675,
+			"endMs": 34826,
+			"timestampMs": 34751,
+			"confidence": 1
+		},
+		{
+			"text": " Hellmann",
+			"startMs": 34861,
+			"endMs": 35186,
+			"timestampMs": 35024,
+			"confidence": 1
+		},
+		{
+			"text": " weiter",
+			"startMs": 35232,
+			"endMs": 35523,
+			"timestampMs": 35378,
+			"confidence": 1
+		},
+		{
+			"text": " rund",
+			"startMs": 35546,
+			"endMs": 35708,
+			"timestampMs": 35627,
+			"confidence": 1
+		},
+		{
+			"text": " 30.000",
+			"startMs": 35732,
+			"endMs": 36405,
+			"timestampMs": 36069,
+			"confidence": 1
+		},
+		{
+			"text": " Fans",
+			"startMs": 36475,
+			"endMs": 36776,
+			"timestampMs": 36626,
+			"confidence": 1
+		},
+		{
+			"text": " ins",
+			"startMs": 36834,
+			"endMs": 36962,
+			"timestampMs": 36898,
+			"confidence": 1
+		},
+		{
+			"text": " Stadion.",
+			"startMs": 36985,
+			"endMs": 37758,
+			"timestampMs": 37467,
+			"confidence": 1
+		},
+		{
+			"text": " Allerdings",
+			"startMs": 37918,
+			"endMs": 38313,
+			"timestampMs": 38116,
+			"confidence": 1
+		},
+		{
+			"text": " gehört",
+			"startMs": 38348,
+			"endMs": 38580,
+			"timestampMs": 38464,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 38603,
+			"endMs": 38707,
+			"timestampMs": 38655,
+			"confidence": 1
+		},
+		{
+			"text": " Waldstadion",
+			"startMs": 38766,
+			"endMs": 39439,
+			"timestampMs": 39103,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 39474,
+			"endMs": 39555,
+			"timestampMs": 39515,
+			"confidence": 1
+		},
+		{
+			"text": " Stadt",
+			"startMs": 39590,
+			"endMs": 39799,
+			"timestampMs": 39695,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt.",
+			"startMs": 39834,
+			"endMs": 40490,
+			"timestampMs": 40223,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 40650,
+			"endMs": 40824,
+			"timestampMs": 40737,
+			"confidence": 1
+		},
+		{
+			"text": " städtischen",
+			"startMs": 40847,
+			"endMs": 41207,
+			"timestampMs": 41027,
+			"confidence": 1
+		},
+		{
+			"text": " Stadiongesellschaft",
+			"startMs": 41242,
+			"endMs": 42171,
+			"timestampMs": 41707,
+			"confidence": 1
+		},
+		{
+			"text": " lag",
+			"startMs": 42229,
+			"endMs": 42368,
+			"timestampMs": 42299,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 42403,
+			"endMs": 42473,
+			"timestampMs": 42438,
+			"confidence": 1
+		},
+		{
+			"text": " Machbarkeitsstudie",
+			"startMs": 42508,
+			"endMs": 43460,
+			"timestampMs": 42984,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 43518,
+			"endMs": 43622,
+			"timestampMs": 43570,
+			"confidence": 1
+		},
+		{
+			"text": " 17.",
+			"startMs": 43657,
+			"endMs": 44179,
+			"timestampMs": 43918,
+			"confidence": 1
+		},
+		{
+			"text": " Dezember",
+			"startMs": 44237,
+			"endMs": 44806,
+			"timestampMs": 44522,
+			"confidence": 1
+		},
+		{
+			"text": " nach",
+			"startMs": 45015,
+			"endMs": 45201,
+			"timestampMs": 45108,
+			"confidence": 1
+		},
+		{
+			"text": " eigenen",
+			"startMs": 45271,
+			"endMs": 45677,
+			"timestampMs": 45474,
+			"confidence": 1
+		},
+		{
+			"text": " Angaben",
+			"startMs": 45770,
+			"endMs": 46362,
+			"timestampMs": 46066,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 46432,
+			"endMs": 46594,
+			"timestampMs": 46513,
+			"confidence": 1
+		},
+		{
+			"text": " nicht",
+			"startMs": 46641,
+			"endMs": 46792,
+			"timestampMs": 46717,
+			"confidence": 1
+		},
+		{
+			"text": " vor.",
+			"startMs": 46838,
+			"endMs": 47343,
+			"timestampMs": 47250,
+			"confidence": 1
+		},
+		{
+			"text": " Laut",
+			"startMs": 47503,
+			"endMs": 47747,
+			"timestampMs": 47625,
+			"confidence": 1
+		},
+		{
+			"text": " Eintracht",
+			"startMs": 47793,
+			"endMs": 48130,
+			"timestampMs": 47962,
+			"confidence": 1
+		},
+		{
+			"text": " wurde",
+			"startMs": 48153,
+			"endMs": 48292,
+			"timestampMs": 48223,
+			"confidence": 1
+		},
+		{
+			"text": " ein",
+			"startMs": 48316,
+			"endMs": 48409,
+			"timestampMs": 48363,
+			"confidence": 1
+		},
+		{
+			"text": " Gespräch",
+			"startMs": 48455,
+			"endMs": 48815,
+			"timestampMs": 48635,
+			"confidence": 1
+		},
+		{
+			"text": " verschoben.",
+			"startMs": 48850,
+			"endMs": 49471,
+			"timestampMs": 49245,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 49631,
+			"endMs": 49794,
+			"timestampMs": 49713,
+			"confidence": 1
+		},
+		{
+			"text": " Stadt",
+			"startMs": 49817,
+			"endMs": 50014,
+			"timestampMs": 49916,
+			"confidence": 1
+		},
+		{
+			"text": " möchte",
+			"startMs": 50049,
+			"endMs": 50235,
+			"timestampMs": 50142,
+			"confidence": 1
+		},
+		{
+			"text": " zunächst",
+			"startMs": 50281,
+			"endMs": 50571,
+			"timestampMs": 50426,
+			"confidence": 1
+		},
+		{
+			"text": " Verkehrsprobleme",
+			"startMs": 50606,
+			"endMs": 51396,
+			"timestampMs": 51001,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 51431,
+			"endMs": 51489,
+			"timestampMs": 51460,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurter",
+			"startMs": 51535,
+			"endMs": 51965,
+			"timestampMs": 51750,
+			"confidence": 1
+		},
+		{
+			"text": " Süden",
+			"startMs": 51999,
+			"endMs": 52266,
+			"timestampMs": 52133,
+			"confidence": 1
+		},
+		{
+			"text": " angehen.",
+			"startMs": 52336,
+			"endMs": 53015,
+			"timestampMs": 52748,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 53175,
+			"endMs": 53326,
+			"timestampMs": 53251,
+			"confidence": 1
+		},
+		{
+			"text": " Eintracht",
+			"startMs": 53372,
+			"endMs": 53814,
+			"timestampMs": 53593,
+			"confidence": 1
+		},
+		{
+			"text": " will",
+			"startMs": 53848,
+			"endMs": 53988,
+			"timestampMs": 53918,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 54011,
+			"endMs": 54115,
+			"timestampMs": 54063,
+			"confidence": 1
+		},
+		{
+			"text": " Großteil",
+			"startMs": 54150,
+			"endMs": 54545,
+			"timestampMs": 54348,
+			"confidence": 1
+		},
+		{
+			"text": " zahlen.",
+			"startMs": 54603,
+			"endMs": 55044,
+			"timestampMs": 54824,
+			"confidence": 1
+		},
+		{
+			"text": " Was",
+			"startMs": 55196,
+			"endMs": 55336,
+			"timestampMs": 55266,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 55371,
+			"endMs": 55440,
+			"timestampMs": 55406,
+			"confidence": 1
+		},
+		{
+			"text": " Neubau",
+			"startMs": 55487,
+			"endMs": 55777,
+			"timestampMs": 55632,
+			"confidence": 1
+		},
+		{
+			"text": " kosten",
+			"startMs": 55823,
+			"endMs": 56160,
+			"timestampMs": 55992,
+			"confidence": 1
+		},
+		{
+			"text": " würde",
+			"startMs": 56195,
+			"endMs": 56450,
+			"timestampMs": 56323,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 56497,
+			"endMs": 56578,
+			"timestampMs": 56538,
+			"confidence": 1
+		},
+		{
+			"text": " wer",
+			"startMs": 56624,
+			"endMs": 56810,
+			"timestampMs": 56717,
+			"confidence": 1
+		},
+		{
+			"text": " wie",
+			"startMs": 56845,
+			"endMs": 56926,
+			"timestampMs": 56886,
+			"confidence": 1
+		},
+		{
+			"text": " viel",
+			"startMs": 56961,
+			"endMs": 57112,
+			"timestampMs": 57037,
+			"confidence": 1
+		},
+		{
+			"text": " zahlt,",
+			"startMs": 57170,
+			"endMs": 57530,
+			"timestampMs": 57350,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 57553,
+			"endMs": 57669,
+			"timestampMs": 57611,
+			"confidence": 1
+		},
+		{
+			"text": " offen.",
+			"startMs": 57727,
+			"endMs": 58198,
+			"timestampMs": 58198,
+			"confidence": 1
+		},
+		{
+			"text": " Ein",
+			"startMs": 58358,
+			"endMs": 58497,
+			"timestampMs": 58428,
+			"confidence": 1
+		},
+		{
+			"text": " Baubeschluss",
+			"startMs": 58544,
+			"endMs": 58985,
+			"timestampMs": 58765,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 59031,
+			"endMs": 59124,
+			"timestampMs": 59078,
+			"confidence": 1
+		},
+		{
+			"text": " bisher",
+			"startMs": 59147,
+			"endMs": 59415,
+			"timestampMs": 59281,
+			"confidence": 1
+		},
+		{
+			"text": " nicht",
+			"startMs": 59461,
+			"endMs": 59589,
+			"timestampMs": 59525,
+			"confidence": 1
+		},
+		{
+			"text": " bestätigt.",
+			"startMs": 59612,
+			"endMs": 60076,
+			"timestampMs": 59844,
+			"confidence": 1
+		},
+		{
+			"text": " Würdet",
+			"startMs": 60196,
+			"endMs": 60475,
+			"timestampMs": 60336,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 60521,
+			"endMs": 60591,
+			"timestampMs": 60556,
+			"confidence": 1
+		},
+		{
+			"text": " das",
+			"startMs": 60614,
+			"endMs": 60707,
+			"timestampMs": 60661,
+			"confidence": 1
+		},
+		{
+			"text": " Waldstadion",
+			"startMs": 60753,
+			"endMs": 61299,
+			"timestampMs": 61026,
+			"confidence": 1
+		},
+		{
+			"text": " erweitern",
+			"startMs": 61334,
+			"endMs": 61670,
+			"timestampMs": 61502,
+			"confidence": 1
+		},
+		{
+			"text": " oder",
+			"startMs": 61717,
+			"endMs": 61833,
+			"timestampMs": 61775,
+			"confidence": 1
+		},
+		{
+			"text": " komplett",
+			"startMs": 61868,
+			"endMs": 62181,
+			"timestampMs": 62025,
+			"confidence": 1
+		},
+		{
+			"text": " neu",
+			"startMs": 62239,
+			"endMs": 62390,
+			"timestampMs": 62315,
+			"confidence": 1
+		},
+		{
+			"text": " bauen?",
+			"startMs": 62437,
+			"endMs": 62866,
+			"timestampMs": 62652,
+			"confidence": 1
+		},
+		{
+			"text": " Schreibt's",
+			"startMs": 63019,
+			"endMs": 63274,
+			"timestampMs": 63147,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 63297,
+			"endMs": 63344,
+			"timestampMs": 63321,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 63378,
+			"endMs": 63448,
+			"timestampMs": 63413,
+			"confidence": 1
+		},
+		{
+			"text": " Kommentare!",
+			"startMs": 63483,
+			"endMs": 64255,
+			"timestampMs": 64453,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 64315,
+			"endMs": 64454,
+			"timestampMs": 64385,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 64478,
+			"endMs": 64582,
+			"timestampMs": 64530,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 64617,
+			"endMs": 65012,
+			"timestampMs": 64815,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 65046,
+			"endMs": 65116,
+			"timestampMs": 65081,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 65163,
+			"endMs": 65476,
+			"timestampMs": 65320,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 65511,
+			"endMs": 65697,
+			"timestampMs": 65604,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 65720,
+			"endMs": 66991,
+			"timestampMs": 66388,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-22T15:16:57.436Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 1281
+	},
+	"measuredLufsBeforeMaster": -13.83
+}
