@@ -1,0 +1,101 @@
+{
+  "videoId": "frankfurt-erklaert-waldstadion-22dez",
+  "language": "de-DE",
+  "format": "frankfurt-erklaert-60",
+  "leadInMs": 120,
+  "tailMs": 1500,
+  "maxDurationMs": 75000,
+  "maxPauseMs": 400,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "#41 „Ein neues Waldstadion für bis zu 80.000 Fans?“ (Veröffentlichung Di 22.12.2026): exakt 60 s reine Informationszeit von a1 bis zur Kommentarfrage q1, danach Kommentarfrage + Abo-Aufruf als Outro. Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json) – Tempo nur einmal bei ElevenLabs. Feste Begrüßung sichtbar ohne Komma „Ewa Frankfurt!“ (config/brand-intro.json → anzeigeOhneKomma), gesprochen „Eywa, Frankfurt!“ = geprüfte Referenzaufnahme f50850868202c0738f23 (SHA-256 220af927…) aus dem Cache; Abo-Aufruf aus dem #40-Cache. Fakten in data/fakten.ts, Belege in references/frankfurt-erklaert-waldstadion-22dez/sources.md."
+  },
+  "sampleText": "Heute passen {60.100|sechzigtausendeinhundert} Zuschauer rein, sagt Axel Hellmann. Der Stadiongesellschaft lag die Machbarkeitsstudie noch nicht vor.",
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "{Ewa|Eywa,} Frankfurt!",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "a1",
+      "text": "Bis zu {80.000|achtzigtausend} Fans im Frankfurter Waldstadion?",
+      "pauseAfterMs": 200
+    },
+    {
+      "id": "a2",
+      "text": "Erst im August kamen {600|sechshundert} Plätze dazu. Trotzdem will Eintracht-Chef Axel Hellmann neu bauen.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "b1",
+      "text": "Heute passen {60.100|sechzigtausendeinhundert} Zuschauer rein.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "b2",
+      "text": "Hellmann möchte {70.000|siebzigtausend} bis {80.000|achtzigtausend}, mit mehr Stehplätzen und mehr Platz für Familien. Das wären bis zu {19.900|neunzehntausendneunhundert} mehr.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "c1",
+      "text": "Aber warum nicht einfach aufstocken?",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "c2",
+      "text": "Ein dritter Rang mit {20.000|zwanzigtausend} Plätzen könnte laut Hellmann knapp {500 Millionen Euro|fünfhundert Millionen Euro} kosten. Das hält er für unwirtschaftlich.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "d1",
+      "text": "Seine Idee: Am selben Standort Tribüne für Tribüne neu bauen.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "e1",
+      "text": "Währenddessen könnten laut Hellmann weiter rund {30.000|dreißigtausend} Fans ins Stadion.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "f1",
+      "text": "Allerdings gehört das Waldstadion der Stadt Frankfurt.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "f2",
+      "text": "Der städtischen Stadiongesellschaft lag die Machbarkeitsstudie am {17. Dezember|siebzehnten Dezember} nach eigenen Angaben noch nicht vor.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "f3",
+      "text": "Ein Gespräch wurde laut Eintracht verschoben. Die Stadt möchte zunächst Verkehrsprobleme im Frankfurter Süden angehen.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "g1",
+      "text": "Die Eintracht will den Großteil zahlen. Was der Neubau kosten würde und wer wie viel zahlt, ist offen.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "g2",
+      "text": "Ein Baubeschluss ist bisher nicht bestätigt.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "q1",
+      "text": "Würdet ihr das Waldstadion erweitern oder komplett neu bauen? Schreibt's in die Kommentare!",
+      "pauseAfterMs": 60
+    },
+    {
+      "id": "cta",
+      "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+      "pauseAfterMs": 0
+    }
+  ]
+}

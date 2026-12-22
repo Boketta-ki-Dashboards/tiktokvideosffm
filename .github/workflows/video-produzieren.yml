@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertWaldstadion2026
           - FrankfurtErklaertSchuelerSmartCity2027
           - FrankfurtErklaertGenZSilvesterJanuar2026
           - FrankfurtErklaertWeekend19Dez2026
