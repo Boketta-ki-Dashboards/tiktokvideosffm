@@ -1,6 +1,6 @@
 {
-	"text": "Darum geht es bei einem Projekt der Stadt und der Bildungsinitiative {DigitalSchoolStory|Digital School Story}: Smart City, Klimaanpassung, das Gymnasium Riedberg, die Fürstenbergerschule und die berufliche Anni-Albers-Schule.",
-	"sampleFrom": "frankfurt-erklaert-schueler-smartcity-21dez",
+	"text": "Heute passen {60.100|sechzigtausendeinhundert} Zuschauer rein, sagt Axel Hellmann. Der Stadiongesellschaft lag die Machbarkeitsstudie noch nicht vor.",
+	"sampleFrom": "frankfurt-erklaert-waldstadion-22dez",
 	"provider": "elevenlabs",
 	"name": "Adam - Dominant, Firm",
 	"voiceId": "pNInz6obpgDQGcFmaJgB",
@@ -14,7 +14,7 @@
 		"speed": 1.2
 	},
 	"seed": 20261104,
-	"characters": 205,
-	"cacheKey": "022aced84c2de5d000e9",
-	"durationSeconds": 11.28
+	"characters": 140,
+	"cacheKey": "0376255b0f255cba11f2",
+	"durationSeconds": 7.176
 }
