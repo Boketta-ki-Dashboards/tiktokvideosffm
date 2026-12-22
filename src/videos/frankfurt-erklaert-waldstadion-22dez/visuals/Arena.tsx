@@ -54,7 +54,7 @@ const NEU = {in: {a: 60, b: 42, y: 1.5}, m1: {a: 88, b: 70, y: 19}, m2: {a: 112,
 const rgb = (hex: string, k: number, warm = 0) => {
 	const n = parseInt(hex.slice(1), 16);
 	const m = (v: number, w: number) => Math.max(0, Math.min(255, Math.round(v * k + w * warm)));
-	return `rgb(${m((n >> 16) & 255, 46)},${m((n >> 8) & 255, 28)},${m(n & 255, -6)})`;
+	return `rgb(${m((n >> 16) & 255, 26)},${m((n >> 8) & 255, 18)},${m(n & 255, 6)})`;
 };
 
 type El = React.ReactNode;
@@ -75,12 +75,14 @@ export type ArenaProps = {
 	platz?: boolean;
 	/** 0–1 umlaufender Lichtstreif auf der Dachkante. */
 	sweep?: number;
+	/** 0–1 gestrichelte Kontur einer möglichen größeren Arena (Titelbild/Fazit) – nur Umriss, kein Entwurf. */
+	kontur?: number;
 	/** Schlüssel-Präfix bei mehreren Modellen im selben Bild. */
 	id?: string;
 };
 
 /** Zeichnet das Arena-Modell als SVG-Gruppe (für `Waldstadion arena={…}` oder ein eigenes SVG 1080 × 1920). */
-export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, zustand = BESTAND, licht = 1, funken = 1, platz = true, sweep = 0, id = 'a'}) => {
+export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, zustand = BESTAND, licht = 1, funken = 1, platz = true, sweep = 0, kontur = 0, id = 'a'}) => {
 	const pl = (pts: V3[]) => worldPolygon(cam, pts);
 	const pt = (p: V3) => projectWorld(cam, p);
 	const path = (pts: V3[]) => {
@@ -110,8 +112,9 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 	const ringPts = (r: Ring, n = 56, dy = 0): V3[] => new Array(n).fill(0).map((_, i) => at(r, (i / n) * TAU, dy));
 	if (platz && !innen) {
 		base.push(poly('schatten', ringPts({a: 176, b: 154, y: 0.1}), 'rgba(4,8,20,0.55)'));
-		base.push(poly('platz', ringPts({a: 172, b: 150, y: 0.2}), '#2B3354'));
-		base.push(poly('platz2', ringPts({a: 156, b: 136, y: 0.3}), withAlpha('#FFDFA6', 0.1 + 0.12 * licht)));
+		base.push(poly('platz', ringPts({a: 172, b: 150, y: 0.2}), '#27305A'));
+		base.push(poly('platz2', ringPts({a: 158, b: 138, y: 0.3}), withAlpha('#8FA4E8', 0.12 + 0.08 * licht)));
+		base.push(poly('platz3', ringPts({a: 136, b: 117, y: 0.35}), withAlpha('#FFDFA6', 0.2 * licht)));
 	}
 	// Spielfeld (105 × 68 m) mit Mähstreifen, Linien, Strafräumen, Toren
 	const L = {a: 52.5, b: 34};
@@ -173,13 +176,16 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 		return d;
 	};
 
-	const zeichne = (s: (typeof sektoren)[number]): El => {
+	/** Ein Sektor in getrennten Durchgängen (Ränge → Fassade → dritter Rang → Dach → Neubau), damit Nachbarsektoren sich nicht überzeichnen. */
+	const zeichne = (s: (typeof sektoren)[number]): El[] => {
 		const z = zustand[s.g];
 		const hub = (z.hub ?? 0) * 46;
 		const warm = (z.warm ?? 1) * licht;
 		const hell = 0.74 + 0.26 * Math.cos(s.tm - 2.2);
 		const treppe = s.i % 4 === 0;
+		const grp = (key: string, opacity: number, els: El[]): El => (els.length && opacity > 0.01 ? <g key={`${id}${key}G${s.i}`} opacity={opacity < 0.995 ? opacity : undefined}>{els}</g> : null);
 		const alt: El[] = [];
+		const fas: El[] = [];
 		if (z.alt > 0.01) {
 			alt.push(quad(`u${s.i}`, ALT.in, ALT.mid, s, rgb('#6C74A6', hell, warm), {}, hub));
 			alt.push(quad(`b${s.i}`, ALT.mid, ALT.mid2, s, rgb('#CBD3EE', 0.55 + 0.4 * hell, warm * 0.8), {}, hub));
@@ -208,11 +214,11 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 			if (!innen && sichtbarAussen(ALT.fac, s.tm)) {
 				const F = ALT.fac;
 				const k = 0.6 + 0.4 * hell;
-				alt.push(quad(`w${s.i}`, {...F, y: 0}, F, s, rgb('#A9B4D6', 0.72 * k), {stroke: 'rgba(235,240,255,0.25)', strokeWidth: lw(0.2, 0.4, 1.4)}, hub));
-				alt.push(quad(`w1${s.i}`, {a: F.a + 0.4, b: F.b + 0.4, y: 1}, {a: F.a + 0.4, b: F.b + 0.4, y: 7}, s, withAlpha('#FFDFA0', 0.3 + 0.5 * warm), {}, hub));
-				alt.push(quad(`w2${s.i}`, {a: F.a + 0.4, b: F.b + 0.4, y: 11.5}, {a: F.a + 0.4, b: F.b + 0.4, y: 14}, s, withAlpha('#FFEFCB', 0.35 + 0.5 * warm), {}, hub));
-				alt.push(quad(`w3${s.i}`, {a: F.a + 0.4, b: F.b + 0.4, y: 21}, {a: F.a + 0.4, b: F.b + 0.4, y: 22.6}, s, withAlpha('#FFFFFF', 0.25 + 0.35 * warm), {}, hub));
-				alt.push(<path key={`${id}v${s.i}`} d={path([at({...F, y: 0}, s.t0, hub), at({...F, y: 33}, s.t0, hub)]) + path([at({...F, y: 15}, s.tm, hub), at({...F, y: 33}, s.tm, hub)])} stroke="rgba(28,34,70,0.4)" strokeWidth={lw(0.35, 0.4, 2)} />);
+				fas.push(quad(`w${s.i}`, {...F, y: 0}, F, s, rgb('#A9B4D6', 0.72 * k), {stroke: 'rgba(235,240,255,0.25)', strokeWidth: lw(0.2, 0.4, 1.4)}, hub));
+				fas.push(quad(`w1${s.i}`, {a: F.a + 0.4, b: F.b + 0.4, y: 1}, {a: F.a + 0.4, b: F.b + 0.4, y: 7}, s, withAlpha('#FFDFA0', 0.3 + 0.5 * warm), {}, hub));
+				fas.push(quad(`w2${s.i}`, {a: F.a + 0.4, b: F.b + 0.4, y: 11.5}, {a: F.a + 0.4, b: F.b + 0.4, y: 14}, s, withAlpha('#FFEFCB', 0.35 + 0.5 * warm), {}, hub));
+				fas.push(quad(`w3${s.i}`, {a: F.a + 0.4, b: F.b + 0.4, y: 21}, {a: F.a + 0.4, b: F.b + 0.4, y: 22.6}, s, withAlpha('#FFFFFF', 0.25 + 0.35 * warm), {}, hub));
+				fas.push(<path key={`${id}v${s.i}`} d={path([at({...F, y: 0}, s.t0, hub), at({...F, y: 33}, s.t0, hub)]) + path([at({...F, y: 15}, s.tm, hub), at({...F, y: 33}, s.tm, hub)])} stroke="rgba(28,34,70,0.4)" strokeWidth={lw(0.35, 0.4, 2)} />);
 			}
 		}
 		const rang: El[] = [];
@@ -228,30 +234,17 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 			const o = dach * (1 - 0.5 * r3);
 			const dy = hub * 1.25;
 			if (!innen && sichtbarAussen(dachOut, s.tm)) dachEls.push(quad(`df${s.i}`, {...dachOut, y: dachOut.y - 3.2}, dachOut, s, rgb('#B9C2E0', 0.8 * hell + 0.1), {}, dy));
-			dachEls.push(quad(`d${s.i}`, dachOut, dachKnick, s, rgb('#F1F4FC', k), {stroke: 'rgba(130,142,186,0.55)', strokeWidth: lw(0.28, 0.5, 2)}, dy));
-			dachEls.push(quad(`e${s.i}`, dachKnick, dachIn, s, rgb('#DDE6FB', k * 0.96), {stroke: 'rgba(150,164,214,0.6)', strokeWidth: lw(0.22, 0.4, 1.6), fillOpacity: innen ? 0.9 : 0.8}, dy));
+			dachEls.push(quad(`d${s.i}`, dachOut, dachKnick, s, rgb(innen ? '#8693CC' : '#F1F4FC', k), {stroke: 'rgba(130,142,186,0.55)', strokeWidth: lw(0.28, 0.5, 2)}, dy));
+			dachEls.push(quad(`e${s.i}`, dachKnick, dachIn, s, rgb(innen ? '#7683BE' : '#DDE6FB', k * 0.96), {stroke: 'rgba(150,164,214,0.6)', strokeWidth: lw(0.22, 0.4, 1.6), fillOpacity: innen ? 0.9 : 0.8}, dy));
 			if (s.i % 2 === 0) dachEls.push(<path key={`${id}dr${s.i}`} d={path([at(dachOut, s.t0, dy + 0.4), at(dachIn, s.t0, dy + 0.4)])} stroke={innen ? 'rgba(214,224,255,0.5)' : 'rgba(110,124,176,0.7)'} strokeWidth={lw(0.6, 0.6, 3)} />);
 			dachEls.push(<path key={`${id}dk${s.i}`} d={path([at(dachIn, s.t0, dy - 0.6), at(dachIn, s.t1, dy - 0.6)])} stroke={withAlpha('#FFF3CF', 0.5 + 0.5 * warm)} strokeWidth={lw(1.1, 1.4, 7)} strokeLinecap="round" />);
 			if (sweep > 0) {
 				const w = Math.max(0, 1 - Math.abs((((s.tm / TAU - sweep) % 1) + 1.5) % 1 - 0.5) * 9);
 				if (w > 0) dachEls.push(<path key={`${id}dw${s.i}`} d={path([at(dachOut, s.t0, dy + 1), at(dachOut, s.t1, dy + 1)])} stroke={withAlpha('#FFFFFF', w)} strokeWidth={lw(2, 2, 9)} strokeLinecap="round" />);
 			}
-			return (
-				<g key={`${id}S${s.i}`}>
-					<g opacity={z.alt}>{alt}</g>
-					{rang}
-					<g opacity={o * z.alt}>{dachEls}</g>
-					{neubau(s, z)}
-				</g>
-			);
+			return [grp('a', z.alt, alt), grp('w', z.alt, fas), grp('r', 1, rang), grp('d', o * z.alt, dachEls), neubau(s, z)];
 		}
-		return (
-			<g key={`${id}S${s.i}`}>
-				<g opacity={z.alt}>{alt}</g>
-				{rang}
-				{neubau(s, z)}
-			</g>
-		);
+		return [grp('a', z.alt, alt), grp('w', z.alt, fas), grp('r', 1, rang), null, neubau(s, z)];
 	};
 
 	/** Abstraktes Neubaumodell je Sektor: blaue, durchscheinende Ebenen mit technischen Linien. */
@@ -264,7 +257,7 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 		const st = {stroke: withAlpha(c, 0.55), strokeWidth: lw(0.22, 0.45, 1.6)};
 		const aussen = sichtbarAussen(NEU.hull, s.tm);
 		return (
-			<g opacity={o}>
+			<g key={`${id}N${s.i}`} opacity={o}>
 				{quad(`n1${s.i}`, NEU.in, NEU.m1, s, rgb('#5E8FD6', hell), {...st, fillOpacity: 0.78}, dy)}
 				{quad(`n2${s.i}`, NEU.m1, NEU.m2, s, rgb('#4C7BC4', hell), {...st, fillOpacity: 0.7}, dy)}
 				{quad(`n3${s.i}`, NEU.m2, NEU.top, s, rgb('#3F6AB2', hell), {...st, fillOpacity: 0.62}, dy)}
@@ -277,8 +270,12 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 		);
 	};
 
-	const fern = sektoren.filter((s) => s.depth > mitteTiefe).map(zeichne);
-	const nah = sektoren.filter((s) => s.depth <= mitteTiefe).map(zeichne);
+	const ebenen = (liste: typeof sektoren): El[] => {
+		const teile = liste.map(zeichne);
+		return [0, 1, 2, 3, 4].flatMap((k) => teile.map((x) => x[k]));
+	};
+	const fern = ebenen(sektoren.filter((s) => s.depth > mitteTiefe));
+	const nah = ebenen(sektoren.filter((s) => s.depth <= mitteTiefe));
 
 	/* Videowürfel an Seilen (nur solange Bestandsdach steht) */
 	const wuerfel: El[] = [];
@@ -303,7 +300,13 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 		faces.forEach((f, k) => {
 			const m = f.p[0];
 			if (f.n[0] * (cam.x - m[0]) + f.n[1] * (cam.y - m[1]) + f.n[2] * (cam.z - m[2]) <= 0) return;
-			wuerfel.push(poly(`W${k}`, f.p, f.n[1] !== 0 ? '#1B2146' : withAlpha('#A8E0FF', 0.55 + 0.35 * licht), {stroke: '#E4ECFF', strokeWidth: lw(0.3, 0.7, 2)}));
+			wuerfel.push(poly(`W${k}`, f.p, f.n[1] !== 0 ? '#1B2146' : '#2C5FA6', {stroke: '#E4ECFF', strokeWidth: lw(0.3, 0.7, 5)}));
+			if (f.n[1] === 0 && S > 1.6) {
+				// Anzeige: stilisiertes Spielfeld (kein Text, kein Logo)
+				const P = (u: number, v: number): V3 => [0, 1, 2].map((a) => f.p[0][a] + (f.p[1][a] - f.p[0][a]) * u + (f.p[3][a] - f.p[0][a]) * v) as V3;
+				wuerfel.push(poly(`Wf${k}`, [P(0.1, 0.16), P(0.9, 0.16), P(0.9, 0.84), P(0.1, 0.84)], '#3C9A66', {stroke: '#EAF6FF', strokeWidth: lw(0.2, 0.6, 4)}));
+				wuerfel.push(<path key={`${id}Wl${k}`} d={path([P(0.5, 0.16), P(0.5, 0.84)]) + path([P(0.1, 0.36), P(0.24, 0.36), P(0.24, 0.64), P(0.1, 0.64)]) + path([P(0.9, 0.36), P(0.76, 0.36), P(0.76, 0.64), P(0.9, 0.64)])} fill="none" stroke="#EAF6FF" strokeWidth={lw(0.18, 0.5, 4)} />);
+			}
 		});
 	}
 	return (
@@ -312,6 +315,16 @@ export const ArenaG: React.FC<ArenaProps> = ({cam, t = 0, dach = 1, rang3 = 0, z
 			{fern}
 			{wuerfel.length ? <g opacity={Math.min(1, altAnteil * 1.4) * dach}>{wuerfel}</g> : null}
 			{nah}
+			{kontur > 0.01 ? (
+				<g opacity={kontur} fill="none" stroke={FARBE.neubau} strokeLinecap="round">
+					<path d={`${path(ringPts({a: 150, b: 132, y: 72}, 72))}Z`} strokeWidth={lw(1.3, 2.4, 6)} strokeDasharray={`${lw(7, 9, 26)} ${lw(5, 7, 20)}`} strokeDashoffset={-t * 0.6} />
+					<path d={`${path(ringPts({a: 142, b: 124, y: 1}, 72))}Z`} strokeWidth={lw(0.7, 1.4, 4)} strokeDasharray={`${lw(5, 6, 18)} ${lw(5, 7, 20)}`} opacity={0.6} />
+					{new Array(16).fill(0).map((_, i) => {
+						const th = (i / 16) * TAU;
+						return sichtbarAussen({a: 146, b: 128, y: 30}, th) ? <path key={i} d={path([at({a: 142, b: 124, y: 1}, th), at({a: 150, b: 132, y: 72}, th)])} strokeWidth={lw(0.6, 1.2, 3.4)} strokeDasharray={`${lw(3, 5, 14)} ${lw(3, 5, 14)}`} opacity={0.75} /> : null;
+					})}
+				</g>
+			) : null}
 		</g>
 	);
 };

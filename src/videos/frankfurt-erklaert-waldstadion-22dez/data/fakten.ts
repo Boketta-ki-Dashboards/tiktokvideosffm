@@ -54,7 +54,7 @@ export const RANG3 = {
 	zusatz: 'RUND 20.000 ZUSÄTZLICHE PLÄTZE',
 	bezug: 'Schätzung für die Aufstockung laut Hellmann',
 	neubau: 'NEUBAUKOSTEN: OFFEN',
-	urteil: 'HELLMANN: „KEIN VERTRETBARES VERHÄLTNIS“',
+	urteil: 'HELLMANN: UNWIRTSCHAFTLICH',
 	gegen: 'Arena-Architekt Paap hält 3. Rang für möglich (laut hr)',
 } as const;
 
@@ -103,7 +103,7 @@ export const ORTE = {
 	roemer: [50.1105, 8.6817],
 	hbf: [50.1067, 8.6626],
 	niederrad: [50.0808, 8.6372],
-	bahnhofStadion: [50.0681, 8.6333],
+	bahnhofStadion: [50.0682, 8.633],
 	tram: [50.076, 8.6531],
 } as const satisfies Record<string, readonly [number, number]>;
 /** Bestehende Anbindung laut Stadionbetreiber („Anfahrt und Parken“, Abruf 22.12.2026). */

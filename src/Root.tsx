@@ -548,6 +548,21 @@ import {
 	SMART_SOURCE_CHECK_SIZE,
 	SZENENBILDER as SMART_SZENENBILDER,
 } from './videos/frankfurt-erklaert-schueler-smartcity-21dez/FrankfurtErklaertSchuelerSmartCity2027OverlayCheck';
+import {
+	calculateErklaertWaldstadionMetadata,
+	erklaertWaldstadionDefaultProps,
+	erklaertWaldstadionSchema,
+	FrankfurtErklaertWaldstadion2026,
+} from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026';
+import {FrankfurtErklaertWaldstadion2026Cover, FrankfurtErklaertWaldstadion2026Infografik} from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026Cover';
+import {FrankfurtErklaertWaldstadion2026CoverVorschau} from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026CoverVorschau';
+import {
+	FrankfurtErklaertWaldstadion2026OverlayCheck,
+	FrankfurtErklaertWaldstadion2026SourceCheck,
+	FrankfurtErklaertWaldstadion2026Szenenbilder,
+	WALD_SOURCE_CHECK_SIZE,
+	SZENENBILDER as WALD_SZENENBILDER,
+} from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026OverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
@@ -555,6 +570,23 @@ export const RemotionRoot: React.FC = () => {
 		<>
 			<Folder name="Videos">
 				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertWaldstadion2026"
+					component={FrankfurtErklaertWaldstadion2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertWaldstadionSchema}
+					defaultProps={erklaertWaldstadionDefaultProps}
+					calculateMetadata={calculateErklaertWaldstadionMetadata}
+				/>
+				<Still id="FrankfurtErklaertWaldstadion2026-Cover" component={FrankfurtErklaertWaldstadion2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertWaldstadion2026-CoverVorschau" component={FrankfurtErklaertWaldstadion2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWaldstadion2026-OverlayCheck" component={FrankfurtErklaertWaldstadion2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWaldstadion2026-QuellenCheck" component={FrankfurtErklaertWaldstadion2026SourceCheck} width={WALD_SOURCE_CHECK_SIZE.width} height={WALD_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertWaldstadion2026-Szenenbilder" component={FrankfurtErklaertWaldstadion2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={WALD_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertWaldstadion2026-Infografik" component={FrankfurtErklaertWaldstadion2026Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				<Composition
 					id="FrankfurtErklaertSchuelerSmartCity2027"
 					component={FrankfurtErklaertSchuelerSmartCity2027}

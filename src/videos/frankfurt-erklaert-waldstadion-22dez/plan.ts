@@ -35,7 +35,7 @@ export const WALD_KEYWORDS: Record<string, string[]> = {
 	einstieg: ['Bis', '80.000', 'Fans', 'Waldstadion'],
 	erweitert: ['August', '600', 'Plätze', 'Trotzdem', 'Hellmann', 'neu', 'bauen'],
 	ziel: ['Heute', '60.100', 'Hellmann', '70.000', '80.000', 'Stehplätzen', 'Familien', 'bis', '19.900', 'mehr'],
-	rang: ['warum', 'aufstocken', 'dritter', '20.000', 'Hellmann', '500', 'kosten', 'unwirtschaftlich'],
+	rang: ['warum', 'aufstocken', 'dritter', '20.000', 'Hellmann', '500', 'kosten', 'hält', 'unwirtschaftlich'],
 	neubau: ['Idee', 'selben', 'Standort', 'Tribüne', 'neu', 'bauen'],
 	bauphase: ['Währenddessen', 'Hellmann', '30.000', 'Fans', 'Stadion'],
 	stadt: ['gehört', 'Waldstadion', 'Stadt', 'Frankfurt'],
