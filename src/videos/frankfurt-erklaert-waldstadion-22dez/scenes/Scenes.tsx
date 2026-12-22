@@ -151,7 +151,7 @@ export const EinstiegScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 				</>
 			) : null}
 			<Sfx name="whoosh.short" at={start + 16} volume={0.8} />
-			<Sfx name="impact.statistic" at={at80 + 3} volume={0.75} />
+			<Sfx name="impact.statistic" at={at80 + 6} volume={0.64} />
 			<Sfx name="reveal.accent" at={ankunft - 6} volume={0.7} />
 		</AbsoluteFill>
 	);
@@ -242,9 +242,9 @@ export const ErweitertScene: React.FC<SceneProps> = ({cues, durationInFrames}) =
 					</In>
 				</>
 			) : null}
-			<Sfx name="graph.rise" at={14} volume={0.55} />
+			<Sfx name="graph.rise" at={14} volume={0.42} />
 			<Sfx name="number.reveal" at={at600} volume={1.1} />
-			<Sfx name="headline.accent" at={atNeu} volume={0.7} />
+			<Sfx name="headline.accent" at={atNeu} volume={0.54} />
 		</AbsoluteFill>
 	);
 };
@@ -320,7 +320,7 @@ export const ZielScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<Sfx name="whoosh.short" at={24} volume={0.7} />
 			<Sfx name="impact.statistic" at={at60 + 2} volume={0.65} />
 			<Sfx name="graph.rise" at={at80} volume={0.7} />
-			<Sfx name="number.reveal" at={at199 + 2} volume={1} />
+			<Sfx name="number.reveal" at={at199 + 2} volume={1.1} />
 		</AbsoluteFill>
 	);
 };
@@ -445,7 +445,7 @@ export const NeubauScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			</In>
 			<PlanHinweis />
 			<Sfx name="whoosh.short" at={atSelb + 16} volume={0.6} />
-			<Sfx name="impact.subtle" at={atSelb + 30} volume={0.9} />
+			<Sfx name="impact.subtle" at={atSelb + 30} volume={0.8} />
 		</AbsoluteFill>
 	);
 };
@@ -477,8 +477,8 @@ export const BauphaseScene: React.FC<SceneProps> = ({cues, durationInFrames}) =>
 				<Pill text="NEU (SCHEMATISCH)" color={FARBE.neubau} size={23} />
 			</div>
 			<PlanHinweis />
-			<Sfx name="paper.move" at={16} volume={0.8} />
-			<Sfx name="map.marker" at={Math.round(durationInFrames * 0.47)} volume={0.9} />
+			<Sfx name="paper.move" at={16} volume={0.7} />
+			<Sfx name="map.marker" at={Math.round(durationInFrames * 0.47)} volume={0.62} />
 			<Sfx name="number.reveal" at={at30 + 2} volume={1} />
 		</AbsoluteFill>
 	);
@@ -545,7 +545,7 @@ export const StadtScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<div style={{position: 'absolute', left: 716, top: s.y + 6, opacity: 0.85 * ease(frame, 20)}}>
 				<T size={24} body w={800} color="#8FD8B0" ls={3}>STADTWALD</T>
 			</div>
-			<Sfx name="map.zoom" at={20} volume={0.8} />
+			<Sfx name="map.zoom" at={20} volume={0.64} />
 			<Sfx name="map.location" at={atStadt + 2} volume={0.9} />
 		</AbsoluteFill>
 	);
@@ -628,7 +628,7 @@ export const StudieScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 				<Pill text={GESPRAECH.offen} color={FARBE.offen} icon="clock" size={26} dashed />
 			</In>
 			<div style={{position: 'absolute', inset: 0, background: 'linear-gradient(rgba(4,7,22,0) 66%, rgba(4,7,22,0.8) 84%)'}} />
-			<Sfx name="paper.move" at={atStudie + 2} volume={0.9} />
+			<Sfx name="paper.move" at={atStudie + 2} volume={0.74} />
 			<Sfx name="data.click" at={at17 + 2} volume={0.9} />
 			<Sfx name="stamp.factcheck" at={atGes + 4} volume={0.6} />
 		</AbsoluteFill>
@@ -735,8 +735,8 @@ export const VerkehrScene: React.FC<SceneProps> = ({cues, durationInFrames}) => 
 				</>
 			) : null}
 			<Sfx name="map.zoom" at={20} volume={0.6} />
-			<Sfx name="data.click" at={atKost + 2} volume={0.9} />
-			<Sfx name="data.click" at={atZahlt + 2} volume={0.9} />
+			<Sfx name="data.click" at={atKost + 2} volume={0.45} />
+			<Sfx name="data.click" at={atZahlt + 2} volume={0.54} />
 		</AbsoluteFill>
 	);
 };
@@ -764,7 +764,7 @@ export const FazitScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 					<T size={56} color={YELLOW}>{SCHLUSS.kern[1]}</T>
 				</Karte>
 			</div>
-			<Sfx name="impact.subtle" at={atBau + 3} volume={1} />
+			<Sfx name="impact.subtle" at={atBau + 7} volume={0.74} />
 		</AbsoluteFill>
 	);
 };

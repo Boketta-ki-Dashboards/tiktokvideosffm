@@ -8,7 +8,8 @@
   - Pausen offline aus dem Cache verteilt (0 Credits): Information a1 → q1 **exakt 60.000 ms = 1.800 Frames**, längste Pause 392 ms (`check-pauses`)
   - Begrüßung: Referenzaufnahme `f50850868202c0738f23` (SHA-256 `220af927…`), gesprochen „Eywa, Frankfurt!“, sichtbar „Ewa Frankfurt!“ (`anzeigeOhneKomma`), `check-intro` bestanden
 - Audio Engine V1: nicht sensibel, `cuts: false`, Atmo `atmo.city`
-  - AUDIOQA
+  - Audio-QA (lokal, vor dem Render): keine Fehler, kleinster Abstand Stimme ↔ Effekt 14,7 dB, aber 19 Akzente und Mix-True-Peak −1,0 dBTP → sieben Nebeneffekte leiser,
+    zwei Hauptakzente 3–4 Frames später und leiser (Simulation: −1,6 dBTP); endgültige Werte siehe `*_AUDIO_QA.md` des Render-Laufs
 - Bild: Standbilder aller zwölf Szenen und Übergänge mit echten Adam-Zeiten geprüft; korrigiert wurden u. a. die Kostenkarte (Rand), die Zielzeile, die Zeitachse der
   Studien-Szene, eine durchscheinende Tribüne im Dach (Sektoren in getrennten Durchgängen), die Skyline im Titelbild und die Schlusskarte (Abstand zum Untertitel).
   Titelbild, Cover-Vorschau, Overlay-Prüfung, Quellenzeilen-Prüfung und Stadionübersicht-PNG angesehen
