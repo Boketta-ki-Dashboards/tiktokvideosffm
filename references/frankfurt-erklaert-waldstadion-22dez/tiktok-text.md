@@ -30,16 +30,16 @@ Laut Hellmann haben Architekten dafür fast eine halbe Milliarde Euro geschätzt
 Hellmanns Idee: Tribüne für Tribüne neu bauen, wie vor der WM 2006. So könnten in allen Bauphasen rund 30.000 Fans ins Stadion. Das ist seine Vorstellung, keine Zusage.
 
 🏛️ Was sagt die Stadt?
-Ihr gehört das Stadion zu 100 Prozent, die Eintracht ist Mieterin. Die städtische Stadiongesellschaft teilte dem hr am 17. Dezember mit, dass ihr die Machbarkeitsstudie noch nicht vorgelegt wurde. Ein Eintracht-Sprecher sagte am 21. Dezember, ein für November geplantes Gespräch habe die Stadt verschoben. Man strebe es weiter an. Das Büro von OB und Sportdezernent Mike Josef will sich zunächst um bestehende Probleme kümmern, etwa den Verkehr im Frankfurter Süden, und um die bereits beschlossene Multifunktionshalle. Die ist ein eigenes Projekt neben dem Stadion.
-Auch im Sportausschuss gehen die Meinungen laut hessenschau auseinander: Die CDU sagt, zuerst müsse mit der Stadt gesprochen werden. Die Grünen wünschen sich Auskünfte in der nächsten Sitzung im Januar. Die Linke kritisiert den Vorstoß deutlich, die AfD unterstützt ihn grundsätzlich.
+Ihr gehört das Stadion zu 100 Prozent, die Eintracht ist Mieterin. Die städtische Stadiongesellschaft teilte dem hr mit, dass ihr die Machbarkeitsstudie noch nicht vorgelegt wurde (Stand 17. Dezember). Ein Eintracht-Sprecher sagte am 21. Dezember, ein für November geplantes Gespräch habe die Stadt verschoben. Man strebe es weiter an. Das Büro von OB und Sportdezernent Mike Josef will sich zunächst um bestehende Probleme kümmern, etwa den Verkehr im Frankfurter Süden, und um die bereits beschlossene Multifunktionshalle. Die ist ein eigenes Projekt neben dem Stadion.
+Auch im Sportausschuss gehen die Meinungen laut hessenschau auseinander: Die CDU sagt, zuerst müsse mit der Stadt gesprochen werden. Die Grünen sind noch nicht überzeugt und wünschen sich Auskünfte im Januar. Die Linke kritisiert den Vorstoß und warnt vor weiteren Eingriffen in den Stadtwald. Die AfD unterstützt die Pläne grundsätzlich, warnt aber vor finanziellen Risiken.
 
 💶 Wer würde das bezahlen?
 Die Eintracht will laut Hellmann den „Löwenanteil“ tragen. Wie viel das in Prozent ist und was ein Neubau kosten würde, ist offen. Details will er zuerst mit der Stadt besprechen.
 
 📍 Wie geht es weiter?
-Ein Baubeschluss, ein Bauantrag oder ein Baubeginn sind bisher nicht bestätigt. Hellmann rechnet bei so großen Projekten mit mindestens zehn Jahren Vorlauf. Unabhängig davon erneuert die Deutsche Bahn die Eisenbahnbrücke am Stadion: Ab Januar ist dort der Gehweg gesperrt, der eigentliche Brückentausch ist für Oktober bis Dezember 2027 geplant.
+Ein Baubeschluss, ein Bauantrag oder ein Baubeginn sind bisher nicht bestätigt. Hellmann rechnet bei so großen Projekten mit mindestens zehn Jahren. Unabhängig davon erneuert die Deutsche Bahn die Eisenbahnbrücke am Stadion: Ab Januar ist dort der Gehweg gesperrt, der eigentliche Brückentausch ist für Oktober bis Dezember 2027 geplant.
 
-💬 Würdet ihr das Waldstadion erweitern oder komplett neu bauen? Und wie viele Zuschauer sollte es künftig fassen? Schreibt's in die Kommentare und folgt FrankfurtRedNews für mehr Nachrichten aus Frankfurt!
+💬 Würdet ihr das Waldstadion erweitern oder komplett neu bauen? Und wie viele Zuschauer sollte es eurer Meinung nach künftig fassen? Schreibt's in die Kommentare und folgt FrankfurtRedNews für mehr Nachrichten aus Frankfurt!
 
 ℹ️ Alle Stadionmodelle im Video sind Illustrationen, keine genehmigte Bauplanung.
 📎 Quellen: Eintracht Frankfurt (09.08.2026), Deutsche Bank Park – Daten und Fakten, FNP (15.12.2026), hessenschau (21. und 22.12.2026), Interview nach kicker. Karte: © OpenStreetMap-Mitwirkende.
