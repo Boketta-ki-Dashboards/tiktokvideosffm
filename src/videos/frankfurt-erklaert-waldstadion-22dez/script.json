@@ -74,7 +74,12 @@
     },
     {
       "id": "f3",
-      "text": "Ein Gespräch wurde laut Eintracht verschoben. Die Stadt möchte zunächst Verkehrsprobleme im Frankfurter Süden angehen.",
+      "text": "Laut Eintracht wurde ein Gespräch verschoben.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "f4",
+      "text": "Die Stadt möchte zunächst Verkehrsprobleme im Frankfurter Süden angehen.",
       "pauseAfterMs": 160
     },
     {

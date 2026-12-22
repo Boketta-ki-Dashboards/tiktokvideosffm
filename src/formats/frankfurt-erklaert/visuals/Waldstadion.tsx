@@ -368,13 +368,15 @@ export type WaldstadionProps = {
 	height?: number;
 	/** Hervorhebung des Stadions (Lichtkegel/Glühen), 0–1. */
 	glow?: number;
+	/** ab #41, optional: eigenes Stadion-Modell (SVG-Inhalt) statt des Standardstadions, tiefenrichtig zwischen den Bäumen. Nicht gesetzt = unverändert. */
+	arena?: React.ReactNode;
 };
 
 /**
  * Perspektiv-Welt: `world` = Skyline, Main, Stadtwald und Stadion (Flug), `stadium` = nur Stadion + Wald (z. B. Titelbild),
  * `interior` = Blick aus der Tribüne. Vollflächiges SVG (Standard 1080 × 1920), Hintergrund (Himmel/Boden) inklusive.
  */
-export const Waldstadion: React.FC<WaldstadionProps> = ({camera: c, mode = 'world', lights = 1, t = 0, width = 1080, height = 1920, glow = 0.6}) => {
+export const Waldstadion: React.FC<WaldstadionProps> = ({camera: c, mode = 'world', lights = 1, t = 0, width = 1080, height = 1920, glow = 0.6, arena}) => {
 	const f = c.f ?? 1000;
 	const horizon = (c.cy ?? 960) - f * Math.tan(c.pitch * D2R);
 	const interior = mode === 'interior';
@@ -433,7 +435,7 @@ export const Waldstadion: React.FC<WaldstadionProps> = ({camera: c, mode = 'worl
 			}
 		}
 	}
-	const st = stadiumPolys(c, {cx: 0, cz: 0, interior, lights});
+	const st = arena === undefined ? stadiumPolys(c, {cx: 0, cz: 0, interior, lights}) : {polys: [], lamps: [], cube: []};
 	const stDepth = toCam(c, [0, 20, 0])[2];
 	const stadiumNode = (
 		<g key="stadium">
@@ -448,7 +450,7 @@ export const Waldstadion: React.FC<WaldstadionProps> = ({camera: c, mode = 'worl
 			))}
 		</g>
 	);
-	objs.push({depth: stDepth, node: stadiumNode});
+	objs.push({depth: stDepth, node: arena === undefined ? stadiumNode : <g key="arena">{arena}</g>});
 	objs.sort((a, b) => b.depth - a.depth);
 	// Stadion-Glühen
 	const glowP = projectWorld(c, [0, 30, 0]);
