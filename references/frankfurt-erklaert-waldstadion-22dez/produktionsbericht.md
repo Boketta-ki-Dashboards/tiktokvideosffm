@@ -14,6 +14,10 @@
   Studien-Szene, eine durchscheinende Tribüne im Dach (Sektoren in getrennten Durchgängen), die Skyline im Titelbild und die Schlusskarte (Abstand zum Untertitel).
   Titelbild, Cover-Vorschau, Overlay-Prüfung, Quellenzeilen-Prüfung und Stadionübersicht-PNG angesehen
 - Prüfungen: Typecheck, ESLint, `npm test`, `sfx:verify`, `check-intro`, `check-pauses`
-- Finaler Render: RENDERLAUF
+- Finaler Render: Workflow „Video produzieren (ElevenLabs Adam)“, Lauf #197 (https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/51100663821), `stimme: vorhanden`
+  (keine Credits) → **69,42 s = 2.082 Frames, 37,18 MB**, H.264 High, yuv420p, BT.709, 30 fps, AAC 48 kHz 189 kbit/s, Faststart, −14,5 LUFS, True Peak −1,3 dBTP
+  - Audio-QA des Laufs: keine Fehler, 16 Akzente (16,1 je 70 s, Richtwert 8–16 → Hinweis), kleinster Abstand Stimme ↔ Effekt 14,1 dB
+  - True Peak nach AAC-Kodierung 0,2 dB über dem Zielwert −1,5 dBTP, unter der Fehlergrenze −1,0 dBTP der Audio-QA; kein Clipping
+  - Prüfung des fertigen MP4: keine schwarzen oder eingefrorenen Bilder, Kontaktbogen (39 Bilder) angesehen, Untertitel synchron (`check-sync`), Whisper-Gegenprobe aller Sätze
 - Einschränkungen: kicker.de und frankfurt.de HTTP 403 – nicht umgangen; Hellmanns Aussagen deshalb nur über FNP, hessenschau und SGE4EVER. Die Auskunft der Stadiongesellschaft
   hat den Stand 17.12.2026. Bahn- und Tramverlauf sowie alle Zukunftsmodelle sind schematisch.
