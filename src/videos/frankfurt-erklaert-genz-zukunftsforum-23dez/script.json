@@ -94,6 +94,11 @@
     },
     {
       "id": "j1",
+      "text": "Welche Vorschläge umgesetzt werden, bleibt offen.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "j2",
       "text": "Ein Folgetermin und zusätzliche Stellen sind bislang nicht öffentlich bestätigt.",
       "pauseAfterMs": 160
     },
