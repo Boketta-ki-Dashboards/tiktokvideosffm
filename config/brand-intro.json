@@ -21,7 +21,7 @@
 	"anzeigeOhneKomma": {
 		"$comment": "Auftrag des Kanalbetreibers (#37 Winterkalender, 17.12.2026): sichtbar/Untertitel ausdrücklich ohne Komma. Nur für die aufgeführten Kompositionen; gesprochen bleibt spokenText (gleiche geprüfte Referenzaufnahme). Skript: {\"id\": \"hook1\", \"text\": \"{Ewa|Eywa,} Frankfurt!\"}. Alle anderen Folgen unverändert mit displayText.",
 		"text": "Ewa Frankfurt!",
-		"kompositionen": ["FrankfurtErklaertWinterkalender2026", "FrankfurtErklaertWeekend19Dez2026", "FrankfurtErklaertGenZSilvesterJanuar2026", "FrankfurtErklaertSchuelerSmartCity2027", "FrankfurtErklaertWaldstadion2026"]
+		"kompositionen": ["FrankfurtErklaertWinterkalender2026", "FrankfurtErklaertWeekend19Dez2026", "FrankfurtErklaertGenZSilvesterJanuar2026", "FrankfurtErklaertSchuelerSmartCity2027", "FrankfurtErklaertWaldstadion2026", "FrankfurtErklaertGenZZukunftsforum2026"]
 	},
 	"verboteneBegruessungen": ["Bras und Schwestern", "Hallo Frankfurt", "Hey Frankfurt", "Ewa Deutschland", "Ewa Leute", "Ewa, Deutschland", "Ewa, Leute", "Eywa"],
 	"ausnahmen": {

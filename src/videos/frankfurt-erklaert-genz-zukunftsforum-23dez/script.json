@@ -1,0 +1,111 @@
+{
+  "videoId": "frankfurt-erklaert-genz-zukunftsforum-23dez",
+  "language": "de-DE",
+  "format": "frankfurt-erklaert-60",
+  "leadInMs": 120,
+  "tailMs": 1500,
+  "maxDurationMs": 75000,
+  "maxPauseMs": 400,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "#42 „Gen Z trifft Frankfurter Politik – was kam beim Gespräch heraus?“ (Veröffentlichung Mi 23.12.2026): exakt 60 s reine Informationszeit von a1 bis zur Kommentarfrage q1, danach Kommentarfrage + Abo-Aufruf als Outro. Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json) – Tempo nur einmal bei ElevenLabs. Feste Begrüßung sichtbar ohne Komma „Ewa Frankfurt!“ (config/brand-intro.json → anzeigeOhneKomma), gesprochen „Eywa, Frankfurt!“ = geprüfte Referenzaufnahme f50850868202c0738f23 (SHA-256 220af927…) aus dem Cache; Abo-Aufruf aus dem Cache von #41."
+  },
+  "sampleText": "Tina Zapf-Rodríguez lud ins Momem an der Hauptwache. Dabei: Katrin Hechler, Mubarik Sabir von Dschen Zett regelt und Ilan Stefanov vom Stadtschülerrat. Zweitausendsiebenundzwanzig geht es weiter.",
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "{Ewa|Eywa,} Frankfurt!",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "a1",
+      "text": "Nach den {Gen-Z-Protesten|Dschen Zett Protesten} in Frankfurt saßen Jugendliche mit Politikerinnen an einem Tisch.",
+      "pauseAfterMs": 60
+    },
+    {
+      "id": "a2",
+      "text": "Was kam dabei raus?",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "b1",
+      "text": "Am {17. Dezember|siebzehnten Dezember} lud Frankfurts Dezernentin Tina Zapf-Rodríguez ins {MOMEM|Momem} an der Hauptwache ein.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "c1",
+      "text": "Mit dabei: Hessens Sozialstaatssekretärin Katrin Hechler, der {Stadtschüler:innenrat|Stadtschülerrat} und Mubarik Sabir von {Gen Z regelt|Dschen Zett regelt}.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "d1",
+      "text": "Schüler der Liebigschule erzählten, wie sehr sie die vielen schlechten Nachrichten auf Social Media belasten.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "e1",
+      "text": "Eine Schülerin forderte mehr Schulpsychologen.",
+      "pauseAfterMs": 100
+    },
+    {
+      "id": "e2",
+      "text": "Sabir wollte mehr Geld für Psychotherapie für Kinder und Jugendliche.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "f1",
+      "text": "Schülervertreter Ilan Stefanov kritisierte, bei der Mitsprache gehe es kaum voran.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "g1",
+      "text": "Ein Schüler wünschte sich mehr Austausch, auch mit politisch Andersdenkenden.",
+      "pauseAfterMs": 80
+    },
+    {
+      "id": "g2",
+      "text": "Beide Politikerinnen unterstützten das.",
+      "pauseAfterMs": 60
+    },
+    {
+      "id": "g3",
+      "text": "Rassistischen und menschenfeindlichen Aussagen müsse man aber widersprechen.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "h1",
+      "text": "Die Vorschläge wurden aufgeschrieben.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "i1",
+      "text": "{2027|Zweitausendsiebenundzwanzig} will die Stadt das Forum ausbauen.",
+      "pauseAfterMs": 60
+    },
+    {
+      "id": "i2",
+      "text": "Jugendliche könnten dann selbst die Themen auswählen.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "j1",
+      "text": "Ein Folgetermin und zusätzliche Stellen sind bislang nicht öffentlich bestätigt.",
+      "pauseAfterMs": 160
+    },
+    {
+      "id": "q1",
+      "text": "Welches Thema sollte beim nächsten Frankfurter Zukunftsforum auf den Tisch? Schreibt's in die Kommentare!",
+      "pauseAfterMs": 60
+    },
+    {
+      "id": "cta",
+      "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+      "pauseAfterMs": 0
+    }
+  ]
+}
