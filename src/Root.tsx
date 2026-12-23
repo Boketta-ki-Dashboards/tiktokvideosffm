@@ -563,6 +563,21 @@ import {
 	WALD_SOURCE_CHECK_SIZE,
 	SZENENBILDER as WALD_SZENENBILDER,
 } from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026OverlayCheck';
+import {
+	calculateErklaertZukunftsforumMetadata,
+	erklaertZukunftsforumDefaultProps,
+	erklaertZukunftsforumSchema,
+	FrankfurtErklaertGenZZukunftsforum2026,
+} from './videos/frankfurt-erklaert-genz-zukunftsforum-23dez/FrankfurtErklaertGenZZukunftsforum2026';
+import {FrankfurtErklaertGenZZukunftsforum2026Cover, FrankfurtErklaertGenZZukunftsforum2026Infografik} from './videos/frankfurt-erklaert-genz-zukunftsforum-23dez/FrankfurtErklaertGenZZukunftsforum2026Cover';
+import {FrankfurtErklaertGenZZukunftsforum2026CoverVorschau} from './videos/frankfurt-erklaert-genz-zukunftsforum-23dez/FrankfurtErklaertGenZZukunftsforum2026CoverVorschau';
+import {
+	FrankfurtErklaertGenZZukunftsforum2026OverlayCheck,
+	FrankfurtErklaertGenZZukunftsforum2026SourceCheck,
+	FrankfurtErklaertGenZZukunftsforum2026Szenenbilder,
+	FORUM_SOURCE_CHECK_SIZE,
+	SZENENBILDER as FORUM_SZENENBILDER,
+} from './videos/frankfurt-erklaert-genz-zukunftsforum-23dez/FrankfurtErklaertGenZZukunftsforum2026OverlayCheck';
 import {OVERLAY_CHECK_SIZE} from './formats/frankfurt-erklaert/OverlayCheck';
 
 export const RemotionRoot: React.FC = () => {
@@ -570,6 +585,23 @@ export const RemotionRoot: React.FC = () => {
 		<>
 			<Folder name="Videos">
 				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertGenZZukunftsforum2026"
+					component={FrankfurtErklaertGenZZukunftsforum2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertZukunftsforumSchema}
+					defaultProps={erklaertZukunftsforumDefaultProps}
+					calculateMetadata={calculateErklaertZukunftsforumMetadata}
+				/>
+				<Still id="FrankfurtErklaertGenZZukunftsforum2026-Cover" component={FrankfurtErklaertGenZZukunftsforum2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertGenZZukunftsforum2026-CoverVorschau" component={FrankfurtErklaertGenZZukunftsforum2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZZukunftsforum2026-OverlayCheck" component={FrankfurtErklaertGenZZukunftsforum2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZZukunftsforum2026-QuellenCheck" component={FrankfurtErklaertGenZZukunftsforum2026SourceCheck} width={FORUM_SOURCE_CHECK_SIZE.width} height={FORUM_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertGenZZukunftsforum2026-Szenenbilder" component={FrankfurtErklaertGenZZukunftsforum2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={FORUM_SZENENBILDER.length} />
+				<Composition id="FrankfurtErklaertGenZZukunftsforum2026-Infografik" component={FrankfurtErklaertGenZZukunftsforum2026Infografik} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={1} />
 				<Composition
 					id="FrankfurtErklaertWaldstadion2026"
 					component={FrankfurtErklaertWaldstadion2026}
