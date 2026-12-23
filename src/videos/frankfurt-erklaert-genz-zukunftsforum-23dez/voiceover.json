@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-genz-zukunftsforum-23dez",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-genz-zukunftsforum-23dez/voiceover-adam.mp3",
-	"durationMs": 65255,
+	"durationMs": 67691,
 	"segments": [
 		{
 			"id": "hook1",
@@ -98,19 +98,25 @@
 		{
 			"id": "j1",
 			"startMs": 53441,
-			"endMs": 57417,
+			"endMs": 55757,
+			"hash": "3ff140087a7f4cca1c26"
+		},
+		{
+			"id": "j2",
+			"startMs": 55877,
+			"endMs": 59853,
 			"hash": "cc0eaa31d645b8f3bbea"
 		},
 		{
 			"id": "q1",
-			"startMs": 57577,
-			"endMs": 62519,
+			"startMs": 60013,
+			"endMs": 64955,
 			"hash": "e86ee023218b799c6d35"
 		},
 		{
 			"id": "cta",
-			"startMs": 62579,
-			"endMs": 65255,
+			"startMs": 65015,
+			"endMs": 67691,
 			"hash": "f7a67b3208185b801db0"
 		}
 	],
@@ -1019,225 +1025,267 @@
 			"confidence": 1
 		},
 		{
-			"text": " Ein",
+			"text": " Welche",
 			"startMs": 53441,
-			"endMs": 53604,
-			"timestampMs": 53523,
+			"endMs": 53731,
+			"timestampMs": 53586,
+			"confidence": 1
+		},
+		{
+			"text": " Vorschläge",
+			"startMs": 53778,
+			"endMs": 54230,
+			"timestampMs": 54004,
+			"confidence": 1
+		},
+		{
+			"text": " umgesetzt",
+			"startMs": 54277,
+			"endMs": 54695,
+			"timestampMs": 54486,
+			"confidence": 1
+		},
+		{
+			"text": " werden,",
+			"startMs": 54741,
+			"endMs": 55020,
+			"timestampMs": 54881,
+			"confidence": 1
+		},
+		{
+			"text": " bleibt",
+			"startMs": 55043,
+			"endMs": 55275,
+			"timestampMs": 55159,
+			"confidence": 1
+		},
+		{
+			"text": " offen.",
+			"startMs": 55310,
+			"endMs": 55757,
+			"timestampMs": 55653,
+			"confidence": 1
+		},
+		{
+			"text": " Ein",
+			"startMs": 55877,
+			"endMs": 56040,
+			"timestampMs": 55959,
 			"confidence": 1
 		},
 		{
 			"text": " Folgetermin",
-			"startMs": 53650,
-			"endMs": 54289,
-			"timestampMs": 53970,
+			"startMs": 56086,
+			"endMs": 56725,
+			"timestampMs": 56406,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 54370,
-			"endMs": 54439,
-			"timestampMs": 54405,
+			"startMs": 56806,
+			"endMs": 56875,
+			"timestampMs": 56841,
 			"confidence": 1
 		},
 		{
 			"text": " zusätzliche",
-			"startMs": 54474,
-			"endMs": 55020,
-			"timestampMs": 54747,
+			"startMs": 56910,
+			"endMs": 57456,
+			"timestampMs": 57183,
 			"confidence": 1
 		},
 		{
 			"text": " Stellen",
-			"startMs": 55055,
-			"endMs": 55438,
-			"timestampMs": 55247,
+			"startMs": 57491,
+			"endMs": 57874,
+			"timestampMs": 57683,
 			"confidence": 1
 		},
 		{
 			"text": " sind",
-			"startMs": 55484,
-			"endMs": 55612,
-			"timestampMs": 55548,
+			"startMs": 57920,
+			"endMs": 58048,
+			"timestampMs": 57984,
 			"confidence": 1
 		},
 		{
 			"text": " bislang",
-			"startMs": 55659,
-			"endMs": 56018,
-			"timestampMs": 55839,
+			"startMs": 58095,
+			"endMs": 58454,
+			"timestampMs": 58275,
 			"confidence": 1
 		},
 		{
 			"text": " nicht",
-			"startMs": 56076,
-			"endMs": 56239,
-			"timestampMs": 56158,
+			"startMs": 58512,
+			"endMs": 58675,
+			"timestampMs": 58594,
 			"confidence": 1
 		},
 		{
 			"text": " öffentlich",
-			"startMs": 56285,
-			"endMs": 56634,
-			"timestampMs": 56460,
+			"startMs": 58721,
+			"endMs": 59070,
+			"timestampMs": 58896,
 			"confidence": 1
 		},
 		{
 			"text": " bestätigt.",
-			"startMs": 56669,
-			"endMs": 57417,
-			"timestampMs": 57122,
+			"startMs": 59105,
+			"endMs": 59853,
+			"timestampMs": 59558,
 			"confidence": 1
 		},
 		{
 			"text": " Welches",
-			"startMs": 57577,
-			"endMs": 57879,
-			"timestampMs": 57728,
+			"startMs": 60013,
+			"endMs": 60315,
+			"timestampMs": 60164,
 			"confidence": 1
 		},
 		{
 			"text": " Thema",
-			"startMs": 57925,
-			"endMs": 58216,
-			"timestampMs": 58071,
+			"startMs": 60361,
+			"endMs": 60652,
+			"timestampMs": 60507,
 			"confidence": 1
 		},
 		{
 			"text": " sollte",
-			"startMs": 58285,
-			"endMs": 58517,
-			"timestampMs": 58401,
+			"startMs": 60721,
+			"endMs": 60953,
+			"timestampMs": 60837,
 			"confidence": 1
 		},
 		{
 			"text": " beim",
-			"startMs": 58552,
-			"endMs": 58668,
-			"timestampMs": 58610,
+			"startMs": 60988,
+			"endMs": 61104,
+			"timestampMs": 61046,
 			"confidence": 1
 		},
 		{
 			"text": " nächsten",
-			"startMs": 58715,
-			"endMs": 59063,
-			"timestampMs": 58889,
+			"startMs": 61151,
+			"endMs": 61499,
+			"timestampMs": 61325,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurter",
-			"startMs": 59121,
-			"endMs": 59539,
-			"timestampMs": 59330,
+			"startMs": 61557,
+			"endMs": 61975,
+			"timestampMs": 61766,
 			"confidence": 1
 		},
 		{
 			"text": " Zukunftsforum",
-			"startMs": 59574,
-			"endMs": 60294,
-			"timestampMs": 59934,
+			"startMs": 62010,
+			"endMs": 62730,
+			"timestampMs": 62370,
 			"confidence": 1
 		},
 		{
 			"text": " auf",
-			"startMs": 60363,
-			"endMs": 60456,
-			"timestampMs": 60410,
+			"startMs": 62799,
+			"endMs": 62892,
+			"timestampMs": 62846,
 			"confidence": 1
 		},
 		{
 			"text": " den",
-			"startMs": 60503,
-			"endMs": 60619,
-			"timestampMs": 60561,
+			"startMs": 62939,
+			"endMs": 63055,
+			"timestampMs": 62997,
 			"confidence": 1
 		},
 		{
 			"text": " Tisch?",
-			"startMs": 60688,
-			"endMs": 61095,
-			"timestampMs": 60892,
+			"startMs": 63124,
+			"endMs": 63531,
+			"timestampMs": 63328,
 			"confidence": 1
 		},
 		{
 			"text": " Schreibt's",
-			"startMs": 61236,
-			"endMs": 61526,
-			"timestampMs": 61381,
+			"startMs": 63672,
+			"endMs": 63962,
+			"timestampMs": 63817,
 			"confidence": 1
 		},
 		{
 			"text": " in",
-			"startMs": 61549,
-			"endMs": 61596,
-			"timestampMs": 61573,
+			"startMs": 63985,
+			"endMs": 64032,
+			"timestampMs": 64009,
 			"confidence": 1
 		},
 		{
 			"text": " die",
-			"startMs": 61631,
-			"endMs": 61700,
-			"timestampMs": 61666,
+			"startMs": 64067,
+			"endMs": 64136,
+			"timestampMs": 64102,
 			"confidence": 1
 		},
 		{
 			"text": " Kommentare!",
-			"startMs": 61723,
-			"endMs": 62519,
-			"timestampMs": 62217,
+			"startMs": 64159,
+			"endMs": 64955,
+			"timestampMs": 64653,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 62579,
-			"endMs": 62718,
-			"timestampMs": 62649,
+			"startMs": 65015,
+			"endMs": 65154,
+			"timestampMs": 65085,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 62742,
-			"endMs": 62846,
-			"timestampMs": 62794,
+			"startMs": 65178,
+			"endMs": 65282,
+			"timestampMs": 65230,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 62881,
-			"endMs": 63276,
-			"timestampMs": 63079,
+			"startMs": 65317,
+			"endMs": 65712,
+			"timestampMs": 65515,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 63310,
-			"endMs": 63380,
-			"timestampMs": 63345,
+			"startMs": 65746,
+			"endMs": 65816,
+			"timestampMs": 65781,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 63427,
-			"endMs": 63740,
-			"timestampMs": 63584,
+			"startMs": 65863,
+			"endMs": 66176,
+			"timestampMs": 66020,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 63775,
-			"endMs": 63961,
-			"timestampMs": 63868,
+			"startMs": 66211,
+			"endMs": 66397,
+			"timestampMs": 66304,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 63984,
-			"endMs": 65255,
-			"timestampMs": 64652,
+			"startMs": 66420,
+			"endMs": 67691,
+			"timestampMs": 67088,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-23T11:35:57.273Z",
+	"generatedAt": "2026-12-23T11:42:25.812Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1252,7 +1300,7 @@
 			"speed": 1.2
 		},
 		"seed": 20261104,
-		"characters": 1259
+		"characters": 1308
 	},
-	"measuredLufsBeforeMaster": -14.25
+	"measuredLufsBeforeMaster": -14.22
 }
