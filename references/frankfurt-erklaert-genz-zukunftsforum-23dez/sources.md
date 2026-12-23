@@ -18,6 +18,8 @@ Gesamtmeinung der „Generation Z“, und nicht alle im Raum gehörten zu „Gen
 | Q4 | Frankfurter Neue Presse (Julika Wolf), „Frankfurter Jugendliche fordern Mitsprache – und kritisieren Kürzungen für Schüler“ – https://www.fnp.de/frankfurt/frankfurter-jugendliche-fordern-mitsprache-und-kritisieren-kuerzungen-fuer-schueler-94646610.html | 19.12.2026, 9:00 Uhr MEZ; abgerufen 23.12.2026, 12:27 Uhr | Schulpsychologen „an jeder Schule, forderte eine Schülerin“; Zukunftsängste, Ohnmachtsgefühl; Schüler: neutrale Räume für Dialog; Hechler: mit allen sprechen, aber demokratische Spielregeln; Sabir „recht desillusioniert“ (finanzielle Lage); Stefanov kritisiert Kürzungen, Initiative tomoni hört auf |
 | Q5 | tomoni mental health – https://www.tomonimentalhealth.org/ | abgerufen 23.12.2026, 12:28 Uhr | „Zum 31. Dezember 2026 stellt tomoni seinen Geschäftsbetrieb ein.“ (nur Caption) |
 | Q6 | MOMEM – https://momem.org/ und https://momem.org/kontakt/; Lage: FrankfurtRheinMain-Verzeichnis (Suchergebnis „Zwischenebene, An der Hauptwache“), Wikipedia (Bildunterschrift „Eingang … direkt unterhalb der Frankfurter Hauptwache“) | abgerufen 23.12.2026, 12:27–12:28 Uhr | Museum of Modern Electronic Music, An der Hauptwache, Zwischenebene (im Bild schematisch) |
+| Q7 | hessenschau.de (ARD young reporter), „Jugendparlament: Frankfurter Jugendliche warten auf Mitbestimmung“ – https://www.hessenschau.de/gesellschaft/jugendparlament-frankfurter-jugendliche-warten-auf-mitbestimmung-v1,ard-young-reporter-florentine-frankfurt-100.html | 18.10.2026, 14:56 Uhr; abgerufen 23.12.2026, 13:12 Uhr | „Am 11. Dezember 2025 wurde dann die Einführung dieses Parlaments in der Stadtverordnetenversammlung beschlossen“; laut Sozialdezernat unklar, wann es eingeführt wird (nur Caption, unabhängig vom Zukunftsforum) |
+| Q8 | Journal Frankfurt, „Kinder- und Jugendparlament in Frankfurt beschlossen“ – https://www.journal-frankfurt.de/journal_news/politik-10/Samt-Initiativrechten-Kinder-und-Jugendparlament-in-Frankfurt-beschlossen-44972.html | 12.12.2025, 12:45 Uhr; abgerufen 23.12.2026, 13:11 Uhr | bestätigt den Beschluss von Q7 |
 
 ## Prüffragen des Auftrags (Stand 23.12.2026, 12:35 Uhr)
 
@@ -25,7 +27,8 @@ Gesamtmeinung der „Generation Z“, und nicht alle im Raum gehörten zu „Gen
 |---|---|
 | Neue Einzelheiten der Stadt, Zusammenfassung der Vorschläge öffentlich? | nur die Meldung vom 22.12. (über Q2); keine veröffentlichte Vorschlagsliste gefunden |
 | Folgetermin 2027, weitere Orte, Anmeldung? | nicht gefunden; Ankündigung ohne Datum |
-| Beschlüsse, Stellen, Geld für Therapie, Jugendparlament? | nichts davon bestätigt gefunden |
+| Beschlüsse, Stellen, Geld für Therapie als Ergebnis des Abends? | nichts davon bestätigt gefunden |
+| Jugendparlament? | **nicht** Ergebnis des Zukunftsforums, aber bereits am 11.12.2025 von der Stadtverordnetenversammlung beschlossen; Starttermin laut hessenschau (18.10.2026) offen, neuerer Stand nicht gefunden (Q7, Q8) |
 | Wer sagte was? | Schulpsychologen = eine Schülerin (FR/FNP) · Psychotherapie = Sabir (FR) · Mitsprache = Stefanov (FR) · Austausch = ein Schüler (FR/FNP, Name nicht verwendet) |
 | Funktion Mubarik Sabir | Podiumsgast für „Gen Z regelt“, laut Stadtmeldung Gruppe Eichhörnchen; nicht als Bundessprecher bezeichnet |
 | Teilnehmerzahl? | keine belastbare Zahl → keine genannt; die gezeichneten Figuren sind Illustration |
@@ -46,7 +49,8 @@ Gesamtmeinung der „Generation Z“, und nicht alle im Raum gehörten zu „Gen
 
 ## Aktualitätsprüfung
 
-- NACHKONTROLLE
+- **Nachkontrolle vor dem finalen Render: 23.12.2026, 13:09–13:14 Uhr MEZ** – FR, FNP und Radio Frankfurt erneut abgerufen (HTTP 200): Artikeltexte unverändert; frankfurt.de weiter
+  HTTP 403. Websuche: kein Folgetermin, keine Zusagen, keine veröffentlichte Vorschlagsliste. **Neu gefunden:** Beschluss zum Jugendparlament vom 11.12.2025 (Q7, Q8) → Caption ergänzt.
 
 ## Bewusst NICHT verwendet
 
@@ -55,6 +59,7 @@ Gesamtmeinung der „Generation Z“, und nicht alle im Raum gehörten zu „Gen
 - **Schilderungen zu Suiziden** (FNP): zu sensibel für das Kurzformat.
 - **Wörtliche Zitate im Ton oder als nachgestellte Szene**: keine nachgesprochenen Originaltöne.
 - **Programmzahlen** (35 Organisationen, 2.000 Erreichte, Workshops): betreffen das Förderprogramm, nicht den Abend; Original nicht selbst abrufbar.
-- **Teilnehmerzahl, Folgetermin, Jugendparlament, Fördersummen**: nicht belegt.
+- **Teilnehmerzahl, Folgetermin, Fördersummen**: nicht belegt.
+- **Jugendparlament im Video**: eigenes, älteres Thema (Beschluss 2025) – in 60 Sekunden leicht als Ergebnis des Abends misszuverstehen, deshalb nur mit Einordnung in der Caption.
 - **Demonstrationszahlen, Silvester/16. Januar, HR-FRAGT-Umfrage**: laut Auftrag nicht Teil dieser Folge.
 - **Pressefotos, Logos, Porträts.**

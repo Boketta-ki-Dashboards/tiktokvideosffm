@@ -78,8 +78,9 @@ export const erklaertZukunftsforumDefaultProps: ErklaertProps = {
 	subtitles: true,
 	sfx: true,
 	music: true,
-	voiceVolume: 1,
-	sfxVolume: 1,
+	// Gesamtpegel −0,26 dB: fertiger AAC-Ton ≤ −1,5 dBTP (Simulation −1,7 dBTP, −14,8 LUFS)
+	voiceVolume: 0.97,
+	sfxVolume: 0.97,
 	showSafeArea: false,
 	voiceover: voiceoverManifest as VoiceoverManifest,
 };

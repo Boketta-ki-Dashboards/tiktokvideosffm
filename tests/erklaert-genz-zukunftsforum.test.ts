@@ -186,7 +186,7 @@ test('FrankfurtRedNews, keine Folgennummer, Prüfbögen, Export-Namen, Titelbild
 test('Quellenbericht und TikTok-Text: Recherchestand, Bewusst NICHT verwendet, Titel ≤ 90, Caption 3.800–3.999 UTF-16, genau fünf Hashtags', () => {
 	assert.ok(sources.includes(STAND.replace('Recherchestand ', '')));
 	assert.match(sources, /Bewusst NICHT verwendet/);
-	for (const u of ['generationsuebergreifende-gemeinsamkeiten', 'radiofrankfurt.de', 'fr.de/frankfurt/jugendliche-finden-gehoer', 'fnp.de/frankfurt/frankfurter-jugendliche', 'momem.org', 'tomonimentalhealth.org', 'HTTP 403', 'Eichhörnchen', 'Partnerschaft für Demokratie']) assert.ok(sources.includes(u), u);
+	for (const u of ['generationsuebergreifende-gemeinsamkeiten', 'radiofrankfurt.de', 'fr.de/frankfurt/jugendliche-finden-gehoer', 'fnp.de/frankfurt/frankfurter-jugendliche', 'momem.org', 'tomonimentalhealth.org', 'jugendparlament-frankfurter-jugendliche', 'HTTP 403', 'Eichhörnchen', 'Partnerschaft für Demokratie']) assert.ok(sources.includes(u), u);
 	const blocks = read(`${ref}tiktok-text.md`).split('```');
 	const title = (blocks[1] ?? '').trim();
 	const caption = (blocks[3] ?? '').trim();
@@ -196,7 +196,10 @@ test('Quellenbericht und TikTok-Text: Recherchestand, Bewusst NICHT verwendet, T
 	assert.ok(caption.startsWith('Ewa Frankfurt! 🎙️🏙️'));
 	assert.deepEqual(caption.match(/#[A-Za-zÄÖÜäöüß0-9]+/g), ['#Frankfurt', '#GenZ', '#FrankfurtAmMain', '#Jugendpolitik', '#FYP']);
 	assert.ok(caption.endsWith('#Frankfurt #GenZ #FrankfurtAmMain #Jugendpolitik #FYP'));
-	assert.doesNotMatch(caption, /Eywa|garantiert|beschlossen/i);
+	// „beschlossen“ nur für das Jugendparlament (Beschluss vom Dezember 2025, unabhängig vom Zukunftsforum)
+	const einordnung = 'Ein Jugendparlament haben die Stadtverordneten schon im Dezember 2025 beschlossen.';
+	assert.ok(caption.includes(einordnung));
+	assert.doesNotMatch(caption.replace(einordnung, ''), /Eywa|garantiert|beschlossen/i);
 	assert.match(caption, /Stand 23\.12\.2026, 12:35 Uhr MEZ/);
 	assert.match(caption, /Welches Thema sollte beim nächsten Frankfurter Zukunftsforum auf den Tisch\?/);
 });

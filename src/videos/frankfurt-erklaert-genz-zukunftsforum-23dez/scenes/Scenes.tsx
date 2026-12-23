@@ -449,7 +449,7 @@ export const FlutScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			<Hinweis text={HINWEIS.stadt} />
 			<Sfx name="notify.soft" at={26} volume={0.55} />
 			<Sfx name="notify.soft" at={Math.round((atFlut + atRuhe) / 2)} volume={0.45} />
-			<Sfx name="impact.subtle" at={atRuhe + 8} volume={0.6} />
+			<Sfx name="impact.subtle" at={atRuhe + 8} volume={0.48} />
 		</AbsoluteFill>
 	);
 };
@@ -555,7 +555,7 @@ export const MitspracheScene: React.FC<SceneProps> = ({cues, durationInFrames}) 
 				</Karte>
 			</In>
 			<Hinweis text={HINWEIS.stadt} />
-			<Sfx name="impact.subtle" at={16} volume={0.6} />
+			<Sfx name="impact.subtle" at={16} volume={0.5} />
 			<Sfx name="number.reveal" at={atKaum + 2} volume={0.8} />
 		</AbsoluteFill>
 	);
@@ -828,7 +828,7 @@ export const OffenScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 			</div>
 			<Sfx name="data.click" at={12} volume={0.7} />
 			<Sfx name="data.click" at={22} volume={0.7} />
-			<Sfx name="impact.subtle" at={Math.min(atOffen, 48) + 5} volume={0.7} />
+			<Sfx name="impact.subtle" at={Math.min(atOffen, 48) + 11} volume={0.56} />
 		</AbsoluteFill>
 	);
 };
