@@ -51,6 +51,8 @@ Gesamtmeinung der „Generation Z“, und nicht alle im Raum gehörten zu „Gen
 
 - **Nachkontrolle vor dem finalen Render: 23.12.2026, 13:09–13:14 Uhr MEZ** – FR, FNP und Radio Frankfurt erneut abgerufen (HTTP 200): Artikeltexte unverändert; frankfurt.de weiter
   HTTP 403. Websuche: kein Folgetermin, keine Zusagen, keine veröffentlichte Vorschlagsliste. **Neu gefunden:** Beschluss zum Jugendparlament vom 11.12.2025 (Q7, Q8) → Caption ergänzt.
+- **Letzte Kontrolle vor der Übergabe: 23.12.2026, 13:53 Uhr MEZ** – FR, FNP und Radio Frankfurt erneut abgerufen, Artikeltexte unverändert; Startseiten FR Frankfurt, FNP und Radio Frankfurt
+  ohne neue Meldung zum Zukunftsforum; frankfurt.de weiter HTTP 403.
 
 ## Bewusst NICHT verwendet
 
