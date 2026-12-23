@@ -64,7 +64,7 @@ export const AUSBLICK = {jahr: '2027', kopf: 'FORUM SOLL AUSGEBAUT WERDEN', wer:
 
 export const STATUS = [
 	{stufe: 'FESTGEHALTEN', text: 'Vorschläge der Jugendlichen', icon: 'doc'},
-	{stufe: 'ANGEKÜNDIGT', text: 'Forum wird 2027 ausgebaut', icon: 'clock'},
+	{stufe: 'ANGEKÜNDIGT', text: 'Forum soll 2027 ausgebaut werden', icon: 'clock'},
 	{stufe: 'OFFEN', text: 'Welche Vorschläge umgesetzt werden', icon: 'info'},
 ] as const;
 export const OFFEN = ['FOLGETERMIN', 'ZUSÄTZLICHE STELLEN'] as const;

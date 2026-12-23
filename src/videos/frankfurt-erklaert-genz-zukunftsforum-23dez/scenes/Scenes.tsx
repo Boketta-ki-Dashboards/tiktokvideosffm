@@ -293,7 +293,8 @@ const NameKarte: React.FC<{p: {name: string; rolle: string; lang: string}; farbe
 export const RundeScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 	const frame = useCurrentFrame();
 	const c1 = cue(cues, 'c1', 4);
-	const atH = wordFrame(cues, 'Katrin', c1.from + 78) - 4;
+	/** Karte schon mit der gesprochenen Funktion („Hessens Sozialstaatssekretärin“), damit der Name lange genug lesbar ist (≈ 2 s). */
+	const atH = wordFrame(cues, 'Hessens', c1.from + 27) - 3;
 	/** Jugendseite beginnt mit dem Stadtschüler:innenrat, danach Mubarik Sabir (Reihenfolge des Sprechertexts). */
 	const atS = wordFrame(cues, 'Stadtschüler:innenrat', c1.from + 120) - 4;
 	const atR = wordFrame(cues, 'Gen', cue(cues, 'c2', c1.from + 150).from) - 2;
@@ -322,7 +323,7 @@ export const RundeScene: React.FC<SceneProps> = ({cues, durationInFrames}) => {
 					<Mitte top={372} opacity={ease(frame, 5, 10)}>
 						<Pill text="POLITIK" color={FARBE.politik} icon="gavel" size={32} solid />
 					</Mitte>
-					<In at={12} dy={24} style={{left: 0, width: 1080, top: 452, display: 'flex', justifyContent: 'center'}}>
+					<In at={5} dy={24} style={{left: 0, width: 1080, top: 452, display: 'flex', justifyContent: 'center'}}>
 						<NameKarte p={{...BETEILIGTE.zapf, lang: 'Dezernentin'}} farbe={FARBE.politik} />
 					</In>
 					<In at={atH} dy={24} style={{left: 0, width: 1080, top: 594, display: 'flex', justifyContent: 'center'}}>
@@ -527,7 +528,6 @@ export const MitspracheScene: React.FC<SceneProps> = ({cues, durationInFrames}) 
 	const frame = useCurrentFrame();
 	const f1 = cue(cues, 'f1', 4);
 	const atMit = wordFrame(cues, 'Mitsprache', f1.from + 70) - 4;
-	const atKaum = wordFrame(cues, 'kaum', f1.from + 92) - 4;
 	const cam = interpolateWorldCam(frame, [{frame: 0, cam: {...THEMEN_CAMS.therapie, z: -6.4, x: THEMEN_CAMS.therapie.x - 0.5}}, {frame: 30, cam: THEMEN_CAMS.stationen}, {frame: durationInFrames + 8, cam: {...THEMEN_CAMS.stationen, z: -10.8}}], EASE_IN_OUT);
 	const on = [useSpring(12, 14, 120), useSpring(Math.min(atMit - 22, 44), 14, 120), useSpring(Math.min(atMit - 8, 60), 14, 120)];
 	const kopf = useSpring(6, 13, 160);
@@ -548,7 +548,7 @@ export const MitspracheScene: React.FC<SceneProps> = ({cues, durationInFrames}) 
 					</div>
 				);
 			})}
-			<In at={atKaum} dy={26} style={{left: 0, width: 1080, top: 478, display: 'flex', justifyContent: 'center'}}>
+			<In at={atMit} dy={26} style={{left: 0, width: 1080, top: 478, display: 'flex', justifyContent: 'center'}}>
 				<Karte farbe={FARBE.jugend} style={{textAlign: 'center', padding: '14px 30px 16px'}}>
 					<T size={42}>{ANLIEGEN.mitsprache.kritik}</T>
 					<T size={28} body w={700} color={FARBE.jugend} style={{marginTop: 5}}>{ANLIEGEN.mitsprache.wer}</T>
@@ -556,7 +556,7 @@ export const MitspracheScene: React.FC<SceneProps> = ({cues, durationInFrames}) 
 			</In>
 			<Hinweis text={HINWEIS.stadt} />
 			<Sfx name="impact.subtle" at={16} volume={0.5} />
-			<Sfx name="number.reveal" at={atKaum + 2} volume={0.8} />
+			<Sfx name="number.reveal" at={atMit + 2} volume={0.8} />
 		</AbsoluteFill>
 	);
 };
