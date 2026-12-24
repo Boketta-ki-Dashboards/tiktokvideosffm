@@ -3,7 +3,7 @@
 	"videoId": "frankfurt-erklaert-halloween-update-24dez",
 	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
 	"audioFile": "voiceover/frankfurt-erklaert-halloween-update-24dez/voiceover-adam.mp3",
-	"durationMs": 64858,
+	"durationMs": 66687,
 	"segments": [
 		{
 			"id": "hook1",
@@ -66,57 +66,63 @@
 			"hash": "5775a4769a12b59c6809"
 		},
 		{
+			"id": "e3",
+			"startMs": 34376,
+			"endMs": 36065,
+			"hash": "ace47a71f145dd87f55f"
+		},
+		{
 			"id": "f1",
-			"startMs": 34436,
-			"endMs": 40885,
+			"startMs": 36265,
+			"endMs": 42714,
 			"hash": "1cf469108b11720b4fca"
 		},
 		{
 			"id": "g1",
-			"startMs": 41045,
-			"endMs": 45811,
+			"startMs": 42874,
+			"endMs": 47640,
 			"hash": "f18e6699d88c3bf95e9d"
 		},
 		{
 			"id": "h1",
-			"startMs": 46051,
-			"endMs": 48379,
+			"startMs": 47880,
+			"endMs": 50208,
 			"hash": "2c1ee9d5b6a6429c0b05"
 		},
 		{
 			"id": "h2",
-			"startMs": 48519,
-			"endMs": 50887,
+			"startMs": 50348,
+			"endMs": 52716,
 			"hash": "2796c958fdc745ff8f6b"
 		},
 		{
 			"id": "h3",
-			"startMs": 51027,
-			"endMs": 52449,
+			"startMs": 52856,
+			"endMs": 54278,
 			"hash": "9d2349babedb4af80e58"
 		},
 		{
 			"id": "i1",
-			"startMs": 52689,
-			"endMs": 56015,
+			"startMs": 54518,
+			"endMs": 57844,
 			"hash": "97ae4285b9b6b681f649"
 		},
 		{
 			"id": "i2",
-			"startMs": 56135,
-			"endMs": 58149,
+			"startMs": 57964,
+			"endMs": 59978,
 			"hash": "7597973f843558f01de5"
 		},
 		{
 			"id": "q1",
-			"startMs": 58389,
-			"endMs": 62122,
+			"startMs": 60218,
+			"endMs": 63951,
 			"hash": "049c26dd6f2a731cb737"
 		},
 		{
 			"id": "cta",
-			"startMs": 62182,
-			"endMs": 64858,
+			"startMs": 64011,
+			"endMs": 66687,
 			"hash": "f7a67b3208185b801db0"
 		}
 	],
@@ -710,561 +716,610 @@
 			"confidence": 1
 		},
 		{
-			"text": " Anfang",
-			"startMs": 34436,
-			"endMs": 34784,
-			"timestampMs": 34610,
+			"text": " Die",
+			"startMs": 34376,
+			"endMs": 34504,
+			"timestampMs": 34440,
 			"confidence": 1
 		},
 		{
-			"text": " 2027",
-			"startMs": 34808,
-			"endMs": 35980,
-			"timestampMs": 35394,
+			"text": " Summe",
+			"startMs": 34527,
+			"endMs": 34689,
+			"timestampMs": 34608,
 			"confidence": 1
 		},
 		{
-			"text": " sollen",
-			"startMs": 36212,
-			"endMs": 36491,
-			"timestampMs": 36352,
-			"confidence": 1
-		},
-		{
-			"text": " Betriebe",
-			"startMs": 36526,
-			"endMs": 36967,
-			"timestampMs": 36747,
-			"confidence": 1
-		},
-		{
-			"text": " anteilige",
-			"startMs": 37025,
-			"endMs": 37559,
-			"timestampMs": 37292,
-			"confidence": 1
-		},
-		{
-			"text": " Hilfe",
-			"startMs": 37606,
-			"endMs": 37861,
-			"timestampMs": 37734,
+			"text": " gilt",
+			"startMs": 34724,
+			"endMs": 34898,
+			"timestampMs": 34811,
 			"confidence": 1
 		},
 		{
 			"text": " für",
-			"startMs": 37896,
-			"endMs": 38012,
-			"timestampMs": 37954,
+			"startMs": 34922,
+			"endMs": 35003,
+			"timestampMs": 34963,
+			"confidence": 1
+		},
+		{
+			"text": " alle",
+			"startMs": 35026,
+			"endMs": 35142,
+			"timestampMs": 35084,
+			"confidence": 1
+		},
+		{
+			"text": " Betriebe",
+			"startMs": 35177,
+			"endMs": 35479,
+			"timestampMs": 35328,
+			"confidence": 1
+		},
+		{
+			"text": " zusammen.",
+			"startMs": 35514,
+			"endMs": 36065,
+			"timestampMs": 35897,
+			"confidence": 1
+		},
+		{
+			"text": " Anfang",
+			"startMs": 36265,
+			"endMs": 36613,
+			"timestampMs": 36439,
+			"confidence": 1
+		},
+		{
+			"text": " 2027",
+			"startMs": 36637,
+			"endMs": 37809,
+			"timestampMs": 37223,
+			"confidence": 1
+		},
+		{
+			"text": " sollen",
+			"startMs": 38041,
+			"endMs": 38320,
+			"timestampMs": 38181,
+			"confidence": 1
+		},
+		{
+			"text": " Betriebe",
+			"startMs": 38355,
+			"endMs": 38796,
+			"timestampMs": 38576,
+			"confidence": 1
+		},
+		{
+			"text": " anteilige",
+			"startMs": 38854,
+			"endMs": 39388,
+			"timestampMs": 39121,
+			"confidence": 1
+		},
+		{
+			"text": " Hilfe",
+			"startMs": 39435,
+			"endMs": 39690,
+			"timestampMs": 39563,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 39725,
+			"endMs": 39841,
+			"timestampMs": 39783,
 			"confidence": 1
 		},
 		{
 			"text": " Sachschäden",
-			"startMs": 38047,
-			"endMs": 38639,
-			"timestampMs": 38343,
+			"startMs": 39876,
+			"endMs": 40468,
+			"timestampMs": 40172,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 38708,
-			"endMs": 38790,
-			"timestampMs": 38749,
+			"startMs": 40537,
+			"endMs": 40619,
+			"timestampMs": 40578,
 			"confidence": 1
 		},
 		{
 			"text": " Selbstbeteiligungen",
-			"startMs": 38825,
-			"endMs": 39695,
-			"timestampMs": 39260,
+			"startMs": 40654,
+			"endMs": 41524,
+			"timestampMs": 41089,
 			"confidence": 1
 		},
 		{
 			"text": " beantragen",
-			"startMs": 39742,
-			"endMs": 40322,
-			"timestampMs": 40032,
+			"startMs": 41571,
+			"endMs": 42151,
+			"timestampMs": 41861,
 			"confidence": 1
 		},
 		{
 			"text": " können.",
-			"startMs": 40369,
-			"endMs": 40885,
-			"timestampMs": 40909,
+			"startMs": 42198,
+			"endMs": 42714,
+			"timestampMs": 42738,
 			"confidence": 1
 		},
 		{
 			"text": " Dafür",
-			"startMs": 41045,
-			"endMs": 41382,
-			"timestampMs": 41214,
+			"startMs": 42874,
+			"endMs": 43211,
+			"timestampMs": 43043,
 			"confidence": 1
 		},
 		{
 			"text": " sollten",
-			"startMs": 41405,
-			"endMs": 41625,
-			"timestampMs": 41515,
+			"startMs": 43234,
+			"endMs": 43454,
+			"timestampMs": 43344,
 			"confidence": 1
 		},
 		{
 			"text": " sie",
-			"startMs": 41649,
-			"endMs": 41718,
-			"timestampMs": 41684,
+			"startMs": 43478,
+			"endMs": 43547,
+			"timestampMs": 43513,
 			"confidence": 1
 		},
 		{
 			"text": " Schadensfotos,",
-			"startMs": 41753,
-			"endMs": 42508,
-			"timestampMs": 42131,
-			"confidence": 1
-		},
-		{
-			"text": " Reparaturbelege",
-			"startMs": 42531,
-			"endMs": 43390,
-			"timestampMs": 42961,
-			"confidence": 1
-		},
-		{
-			"text": " und",
-			"startMs": 43437,
-			"endMs": 43518,
-			"timestampMs": 43478,
-			"confidence": 1
-		},
-		{
-			"text": " den",
-			"startMs": 43541,
-			"endMs": 43669,
-			"timestampMs": 43605,
-			"confidence": 1
-		},
-		{
-			"text": " Schriftverkehr",
-			"startMs": 43704,
-			"endMs": 44215,
+			"startMs": 43582,
+			"endMs": 44337,
 			"timestampMs": 43960,
 			"confidence": 1
 		},
 		{
-			"text": " mit",
-			"startMs": 44249,
-			"endMs": 44331,
-			"timestampMs": 44290,
-			"confidence": 1
-		},
-		{
-			"text": " ihrer",
-			"startMs": 44354,
-			"endMs": 44505,
-			"timestampMs": 44430,
-			"confidence": 1
-		},
-		{
-			"text": " Versicherung",
-			"startMs": 44540,
-			"endMs": 45004,
-			"timestampMs": 44772,
-			"confidence": 1
-		},
-		{
-			"text": " vorbereiten.",
-			"startMs": 45039,
-			"endMs": 45811,
-			"timestampMs": 45480,
-			"confidence": 1
-		},
-		{
-			"text": " Entscheidend",
-			"startMs": 46051,
-			"endMs": 46608,
-			"timestampMs": 46330,
-			"confidence": 1
-		},
-		{
-			"text": " ist",
-			"startMs": 46678,
-			"endMs": 46817,
-			"timestampMs": 46748,
-			"confidence": 1
-		},
-		{
-			"text": " der",
-			"startMs": 46840,
-			"endMs": 46945,
-			"timestampMs": 46893,
-			"confidence": 1
-		},
-		{
-			"text": " 31.",
-			"startMs": 47003,
-			"endMs": 47665,
-			"timestampMs": 47334,
-			"confidence": 1
-		},
-		{
-			"text": " Januar.",
-			"startMs": 47711,
-			"endMs": 48379,
-			"timestampMs": 48112,
-			"confidence": 1
-		},
-		{
-			"text": " Bis",
-			"startMs": 48519,
-			"endMs": 48693,
-			"timestampMs": 48606,
-			"confidence": 1
-		},
-		{
-			"text": " dahin",
-			"startMs": 48716,
-			"endMs": 48925,
-			"timestampMs": 48821,
-			"confidence": 1
-		},
-		{
-			"text": " muss",
-			"startMs": 48972,
-			"endMs": 49099,
-			"timestampMs": 49036,
-			"confidence": 1
-		},
-		{
-			"text": " die",
-			"startMs": 49123,
-			"endMs": 49192,
-			"timestampMs": 49158,
-			"confidence": 1
-		},
-		{
-			"text": " Strafanzeige",
-			"startMs": 49216,
-			"endMs": 49761,
-			"timestampMs": 49489,
-			"confidence": 1
-		},
-		{
-			"text": " bei",
-			"startMs": 49796,
-			"endMs": 49866,
-			"timestampMs": 49831,
-			"confidence": 1
-		},
-		{
-			"text": " der",
-			"startMs": 49889,
-			"endMs": 49959,
-			"timestampMs": 49924,
-			"confidence": 1
-		},
-		{
-			"text": " Polizei",
-			"startMs": 49993,
-			"endMs": 50342,
-			"timestampMs": 50168,
-			"confidence": 1
-		},
-		{
-			"text": " erfolgt",
-			"startMs": 50365,
-			"endMs": 50644,
-			"timestampMs": 50505,
-			"confidence": 1
-		},
-		{
-			"text": " sein.",
-			"startMs": 50667,
-			"endMs": 50887,
-			"timestampMs": 50777,
-			"confidence": 1
-		},
-		{
-			"text": " Das",
-			"startMs": 51027,
-			"endMs": 51190,
-			"timestampMs": 51109,
-			"confidence": 1
-		},
-		{
-			"text": " ist",
-			"startMs": 51224,
-			"endMs": 51306,
-			"timestampMs": 51265,
-			"confidence": 1
-		},
-		{
-			"text": " keine",
-			"startMs": 51340,
-			"endMs": 51538,
-			"timestampMs": 51439,
-			"confidence": 1
-		},
-		{
-			"text": " Antragsfrist.",
-			"startMs": 51584,
-			"endMs": 52449,
-			"timestampMs": 52118,
-			"confidence": 1
-		},
-		{
-			"text": " Über",
-			"startMs": 52689,
-			"endMs": 52886,
-			"timestampMs": 52788,
-			"confidence": 1
-		},
-		{
-			"text": " den",
-			"startMs": 52910,
-			"endMs": 53002,
-			"timestampMs": 52956,
-			"confidence": 1
-		},
-		{
-			"text": " Antragsstart",
-			"startMs": 53061,
-			"endMs": 53746,
-			"timestampMs": 53404,
-			"confidence": 1
-		},
-		{
-			"text": " informiert",
-			"startMs": 53804,
-			"endMs": 54187,
-			"timestampMs": 53996,
-			"confidence": 1
-		},
-		{
-			"text": " die",
-			"startMs": 54210,
-			"endMs": 54280,
-			"timestampMs": 54245,
-			"confidence": 1
-		},
-		{
-			"text": " Stadt",
-			"startMs": 54326,
-			"endMs": 54547,
-			"timestampMs": 54437,
-			"confidence": 1
-		},
-		{
-			"text": " per",
-			"startMs": 54593,
-			"endMs": 54756,
-			"timestampMs": 54675,
-			"confidence": 1
-		},
-		{
-			"text": " E-Mail-Verteiler.",
-			"startMs": 54837,
-			"endMs": 56015,
-			"timestampMs": 55482,
-			"confidence": 1
-		},
-		{
-			"text": " Die",
-			"startMs": 56135,
-			"endMs": 56274,
-			"timestampMs": 56205,
-			"confidence": 1
-		},
-		{
-			"text": " Registrierung",
-			"startMs": 56321,
-			"endMs": 56832,
-			"timestampMs": 56577,
-			"confidence": 1
-		},
-		{
-			"text": " ersetzt",
-			"startMs": 56901,
-			"endMs": 57180,
-			"timestampMs": 57041,
-			"confidence": 1
-		},
-		{
-			"text": " den",
-			"startMs": 57203,
-			"endMs": 57319,
-			"timestampMs": 57261,
-			"confidence": 1
-		},
-		{
-			"text": " Antrag",
-			"startMs": 57377,
-			"endMs": 57714,
-			"timestampMs": 57546,
-			"confidence": 1
-		},
-		{
-			"text": " nicht.",
-			"startMs": 57760,
-			"endMs": 58149,
-			"timestampMs": 58016,
-			"confidence": 1
-		},
-		{
-			"text": " Kanntet",
-			"startMs": 58389,
-			"endMs": 58737,
-			"timestampMs": 58563,
-			"confidence": 1
-		},
-		{
-			"text": " ihr",
-			"startMs": 58795,
-			"endMs": 58865,
-			"timestampMs": 58830,
-			"confidence": 1
-		},
-		{
-			"text": " diese",
-			"startMs": 58900,
-			"endMs": 59051,
-			"timestampMs": 58976,
-			"confidence": 1
-		},
-		{
-			"text": " Frist",
-			"startMs": 59086,
-			"endMs": 59283,
-			"timestampMs": 59185,
-			"confidence": 1
-		},
-		{
-			"text": " schon?",
-			"startMs": 59306,
-			"endMs": 59689,
-			"timestampMs": 59498,
-			"confidence": 1
-		},
-		{
-			"text": " Speichert",
-			"startMs": 59782,
-			"endMs": 60119,
-			"timestampMs": 59951,
-			"confidence": 1
-		},
-		{
-			"text": " euch",
-			"startMs": 60142,
-			"endMs": 60247,
-			"timestampMs": 60195,
-			"confidence": 1
-		},
-		{
-			"text": " die",
-			"startMs": 60270,
-			"endMs": 60339,
-			"timestampMs": 60305,
-			"confidence": 1
-		},
-		{
-			"text": " Infos",
-			"startMs": 60374,
-			"endMs": 60746,
-			"timestampMs": 60560,
+			"text": " Reparaturbelege",
+			"startMs": 44360,
+			"endMs": 45219,
+			"timestampMs": 44790,
 			"confidence": 1
 		},
 		{
 			"text": " und",
-			"startMs": 60804,
-			"endMs": 60874,
-			"timestampMs": 60839,
+			"startMs": 45266,
+			"endMs": 45347,
+			"timestampMs": 45307,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 45370,
+			"endMs": 45498,
+			"timestampMs": 45434,
+			"confidence": 1
+		},
+		{
+			"text": " Schriftverkehr",
+			"startMs": 45533,
+			"endMs": 46044,
+			"timestampMs": 45789,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 46078,
+			"endMs": 46160,
+			"timestampMs": 46119,
+			"confidence": 1
+		},
+		{
+			"text": " ihrer",
+			"startMs": 46183,
+			"endMs": 46334,
+			"timestampMs": 46259,
+			"confidence": 1
+		},
+		{
+			"text": " Versicherung",
+			"startMs": 46369,
+			"endMs": 46833,
+			"timestampMs": 46601,
+			"confidence": 1
+		},
+		{
+			"text": " vorbereiten.",
+			"startMs": 46868,
+			"endMs": 47640,
+			"timestampMs": 47309,
+			"confidence": 1
+		},
+		{
+			"text": " Entscheidend",
+			"startMs": 47880,
+			"endMs": 48437,
+			"timestampMs": 48159,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 48507,
+			"endMs": 48646,
+			"timestampMs": 48577,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 48669,
+			"endMs": 48774,
+			"timestampMs": 48722,
+			"confidence": 1
+		},
+		{
+			"text": " 31.",
+			"startMs": 48832,
+			"endMs": 49494,
+			"timestampMs": 49163,
+			"confidence": 1
+		},
+		{
+			"text": " Januar.",
+			"startMs": 49540,
+			"endMs": 50208,
+			"timestampMs": 49941,
+			"confidence": 1
+		},
+		{
+			"text": " Bis",
+			"startMs": 50348,
+			"endMs": 50522,
+			"timestampMs": 50435,
+			"confidence": 1
+		},
+		{
+			"text": " dahin",
+			"startMs": 50545,
+			"endMs": 50754,
+			"timestampMs": 50650,
+			"confidence": 1
+		},
+		{
+			"text": " muss",
+			"startMs": 50801,
+			"endMs": 50928,
+			"timestampMs": 50865,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 50952,
+			"endMs": 51021,
+			"timestampMs": 50987,
+			"confidence": 1
+		},
+		{
+			"text": " Strafanzeige",
+			"startMs": 51045,
+			"endMs": 51590,
+			"timestampMs": 51318,
+			"confidence": 1
+		},
+		{
+			"text": " bei",
+			"startMs": 51625,
+			"endMs": 51695,
+			"timestampMs": 51660,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 51718,
+			"endMs": 51788,
+			"timestampMs": 51753,
+			"confidence": 1
+		},
+		{
+			"text": " Polizei",
+			"startMs": 51822,
+			"endMs": 52171,
+			"timestampMs": 51997,
+			"confidence": 1
+		},
+		{
+			"text": " erfolgt",
+			"startMs": 52194,
+			"endMs": 52473,
+			"timestampMs": 52334,
+			"confidence": 1
+		},
+		{
+			"text": " sein.",
+			"startMs": 52496,
+			"endMs": 52716,
+			"timestampMs": 52606,
+			"confidence": 1
+		},
+		{
+			"text": " Das",
+			"startMs": 52856,
+			"endMs": 53019,
+			"timestampMs": 52938,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 53053,
+			"endMs": 53135,
+			"timestampMs": 53094,
+			"confidence": 1
+		},
+		{
+			"text": " keine",
+			"startMs": 53169,
+			"endMs": 53367,
+			"timestampMs": 53268,
+			"confidence": 1
+		},
+		{
+			"text": " Antragsfrist.",
+			"startMs": 53413,
+			"endMs": 54278,
+			"timestampMs": 53947,
+			"confidence": 1
+		},
+		{
+			"text": " Über",
+			"startMs": 54518,
+			"endMs": 54715,
+			"timestampMs": 54617,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 54739,
+			"endMs": 54831,
+			"timestampMs": 54785,
+			"confidence": 1
+		},
+		{
+			"text": " Antragsstart",
+			"startMs": 54890,
+			"endMs": 55575,
+			"timestampMs": 55233,
+			"confidence": 1
+		},
+		{
+			"text": " informiert",
+			"startMs": 55633,
+			"endMs": 56016,
+			"timestampMs": 55825,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 56039,
+			"endMs": 56109,
+			"timestampMs": 56074,
+			"confidence": 1
+		},
+		{
+			"text": " Stadt",
+			"startMs": 56155,
+			"endMs": 56376,
+			"timestampMs": 56266,
+			"confidence": 1
+		},
+		{
+			"text": " per",
+			"startMs": 56422,
+			"endMs": 56585,
+			"timestampMs": 56504,
+			"confidence": 1
+		},
+		{
+			"text": " E-Mail-Verteiler.",
+			"startMs": 56666,
+			"endMs": 57844,
+			"timestampMs": 57311,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 57964,
+			"endMs": 58103,
+			"timestampMs": 58034,
+			"confidence": 1
+		},
+		{
+			"text": " Registrierung",
+			"startMs": 58150,
+			"endMs": 58661,
+			"timestampMs": 58406,
+			"confidence": 1
+		},
+		{
+			"text": " ersetzt",
+			"startMs": 58730,
+			"endMs": 59009,
+			"timestampMs": 58870,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 59032,
+			"endMs": 59148,
+			"timestampMs": 59090,
+			"confidence": 1
+		},
+		{
+			"text": " Antrag",
+			"startMs": 59206,
+			"endMs": 59543,
+			"timestampMs": 59375,
+			"confidence": 1
+		},
+		{
+			"text": " nicht.",
+			"startMs": 59589,
+			"endMs": 59978,
+			"timestampMs": 59845,
+			"confidence": 1
+		},
+		{
+			"text": " Kanntet",
+			"startMs": 60218,
+			"endMs": 60566,
+			"timestampMs": 60392,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 60624,
+			"endMs": 60694,
+			"timestampMs": 60659,
+			"confidence": 1
+		},
+		{
+			"text": " diese",
+			"startMs": 60729,
+			"endMs": 60880,
+			"timestampMs": 60805,
+			"confidence": 1
+		},
+		{
+			"text": " Frist",
+			"startMs": 60915,
+			"endMs": 61112,
+			"timestampMs": 61014,
+			"confidence": 1
+		},
+		{
+			"text": " schon?",
+			"startMs": 61135,
+			"endMs": 61518,
+			"timestampMs": 61327,
+			"confidence": 1
+		},
+		{
+			"text": " Speichert",
+			"startMs": 61611,
+			"endMs": 61948,
+			"timestampMs": 61780,
+			"confidence": 1
+		},
+		{
+			"text": " euch",
+			"startMs": 61971,
+			"endMs": 62076,
+			"timestampMs": 62024,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 62099,
+			"endMs": 62168,
+			"timestampMs": 62134,
+			"confidence": 1
+		},
+		{
+			"text": " Infos",
+			"startMs": 62203,
+			"endMs": 62575,
+			"timestampMs": 62389,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 62633,
+			"endMs": 62703,
+			"timestampMs": 62668,
 			"confidence": 1
 		},
 		{
 			"text": " schickt",
-			"startMs": 60897,
-			"endMs": 61071,
-			"timestampMs": 60984,
+			"startMs": 62726,
+			"endMs": 62900,
+			"timestampMs": 62813,
 			"confidence": 1
 		},
 		{
 			"text": " sie",
-			"startMs": 61094,
-			"endMs": 61164,
-			"timestampMs": 61129,
+			"startMs": 62923,
+			"endMs": 62993,
+			"timestampMs": 62958,
 			"confidence": 1
 		},
 		{
 			"text": " an",
-			"startMs": 61199,
-			"endMs": 61245,
-			"timestampMs": 61222,
+			"startMs": 63028,
+			"endMs": 63074,
+			"timestampMs": 63051,
 			"confidence": 1
 		},
 		{
 			"text": " Betroffene",
-			"startMs": 61280,
-			"endMs": 61605,
-			"timestampMs": 61443,
+			"startMs": 63109,
+			"endMs": 63434,
+			"timestampMs": 63272,
 			"confidence": 1
 		},
 		{
 			"text": " weiter!",
-			"startMs": 61628,
-			"endMs": 62122,
-			"timestampMs": 61890,
+			"startMs": 63457,
+			"endMs": 63951,
+			"timestampMs": 63719,
 			"confidence": 1
 		},
 		{
 			"text": " Für",
-			"startMs": 62182,
-			"endMs": 62321,
-			"timestampMs": 62252,
+			"startMs": 64011,
+			"endMs": 64150,
+			"timestampMs": 64081,
 			"confidence": 1
 		},
 		{
 			"text": " mehr",
-			"startMs": 62345,
-			"endMs": 62449,
-			"timestampMs": 62397,
+			"startMs": 64174,
+			"endMs": 64278,
+			"timestampMs": 64226,
 			"confidence": 1
 		},
 		{
 			"text": " Nachrichten",
-			"startMs": 62484,
-			"endMs": 62879,
-			"timestampMs": 62682,
+			"startMs": 64313,
+			"endMs": 64708,
+			"timestampMs": 64511,
 			"confidence": 1
 		},
 		{
 			"text": " aus",
-			"startMs": 62913,
-			"endMs": 62983,
-			"timestampMs": 62948,
+			"startMs": 64742,
+			"endMs": 64812,
+			"timestampMs": 64777,
 			"confidence": 1
 		},
 		{
 			"text": " Frankfurt",
-			"startMs": 63030,
-			"endMs": 63343,
-			"timestampMs": 63187,
+			"startMs": 64859,
+			"endMs": 65172,
+			"timestampMs": 65016,
 			"confidence": 1
 		},
 		{
 			"text": " folgt",
-			"startMs": 63378,
-			"endMs": 63564,
-			"timestampMs": 63471,
+			"startMs": 65207,
+			"endMs": 65393,
+			"timestampMs": 65300,
 			"confidence": 1
 		},
 		{
 			"text": " FrankfurtRedNews!",
-			"startMs": 63587,
-			"endMs": 64858,
-			"timestampMs": 64255,
+			"startMs": 65416,
+			"endMs": 66687,
+			"timestampMs": 66084,
 			"confidence": 1
 		}
 	],
 	"captionsSource": "elevenlabs-alignment",
-	"generatedAt": "2026-12-24T13:36:28.899Z",
+	"generatedAt": "2026-12-24T13:43:42.027Z",
 	"voice": {
 		"provider": "elevenlabs",
 		"name": "Adam - Dominant, Firm",
@@ -1279,7 +1334,7 @@
 			"speed": 1.2
 		},
 		"seed": 20261104,
-		"characters": 1281
+		"characters": 1323
 	},
-	"measuredLufsBeforeMaster": -14.01
+	"measuredLufsBeforeMaster": -13.98
 }
