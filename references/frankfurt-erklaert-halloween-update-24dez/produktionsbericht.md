@@ -1,0 +1,38 @@
+# Produktionsbericht – #43 „Halloween-Update: zweiter Tatverdächtiger abgeschoben und bis zu 600.000 Euro für Geschäfte“
+
+- Komposition `FrankfurtErklaertHalloweenUpdate2026`, Format B, 1080 × 1920, 30 fps, FrankfurtRedNews, keine sichtbare Folgennummer (`hideEpisodeNumber`)
+- Recherchestand im Video: **24.12.2026, 15:04 Uhr MEZ** (Abrufe 13:28, 14:29–14:30, 15:04 Uhr; siehe `sources.md`)
+- Stimme: ElevenLabs Adam (`pNInz6obpgDQGcFmaJgB`, `eleven_multilingual_v2`), Profil `kurzformat-60` = speed 1.20 genau einmal als API-Parameter
+  - Hörprobe Lauf #206, Vollvertonung #207, Ergänzungen #208 (e3) und #209 (i0)
+  - Begrüßung (Referenzaufnahme `f50850868202c0738f23`, SHA-256 `220af927…`) und Abo-Aufruf aus dem Cache; Whisper-Gegenprobe je Satz ohne Textfehler
+  - Pausen offline verteilt (0 Credits): Information a1 → q1 **exakt 60.000 ms = 1.800 Frames**, keine Pause über 400 ms (`check-pauses`)
+  - Datum und Betrag als eine Untertitel-Einheit (geschütztes Leerzeichen in der Anzeigeform)
+
+## Frankfurt World 2.0 und Cinematic Camera Engine 2.0
+
+- `"welt": "v2"` in `config/videos.json`, Renderer WebGL (`swangle`), Licht `night`, Jahreszeit `winter`, kein Weihnachtsmarkt, kein Schnee
+- Eigene Modelle in der Welt über `zusatz`: Ladenzeile (fünf neutrale Geschäfte) und Zeitleiste auf der Zeil
+- Eigene Kamerapfade (`cameraPath`, `withDrift`, `lookAt`) in Episodenzeit, keine Legacy-Kamera:
+
+| Pfad | Szenen | Strecke |
+|---|---|---|
+| `anflug` | einstieg + chronik | Main → Innenstadt → Konstablerwache → Zeil |
+| `akten` | karte + vorwurf + recht | Deutschland → Schweiz → Akte → zwei Rechtsebenen (Modellwelt) |
+| `laden` | fonds | entlang der Ladenzeile |
+| `werk` | schaden + unterlagen + frist + verteiler | Schaufenster → Unterlagen → Kalender (Modellwelt) |
+| `ruf` | frage + outro | Zeil → über die Dächer → Skyline |
+
+KAMERATABELLE
+
+- Übergänge ausschließlich als Überblendung derselben Szene ohne Zusatzzoom; Nachbarbilder an allen elf Übergängen angesehen
+
+## Ton
+
+AUDIOZEILE
+
+## Prüfungen
+
+RENDERZEILE
+
+- Einschränkungen: frankfurt.de HTTP 403 (Bot-Schutz) – nicht umgangen; Angaben der Stadt über die Mitteilung des Hessischen Wirtschaftsministeriums belegt. Ladenzeile,
+  Akte, Schaufenster und Unterlagen sind Illustrationen.

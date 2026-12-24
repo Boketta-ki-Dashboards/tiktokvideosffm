@@ -53,7 +53,7 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZZukunftsforum2026",
+   "comp": "FrankfurtErklaertHalloweenUpdate2026",
    "frames": [
     0,
     600,
@@ -62,10 +62,10 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertGenZZukunftsforum2026-Cover"
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZZukunftsforum2026-OverlayCheck",
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-OverlayCheck",
    "frames": [
     0
    ]
@@ -2062,6 +2062,65 @@
   },
   {
    "comp": "FrankfurtErklaertGenZZukunftsforum2026-Infografik",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2000
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertHalloweenUpdate2026-Infografik",
    "frames": [
     0
    ]

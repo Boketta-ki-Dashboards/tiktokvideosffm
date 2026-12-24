@@ -224,7 +224,8 @@ export const tokenizeForAlignment = (text) => {
 	const plain = (s) => words(s, (w, start, end) => tokens.push({text: w, start, end}));
 	for (const match of text.matchAll(MARKUP)) {
 		plain(text.slice(last, match.index));
-		const shown = match[1].split(/\s+/).filter(Boolean);
+		// Geschütztes Leerzeichen (U+00A0) hält eine Anzeige zusammen („31. Januar“, „600.000 Euro“ = eine Untertitel-Einheit)
+		const shown = match[1].split(/[^\S\u00A0]+/).filter(Boolean);
 		const said = [];
 		const saidStart = spoken.length + (spoken.length > 0 && !spoken.endsWith(' ') && /^\s/.test(match[2]) ? 1 : 0);
 		words(match[2], (w, start, end) => said.push([start, end]));
