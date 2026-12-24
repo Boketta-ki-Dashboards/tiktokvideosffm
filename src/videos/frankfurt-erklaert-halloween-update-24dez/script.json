@@ -65,6 +65,11 @@
     {
       "id": "e2",
       "text": "Für den gemeinsamen Hilfefonds von Stadt und Land sind insgesamt bis zu {600.000 Euro|sechshunderttausend Euro} vorgesehen.",
+      "pauseAfterMs": 140
+    },
+    {
+      "id": "e3",
+      "text": "Die Summe gilt für alle Betriebe zusammen.",
       "pauseAfterMs": 200
     },
     {
