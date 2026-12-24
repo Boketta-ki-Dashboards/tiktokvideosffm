@@ -72,6 +72,7 @@ export class WeltRenderer {
 	private extra = new Map<string, {src: MeshData; b: Buf}>();
 	private baum: Inst;
 	private lampe: Inst;
+	private mast: Inst;
 	private punkte: Map<string, LichtPunkt[]>;
 	private quad: WebGLBuffer;
 	private dynBuf: WebGLBuffer;
@@ -117,6 +118,7 @@ export class WeltRenderer {
 			const r = hash(i * 37 + 5);
 			return [p.x[i], p.y[i] - 0.1, p.z[i], h, Math.floor(r * 4), 0.86 + 0.3 * hash(i * 41), hash(i * 43), 0];
 		});
+		this.mast = this.instanzen(inhalt.lampen, inhalt.uferAbstand, (i, p) => [p.x[i], p.y[i] - 0.05, p.z[i], p.y[i] < 3 ? 4.1 : 5.1, 4, 0.9, 0.5, 0]);
 		this.lampe = this.instanzen(inhalt.lampen, inhalt.uferAbstand, (i, p) => {
 			const w = hash(i * 53) < 0.86;
 			return [p.x[i], p.y[i] + (p.y[i] < 3 ? 3.6 : 4.6), p.z[i], 2.1, 1, w ? 0.8 : 0.93, w ? 0.52 : 0.86, 0.75 + 0.3 * hash(i * 59)];
@@ -524,6 +526,7 @@ export class WeltRenderer {
 		gl.uniform1f(p.u.uCut, ms ? 0.12 : 0.35);
 		if (ms) gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);
 		this.sprites(p, this.baum, vp, mirror);
+		if (mirror > 0) this.sprites(p, this.mast, vp, mirror, 650, cam);
 		if (ms) gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);
 	}
 

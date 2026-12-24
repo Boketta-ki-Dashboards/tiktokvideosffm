@@ -148,7 +148,7 @@ void main(){
       c*=.9+.2*vn(vPos.xz*.35+seed);
       if(N.y>.97){c*=.92+.16*vn(vPos.xz*.09+seed*.3);}
     }else if(mat==4){ // Strasse: Asphalt + Lichtpfuetzen
-      c*=.9+.2*vn(vPos.xz*.08);
+      c*=.9+.2*vn(vPos.xz*.08);{vec2 q=vPos.xz*3.;float fd=1.-smoothstep(.2,.9,max(fwidth(q.x),fwidth(q.y)));c*=1.+(.16*h21(floor(q))-.08)*fd;}
       emi+=vec3(1.,.66,.34)*uLamp*(.030+.05*vn(vPos.xz*.035+4.));
     }else if(mat==5){
       c=uGrass*(.78+.44*vn(vPos.xz*.07))*(.9+.2*vn(vPos.xz*.6));
@@ -165,7 +165,10 @@ void main(){
     else if(mat==9){
       vec3 R=reflect(-V,N);c=c*.4;emi+=skyCol(normalize(vec3(R.x,abs(R.y)+.05,R.z)))*(.35+.5*pow(1.-max(dot(N,V),0.),3.));glow=0.;
     }else if(mat==10){ // Stadtboden (Hoefe, Vorplaetze), in der Ferne Lichterteppich
-      c*=.8+.4*vn(vPos.xz*.02);
+      c*=.82+.36*vn(vPos.xz*.02);
+      float gn=smoothstep(.52,.74,vn(vPos.xz*.045+9.));c=mix(c,uGrass*1.25,gn*.5);
+      vec2 q=mat2(.93,.36,-.36,.93)*vPos.xz/vec2(1.05,.7);float od=mod(floor(q.y),2.);q.x+=od*.5;vec2 w=fwidth(q);float fd=1.-smoothstep(.16,.62,max(w.x,w.y));
+      float g=1.-pulse(q.x,.05,1.,max(w.x,1e-3))*pulse(q.y,.07,1.,max(w.y,1e-3));c*=(1.+(.22*h21(floor(q))-.11)*fd)*(1.-.24*g*fd);
       emi+=vec3(1.,.66,.36)*uLamp*.018*vn(vPos.xz*.013);
     }
     float a2=(mat==0||mat==8||mat==2)?mix(.8,1.,smoothstep(2.,12.,vPos.y)):1.;
@@ -278,7 +281,7 @@ precision highp sampler2D;in vec2 vQ;in vec3 vPos;flat in vec4 vK;in float vA;un
 ${LIGHT_UNIFORMS}
 out vec4 o;
 void main(){
-  vec2 uv=vec2((vK.x+vQ.x*.5+.5)/4.,.5-vQ.y*.5);vec4 t=texture(uAtlas,uv);if(t.a<uCut)discard;
+  vec2 uv=vec2((vK.x+vQ.x*.5+.5)/5.,.5-vQ.y*.5);vec4 t=texture(uAtlas,uv);if(t.a<uCut)discard;
   float hgt=vQ.y*.5+.5;vec3 c=pow(t.rgb,vec3(1.5))*(.82+.36*vK.z);
   float side=.5+.5*vQ.x*sign(dot(cross(vec3(0.,1.,0.),normalize(uEye-vPos)),uSun)+1e-4);
   vec3 l=mix(uSide,uUp,hgt)*mix(.62,1.05,hgt)+uSunCol*(.25+.5*side)*mix(.35,.9,hgt)*max(uSun.y+.25,0.);

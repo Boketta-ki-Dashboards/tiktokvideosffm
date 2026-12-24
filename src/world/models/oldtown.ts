@@ -1,7 +1,7 @@
 import type {LichtPunkt} from '../gl/renderer.ts';
 import {EBENE} from '../stadt.ts';
-import {lerp, type V2, type V3} from '../math.ts';
-import {type Look, MAT, MeshBuilder, type MeshData, rechteck, skaliert, tint, vieleck} from '../mesh.ts';
+import type {V2, V3} from '../math.ts';
+import {type Look, MAT, MeshBuilder, type MeshData, rechteck, tint, vieleck} from '../mesh.ts';
 import {stil, type StilName} from '../styles.ts';
 
 /**
@@ -122,11 +122,9 @@ const roemer: Bau = (b, p) => {
 			b.balken(F.P(0.6, y0 + 6.1, t + 0.8), F.P(w - 0.6, y0 + 6.1, t + 0.8), 1.5, 0.35, stein);
 			for (let u = 0.7; u < w - 0.6; u += 0.55) b.balken(F.P(u, y0 + 6.2, t + 1.45), F.P(u, y0 + 7.2, t + 1.45), 0.13, 0.13, stein, 2);
 			b.balken(F.P(0.6, y0 + 7.25, t + 1.45), F.P(w - 0.6, y0 + 7.25, t + 1.45), 0.22, 0.16, stein);
-			const c = F.P(w / 2, yT + 6.4, t + 0.14);
 			const ring = (r: number, tt: number, look: Look) => b.poly(Array.from({length: 18}, (_, k) => F.P(w / 2 + Math.cos((k / 18) * 6.283) * r, yT + 6.4 + Math.sin((k / 18) * 6.283) * r, t + tt)), {...look, ohneKante: true}, [F.n[0], 0, F.n[1]]);
 			ring(1.25, 0.16, {farbe: '#2F4F7A', flut: 0.5});
 			ring(1.02, 0.2, {farbe: '#E9D9A8', flut: 0.9});
-			void c;
 			// Türmchen (Langer Franz angedeutet)
 			b.spitze(rechteck([F.P(w / 2, 0, 0.3)[0], F.P(w / 2, 0, 0.3)[2]], 0.6, 0.6), yT + h.giebel + 0.4, [F.P(w / 2, 0, 0.3)[0], yT + h.giebel + 3.4, F.P(w / 2, 0, 0.3)[2]], {farbe: SCHIEFER});
 		}
@@ -279,11 +277,9 @@ const kirchtuerme: Bau = (b, p) => {
 /* ------------------------------------------------------------------ Alte Oper */
 
 const alteOper: Bau = (b, p) => {
-	const F = flaeche([-747.8, 840.4], [-714.5, 827.6]);
-	void F;
 	const stein: Look = {farbe: '#DCC9AC', flut: 0.95, ohneKante: true};
 	// Südfront zum Opernplatz: Loggia mit fünf Bögen, Säulenpaaren, Balustrade
-	const V = flaeche([-741.5, 836.4], [-713.5, 826]);
+	const V = flaeche([-754.4, 832.4], [-732.4, 824.3]);
 	b.quad(V.P(0, G, 1.2), V.P(V.l, G, 1.2), V.P(V.l, G + 20.6, 1.2), V.P(0, G + 20.6, 1.2), stein);
 	b.quad(V.P(0, G + 20.6, 1.2), V.P(V.l, G + 20.6, 1.2), V.P(V.l, G + 20.6, -6), V.P(0, G + 20.6, -6), stein);
 	for (const u of [0, V.l]) b.quad(V.P(u, G, u ? 1.2 : -6), V.P(u, G, u ? -6 : 1.2), V.P(u, G + 20.6, u ? -6 : 1.2), V.P(u, G + 20.6, u ? 1.2 : -6), stein);
@@ -306,7 +302,7 @@ const alteOper: Bau = (b, p) => {
 	])
 		feld(b, V, -0.3, V.l + 0.3, G + y, G + y + h, 2.1, stein);
 	// Oberbau mit Dreiecksgiebel, Pegasus-Akzent (abstrahiert) auf dem First
-	const H = flaeche([-738.6, 845], [-714.6, 836.1]);
+	const H = flaeche([-754.9, 843.7], [-726.7, 833.3]);
 	const gi = (t: number) => b.poly([H.P(-1, G + 31.6, t), H.P(H.l + 1, G + 31.6, t), H.P(H.l / 2, G + 38.6, t)], {...stein, farbe: '#D5BF9F'});
 	gi(0.7);
 	b.balken(H.P(-1.4, G + 31.6, 0.8), H.P(H.l / 2, G + 38.9, 0.8), 0.8, 0.8, stein);
@@ -319,7 +315,7 @@ const alteOper: Bau = (b, p) => {
 	b.balken([o[0], G + 41.6, o[2]], [o[0] - 1.2, G + 44.4, o[2] + 1], 0.25, 1.4, {farbe: '#6B7F78', flut: 0.6});
 	b.balken([o[0], G + 41.6, o[2]], [o[0] + 0.9, G + 44.4, o[2] + 1.2], 0.25, 1.4, {farbe: '#6B7F78', flut: 0.6});
 	// Opernplatz-Brunnen
-	const br: V2 = [-700, 792];
+	const br: V2 = [-762, 788];
 	b.zylinder(br, 8.6, 8.6, G, G + 0.8, {farbe: '#B9AD98'}, {n: 32, deckel: {farbe: '#4E6E86', mat: MAT.glas}});
 	b.zylinder(br, 0.8, 2.8, G + 0.8, G + 3, {farbe: '#C9BCA6', flut: 0.6}, {n: 16, deckel: {farbe: '#5E7E96', mat: MAT.glas}});
 	p.push({p: [br[0], G + 3.6, br[1]], farbe: [0.8, 0.92, 1], groesse: 4.4, staerke: 0.5});
@@ -368,9 +364,8 @@ const hauptbahnhof: Bau = (b, p) => {
 		b.poly(pts, licht('#CFE0EA', 0.25), [-d[0], 0, -d[1]]);
 		q0 += w;
 	});
-	// Laterne/Oberlicht auf den Scheiteln
 	// Empfangsgebäude: große Vorhalle mit Rundbogenfenster zum Kaiserstraßen-Platz (Osten)
-	const E = flaeche([-1310.5, -158], [-1277, -104.8]);
+	const E = flaeche([-1283.6, -123.5], [-1313.9, -76.7]);
 	const stein: Look = {farbe: '#CDB694', flut: 0.8, ohneKante: true};
 	const m = E.l / 2;
 	b.quad(E.P(m - 17, G, 1), E.P(m + 17, G, 1), E.P(m + 17, G + 25, 1), E.P(m - 17, G + 25, 1), stein);
@@ -438,7 +433,7 @@ const markthalle: Bau = (b, p) => {
 
 /** Glasfassade zur Zeil mit Trichter („Vortex“): Dreiecksnetz, das sich an einer Stelle in das Gebäude hineinzieht. */
 const myzeil: Bau = (b, p) => {
-	const F = flaeche([-33, 657.3], [8, 670.7]);
+	const F = flaeche([-62, 674.6], [-14, 691.3]);
 	const h = 25;
 	const nU = 14;
 	const nY = 9;
@@ -463,8 +458,6 @@ const myzeil: Bau = (b, p) => {
 			b.balken(P(i, j), P(i + 1, j + 1), 0.1, 0.1, s, 2);
 		}
 	p.push({p: F.P(F.l * 0.5, G + 5, 6), farbe: [1, 0.86, 0.62], groesse: 6, staerke: 0.5});
-	void lerp;
-	void skaliert;
 };
 
 export const ALTSTADT_MODELLE: {id: string; bau: Bau}[] = [

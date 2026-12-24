@@ -1,11 +1,11 @@
 import {hash} from '../math.ts';
 import type {Jahreszeit} from '../lighting.ts';
 
-/** Baum-Atlas (4 Varianten à 256 px), deterministisch gezeichnet: Winter = kahle Kronen, Sommer/Herbst = Laub. */
+/** Baum-Atlas (4 Varianten à 256 px + Straßenlaterne), deterministisch gezeichnet: Winter = kahle Kronen, Sommer/Herbst = Laub. */
 export const baumAtlas = (saison: Jahreszeit): HTMLCanvasElement => {
 	const S = 256;
 	const c = document.createElement('canvas');
-	c.width = S * 4;
+	c.width = S * 5;
 	c.height = S;
 	const g = c.getContext('2d') as CanvasRenderingContext2D;
 	let k = saison === 'winter' ? 11 : saison === 'sommer' ? 500 : 900;
@@ -61,5 +61,30 @@ export const baumAtlas = (saison: Jahreszeit): HTMLCanvasElement => {
 		}
 		g.restore();
 	}
+	// Spalte 5: Straßenlaterne (Mast, Ausleger, Leuchte)
+	g.save();
+	g.translate(4 * S + S / 2, S - 2);
+	g.strokeStyle = '#8f9a9c';
+	g.lineCap = 'round';
+	g.lineWidth = 9;
+	g.beginPath();
+	g.moveTo(0, 0);
+	g.lineTo(0, -S * 0.9);
+	g.stroke();
+	g.lineWidth = 15;
+	g.beginPath();
+	g.moveTo(0, 0);
+	g.lineTo(0, -S * 0.14);
+	g.stroke();
+	g.fillStyle = '#a7b1b2';
+	g.fillRect(-16, -S * 0.93, 32, 9);
+	g.fillStyle = '#ffffff';
+	g.beginPath();
+	g.moveTo(-15, -S * 0.9);
+	g.lineTo(15, -S * 0.9);
+	g.lineTo(10, -S * 0.83);
+	g.lineTo(-10, -S * 0.83);
+	g.fill();
+	g.restore();
 	return c;
 };
