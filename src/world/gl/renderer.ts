@@ -1,10 +1,10 @@
 import type {Jahreszeit, Licht} from '../lighting.ts';
 import {type FullCam, hash, lookAt, normalizeCam, type V3, viewProjection, type WorldCam} from '../math.ts';
-import {type MeshData, STRIDE} from '../mesh.ts';
+import {MAT, type MeshData, STRIDE} from '../mesh.ts';
 import type {Punkte} from '../stadt.ts';
 import {stilTextur} from '../styles.ts';
 import {baumAtlas} from './atlas.ts';
-import {BLUR_FS, BRIGHT_FS, DEPTH_FS, LIGHT_FS, MAIN_FS, MAIN_VS, POOL_FS, POOL_VS, POST_FS, SKY_FS, SKY_VS, SPRITE_VS, TREE_FS, WATER_FS} from './shaders.ts';
+import {BLUR_FS, BRIGHT_FS, DEPTH_FS, LIGHT_FS, MAIN_VS, mainFs, POOL_FS, POOL_VS, POST_FS, SKY_FS, SKY_VS, SPRITE_VS, TREE_FS, WATER_FS} from './shaders.ts';
 
 /**
  * WebGL-2-Renderer der Frankfurt World 2.0. Eine Instanz pro Browser-Tab, geteilt von allen Szenen (Überblendungen rendern nacheinander):
@@ -13,7 +13,8 @@ import {BLUR_FS, BRIGHT_FS, DEPTH_FS, LIGHT_FS, MAIN_FS, MAIN_VS, POOL_FS, POOL_
  */
 
 type Prog = {p: WebGLProgram; u: Record<string, WebGLUniformLocation | null>};
-type Buf = {vao: WebGLVertexArrayObject; n: number; min: V3; max: V3; spiegelt: boolean; cull: boolean};
+/** `teile`: Indexbereiche je Material (eigenes Shader-Programm). */
+type Buf = {teile: {mat: number; von: number; n: number}[]; vao: WebGLVertexArrayObject; n: number; min: V3; max: V3; spiegelt: boolean; cull: boolean};
 type Inst = {buf: WebGLBuffer; zellen: {von: number; n: number; min: V3; max: V3; spiegelt: boolean}[]};
 export type LichtPunkt = {p: V3; farbe: [number, number, number]; groesse: number; staerke: number; blink?: number};
 export type Dynamisch = {mesh: MeshData; id: string; matrix: Float32Array; spiegelt?: boolean};
@@ -55,7 +56,7 @@ const IDENT = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1])
 export class WeltRenderer {
 	readonly canvas: HTMLCanvasElement;
 	private gl: WebGL2RenderingContext;
-	private main: Prog;
+	private haupt = new Map<string, Prog>();
 	private depth: Prog;
 	private sky: Prog;
 	private water: Prog;
@@ -81,6 +82,12 @@ export class WeltRenderer {
 	private atlas = new Map<Jahreszeit, WebGLTexture>();
 	private shadowTex: WebGLTexture;
 	private shadowFb: WebGLFramebuffer;
+	/** im laufenden Durchgang bereits eingerichtete Programme */
+	private bereit = new Set<string>();
+	private aktiv = '';
+	private letzter = '';
+	private netzNr = new WeakMap<MeshData, number>();
+	private naechsteNr = 1;
 	private shadowKey = '';
 	private shadowM: Float32Array = IDENT;
 	private targets: null | {w: number; h: number; ms: number; msFb: WebGLFramebuffer; col: WebGLTexture; colFb: WebGLFramebuffer; refl: WebGLTexture; reflFb: WebGLFramebuffer; b: {t: WebGLTexture; f: WebGLFramebuffer; w: number; h: number}[]} = null;
@@ -92,7 +99,6 @@ export class WeltRenderer {
 		const gl = this.canvas.getContext('webgl2', {antialias: false, alpha: false, preserveDrawingBuffer: true, powerPreference: 'high-performance'});
 		if (!gl) throw new Error('Frankfurt World 2.0 braucht WebGL 2. Rendern mit „npm run render“ (setzt --gl=angle) oder remotion.config.ts → setChromiumOpenGlRenderer("angle").');
 		this.gl = gl;
-		this.main = this.prog(MAIN_VS, MAIN_FS);
 		this.depth = this.prog(MAIN_VS, DEPTH_FS);
 		this.sky = this.prog(SKY_VS, SKY_FS);
 		this.water = this.prog(MAIN_VS, WATER_FS);
@@ -200,9 +206,30 @@ export class WeltRenderer {
 		gl.enableVertexAttribArray(4);
 		gl.vertexAttribPointer(4, 4, gl.UNSIGNED_BYTE, false, STRIDE, 28);
 		gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
-		gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, m.idx, gl.STATIC_DRAW);
+		// Dreiecke nach Material gruppieren (Reihenfolge innerhalb bleibt)
+		const matVon = (i: number) => m.vert[m.idx[i] * STRIDE + 19];
+		const zahl = new Map<number, number>();
+		for (let i = 0; i < m.idx.length; i += 3) zahl.set(matVon(i), (zahl.get(matVon(i)) ?? 0) + 3);
+		const teile = [...zahl.keys()].sort((x, y) => x - y).map((mat) => ({mat, von: 0, n: zahl.get(mat) as number}));
+		let von = 0;
+		const ziel = new Map<number, number>();
+		for (const t of teile) {
+			t.von = von;
+			ziel.set(t.mat, von);
+			von += t.n;
+		}
+		const idx = new Uint32Array(m.idx.length);
+		for (let i = 0; i < m.idx.length; i += 3) {
+			const mat = matVon(i);
+			const o = ziel.get(mat) as number;
+			idx[o] = m.idx[i];
+			idx[o + 1] = m.idx[i + 1];
+			idx[o + 2] = m.idx[i + 2];
+			ziel.set(mat, o + 3);
+		}
+		gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, idx, gl.STATIC_DRAW);
 		gl.bindVertexArray(null);
-		return {vao, n: m.idx.length, min: m.min, max: m.max, spiegelt, cull};
+		return {teile, vao, n: m.idx.length, min: m.min, max: m.max, spiegelt, cull};
 	}
 
 	private instanzen(p: Punkte, ufer: (x: number, z: number) => number, f: (i: number, p: Punkte) => number[]): Inst {
@@ -440,31 +467,46 @@ export class WeltRenderer {
 		gl.uniform3f(s.u.uCloudCol, ...a.licht.wolkenfarbe);
 		gl.uniform1f(s.u.uDisc, a.licht.schatten);
 		gl.depthMask(false);
-		gl.disable(gl.DEPTH_TEST);
+		gl.enable(gl.DEPTH_TEST);
 		gl.bindVertexArray(null);
 		gl.drawArrays(gl.TRIANGLES, 0, 3);
 		gl.depthMask(true);
 		gl.enable(gl.DEPTH_TEST);
 	}
 
-	private koerper(a: RenderAuftrag, cam: FullCam, vp: Float32Array, mirror: 1 | -1, w: number, h: number) {
+	/** Programm für ein Material holen (bei Bedarf übersetzen) und für diesen Durchgang einrichten. */
+	private material(mat: number, nah: boolean, ferne: boolean, a: RenderAuftrag, cam: FullCam, vp: Float32Array, mirror: 1 | -1): Prog {
 		const gl = this.gl;
-		const m = this.main;
+		const schatten = a.licht.schatten > 0.01;
+		const key = `${mat}|${nah ? 1 : 0}${ferne ? 1 : 0}${schatten ? 1 : 0}`;
+		let m = this.haupt.get(key);
+		if (!m) {
+			m = this.prog(MAIN_VS, mainFs(mat, nah, ferne, schatten));
+			this.haupt.set(key, m);
+		}
+		if (this.bereit.has(key)) {
+			if (this.aktiv !== key) gl.useProgram(m.p);
+			this.aktiv = key;
+			return m;
+		}
+		this.bereit.add(key);
+		this.aktiv = key;
 		this.use(m, a, cam);
 		gl.uniformMatrix4fv(m.u.uVP, false, vp);
 		gl.uniformMatrix4fv(m.u.uModel, false, IDENT);
 		gl.uniform1f(m.u.uMirror, mirror);
-		gl.uniform3f(m.u.uGrass, ...GRAS[a.jahreszeit]);
-		gl.activeTexture(gl.TEXTURE0);
-		gl.bindTexture(gl.TEXTURE_2D, this.styles);
-		gl.uniform1i(m.u.uStyles, 0);
-		gl.activeTexture(gl.TEXTURE1);
-		gl.bindTexture(gl.TEXTURE_2D, this.shadowTex);
-		gl.uniform1i(m.u.uShadow, 1);
-		gl.uniformMatrix4fv(m.u.uShadowM, false, this.shadowM);
-		gl.uniform1f(m.u.uShadowOn, a.licht.schatten);
-		void w;
-		void h;
+		if (m.u.uGrass) gl.uniform3f(m.u.uGrass, ...GRAS[a.jahreszeit]);
+		if (m.u.uStyles) gl.uniform1i(m.u.uStyles, 0);
+		if (m.u.uShadow) {
+			gl.uniform1i(m.u.uShadow, 1);
+			gl.uniformMatrix4fv(m.u.uShadowM, false, this.shadowM);
+			gl.uniform1f(m.u.uShadowOn, a.licht.schatten);
+		}
+		return m;
+	}
+
+	private koerper(a: RenderAuftrag, cam: FullCam, vp: Float32Array, mirror: 1 | -1) {
+		const gl = this.gl;
 		const nah = (b: {min: V3; max: V3}) => Math.hypot(Math.max(b.min[0] - cam.x, 0, cam.x - b.max[0]), Math.max(b.min[2] - cam.z, 0, cam.z - b.max[2]));
 		const liste: {b: Buf; d: number; mat?: Float32Array}[] = [];
 		for (const b of this.kacheln) if ((mirror > 0 || b.spiegelt) && this.sichtbar(vp, b.min, b.max, mirror)) liste.push({b, d: nah(b)});
@@ -490,12 +532,29 @@ export class WeltRenderer {
 		liste.sort((x, y) => x.d - y.d);
 		gl.frontFace(mirror > 0 ? gl.CCW : gl.CW);
 		gl.cullFace(gl.BACK);
-		for (const {b, mat} of liste) {
-			if (b.cull) gl.enable(gl.CULL_FACE);
+		// Nach Material gebündelt (je ein Programm), innerhalb von vorn nach hinten
+		gl.activeTexture(gl.TEXTURE1);
+		gl.bindTexture(gl.TEXTURE_2D, this.shadowTex);
+		gl.activeTexture(gl.TEXTURE0);
+		gl.bindTexture(gl.TEXTURE_2D, this.styles);
+		this.bereit.clear();
+		this.aktiv = '';
+		// Fensterdetails gibt es nur unter 5,4 cm je Bildpunkt – jenseits dieser Entfernung sind sie rechnerisch null (kein sichtbarer Wechsel)
+		const detailBis = 0.056 * Math.hypot(cam.f, a.w, a.h);
+		const auftraege: {mat: number; nah: boolean; ferne: boolean; b: Buf; t: Buf['teile'][number]; m?: Float32Array}[] = [];
+		for (const {b, d, mat: modell} of liste) {
+			const weit = Math.hypot(Math.max(Math.abs(b.min[0] - cam.x), Math.abs(b.max[0] - cam.x)), Math.max(Math.abs(b.min[2] - cam.z), Math.abs(b.max[2] - cam.z))) + cam.y > 2500 && !modell;
+			for (const t of b.teile) auftraege.push({mat: t.mat, nah: mirror > 0 && t.mat === MAT.fassade && d < detailBis, ferne: weit, b, t, m: modell});
+		}
+		auftraege.sort((x, y) => x.mat - y.mat || Number(y.nah) - Number(x.nah) || Number(x.ferne) - Number(y.ferne));
+		for (const q of auftraege) {
+			const m = this.material(q.mat, q.nah, q.ferne, a, cam, vp, mirror);
+			if (q.b.cull) gl.enable(gl.CULL_FACE);
 			else gl.disable(gl.CULL_FACE);
-			if (mat) gl.uniformMatrix4fv(m.u.uModel, false, mat);
-			this.draw(b);
-			if (mat) gl.uniformMatrix4fv(m.u.uModel, false, IDENT);
+			if (q.m) gl.uniformMatrix4fv(m.u.uModel, false, q.m);
+			gl.bindVertexArray(q.b.vao);
+			gl.drawElements(gl.TRIANGLES, q.t.n, gl.UNSIGNED_INT, q.t.von * 4);
+			if (q.m) gl.uniformMatrix4fv(m.u.uModel, false, IDENT);
 		}
 		gl.disable(gl.CULL_FACE);
 		gl.frontFace(gl.CCW);
@@ -602,9 +661,18 @@ export class WeltRenderer {
 		gl.disable(gl.DEPTH_TEST);
 	}
 
-	/** Zeichnet ein Bild in `this.canvas` (Größe w × h). */
+	/** Zeichnet ein Bild in `this.canvas` (Größe w × h). Ein identischer Auftrag (Überblendung derselben Fahrt) wird nicht erneut gerechnet. */
 	render(a: RenderAuftrag) {
 		const gl = this.gl;
+		const netz = (q: {mesh: MeshData}) => {
+			let n = this.netzNr.get(q.mesh);
+			if (n === undefined) this.netzNr.set(q.mesh, (n = this.naechsteNr++));
+			return n;
+		};
+		const kurz = (l?: {id: string; mesh: MeshData; matrix?: Float32Array; spiegelt?: boolean}[]) => l?.map((q) => [q.id, netz(q), q.spiegelt, q.matrix ? [...q.matrix] : 0]);
+		const schluessel = JSON.stringify({...a, ausgeblendet: [...a.ausgeblendet].sort(), zusatz: kurz(a.zusatz), dynamisch: kurz(a.dynamisch)});
+		if (schluessel === this.letzter) return;
+		this.letzter = schluessel;
 		const t0 = performance.now();
 		this.stat.dreiecke = 0;
 		if (this.canvas.width !== a.w || this.canvas.height !== a.h) {
@@ -615,6 +683,8 @@ export class WeltRenderer {
 		const z = this.ziele(a.w, a.h, a.msaa);
 		const near = Math.max(0.35, Math.min(4, (cam.y - 1) * 0.06));
 		const vp = viewProjection(cam, a.w, a.h, near, 15000);
+		gl.enable(gl.DEPTH_TEST);
+		gl.depthFunc(gl.LEQUAL);
 		if (a.licht.schatten > 0.01) this.schatten(a);
 		// 1. Spiegelung
 		const spiegeln = a.reflexe > 0.01 && this.schichten.some((s) => s.wasser && this.sichtbar(vp, s.b.min, s.b.max, 1));
@@ -622,8 +692,8 @@ export class WeltRenderer {
 			gl.bindFramebuffer(gl.FRAMEBUFFER, z.reflFb);
 			gl.viewport(0, 0, a.w >> 1, a.h >> 1);
 			gl.clear(gl.DEPTH_BUFFER_BIT);
+			this.koerper(a, cam, vp, -1);
 			this.himmel(a, cam, -1, a.w, a.h);
-			this.koerper(a, cam, vp, -1, a.w, a.h);
 			this.vegetation(a, cam, vp, -1, false);
 			this.lichter(a, cam, vp, -1);
 		}
@@ -631,14 +701,18 @@ export class WeltRenderer {
 		gl.bindFramebuffer(gl.FRAMEBUFFER, z.msFb);
 		gl.viewport(0, 0, a.w, a.h);
 		gl.clear(gl.DEPTH_BUFFER_BIT);
-		this.himmel(a, cam, 1, a.w, a.h);
-		this.koerper(a, cam, vp, 1, a.w, a.h);
+		this.koerper(a, cam, vp, 1);
 		// Bodenschichten: gleiche Ebene, per Polygon-Offset gestaffelt
 		gl.enable(gl.POLYGON_OFFSET_FILL);
 		for (const s of [...this.schichten].filter((x) => !x.wasser).sort((x, y) => y.ebene - x.ebene)) {
 			if (!this.sichtbar(vp, s.b.min, s.b.max, 1)) continue;
 			gl.polygonOffset(-s.ebene * 1.2, -s.ebene * 6);
-			this.draw(s.b);
+			for (const t of s.b.teile) {
+				this.material(t.mat, false, true, a, cam, vp, 1);
+				gl.bindVertexArray(s.b.vao);
+				gl.drawElements(gl.TRIANGLES, t.n, gl.UNSIGNED_INT, t.von * 4);
+				this.stat.dreiecke += t.n / 3;
+			}
 		}
 		gl.disable(gl.POLYGON_OFFSET_FILL);
 		if (spiegeln || a.reflexe <= 0.01) {
@@ -657,6 +731,8 @@ export class WeltRenderer {
 			gl.uniform1f(w.u.uPxF, cam.f);
 			for (const s of this.schichten) if (s.wasser) this.draw(s.b);
 		}
+		// Himmel zuletzt: nur noch dort, wo nichts davor steht
+		this.himmel(a, cam, 1, a.w, a.h);
 		this.vegetation(a, cam, vp, 1, a.msaa > 0);
 		this.lichter(a, cam, vp, 1);
 		// 3. Auflösen, Bloom, Endfassung

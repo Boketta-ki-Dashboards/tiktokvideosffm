@@ -226,11 +226,11 @@ export const signatureOutro = (o: PresetOptions): CameraPath =>
 export const skylinePanorama = (o: PresetOptions): CameraPath =>
 	bahn(
 		[
-			{pos: [560, 74, -30], ziel: [-560, 100, 320], f: 1240, cy: 1080},
-			{pos: [300, 130, -240], ziel: [-600, 100, 320], f: 1100, cy: 1070},
-			{pos: [-60, 196, -480], ziel: [-680, 96, 330], f: 980, cy: 1060},
-			{pos: [-480, 246, -660], ziel: [-820, 92, 350], f: 900, cy: 1050},
-			{pos: [-900, 286, -800], ziel: [-1010, 88, 380], f: 860, cy: 1045},
+			{pos: [-330, 62, -250], ziel: [-610, 122, 330], f: 900, cy: 1050},
+			{pos: [-50, 80, -205], ziel: [-650, 119, 330], f: 1020, cy: 1050},
+			{pos: [260, 98, -165], ziel: [-715, 113, 330], f: 1260, cy: 1045},
+			{pos: [580, 112, -138], ziel: [-805, 106, 330], f: 1510, cy: 1040},
+			{pos: [890, 122, -120], ziel: [-890, 100, 330], f: 1740, cy: 1035},
 		],
 		o,
 		{anfahren: 0.16, ausrollen: 0.3},

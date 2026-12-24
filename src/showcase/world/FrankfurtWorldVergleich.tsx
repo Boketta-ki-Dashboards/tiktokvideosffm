@@ -67,7 +67,8 @@ export const WorldBeforeAfter: React.FC = () => (
 
 export const SKYLINE_SIZE = {width: 3840, height: 1700};
 const PANO: WorldCam = {x: 300, y: 92, z: -560, pitch: 0.5, yaw: -57, f: 3000, cx: 1980, cy: 1010};
-const NAMEN: LandmarkId[] = ['commerzbank', 'messeturm', 'maintower', 'westendstrasse1', 'omniturm', 'four', 'trianon', 'taunusturm', 'opernturm', 'silberturm', 'tower185', 'eurotower', 'japancenter', 'skyper', 'gallileo', 'grandtower', 'one', 'marienturm', 'deutschebank', 'nextower', 'winx', 'dom'];
+/** Der Main Tower fehlt bewusst: Er steht aus dieser Richtung hinter dem Commerzbank Tower. */
+const NAMEN: LandmarkId[] = ['commerzbank', 'messeturm', 'westendstrasse1', 'omniturm', 'four', 'trianon', 'taunusturm', 'opernturm', 'silberturm', 'tower185', 'eurotower', 'japancenter', 'skyper', 'gallileo', 'grandtower', 'one', 'marienturm', 'deutschebank', 'nextower', 'winx', 'dom'];
 export const WorldSkyline: React.FC = () => {
 	const marken = NAMEN.map((id) => {
 		const l = LANDMARKEN.find((q) => q.id === id) as (typeof LANDMARKEN)[number];

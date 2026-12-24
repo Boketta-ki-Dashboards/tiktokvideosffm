@@ -28,11 +28,16 @@ vec3 fogged(vec3 c,vec3 p,float keep){
   float f=min(uFog.y,1.-exp(-pow(d*uFog.x*1.35,1.25)*mix(.62,1.,hk)));
   vec3 fc=mix(uFogCol,skyCol(normalize(vec3(v.x,abs(v.y)*.4+.02*d,v.z))),.45);
   c=mix(c,fc,f*(1.-keep));
+#ifdef OHNE_FERNE
+  return c;
+#else
   return mix(c,horizon(v/d),smoothstep(2600.,9500.,d)*.97);
+#endif
 }
 `;
 
 export const MAIN_VS = `#version 300 es
+invariant gl_Position;
 layout(location=0) in vec3 aPos;layout(location=1) in vec3 aNrm;layout(location=2) in vec4 aCol;layout(location=3) in vec4 aFac;layout(location=4) in vec4 aExt;
 uniform mat4 uVP;uniform mat4 uModel;uniform float uMirror;
 out vec3 vPos;out vec3 vNrm;flat out vec4 vCol;out vec2 vUV;flat out vec2 vWH;flat out vec4 vExt;
@@ -44,7 +49,14 @@ void main(){
 export const DEPTH_FS = `#version 300 es
 precision highp float;void main(){}`;
 
-export const MAIN_FS = `#version 300 es
+/**
+ * Hauptshader als Programmvarianten: SwiftShader (Software-WebGL auf dem Render-Server) rechnet in einem Universal-Shader IMMER alle Materialzweige,
+ * auch die nicht zutreffenden (gemessen 3,2 s je Bild). Deshalb je Material ein eigenes Programm; `nah` = Fensterdetails (nur wo sie rechnerisch > 0 sind),
+ * `ferne` = Überblendung in den Horizont (ab 2.600 m), `schatten` = Schattenkarte. Alle Varianten liefern für ihren Bereich dasselbe Bild.
+ */
+export const mainFs = (mat: number, nah: boolean, ferne: boolean, schatten: boolean) =>
+	MAIN_FS.replace('#version 300 es\n', `#version 300 es\n#define MATERIAL ${mat}\n#define NAH ${nah ? 1 : 0}\n#define SCHATTEN ${schatten ? 1 : 0}\n${ferne ? '' : '#define OHNE_FERNE\n'}`);
+const MAIN_FS = `#version 300 es
 ${COMMON}
 precision highp sampler2D;precision highp sampler2DShadow;
 in vec3 vPos;in vec3 vNrm;flat in vec4 vCol;in vec2 vUV;flat in vec2 vWH;flat in vec4 vExt;
@@ -62,14 +74,16 @@ float shadow(vec3 p,vec3 n){
   return mix(1.,r*.25,uShadowOn);
 }
 void main(){
-  int mat=int(vCol.a+.5);
+  const int mat=MATERIAL;
   vec3 N=normalize(vNrm);vec3 V=normalize(uEye-vPos);if(dot(N,V)<0.&&mat!=1)N=-N;
   vec3 base=pow(vCol.rgb/255.,vec3(1.5));base=mix(vec3(dot(base,vec3(.3,.59,.11))),base,.86);
   float glow=0.;vec3 emi=vec3(0.);
   float seed=vExt.y;float flood=vExt.z/255.;float extra=vExt.w/255.;
   float sh=1.;
   float ndl=max(0.,dot(N,uSun));
+#if SCHATTEN==1
   if(ndl>0.&&mat!=3)sh=shadow(vPos,N);
+#endif
   vec3 amb=N.y>=0.?mix(uSide,uUp,N.y):mix(uSide,uDown,-N.y);
   // bodennahe Verschattung (Strassenschlucht) und warmes Stadtlicht von unten
   float ao=mix(.66,1.,smoothstep(0.,16.,vPos.y-5.));
@@ -87,20 +101,24 @@ void main(){
     float inside=step(0.,sv+wv*.5)*step(0.,W-1.25);
     float mu=pulse(su,a0,a1,wu),mv=pulse(sv,b0,b1,wv);
     float m=mu*mv*inside;
+#if NAH==1
     float detail=1.-smoothstep(.02,.09,max(wu*bw,wv*fh)/ .6);
     if(s3.z>.5&&detail>0.){ // Rundbogen
       vec2 q=vec2((f.x-.5)*bw,(f.y-b1)*fh);float r=(a1-a0)*bw*.5;float ar=smoothstep(0.,wu*bw+.02,r-length(vec2(q.x,max(0.,q.y+r))));
       m*=mix(1.,ar,step(-r,q.y)*step(f.y,b1));
     }
+#endif
     // Fassade: Lisenen, Geschossbaender, Sockel
     vec3 wall=base;
     float lis=s3.x*(1.-pulse(su,.1,.9,wu));wall*=1.+lis*.34;
     float bnd=s3.y*(1.-pulse(sv,.09,1.,wv))*step(0.,sv);wall*=1.+bnd*.24;
     wall*=mix(.78,1.,step(plinth,vUV.y+.001));
     wall*=.955+.09*vn(vPos.xz*.21+vPos.y*.17+seed);
+#if NAH==1
     // Fensterleibung (Nahansicht)
     if(detail>.02){float rv=pulse(su,a0-.035,a1+.035,wu)*pulse(sv,b0-.03,b1+.03,wv)*inside;wall=mix(wall,wall*1.22+.015,clamp(rv-m,0.,1.)*detail*.8);
       float sill=pulse(su,a0-.06,a1+.06,wu)*pulse(sv,b0-.07,b0-.015,wv)*inside;wall=mix(wall,wall*1.35+.02,sill*detail*.7);}
+#endif
     // Glas
     vec3 R=reflect(-V,N);float fr=pow(1.-max(dot(N,V),0.),4.);
     vec3 glassBase=pow(s2.rgb,vec3(1.6))*(amb+uSunCol*ndl*sh*.35);
@@ -121,6 +139,7 @@ void main(){
     vec3 warm=mix(vec3(.82,.9,1.),mix(vec3(1.,.7,.37),vec3(1.,.84,.57),h21(id+seed)),step(h21(id.yx+seed*.7),s1.z*.62+.38));
     if(shop){onF=mix(step(.12,r1),.85,far);warm=vec3(1.,.8,.52);br=1.05;}
     float inner=1.;
+#if NAH==1
     if(detail>.02){ // Innenraum: Decke heller, Vorhaenge, Sprossen
       vec2 q=vec2((f.x-a0)/(a1-a0),(f.y-b0)/(b1-b0));
       inner=mix(1.,.72+.45*q.y-.35*smoothstep(.75,1.,abs(q.x-.5)*2.)*step(.45,h21(id+3.3)),detail);
@@ -128,6 +147,7 @@ void main(){
       float spr=1.-pulse(q.x*2.,.06,.94,wu*2./(a1-a0));spr=max(spr,(1.-pulse(q.y*1.5+.02,.05,.95,wv*1.5/(b1-b0))));
       inner*=1.-.62*spr*sprw*detail;glass*=1.-.35*spr*sprw*detail;
     }
+#endif
     vec3 lw=warm*br*inner*mix(1.,1.16,uFlood);
     glass*=mix(1.,.72,uFlood);vec3 dayLit=mix(glass,glass*.4+lw*.92,onF*uWin);
     vec3 wc=wall*(amb*ao+uSunCol*ndl*sh);

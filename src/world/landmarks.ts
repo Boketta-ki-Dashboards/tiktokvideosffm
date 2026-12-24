@@ -16,6 +16,8 @@ export type Landmarke = {
 	z: number;
 	hoehe: number;
 	spitze?: number;
+	/** Lage der Spitze, wenn sie nicht über der Grundrissmitte liegt (Antenne, höchster Turm einer Gruppe) – für Beschriftungen. */
+	hochpunkt?: readonly [number, number];
 	/** Fertigstellung (Jahr) und ggf. Abriss – für zeitlich korrekte Skylines (`jahr`-Prop). */
 	gebaut: number;
 	abriss?: number;
@@ -30,14 +32,14 @@ export type Landmarke = {
 };
 
 export const LANDMARKEN = [
-	{id: 'commerzbank', name: 'Commerzbank Tower', art: 'hochhaus', x: -560, z: 336, hoehe: 259, spitze: 300, gebaut: 1997, modell: 'eigen', stil: 'commerzbank', farbe: '#D9DBDB', zielHoehe: 170},
+	{id: 'commerzbank', name: 'Commerzbank Tower', art: 'hochhaus', x: -560, z: 336, hoehe: 259, spitze: 300, hochpunkt: [-583.6, 318], gebaut: 1997, modell: 'eigen', stil: 'commerzbank', farbe: '#D9DBDB', zielHoehe: 170},
 	{id: 'messeturm', name: 'Messeturm', art: 'hochhaus', x: -2108, z: 471, hoehe: 256.5, gebaut: 1990, modell: 'eigen', stil: 'messeturm', farbe: '#B47C6A', zielHoehe: 165},
 	{id: 'maintower', name: 'Main Tower', art: 'hochhaus', x: -713, z: 474, hoehe: 200, spitze: 240, gebaut: 1999, modell: 'eigen', stil: 'maintower', farbe: '#B7C2CE', zielHoehe: 140},
 	{id: 'westendstrasse1', name: 'Westend Tower (Westendstraße 1)', art: 'hochhaus', x: -1410, z: 265, hoehe: 208, gebaut: 1993, modell: 'eigen', stil: 'westendstrasse', farbe: '#C3C8CC', zielHoehe: 150},
 	{id: 'omniturm', name: 'Omniturm', art: 'hochhaus', x: -652, z: 374, hoehe: 190, gebaut: 2019, modell: 'eigen', stil: 'omniturm', farbe: '#9FB2C0', zielHoehe: 110},
 	{id: 'ezb', name: 'Europäische Zentralbank', art: 'hochhaus', x: 1487, z: 76, hoehe: 185, spitze: 201, gebaut: 2014, modell: 'eigen', stil: 'ezb', farbe: '#B7CBD6', zielHoehe: 100},
 	{id: 'deutschebank', name: 'Deutsche-Bank-Hochhäuser', art: 'hochhaus', x: -1000, z: 612, hoehe: 155, gebaut: 1984, modell: 'amtlich', stil: 'deutschebank', farbe: '#A7B2BC', zielHoehe: 100},
-	{id: 'four', name: 'FOUR Frankfurt (T1–T4)', art: 'hochhaus', x: -580, z: 450, hoehe: 233, gebaut: 2025, modell: 'eigen', stil: 'four', farbe: '#DDE1E2', zielHoehe: 130},
+	{id: 'four', name: 'FOUR Frankfurt (T1–T4)', art: 'hochhaus', x: -580, z: 450, hoehe: 233, hochpunkt: [-621, 440], gebaut: 2025, modell: 'eigen', stil: 'four', farbe: '#DDE1E2', zielHoehe: 130},
 	{id: 'trianon', name: 'Trianon', art: 'hochhaus', x: -1104, z: 505, hoehe: 186, gebaut: 1993, modell: 'eigen', stil: 'trianon', farbe: '#8C98A4', zielHoehe: 120},
 	{id: 'taunusturm', name: 'Taunusturm', art: 'hochhaus', x: -668, z: 281, hoehe: 170, gebaut: 2014, modell: 'amtlich', stil: 'taunusturm', farbe: '#DAD8D2', zielHoehe: 110},
 	{id: 'opernturm', name: 'Opernturm', art: 'hochhaus', x: -866, z: 860, hoehe: 170, gebaut: 2009, modell: 'amtlich', stil: 'opernturm', farbe: '#D3C6AE', zielHoehe: 110},
@@ -110,8 +112,7 @@ export const ziel = (id: LandmarkId, hoehe?: number): V3 => {
 /** Spitze einer Landmarke (für Beschriftungen). */
 export const spitze = (id: LandmarkId): V3 => {
 	const l = landmarke(id);
-	// Antenne des Commerzbank Towers steht auf dem Südwestkern, nicht in der Grundrissmitte
-	const [x, z] = id === 'commerzbank' ? [-583.6, 318] : [l.x, l.z];
+	const [x, z] = l.hochpunkt ?? [l.x, l.z];
 	return [x, 5.6 + (l.spitze ?? l.hoehe) + 6, z];
 };
 /** Landmarken, die im Jahr `jahr` noch nicht (oder nicht mehr) standen – für historische Folgen. */
