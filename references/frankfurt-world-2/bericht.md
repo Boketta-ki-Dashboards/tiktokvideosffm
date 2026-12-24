@@ -20,7 +20,7 @@ Stand 24.12.2026 · Branch `claude/admiring-ritchie-pteblh` · Code `src/world/`
   Hauptbahnhof, MyZeil, Portikus. Neue Altstadt, Konstablerwache, Zeil und Sachsenhausen: echte Baukörper mit Fassadenstilen, ohne Einzelmodelle.
 
 ## 3. Welche Gebäude sind neu?
-In der alten `MainWelt` fehlten unter anderem ONE, Tower 185, Skyper, Gallileo, Grand Tower, One Forty West, The Spin, Eden, Marienturm, WINX, Westhafen Tower, Main Plaza, Henninger Turm, sieben der acht
+In der alten `MainWelt` fehlten unter anderem die Deutsche-Bank-Türme, ONE, Tower 185, Skyper, Gallileo, Grand Tower, One Forty West, The Spin, Eden, WINX, Westhafen Tower, Main Plaza, Henninger Turm, sieben der acht
 Brücken, Hauptbahnhof, Alte Oper, MyZeil sowie fast die gesamte Wohn- und Bürostadt dazwischen. Zukunftsprojekte sind bewusst nicht enthalten.
 
 ## 4. Welche geografischen Fehler wurden korrigiert?
@@ -72,7 +72,7 @@ etwa halbiert. Eine Folge mit etwa 20 s Frankfurt-Welt rendert damit rund 10 bis
 neue Folge die alte `MainWelt` oder `interpolateWorldCam` verwendet. Fertige Folgen behalten ihre alte Welt.
 
 ## 14. Wo liegen Showcase und Vergleichsbilder?
-GitHub Actions → Workflow „Frankfurt World 2.0 (Qualitätskontrolle)“ → Artefakte (7 Tage verfügbar). Neu erzeugen: `world-jobs/auftrag.json` ändern und pushen.
+GitHub Actions → Workflow „Frankfurt World 2.0 (Qualitätskontrolle)“ → Lauf 5: https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/51587202717 (Artefakte 7 Tage verfügbar). Neu erzeugen: `world-jobs/auftrag.json` ändern und pushen.
 
 ## 15. Branch und Commit
 Branch `claude/admiring-ritchie-pteblh`; der Stand dieses Berichts ist der Commit, mit dem diese Datei zuletzt geändert wurde.
