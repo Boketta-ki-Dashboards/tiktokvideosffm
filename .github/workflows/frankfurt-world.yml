@@ -1,0 +1,129 @@
+name: Frankfurt World 2.0 (Qualitätskontrolle)
+
+# Vergleichsbilder, Kameratest und Showcase der gemeinsamen Frankfurt-Welt (src/world) – getrennt von der Videoproduktion.
+# Folgen selbst werden weiterhin über „Video produzieren“ gerendert; die Welt liegt fertig im Repository (kein Download, keine externen Server).
+#
+# Aktionen:
+#   probe    – 90 Frames Showcase rendern und Renderzeit messen (schneller Funktionstest)
+#   bilder   – BeforeAfter, Skyline, Mainufer, Landmarks, Lighting (PNG)
+#   kamera   – FrankfurtWorld_V2_CameraTest.mp4
+#   showcase – FrankfurtWorld_V2_Showcase.mp4
+#   alles    – bilder + kamera + showcase + Bericht
+#
+# Start: world-jobs/auftrag.json ändern und pushen (läuft auf dem gepushten Branch) oder – sobald der Workflow auf main liegt – „Run workflow“.
+# Keine Secrets, keine Kosten (Standard-Runner), Artefakte 7 Tage.
+
+on:
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: "probe · bilder · kamera · showcase · alles"
+        required: true
+        default: bilder
+        type: choice
+        options:
+          - probe
+          - bilder
+          - kamera
+          - showcase
+          - alles
+  push:
+    paths:
+      - world-jobs/auftrag.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: frankfurt-world-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  auftrag:
+    name: Auftrag bestimmen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      aktion: ${{ steps.job.outputs.aktion }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: job
+        env:
+          IN_AKTION: ${{ inputs.aktion }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then AKTION="$IN_AKTION"; else AKTION=$(jq -r '.aktion // "bilder"' world-jobs/auftrag.json); fi
+          [[ "$AKTION" =~ ^(probe|bilder|kamera|showcase|alles)$ ]] || { echo "::error::Unbekannte aktion: $AKTION"; exit 1; }
+          echo "aktion=$AKTION" >> "$GITHUB_OUTPUT"
+          echo "### Frankfurt World 2.0: $AKTION" >> "$GITHUB_STEP_SUMMARY"
+
+  rendern:
+    name: ${{ matrix.teil }}
+    needs: auftrag
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        teil: ${{ fromJSON(needs.auftrag.outputs.aktion == 'alles' && '["bilder","kamera","showcase"]' || format('["{0}"]', needs.auftrag.outputs.aktion)) }}
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: FFmpeg installieren
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg
+
+      - name: Abhängigkeiten installieren
+        run: npm ci
+
+      - name: Chrome Headless Shell für Remotion bereitstellen
+        run: npx remotion browser ensure
+
+      - name: Kamera- und Welttests
+        run: node --test tests/camera-engine.test.ts tests/frankfurt-world.test.ts
+
+      - name: Renderzeit messen (90 Frames)
+        if: matrix.teil == 'probe'
+        run: |
+          mkdir -p output/world
+          for c in 2 4; do
+            S=$(date +%s)
+            node scripts/render.mjs FrankfurtWorld-Showcase --out output/world/probe-c$c.mp4 --frames 0-89 --concurrency $c --no-verify
+            echo "- 90 Frames, concurrency $c: $(( $(date +%s) - S )) s (inkl. Bundle)" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: Vergleichsbilder
+        if: matrix.teil == 'bilder'
+        run: node scripts/world/stills.mjs --out output/world
+
+      - name: Kameratest
+        if: matrix.teil == 'kamera'
+        run: |
+          mkdir -p output/world
+          node scripts/render.mjs FrankfurtWorld-CameraTest --out output/world/FrankfurtWorld_V2_CameraTest.mp4 --concurrency 4 --no-verify
+
+      - name: Showcase
+        if: matrix.teil == 'showcase'
+        run: |
+          mkdir -p output/world
+          node scripts/render.mjs FrankfurtWorld-Showcase --out output/world/FrankfurtWorld_V2_Showcase.mp4 --concurrency 4 --allow-no-audio --min 60 --max 90 --json output/world/FrankfurtWorld_V2_Showcase_pruefung.json
+
+      - name: Bericht beilegen
+        if: matrix.teil == 'bilder' && hashFiles('references/frankfurt-world-2/bericht.md') != ''
+        run: cp references/frankfurt-world-2/bericht.md output/world/FrankfurtWorld_V2_Report.md
+
+      - name: Artefakt hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrankfurtWorld_V2_${{ matrix.teil }}-run${{ github.run_number }}
+          path: output/world/
+          retention-days: 7
+          if-no-files-found: error

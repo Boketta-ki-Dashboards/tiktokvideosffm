@@ -415,9 +415,13 @@ export const checkCamera = (path: Pick<CameraPath, 'at' | 'from' | 'to' | 'schni
 	if (o.stopPruefen !== false && peak > 2) {
 		// Halt mitten in der Fahrt: lokales Minimum < 12 % der umgebenden Geschwindigkeit
 		const W = 14;
+		// Eigenbewegung der Kamera (Meter + Grad): fährt sie genau auf ihr Ziel zu, bewegen sich dessen Bildpunkte kaum – das ist kein Halt
+		const eigen = (i: number) => Math.hypot(cams[i].x - cams[i - 1].x, cams[i].y - cams[i - 1].y, cams[i].z - cams[i - 1].z) + 2 * Math.hypot(cams[i].yaw - cams[i - 1].yaw, cams[i].pitch - cams[i - 1].pitch);
 		for (let i = W; i < cams.length - W; i++) {
 			const cur = v[i];
 			if (cur === null || cur > 0.12 * peak) continue;
+			const um = Math.max(...Array.from({length: 2 * W - 1}, (_, k) => eigen(Math.max(1, i - W + 1 + k))));
+			if (eigen(i) > 0.3 * um) continue;
 			const l = Math.max(...v.slice(i - W, i).map((x) => x ?? 0));
 			const r = Math.max(...v.slice(i + 1, i + 1 + W).map((x) => x ?? 0));
 			const frame = path.from + i;
