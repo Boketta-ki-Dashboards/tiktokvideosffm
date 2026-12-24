@@ -1,0 +1,65 @@
+import {hash} from '../math.ts';
+import type {Jahreszeit} from '../lighting.ts';
+
+/** Baum-Atlas (4 Varianten à 256 px), deterministisch gezeichnet: Winter = kahle Kronen, Sommer/Herbst = Laub. */
+export const baumAtlas = (saison: Jahreszeit): HTMLCanvasElement => {
+	const S = 256;
+	const c = document.createElement('canvas');
+	c.width = S * 4;
+	c.height = S;
+	const g = c.getContext('2d') as CanvasRenderingContext2D;
+	let k = saison === 'winter' ? 11 : saison === 'sommer' ? 500 : 900;
+	const r = () => hash(k++ * 7717);
+	for (let v = 0; v < 4; v++) {
+		g.save();
+		g.beginPath();
+		g.rect(v * S, 0, S, S);
+		g.clip();
+		g.translate(v * S + S / 2, S - 2);
+		const ast = (x: number, y: number, a: number, l: number, w: number, d: number) => {
+			const x1 = x + Math.cos(a) * l;
+			const y1 = y - Math.sin(a) * l;
+			g.lineWidth = w;
+			g.strokeStyle = saison === 'winter' ? (d > 4 ? '#6b625c' : '#574c46') : '#4a3d33';
+			g.beginPath();
+			g.moveTo(x, y);
+			g.quadraticCurveTo(x + Math.cos(a + 0.18 * (r() - 0.5)) * l * 0.55, y - Math.sin(a) * l * 0.55, x1, y1);
+			g.stroke();
+			if (d >= (saison === 'winter' ? 7 : 4) || l < 3.5) return;
+			const n = d < 2 ? 3 : r() < 0.65 ? 2 : 3;
+			for (let i = 0; i < n; i++) ast(x1, y1, a + (i - (n - 1) / 2) * (0.62 + 0.25 * r()) + (r() - 0.5) * 0.3 + (Math.PI / 2 - a) * 0.08, l * (0.7 + 0.14 * r()), Math.max(0.9, w * 0.62), d + 1);
+		};
+		g.lineCap = 'round';
+		if (saison === 'winter') {
+			// zarte Zweigmasse, damit die Krone in der Ferne nicht verschwindet
+			const gr = g.createRadialGradient(0, -S * 0.6, 8, 0, -S * 0.6, S * 0.4);
+			gr.addColorStop(0, 'rgba(112,102,96,0.42)');
+			gr.addColorStop(0.7, 'rgba(112,102,96,0.3)');
+			gr.addColorStop(1, 'rgba(112,102,96,0)');
+			g.fillStyle = gr;
+			g.beginPath();
+			g.ellipse(0, -S * 0.6, S * 0.4, S * 0.38, 0, 0, 7);
+			g.fill();
+			ast(0, 0, Math.PI / 2 + (r() - 0.5) * 0.08, S * 0.25, 9, 0);
+		} else {
+			ast(0, 0, Math.PI / 2 + (r() - 0.5) * 0.06, S * 0.27, 10, 0);
+			const pal = saison === 'sommer' ? ['#2f4a2a', '#3d5f33', '#4d7440', '#628a4c', '#7aa05a'] : ['#6b3f22', '#8a5427', '#a66a2e', '#c28238', '#d79c4a'];
+			const cy = -S * 0.6;
+			for (let layer = 0; layer < 5; layer++) {
+				g.fillStyle = pal[layer];
+				const m = 46 - layer * 5;
+				for (let i = 0; i < m; i++) {
+					const a = r() * Math.PI * 2;
+					const q = Math.sqrt(r()) * (1 - layer * 0.09);
+					const x = Math.cos(a) * q * S * 0.34 - layer * 3;
+					const y = cy + Math.sin(a) * q * S * 0.3 - layer * 6;
+					g.beginPath();
+					g.ellipse(x, y, S * (0.075 - layer * 0.009) * (0.7 + 0.6 * r()), S * (0.06 - layer * 0.007) * (0.7 + 0.6 * r()), r() * 3, 0, 7);
+					g.fill();
+				}
+			}
+		}
+		g.restore();
+	}
+	return c;
+};
