@@ -254,7 +254,8 @@ export const KarteScene: React.FC<SceneProps> = ({cues}) => {
 				<Pill text={FALL2.mitteilung} color={withAlpha('#FFFFFF', 0.7)} icon="doc" size={25} />
 			</In>
 			<Hinweis text={HINWEIS.karte} />
-			<Sfx name="map.zoom" at={10} volume={0.8} />
+			{/* nicht auf Adams lautestes „Am“ (True Peak) */}
+			<Sfx name="map.zoom" at={22} volume={0.8} />
 			<Sfx name="map.region" at={atCh + 4} />
 		</AbsoluteFill>
 	);

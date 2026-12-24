@@ -73,7 +73,15 @@ export type FrankfurtWorldProps = {
 
 const KEIN: readonly ZusatzModell[] = [];
 
-export const FrankfurtWorld: React.FC<FrankfurtWorldProps> = ({camera, t = 0, licht = 'night', jahreszeit, jahr, ausblenden, zusatz = KEIN, lichter, boote = 1, verkehr = 0.7, weihnachtsmarkt: markt = false, reflexe = 1, bloom = 1, qualitaet = 'final', width = 1080, height = 1920, style}) => {
+/**
+ * Reine Tonspur-Renders (`scripts/audio/audio-qa.mjs` setzt REMOTION_NUR_TON=1) brauchen kein Bild: ohne den Schalter würde für jede der drei
+ * Tonspuren jedes Stadtbild gerechnet (> 20 min). Im Video-, Standbild- und Studio-Betrieb ist die Variable nie gesetzt.
+ */
+const nurTon = () => typeof process !== 'undefined' && process.env?.REMOTION_NUR_TON === '1';
+
+export const FrankfurtWorld: React.FC<FrankfurtWorldProps> = (props) => (nurTon() ? null : <WeltBild {...props} />);
+
+const WeltBild: React.FC<FrankfurtWorldProps> = ({camera, t = 0, licht = 'night', jahreszeit, jahr, ausblenden, zusatz = KEIN, lichter, boote = 1, verkehr = 0.7, weihnachtsmarkt: markt = false, reflexe = 1, bloom = 1, qualitaet = 'final', width = 1080, height = 1920, style}) => {
 	const ref = useRef<HTMLCanvasElement>(null);
 	const [renderer, setRenderer] = useState<WeltRenderer | null>(fertig);
 	const [handle] = useState(() => (fertig ? null : delayRender('Frankfurt World 2.0 wird aufgebaut', {timeoutInMilliseconds: 90000})));

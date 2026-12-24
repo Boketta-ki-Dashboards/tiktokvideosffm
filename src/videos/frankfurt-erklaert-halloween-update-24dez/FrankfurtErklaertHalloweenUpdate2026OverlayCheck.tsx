@@ -37,14 +37,14 @@ const shortest = pages.filter((p) => p.text.length >= 4).reduce((a, b) => (b.tex
  */
 export const SZENENBILDER: {name: string; frame: number}[] = [
 	{name: 'Skyline_Main', frame: 15},
-	{name: 'Zeil', frame: segAt('a2', 56)},
+	{name: 'Zeil', frame: segAt('b1', 26)},
 	{name: 'Chronik', frame: segAt('b1', 62)},
 	{name: 'Schweiz_Karte', frame: segAt('c1', 100)},
 	{name: 'Tatvorwuerfe', frame: sceneEnd('vorwurf', 12)},
 	{name: 'Rechtliche_Einordnung', frame: sceneEnd('recht', 12)},
 	{name: 'Ladenzeile', frame: segAt('e2', 40)},
 	{name: 'Hilfefonds_600000', frame: sceneEnd('fonds', 12)},
-	{name: 'Reparaturmodell', frame: sceneEnd('schaden', 14)},
+	{name: 'Reparaturmodell', frame: segAt('f1', 134)},
 	{name: 'Unterlagen', frame: sceneEnd('unterlagen', 12)},
 	{name: 'Frist_31Januar', frame: sceneEnd('frist', 12)},
 	{name: 'Infoverteiler', frame: sceneEnd('verteiler', 14)},

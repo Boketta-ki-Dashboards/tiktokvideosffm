@@ -54,7 +54,8 @@ const renderStem = (name, props) => {
 	if (browser) cli.push(`--browser-executable=${browser}`);
 	if (args.concurrency) cli.push(`--concurrency=${args.concurrency}`);
 	console.log(`→ Tonspur „${name}“ …`);
-	const res = spawnSync('npx', cli, {cwd: ROOT, stdio: ['ignore', 'inherit', 'inherit']});
+	// Nur Ton: Frankfurt World 2.0 lässt das 3D-Bild weg (src/world/FrankfurtWorld.tsx)
+	const res = spawnSync('npx', cli, {cwd: ROOT, stdio: ['ignore', 'inherit', 'inherit'], env: {...process.env, REMOTION_NUR_TON: '1'}});
 	if (res.status !== 0) throw new Error(`Rendern der Tonspur „${name}“ fehlgeschlagen`);
 	return file;
 };

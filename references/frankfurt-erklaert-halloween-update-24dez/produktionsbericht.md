@@ -22,13 +22,25 @@
 | `werk` | schaden + unterlagen + frist + verteiler | Schaufenster → Unterlagen → Kalender (Modellwelt) |
 | `ruf` | frage + outro | Zeil → über die Dächer → Skyline |
 
-KAMERATABELLE
+**Kameraprüfung** (`checkCamera`, Bild für Bild, auch im Folgentest):
+
+| Pfad | Frames | größte Bewegung (px/Frame) | größte Tempoänderung (px/Frame²) | Bildmitte (px/Frame) | kleinster Abstand über Dach/Boden | Befunde |
+|---|---|---|---|---|---|---|
+| `anflug` | 0–358 | 6,6 | 0,16 | 0,23 | 4,3 m | 0 |
+| `laden` | 794–1051 | 1,9 | 0,28 | 0,05 | 2,2 m | 0 |
+| `ruf` | 1826–2073 | 4,0 | 0,62 | 0,22 | 10,9 m | 0 |
+| `akten` | 349–803 | 46,0 | 13,56 | 1,60 | Modellwelt | 0 |
+| `werk` | 1042–1835 | 52,7 | 5,32 | 4,46 | Modellwelt | 0 |
 
 - Übergänge ausschließlich als Überblendung derselben Szene ohne Zusatzzoom; Nachbarbilder an allen elf Übergängen angesehen
 
 ## Ton
 
-AUDIOZEILE
+- Audio Engine V1, sensibler Modus, `cuts: false`, Atmo `atmo.city`; keine Sirenen, kein Glasbruch, keine Menschenmengen, keine Geldgeräusche
+- Audio-QA (lokal, vor dem Render): 11 Akzente je 70 s, kleinster Abstand Stimme ↔ Effekt 16,1 dB, −14,8 LUFS. Eine Spitze von −0,9 dBTP lag auf dem Wort „Am“
+  (Kartenzoom) → Effekt 12 Frames später (Simulation inkl. AAC: −1,8 dBTP)
+- `audio-qa.mjs` rendert Tonspuren jetzt ohne 3D-Stadtbild (`REMOTION_NUR_TON`), sonst liefe die Prüfung bei Folgen mit Frankfurt World 2.0 in das Zeitlimit; Bild und Ton
+  der Videos bleiben davon unberührt
 
 ## Prüfungen
 
