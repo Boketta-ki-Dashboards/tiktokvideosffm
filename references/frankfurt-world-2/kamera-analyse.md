@@ -45,5 +45,5 @@ In #42 wurde beim Wechsel MainWelt → ZeilWelt zusätzlich `scale: 1 + 0.18 · 
 ## Behebung
 `src/world/camera/engine.ts`: Normalisierung aller Werte mit den Projektions-Vorgaben, monotone Hermite-Interpolation aller neun Kanäle (stetige Geschwindigkeit, kein Überschwingen),
 kurzer symmetrischer Glättungskern (stetige Beschleunigung), Winkel auf dem kürzesten Weg, Brennweite logarithmisch, Bahnfahrten nach Bogenlänge, ein Pfad in Episodenzeit.
-Gleiche Schlüsselbilder wie im Muster der alten Folgen (Kameratest, Teil 1): größter Schritt des Projektionszentrums **50–110 px → < 4 px pro Frame**, kein Halt an inneren Schlüsselbildern.
+Gleiche Schlüsselbilder wie im Muster der alten Folgen (Kameratest, Teil 1): größter Schritt des Projektionszentrums **110 px → 2,7 px pro Frame**, kein Halt an inneren Schlüsselbildern.
 Fertige Folgen bleiben unverändert reproduzierbar (die alte Funktion ist eingefroren).

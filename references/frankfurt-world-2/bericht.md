@@ -40,7 +40,7 @@ Bestätigt an den Folgen #39–#42, Bild für Bild gemessen:
 
 ## 7. Wie wurde das dauerhaft behoben?
 Alle neun Kamerawerte laufen über eine stetige, nicht überschwingende Kurve ohne Halt an Zwischenpunkten; zusammenhängende Szenen nutzen einen Pfad in Episodenzeit. Im direkten Vergleich mit gleichen Schlüsselbildern
-sinkt der größte Schritt des Projektionszentrums von 50–110 auf unter 4 Pixel pro Bild. Nichts wird durch Unschärfe, Blitze oder Schnitte verdeckt.
+sinkt der größte Schritt des Projektionszentrums von 110 auf 2,7 Pixel pro Bild. Nichts wird durch Unschärfe, Blitze oder Schnitte verdeckt.
 
 ## 8. Welche Kamerafahrten gibt es?
 signatureFlyIn (Standard-Einstieg) · skylineReveal · bankenviertelApproach · commerzbankOrbit · messeturmApproach · mainTowerAscent · ezbFlyIn · eisernerStegCrossing · eisernerStegPassage · roemerbergApproach · roemerbergDom ·
@@ -55,16 +55,16 @@ Night (Standard), Blue Hour, Golden Hour, Day, Sunrise, Winter, Summer – stufe
 - Fertige Folgen: zehn Vergleichsbilder aus #41 und #42 gegen den Stand vor dem Umbau – pixelgleich.
 
 ## 11. Wie hat sich die Renderzeit verändert?
-Gemessen auf GitHub (Standard-Runner, 1080 × 1920): neue Welt rund **1,0 s je Bild**, alte Welt rund 0,2 s. Die erste Fassung brauchte 3 s; getrennte Shader je Material haben das auf ein Drittel gesenkt.
+Gemessen auf GitHub (Standard-Runner, 1080 × 1920): neue Welt rund **1,0 s je Bild**; Folge #42 mit der alten Welt lag im Schnitt bei 0,13 s. Die erste Fassung brauchte 3 s; getrennte Shader je Material haben das auf ein Drittel gesenkt.
 Eine Folge mit etwa 20 s Frankfurt-Welt rendert damit rund 8 bis 10 Minuten länger. Die Zeitgrenze des Produktions-Workflows wurde deshalb von 45 auf 90 Minuten erhöht. Es entstehen keine Kosten.
 
 ## 12. Welche Einschränkungen bestehen?
 - Das Gelände ist eben; die Hänge in Bornheim und am Sachsenhäuser Berg fehlen.
 - Fassaden sind stilisiert, keine Vermessung; Bäume und Laternen stehen plausibel, aber nicht am echten Standort.
 - FOUR, ONE, One Forty West, The Spin, Eden und Senckenberg-Turm fehlen in den amtlichen Daten und sind vereinfacht nachgebaut.
-- Außerhalb des Kerngebiets (rund 7 × 5 km) gibt es nur Boden, Dunst und Taunuskamm.
+- Außerhalb des Kerngebiets (rund 5,4 × 3,6 km) gibt es nur Boden, Dunst und Taunuskamm.
 - Auf Straßenhöhe sind Erdgeschosse einfach gehalten; für lange Nahaufnahmen eignen sich Eiserner Steg, Römerberg, Zeil und Mainufer am besten.
-- `ZeilWelt` und `Waldstadion` bleiben eigene Welten; sie nutzen die neue Kamera, sind aber nicht Teil der Stadtkarte.
+- `ZeilWelt` und `Waldstadion` bleiben eigene Welten: Die neue Kamera funktioniert dort ebenfalls, sie sind aber nicht Teil der Stadtkarte.
 
 ## 13. Wie greifen neue Folgen automatisch darauf zu?
 `CLAUDE.md` und der Skill `frankfurt-world` schreiben die neue Welt und Kamera als Standard vor, `WeltEinstieg`, `WeltSzene` und `WeltAbschluss` sind fertige Bausteine, `WeltVorlage` ist die Kopiervorlage. Ein Test bricht ab, sobald eine
