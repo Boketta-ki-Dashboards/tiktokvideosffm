@@ -298,7 +298,10 @@ void main(){
     vec3 w=c+R*aQ.x*s*.5*aK.y+up*(aQ.y*.5+.5)*s;vPos=w;gl_Position=uVP*vec4(w.x,w.y*uMirror,w.z,1.);
   }else{ // Licht: Groesse mit Mindestpixeln, damit ferne Lampen nicht flimmern
     float d=max(1.,dot(c-uEye,uF));float px=s*uPxF/d;float q=clamp(px,uMinPx.x,uMinPx.y);vA=clamp(px/uMinPx.x,.18,1.);
-    vec4 b=uVP*vec4(c.x,c.y*uMirror,c.z,1.);vPos=c;b.xy+=aQ*q*b.w/uHalf;gl_Position=b;
+    vec4 b=uVP*vec4(c.x,c.y*uMirror,c.z,1.);vPos=c;
+    // Tiefe 1,6 m naeher zur Kamera: Lichtscheibe und Laternenkopf liegen sonst exakt gleichauf und flackern (Z-Fighting)
+    vec3 n=c+normalize(uEye-c)*min(1.6,.3*d);vec4 bn=uVP*vec4(n.x,n.y*uMirror,n.z,1.);b.z=bn.z/bn.w*b.w;
+    b.xy+=aQ*q*b.w/uHalf;gl_Position=b;
   }
 }`;
 export const TREE_FS = `#version 300 es
