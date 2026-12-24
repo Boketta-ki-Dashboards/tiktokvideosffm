@@ -67,7 +67,7 @@ test('Wahrzeichen stehen an der registrierten Stelle und haben die dokumentierte
 		for (const [k, m] of welt.wahrzeichen) if (k.split('#')[0] === id) max = Math.max(max, m.max[1]);
 		return max - 5.6;
 	};
-	for (const id of ['commerzbank', 'messeturm', 'maintower', 'westendstrasse1', 'omniturm', 'ezb', 'deutschebank', 'four', 'trianon', 'taunusturm', 'opernturm', 'silberturm', 'tower185', 'eurotower', 'japancenter', 'skyper', 'gallileo', 'grandtower', 'one', 'henninger', 'europaturm', 'pollux', 'kastor'] as const) {
+	for (const id of ['commerzbank', 'messeturm', 'maintower', 'westendstrasse1', 'omniturm', 'ezb', 'deutschebank', 'four', 'trianon', 'taunusturm', 'opernturm', 'silberturm', 'tower185', 'eurotower', 'japancenter', 'skyper', 'gallileo', 'grandtower', 'one', 'henninger', 'europaturm', 'pollux', 'kastor', 'onefortywest', 'senckenbergturm', 'thespin', 'eden', 'mainplaza', 'westhafentower', 'marienturm', 'nextower'] as const) {
 		const l = landmarke(id);
 		const h = hoch(id);
 		const soll = l.spitze ?? l.hoehe;
@@ -89,6 +89,11 @@ test('Wahrzeichen stehen an der registrierten Stelle und haben die dokumentierte
 		const z = mid(zs);
 		assert.ok(Math.hypot(x - l.x, z - l.z) < 40, `${l.name}: Modellmitte ${x.toFixed(0)}/${z.toFixed(0)}, Register ${l.x}/${l.z}`);
 	}
+});
+
+test('jedes registrierte Gebäude hat ein Modell in der Welt (keine Registereinträge ins Leere)', () => {
+	const ids = new Set([...welt.wahrzeichen.keys()].map((k) => k.split('#')[0]));
+	assert.deepEqual((LANDMARKEN as readonly Landmarke[]).filter((l) => l.modell !== 'zone' && !ids.has(l.id)).map((l) => l.id), []);
 });
 
 test('geografische Ordnung stimmt: Reihenfolge der Brücken, EZB-Türme südlich der Großmarkthalle, Bankenviertel nördlich des Mains', () => {

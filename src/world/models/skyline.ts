@@ -436,6 +436,53 @@ const westhafen: Bau = (b) => {
 	b.zylinder(c, r + 0.1, r + 0.1, G + h - 0.6, G + h + 0.1, licht('#A8F0D8', 0.5), {n: 32, deckel: null});
 };
 
+/**
+ * The Spin (Güterplatz, 128 m), der Wohnturm Eden (98 m), One Forty West (145 m) und der Senckenberg-Turm (106 m): im amtlichen LoD2-Stand noch
+ * nicht enthalten, deshalb vereinfacht selbst modelliert.
+ * The Spin: Hotelteil unten, darüber gegeneinander verschwenkte Geschosse, Büros oben; Eden: schmale Wohnscheibe mit begrünten Balkonbändern.
+ */
+const thespin: Bau = (b, p) => {
+	const foot: V2[] = [[-1978.8, -45.8], [-1955.4, -84], [-1922.7, -66.1], [-1940.5, -29.4], [-1978.8, -31.7]];
+	const c = mitte(foot);
+	const unten = skaliert(foot, 0.95, c);
+	const wand = f('#B9BFC3', 'one', 151, {extra: 1});
+	b.prism(unten, G, G + 58, wand, null);
+	// verschwenktes Zwischenstück: je Geschoss etwas weiter auskragend
+	const n = 5;
+	for (let k = 0; k < n; k++) {
+		const w = (0.16 * Math.sin((Math.PI * (k + 0.5)) / n));
+		const ring = skaliert(foot, 0.955 + 0.015 * k, c).map(([x, z]) => [c[0] + (x - c[0]) * Math.cos(w) - (z - c[1]) * Math.sin(w), c[1] + (x - c[0]) * Math.sin(w) + (z - c[1]) * Math.cos(w)] as V2);
+		b.prism(ring, G + 58 + k * 3.8, G + 58 + (k + 1) * 3.8, f('#9AA3AA', 'glas', 152 + k), {farbe: '#7C8186', mat: MAT.dach}, {boden: true});
+	}
+	b.prism(foot, G + 77, G + 124, f('#C3C8CB', 'one', 158), {farbe: '#6C7278', mat: MAT.dach}, {boden: true});
+	b.prism(skaliert(foot, 0.72, c), G + 124, G + 128, {farbe: '#8D949A', mat: MAT.metall}, {farbe: '#5E6469', mat: MAT.dach});
+	p.push({p: [c[0], G + 129, c[1]], farbe: [1, 0.2, 0.24], groesse: 2.4, staerke: 0.8, blink: 14});
+};
+const eden: Bau = (b) => {
+	const foot: V2[] = [[-2068.4, -54.1], [-2053.2, -77.5], [-2026.3, -60.5], [-2040.5, -37]];
+	const c = mitte(foot);
+	b.prism(foot, G, G + 90, f('#DAD8D0', 'four_wohnen', 161), {farbe: '#7F857E', mat: MAT.dach});
+	b.prism(skaliert(foot, 0.72, c), G + 90, G + 98, f('#D3D1C9', 'four_wohnen', 162), {farbe: '#5F7A4A', mat: MAT.dach});
+	for (let y = 9; y < 88; y += 6.6) b.prism(skaliert(foot, 1.02, c), G + y, G + y + 0.9, {farbe: '#55753F', mat: MAT.matt, ohneKante: true}, {farbe: '#5F8046'}, {boden: true});
+};
+const oneFortyWest: Bau = (b, p) => {
+	const sockel: V2[] = [[-2231.1, 854.4], [-2180.4, 849.1], [-2174.2, 901.6], [-2205.7, 904.8], [-2227.4, 889.8]];
+	const turm: V2[] = [[-2209.7, 865.5], [-2184, 862.9], [-2174.2, 901.6], [-2205.7, 904.8]];
+	const c = mitte(turm);
+	b.prism(sockel, G, G + 20, f('#CFCBC1', 'neubau', 171, {extra: 1}), {farbe: '#8A8C88', mat: MAT.dach});
+	b.prism(skaliert(turm, 0.96, c), G + 20, G + 78, f('#D6D3CB', 'taunusturm', 172), null);
+	// Wohngeschosse mit umlaufenden, leicht vor- und zurückspringenden Balkonbändern
+	for (let k = 0; k < 9; k++) b.prism(skaliert(turm, k % 2 ? 1.02 : 0.97, c), G + 78 + k * 7, G + 85 + k * 7, f('#DCDAD3', 'four_wohnen', 173 + k), {farbe: '#A9A9A2', mat: MAT.dach}, {boden: true});
+	b.prism(skaliert(turm, 0.7, c), G + 141, G + 145, {farbe: '#8D949A', mat: MAT.metall}, {farbe: '#5E6469', mat: MAT.dach});
+	p.push({p: [c[0], G + 146, c[1]], farbe: [1, 0.2, 0.24], groesse: 2.4, staerke: 0.8, blink: 14});
+};
+const senckenberg: Bau = (b) => {
+	const turm: V2[] = [[-2255.4, 896.9], [-2223.4, 900.6], [-2223.8, 933], [-2251.5, 935.9]];
+	b.prism([[-2251.5, 935.9], [-2223.8, 933], [-2224, 952], [-2249.7, 954.5]], G, G + 24, f('#CFC7B8', 'opernturm', 181, {extra: 1}), {farbe: '#8A8C88', mat: MAT.dach});
+	b.prism(turm, G, G + 102, f('#CFC7B8', 'opernturm', 182), {farbe: '#7F827E', mat: MAT.dach});
+	b.prism(skaliert(turm, 0.7, mitte(turm)), G + 102, G + 106, {farbe: '#9A9C98', mat: MAT.metall}, {farbe: '#5E6469', mat: MAT.dach});
+};
+
 export const SKYLINE: {id: string; bau: Bau}[] = [
 	{id: 'commerzbank', bau: commerzbank},
 	{id: 'messeturm', bau: messeturm},
@@ -443,6 +490,10 @@ export const SKYLINE: {id: string; bau: Bau}[] = [
 	{id: 'ezb', bau: ezb},
 	{id: 'four', bau: four},
 	{id: 'one', bau: one},
+	{id: 'thespin', bau: thespin},
+	{id: 'eden', bau: eden},
+	{id: 'onefortywest', bau: oneFortyWest},
+	{id: 'senckenbergturm', bau: senckenberg},
 	{id: 'maintower', bau: maintowerDetail},
 	{id: 'westendstrasse1', bau: westendKrone},
 	{id: 'trianon', bau: trianonDetail},

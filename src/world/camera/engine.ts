@@ -422,9 +422,12 @@ export const checkCamera = (path: Pick<CameraPath, 'at' | 'from' | 'to' | 'schni
 			if (cur === null || cur > 0.12 * peak) continue;
 			const um = Math.max(...Array.from({length: 2 * W - 1}, (_, k) => eigen(Math.max(1, i - W + 1 + k))));
 			if (eigen(i) > 0.3 * um) continue;
-			const l = Math.max(...v.slice(i - W, i).map((x) => x ?? 0));
-			const r = Math.max(...v.slice(i + 1, i + 1 + W).map((x) => x ?? 0));
 			const frame = path.from + i;
+			// Nur innerhalb derselben Einstellung vergleichen: Anfahren nach einem harten Schnitt ist kein Halt mitten in der Fahrt
+			const ab = Math.max(0, ...path.schnitte.filter((c) => c <= frame).map((c) => c - path.from + 1));
+			const bis = Math.min(cams.length, ...path.schnitte.filter((c) => c > frame).map((c) => c - path.from));
+			const l = Math.max(0, ...v.slice(Math.max(ab, i - W), i).map((x) => x ?? 0));
+			const r = Math.max(0, ...v.slice(i + 1, Math.min(bis, i + 1 + W)).map((x) => x ?? 0));
 			if (l > 0.3 * peak && r > 0.3 * peak && !(o.halte ?? []).some((h) => Math.abs(h - frame) < W)) {
 				befunde.push({frame, art: 'stop', wert: cur, text: `Fahrt kommt mittendrin fast zum Stehen (${cur.toFixed(2)} px/Frame zwischen ${l.toFixed(1)} und ${r.toFixed(1)})`});
 				i += W;

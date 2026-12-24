@@ -15,7 +15,7 @@ dieser Daten ohne Einschränkung oder Bedingung erlaubt.“ → **Kein Quellenhi
 „© OpenStreetMap-Mitwirkende“ zeigen müssen.)
 
 ### Nur zum Abgleich
-- **OpenStreetMap** (ODbL, © OpenStreetMap-Mitwirkende): Lage und Höhenangaben der fünf Türme, die im LoD2-Stand noch fehlen (FOUR T1–T4, ONE), und der Achse des Eisernen
+- **OpenStreetMap** (ODbL, © OpenStreetMap-Mitwirkende): Lage und Höhenangaben der neun Türme, die im LoD2-Stand noch fehlen (FOUR T1–T4, ONE, The Spin, Eden, One Forty West, Senckenberg-Turm), und der Achse des Eisernen
   Stegs wurden abgeglichen und vereinfacht nachmodelliert. Es wurde keine OSM-Datenbank übernommen.
 - **Höhen, Baujahre, Architekten:** Wikipedia „Liste der Hochhäuser in Frankfurt am Main“ und Einzelartikel (CC BY-SA, nur Fakten), Commerzbank (259 m, neun Gärten
   spiralförmig, je drei nach Osten, Süden, Westen), Werner Sobek „FOUR Frankfurt“ (T1 233 m, T2 178 m, T3 125 m, T4 105 m; Wikipedia-Liste: T2 173 m).
@@ -48,11 +48,32 @@ Sachsenhäuser Berg (bis + 35 m) werden eben dargestellt.
 | Main | überall 184 m breit, gerade Abschnitte | rund 130–170 m, echter Verlauf mit Maininsel und Westhafen |
 | Brücken | nur der Eiserne Steg vorhanden | acht Brücken mit eigener Konstruktion |
 
-## 4. Bewusst NICHT verwendet
+## 4. Abgleich mit realen Ansichten (24.12.2026)
+
+Die Kamera wurde in der neuen Welt an den Standort von Wikimedia-Commons-Fotos gestellt und Foto und Bild wurden nebeneinander angesehen (Fotos nur zur Ansicht, nicht im Repository):
+
+| Standort → Blick | Ergebnis |
+|---|---|
+| Ignatz-Bubis-Brücke → Skyline (West) | Reihenfolge und Höhenstaffelung der Türme, Alte Brücke, Dom stimmen; FOUR und Omniturm sind neuer als das Foto |
+| Flößerbrücke → Deutschherrnbrücke (Ost) | drei Fachwerkbögen, mittlerer am größten – stimmt |
+| Ignatz-Bubis-Brücke → Flößerbrücke | **korrigiert:** Pylone waren zu dünn und hatten zu viele Seile → zwei massive Pylone mit rundem Kopf und je einem Tragband |
+| Domturm → Eiserner Steg (Südwest) | Hochpunkte über den Pfeilern, Untermainbrücke dahinter – stimmt |
+| Main Tower → Holbeinsteg (Süd) | Lage, Uferbebauung und Pylone stimmen |
+| Main Tower → Westend Tower (West) | Rundung, Strahlenkranz und kantiger Kern stimmen; dahinter Tower 185/Frankfurter Büro-Center |
+| Sachsenhäuser Ufer → Commerzbank Tower | zwei sichtbare Kerne, Gärten, Antennenkern links – stimmt |
+| Nextower → Kaiserdom (Südost) | Westturm, Kuppel, Querhaus, Maininsel dahinter – stimmt; Maßwerk vereinfacht |
+| Deutschherrnbrücke → Skyline mit Main Plaza | **korrigiert:** Main Plaza war falsch zugeordnet (grau statt rotbraun) |
+| Vogelperspektive | gegen amtliche Grundrisse geprüft (Lagegenauigkeit durch die Daten selbst) |
+
+Dabei außerdem korrigiert: Lage von Main Plaza im Register; The Spin, Eden, One Forty West und der Senckenberg-Turm fehlten in den amtlichen Daten
+(jetzt eigene, vereinfachte Modelle).
+Nicht einzeln verglichen: Blick vom Messegelände nach Osten und Straßenansichten der Hochhaussockel.
+
+## 5. Bewusst NICHT verwendet
 Bezahlte oder lizenzpflichtige 3D-Modelle, Google-/Apple-Kartenbilder, Luftbilder, Logos am Gebäude (Commerzbank, DZ Bank, ibc …), Texte im Bild, Personen, Kennzeichen,
 Baumkataster der Stadt (Namensnennung nötig; Bäume sind deterministisch auf den Grünflächen gesetzt und als Illustration zu verstehen).
 
-## 5. Stadtdatei neu erzeugen (nur bei neuem Datenstand)
+## 6. Stadtdatei neu erzeugen (nur bei neuem Datenstand)
 
 1. gds.hessen.de → Downloadcenter → 3D-Daten → 3D-Gebäudemodelle LoD2 → Kreisfreie Stadt Frankfurt: Bezirke 1, 9–33, Bockenheim, Main entpacken.
 2. Liegenschaftskataster → Bestandsdatenausgabe Grundriss (xml) → Frankfurt am Main entpacken (≈ 6 GB XML).

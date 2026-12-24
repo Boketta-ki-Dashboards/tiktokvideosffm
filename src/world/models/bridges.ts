@@ -352,34 +352,39 @@ const ignatzBubis: Bau = (b, p) => {
 
 /* ------------------------------------------------------------------ Flößerbrücke */
 
-/** Schrägseilbrücke mit einem hellgrünen Pylonpaar am nördlichen Drittelspunkt; die Seile sind als steife Bänder ausgeführt. */
+/**
+ * Schrägseilbrücke (1986) mit zwei massiven, gelbgrünen Pylonen nahe dem Nordufer: breiter Schaft, der sich zum runden Kopf weitet, darüber
+ * läuft je Pylon EIN steifes Tragband zu beiden Seiten in die Fahrbahn. Gemeinsamer keilförmiger Strompfeiler.
+ */
 const floesserbruecke: Bau = (b, p) => {
 	const A = achse([866, 74], [922, -172]);
 	const L = A.l;
 	const deck = (s: number) => 8.6 + 0.7 * Math.sin((Math.PI * Math.min(L, Math.max(0, s))) / L);
-	const gelb = stahl('#B9BE72', 0.65);
+	const gelb = stahl('#8FA045', 0.22);
 	platte(b, A, 0, L, 10.6, deck, 0.6, {gehweg: 3, seite: gelb});
 	const m = 40;
-	for (const q of [-9.6, 9.6])
+	// Hohlkasten, zum Südpfeiler hin gevoutet
+	const kasten = (s: number) => 1.5 + 2.6 * Math.max(0, 1 - Math.abs(s - 205) / 34) ** 2 + 0.9 * Math.max(0, 1 - Math.abs(s - 100) / 26) ** 2;
+	for (const q of [-8.6, 8.6])
 		for (let i = 0; i < m; i++) {
 			const a = (L * i) / m;
 			const c = (L * (i + 1)) / m;
-			b.balken(A.P(a, q, deck(a) - 1.4), A.P(c, q, deck(c) - 1.4), 1.2, 1.7, {farbe: '#A9AE68', flut: 0.5, ohneKante: true});
+			const ka = kasten((a + c) / 2);
+			b.balken(A.P(a, q, deck(a) - 0.5 - ka / 2), A.P(c, q, deck(c) - 0.5 - ka / 2), 1.3, ka, {farbe: '#8A9848', flut: 0.16, ohneKante: true});
 		}
-	for (const s of [100]) {
-		for (const q of [-1, 1]) {
-			// schlanker, geknickter Pylonstiel
-			b.balken(A.P(s, q * 11, 1), A.P(s, q * 10.4, 20), 1.9, 2.6, gelb);
-			b.balken(A.P(s, q * 10.4, 20), A.P(s, q * 9.6, 35), 1.5, 2.1, gelb);
-			for (const z of [28, 58, 88, -28, -58, -84]) {
-				const e = s + z * 1.15;
-				if (e > 4 && e < L - 4) b.balken(A.P(s, q * 9.7, 35 - (90 - Math.abs(z)) * 0.07), A.P(e, q * 9.8, deck(e) + 0.2), 0.34, 0.6, gelb);
-			}
-			p.push({p: A.P(s, q * 9.6, 36.4), farbe: [0.95, 1, 0.62], groesse: 3, staerke: 1});
-		}
-		b.balken(A.P(s, -9.6, 34.2), A.P(s, 9.6, 34.2), 1.1, 1.3, gelb);
-		strom(b, A, s, 3.4, 13, -2, 3, {farbe: '#C6C2B4', mat: MAT.mauer, seed: 81, flut: 0.3}, 1.2);
+	const s0 = 100;
+	const profil: V2[] = [[-2.3, 3.2], [2.3, 3.2], [2.3, 23], [3.3, 25.6]];
+	for (let k = 0; k <= 10; k++) profil.push([3.3 * Math.cos((Math.PI * k) / 10), 25.6 + 3.3 * Math.sin((Math.PI * k) / 10)]);
+	profil.push([-2.3, 23]);
+	for (const q of [-11.4, 11.4]) {
+		const ring = (d: number): V3[] => profil.map(([s, y]) => A.P(s0 + s, q + d, y));
+		b.ringe([ring(-1.5), ring(1.5)], gelb);
+		b.poly(ring(-1.5), gelb, [A.P(0, -1, 0)[0] - A.P(0, 0, 0)[0], 0, A.P(0, -1, 0)[2] - A.P(0, 0, 0)[2]]);
+		b.poly(ring(1.5), gelb, [A.P(0, 1, 0)[0] - A.P(0, 0, 0)[0], 0, A.P(0, 1, 0)[2] - A.P(0, 0, 0)[2]]);
+		for (const [ds, e] of [[-2.2, 40], [2.2, 163]]) b.balken(A.P(s0 + ds, q, 28.1), A.P(e, q, deck(e) - 0.2), 1.7, 1.15, gelb);
+		p.push({p: A.P(s0, q, 30.4), farbe: [0.95, 1, 0.62], groesse: 3, staerke: 0.9});
 	}
+	strom(b, A, s0, 2.6, 13, -2, 5.2, {farbe: '#C6C2B4', mat: MAT.mauer, seed: 81, flut: 0.3}, 1.2);
 	strom(b, A, 205, 1.8, 11, -2, 6.4, {farbe: '#C6C2B4', mat: MAT.mauer, seed: 82, flut: 0.3}, 1.2);
 	for (const q of [-10.4, 10.4]) gelaender(b, A, 0, L, q, deck, stahl('#8F9468', 0.3), 4.8, 1.1);
 	laternen(b, p, A, 10, L - 10, [-7.4, 7.4], deck, 28, 6.2);
