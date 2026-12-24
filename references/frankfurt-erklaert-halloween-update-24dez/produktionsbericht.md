@@ -44,7 +44,9 @@
 
 ## Prüfungen
 
-RENDERZEILE
+- Vor dem Render: Typecheck, ESLint, alle Unit-Tests, `sfx:verify`, `check-intro`, `check-pauses`, Audio-QA, Kameraprüfung; über 120 Einzelbilder aller zwölf Szenen und
+  Übergänge mit echten Adam-Zeiten, Titelbild, Cover-Vorschau, Overlay- und Quellenzeilen-Prüfung sowie Hilfeübersicht angesehen
+- Finaler Render: Workflow „Video produzieren“, `stimme: vorhanden` (0 Credits); Messwerte siehe technischer Bericht im selben Artefakt
 
 - Einschränkungen: frankfurt.de HTTP 403 (Bot-Schutz) – nicht umgangen; Angaben der Stadt über die Mitteilung des Hessischen Wirtschaftsministeriums belegt. Ladenzeile,
   Akte, Schaufenster und Unterlagen sind Illustrationen.
