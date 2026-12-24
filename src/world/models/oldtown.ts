@@ -277,7 +277,7 @@ const kirchtuerme: Bau = (b, p) => {
 /* ------------------------------------------------------------------ Alte Oper */
 
 const alteOper: Bau = (b, p) => {
-	const stein: Look = {farbe: '#DCC9AC', flut: 0.95, ohneKante: true};
+	const stein: Look = {farbe: '#DCC9AC', flut: 0.62, ohneKante: true};
 	// Südfront zum Opernplatz: Loggia mit fünf Bögen, Säulenpaaren, Balustrade
 	const V = flaeche([-756.6, 830.6], [-731.4, 821.4]);
 	b.quad(V.P(0, G, 1.2), V.P(V.l, G, 1.2), V.P(V.l, G + 20.6, 1.2), V.P(0, G + 20.6, 1.2), stein);
@@ -285,8 +285,8 @@ const alteOper: Bau = (b, p) => {
 	for (const u of [0, V.l]) b.quad(V.P(u, G, u ? 1.2 : -13), V.P(u, G, u ? -13 : 1.2), V.P(u, G + 20.6, u ? -13 : 1.2), V.P(u, G + 20.6, u ? 1.2 : -13), stein);
 	for (let i = 0; i < 5; i++) {
 		const u = (V.l * (i + 0.5)) / 5;
-		bogenfeld(b, V, u, 4.2, G + 0.4, G + 7.6, 1.32, licht('#FFC98A', 0.7), false);
-		bogenfeld(b, V, u, 4.4, G + 9.4, G + 17.6, 1.32, licht('#FFD39A', 0.85), false);
+		bogenfeld(b, V, u, 4.2, G + 0.4, G + 7.6, 1.32, licht('#F2B878', 0.42), false);
+		bogenfeld(b, V, u, 4.4, G + 9.4, G + 17.6, 1.32, licht('#F7C485', 0.46), false);
 		feld(b, V, u - 0.08, u + 0.08, G + 9.4, G + 17.4, 1.42, stein);
 		feld(b, V, u - 2.2, u + 2.2, G + 13.4, G + 13.6, 1.42, stein);
 	}
@@ -308,7 +308,7 @@ const alteOper: Bau = (b, p) => {
 	b.balken(H.P(-1.4, G + 31.6, 0.8), H.P(H.l / 2, G + 38.9, 0.8), 0.8, 0.8, stein);
 	b.balken(H.P(H.l + 1.4, G + 31.6, 0.8), H.P(H.l / 2, G + 38.9, 0.8), 0.8, 0.8, stein);
 	feld(b, H, 0, H.l, G + 21, G + 31.8, 0.55, stein);
-	for (let i = 0; i < 5; i++) bogenfeld(b, H, (H.l * (i + 0.5)) / 5, 2.6, G + 23, G + 29.6, 0.62, licht('#FFD39A', 0.7), false);
+	for (let i = 0; i < 5; i++) bogenfeld(b, H, (H.l * (i + 0.5)) / 5, 2.6, G + 23, G + 29.6, 0.62, licht('#F7C485', 0.42), false);
 	const o = H.P(H.l / 2, 0, 0);
 	b.box([o[0], o[2]], 1.1, 0.8, G + 38.6, G + 40, {farbe: '#6B7F78', flut: 0.6}, -0.36);
 	b.balken([o[0] - 1.6, G + 41.2, o[2] + 0.6], [o[0] + 1.6, G + 41.8, o[2] - 0.6], 0.8, 1.2, {farbe: '#6B7F78', flut: 0.6});

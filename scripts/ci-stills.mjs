@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {ensureDir, parseArgs, ROOT} from './lib/project.mjs';
+import {brauchtWelt} from './lib/gl.mjs';
 import {findBrowserExecutable, makeBundle} from './lib/remotion.mjs';
 
 const args = parseArgs(process.argv.slice(2));
@@ -29,7 +30,13 @@ if (!Array.isArray(eintraege) || eintraege.length === 0) {
 const t0 = Date.now();
 const serveUrl = await makeBundle();
 const browserExecutable = findBrowserExecutable();
-const puppeteerInstance = await openBrowser('chrome', {browserExecutable});
+// Zweiter Browser mit WebGL (swangle) nur, wenn eine Komposition die Frankfurt World 2.0 zeigt
+const browser = new Map();
+const holeBrowser = async (comp) => {
+	const gl = brauchtWelt(comp, ROOT) ? 'swangle' : null;
+	if (!browser.has(gl)) browser.set(gl, await openBrowser('chrome', {browserExecutable, chromiumOptions: gl ? {gl} : {}}));
+	return {puppeteerInstance: browser.get(gl), chromiumOptions: gl ? {gl} : {}};
+};
 console.log(`Bundle bereit (${((Date.now() - t0) / 1000).toFixed(0)} s) – Liste „${liste}“: ${eintraege.length} Kompositionen`);
 
 let bilder = 0;
@@ -37,11 +44,12 @@ const fehler = [];
 try {
 	for (const {comp, frames = [0]} of eintraege) {
 		try {
-			const composition = await selectComposition({serveUrl, id: comp, browserExecutable, puppeteerInstance});
+			const {puppeteerInstance, chromiumOptions} = await holeBrowser(comp);
+			const composition = await selectComposition({serveUrl, id: comp, browserExecutable, puppeteerInstance, chromiumOptions});
 			for (const frame of frames) {
 				const clamped = Math.min(frame, composition.durationInFrames - 1);
 				const output = path.join(outDir, `${comp}-${String(clamped).padStart(4, '0')}.png`);
-				await renderStill({composition, serveUrl, output, frame: clamped, scale, browserExecutable, puppeteerInstance, imageFormat: 'png'});
+				await renderStill({composition, serveUrl, output, frame: clamped, scale, browserExecutable, puppeteerInstance, chromiumOptions, imageFormat: 'png'});
 				bilder++;
 			}
 			console.log(`✔ ${comp} (${frames.length})`);
@@ -51,7 +59,7 @@ try {
 		}
 	}
 } finally {
-	await puppeteerInstance.close({silent: true});
+	for (const b of browser.values()) await b.close({silent: true});
 }
 
 console.log(`${bilder} Testbilder in ${((Date.now() - t0) / 1000).toFixed(0)} s → ${path.relative(ROOT, outDir)}`);

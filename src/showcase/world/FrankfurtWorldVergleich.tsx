@@ -144,7 +144,7 @@ const WAHR: {id: LandmarkId; text: string; cam: WorldCam; licht?: LichtId}[] = [
 	{id: 'messeturm', text: 'Messeturm', cam: portrait('messeturm', 330, 60, 150, 138), licht: 'day'},
 	{id: 'maintower', text: 'Main Tower', cam: portrait('maintower', 240, 300, 120, 130), licht: 'day'},
 	{id: 'westendstrasse1', text: 'Westend Tower', cam: portrait('westendstrasse1', 250, 118, 165, 132), licht: 'day'},
-	{id: 'omniturm', text: 'Omniturm', cam: portrait('omniturm', 226, 349.5, 150, 112), licht: 'day'},
+	{id: 'omniturm', text: 'Omniturm', cam: portrait('omniturm', 158, 87, 122, 113, 640), licht: 'day'},
 	{id: 'ezb', text: 'EZB und Großmarkthalle', cam: portrait('ezb', 330, 215, 80, 92), licht: 'day'},
 	{id: 'deutschebank', text: 'Deutsche Bank', cam: portrait('deutschebank', 230, 100, 110, 88), licht: 'day'},
 	{id: 'four', text: 'FOUR Frankfurt', cam: portrait('four', 340, 40, 150, 118), licht: 'day'},
@@ -161,7 +161,7 @@ const WAHR: {id: LandmarkId; text: string; cam: WorldCam; licht?: LichtId}[] = [
 	{id: 'alteOper', text: 'Alte Oper', cam: portrait('alteOper', 120, 190, 26, 22), licht: 'blueHour'},
 	{id: 'paulskirche', text: 'Paulskirche', cam: portrait('paulskirche', 90, 215, 48, 26), licht: 'day'},
 	{id: 'hauptbahnhof', text: 'Hauptbahnhof', cam: portrait('hauptbahnhof', 210, 62, 74, 14), licht: 'goldenHour'},
-	{id: 'myzeil', text: 'MyZeil', cam: portrait('myzeil', 56, 91, 12, 19, 760), licht: 'night'},
+	{id: 'myzeil', text: 'MyZeil', cam: portrait('myzeil', 45, 99, 14, 18, 700), licht: 'night'},
 	{id: 'eisernerSteg', text: 'Eiserner Steg', cam: portrait('eisernerSteg', 64, 116, 16, 13, 820), licht: 'day'},
 	{id: 'westhafentower', text: 'Westhafen Tower', cam: portrait('westhafentower', 210, 100, 60, 62), licht: 'day'},
 ];

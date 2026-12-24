@@ -9,6 +9,11 @@ Keine kostenpflichtigen Dienste, keine API-Keys, keine lokale Installation nöti
 animiertem Stadtplan der Nacht (Läden, Uhrzeiten) und Folgen-Abspann.
 Alle Fakten sind belegt: [`references/frankfurt-2026-10-31/sources.md`](references/frankfurt-2026-10-31/sources.md).
 
+**Frankfurt World 2.0 + Camera Engine 2.0** (seit 24.12.2026, Standard für alle neuen Folgen): gemeinsame, geografisch richtige Frankfurt-Welt aus amtlichen
+Geodaten (18.303 Gebäude, acht Mainbrücken, individuelle Wahrzeichen), sieben Lichtvarianten und 17 ruckfreie, parametrisierte Kamerafahrten.
+Kopiervorlage: Komposition `WeltVorlage`. Quellen und Lizenzen: [`sources.md`](references/frankfurt-world-2/sources.md) ·
+Bericht: [`bericht.md`](references/frankfurt-world-2/bericht.md)
+
 **„Frankfurt erklärt“ #10 – „Gen-Z-Demo am 20.11. geändert!“** (Komposition `FrankfurtErklaert20NovemberDemoUpdate`, hartes Limit 60 s inkl.
 Abo-Aufruf, Stand 18.11.2026, 16:38 Uhr): laut Stadt stationäre Kundgebung statt Demozug an der Weseler Werft (14–16:30 Uhr, bis zu 4.000 **erwartet** –
 Prognose, keine Zählung), Vorher/Nachher als symbolische Animation (Route nie veröffentlicht), perspektivische OSM-Karte Ostend mit Main, Flößerbrücke,

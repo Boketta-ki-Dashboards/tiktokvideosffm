@@ -5,6 +5,7 @@
  * Exportstandard SmokingTikTok Studio: 1080×1920, 30 fps, H.264 (High), yuv420p, AAC.
  */
 import {Config} from '@remotion/cli/config';
+import {glAusArgumenten} from './scripts/lib/gl.mjs';
 
 Config.setVideoImageFormat('jpeg');
 Config.setJpegQuality(92);
@@ -14,7 +15,8 @@ Config.setCrf(18);
 Config.setAudioCodec('aac');
 Config.setAudioBitrate('192k');
 Config.setOverwriteOutput(true);
-Config.setChromiumOpenGlRenderer('angle');
+// Ältere Folgen: angle (unverändert). Kompositionen mit Frankfurt World 2.0 (WebGL 2): swangle – siehe scripts/lib/gl.mjs.
+Config.setChromiumOpenGlRenderer(glAusArgumenten(process.argv));
 
 // Optional eigener Chrome/Headless-Shell (z. B. in Cloud-Containern vorinstalliert).
 // In GitHub Actions lädt Remotion automatisch die passende Chrome Headless Shell.

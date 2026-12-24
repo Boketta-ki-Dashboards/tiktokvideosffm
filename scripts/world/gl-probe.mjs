@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* global document */
 /** Prüft, welche Remotion-Option `gl` auf dieser Maschine WebGL 2 liefert, und misst eine einfache Füllrate. */
 import {openBrowser} from '@remotion/renderer';
 import {findBrowserExecutable} from '../lib/remotion.mjs';

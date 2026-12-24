@@ -16,6 +16,7 @@ import {QUALITAET} from '../src/world/quality.ts';
 import {dekodiere} from '../src/world/stadt.ts';
 import {STILE, STIL_NAMEN, stilTextur} from '../src/world/styles.ts';
 import {baueWelt} from '../src/world/welt.ts';
+import {brauchtWelt, glAusArgumenten, glFuer} from '../scripts/lib/gl.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATEI = path.join(ROOT, 'public/world/frankfurt-stadt.bin');
@@ -178,4 +179,21 @@ test('neue Folgen nutzen Frankfurt World 2.0 und Camera Engine 2.0 (Legacy-Liste
 	}
 	assert.equal(LEGACY.interpolateWorldCam.length, 20);
 	assert.equal(LEGACY.MainWelt.length, 19);
+});
+
+test('Renderer-Option: Welt-Kompositionen mit WebGL (swangle), ältere Folgen unverändert (angle)', () => {
+	assert.equal(glFuer('FrankfurtWorld-Showcase', ROOT), 'swangle');
+	assert.equal(glFuer('WeltVorlage', ROOT), 'swangle');
+	assert.equal(glFuer('FrankfurtErklaertGenZZukunftsforum2026', ROOT), 'angle');
+	assert.equal(glAusArgumenten(['node', 'remotion', 'render', 'src/index.ts', 'FrankfurtWorld-Showcase', 'output/x.mp4'], ROOT), 'swangle');
+	assert.equal(glAusArgumenten(['node', 'remotion', 'studio'], ROOT), 'angle');
+	// Jede Folge, die die Welt importiert, trägt in config/videos.json "welt": "v2"
+	const videos: Record<string, {id?: string; welt?: string}> = JSON.parse(readFileSync(path.join(ROOT, 'config/videos.json'), 'utf8'));
+	for (const f of alleTs('src/videos')) {
+		const src = readFileSync(path.join(ROOT, f), 'utf8');
+		if (!/from '[^']*\/world(\/|'|\.)|frankfurt-erklaert\/welt'/.test(src)) continue;
+		const ordner = f.split('/')[2];
+		const eintrag = Object.entries(videos).find(([, v]) => v && typeof v === 'object' && JSON.stringify(v).includes(`"${ordner}"`));
+		assert.ok(eintrag && brauchtWelt(eintrag[0], ROOT), `${f} nutzt Frankfurt World 2.0 → in config/videos.json "welt": "v2" eintragen`);
+	}
 });

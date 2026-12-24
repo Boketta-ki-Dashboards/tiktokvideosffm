@@ -234,6 +234,36 @@ Skill `.claude/skills/frankfurtrednews-audio/SKILL.md`. Adam bleibt die Hauptsti
   Hinweise im Bericht lesen und Pegel/Anzahl korrigieren, bevor das Video veröffentlicht wird.
 - **Demo/Referenz:** `AudioDemo-Legacy` ↔ `AudioDemo-V1` (gleiche Bilder, 25,8 s, Adam-Sätze aus #29, 0 Credits); Workflow `aktion: demo`.
 
+## FRANKFURT WORLD 2.0 + CINEMATIC CAMERA ENGINE 2.0 – dauerhafter Produktionsstandard
+
+Gilt ab 24.12.2026 für **jede neue Folge** (Format B ab #43, neue Format-A-Folgen). Code `src/world/`, Skill `.claude/skills/frankfurt-world/SKILL.md`,
+Quellen/Lizenzen `references/frankfurt-world-2/sources.md`, Bericht `references/frankfurt-world-2/bericht.md`.
+
+- **Eine geografisch richtige Welt für alle:** 18.303 Gebäude mit echten Grundrissen, Dächern und Höhen (HVBG LoD2/ALKIS, Open Data – **kein Quellenhinweis im Video
+  nötig**), acht einzeln modellierte Mainbrücken, individuelle Wahrzeichen (Register `src/world/landmarks.ts`: ID, Name, Lage, Höhe, Baujahr, Stil, Kameraziel).
+  Gebäude NIE für eine Einstellung verschieben – Kamera, Brennweite und Ausschnitt ändern. Keine Logos, Personen, Texte in der Welt; „ILLUSTRATION“ kennzeichnen.
+- **Verwendung:** `<FrankfurtWorld camera={…} t={frame} />` bzw. die Vorlagen `WeltEinstieg` / `WeltSzene` / `WeltAbschluss` (`src/formats/frankfurt-erklaert/welt.tsx`,
+  Kopiervorlage `src/showcase/world/WeltVorlage.tsx`). Skyline = Einstieg und Abschluss; im Mittelteil weiterhin eigene Schauplätze, Themenwelten und Infografiken.
+  In `config/videos.json` bei der Folge **`"welt": "v2"`** eintragen → Render mit WebGL (`swangle`, automatisch über `remotion.config.ts`/`scripts/lib/gl.mjs`; Test).
+- **Kamera:** nur noch `cameraPath` / `flight` / `orbit` / Presets (`src/world/camera/`). **`interpolateWorldCam` und `MainWelt` sind Legacy** – eingefroren für #27–#42
+  (`references/frankfurt-world-2/legacy-nutzer.json`, nie erweitern; Test bricht bei neuer Nutzung ab). Bestätigte Ursache der früheren Ruckler: (1) `cx`/`cy` wurden nicht
+  interpoliert, sondern sprangen am Schlüsselbild (in #42 um 10–310 px in EINEM Frame), (2) Easing je Abschnitt bremste an jedem Schlüsselbild auf null, (3) jede Szene
+  hatte eine eigene Uhr – bei Überblendungen zwei verschiedene Kameras.
+  - Zusammenhängende Fahrt über mehrere Szenen = EIN `CameraPath` in Episodenzeit (`useEpisodeFrame`, `ErklaertFrame` stellt die Uhr). Bewusster Stopp `halt`, bewusster
+    Schnitt `schnitt`; am Schnitt `anfahren: 0`/`ausrollen: 0`. Fehler nie mit Unschärfe, Blitzen oder Zusatzschnitten kaschieren.
+  - Gilt auch für `Waldstadion`, `ZeilWelt`, `DatenRaum`, `Klinikwelt`, `GermanyPlane` u. a.: `camera={cameraPath(keys).at(frame)}`.
+  - Jede neue Folge prüft ihre Pfade im Folgentest mit `checkCamera(...)` (`befunde` leer).
+- **Presets (17):** signatureFlyIn (Standard-Einstieg) · skylineReveal · bankenviertelApproach · commerzbankOrbit · messeturmApproach · mainTowerAscent · ezbFlyIn ·
+  eisernerStegCrossing · eisernerStegPassage · roemerbergApproach · roemerbergDom · zeilFlythrough · museumsuferTracking · signatureOutro (Standard-Abschluss) ·
+  skylinePanorama · hochhausReihe · westendTowerApproach. Parameter: `from`, `dauer`, `ziel`, `zoom`, `bildmitte`, `strecke`, `anfahren`, `ausrollen`.
+- **Licht:** `night` (klassischer Look, Standard) · blueHour · goldenHour · day · sunrise · winter · summer, weiche Übergänge `licht={['day', 'night', u]}`. `jahreszeit`
+  (Bäume/Wiesen) passend zum Veröffentlichungsdatum. Weihnachtsmarkt, Schnee, Regen nie automatisch (`weihnachtsmarkt` nur auf Wunsch).
+- **Zeitlich korrekt:** Folgen über frühere Jahre mit `jahr={2002}` (nur Gebäude, die damals standen). Neue Hochhäuser erst nach Fertigstellung ins Register, keine Zukunftsprojekte.
+- **Eigene 3D-Modelle** in der Welt über `zusatz` (MeshBuilder, richtig verdeckt und gespiegelt), Beschriftungen als 2D-Ebene über `worldPoint(cam, spitze('dom'))`.
+- **Qualitätskontrolle:** `tests/camera-engine.test.ts` (alle Presets Frame für Frame: Sprünge, Halte, Rückwärtsfahrt, Kollision mit Gebäuden, Übergaben),
+  `tests/frankfurt-world.test.ts`; Bilder `npm run world:bilder`; Workflow „Frankfurt World 2.0 (Qualitätskontrolle)“ über `world-jobs/auftrag.json`
+  (`probe` · `bilder` · `kamera` · `showcase` · `alles`). Nach jeder Änderung an `src/world` Vergleichsbilder ansehen – sie wirkt auf alle Folgen mit `welt: v2`.
+
 ## GitHub Actions – Ressourcen und öffentliches Repository (dauerhaft ab 12.12.2026)
 
 Das Repository ist öffentlich (kostenlose Standard-Runner `ubuntu-24.04`). Keine kostenpflichtigen/größeren Runner, keine Ausgabenlimits ändern.
@@ -311,6 +341,7 @@ Das Repository ist öffentlich (kostenlose Standard-Runner `ubuntu-24.04`). Kein
 | `FrankfurtHeadlines` | `src/videos/frankfurt-2026-10-31/` | Folge 1 (Sicherung, unveröffentlicht): Demo, Nacht, internationale Schlagzeilen |
 | `FrankfurtShops` | `src/videos/frankfurt-2026-10-31-geschaefte/` | Folge 2 (veröffentlicht): Schadenskarte aller recherchierten Geschäfte; Daten in `data/shops.json` (Tests: `tests/shops.test.ts`) |
 | `FrankfurtNextDemo` | `src/videos/frankfurt-2026-11-04-naechste-demo/` | Folge 3: „Wann geht es weiter?“ – Termine 14./20./21.11., Polizei, Verbotsdebatte, Recht; Daten in `data/termine.json` (Tests: `tests/termine.test.ts`) |
+| `FrankfurtWorld-Showcase` / `-CameraTest` / `-BeforeAfter` … · `WeltVorlage` | `src/showcase/world/` | **Frankfurt World 2.0** (nur Qualitätskontrolle, nicht veröffentlichen): Showcase 76 s ohne Ton, Kameratest alt/neu mit Tempokurve, Vergleichs- und Übersichtsbilder; `WeltVorlage` = Kopiervorlage für neue Folgen |
 | `AudioDemo-Legacy` / `AudioDemo-V1` | `src/videos/audio-demo/` | **Audio-Engine-Demo** (nur Qualitätskontrolle, nicht veröffentlichen): identische Bilder aus #29 (Titel, Statistik/Diagramm, Kartenzoom, Übergänge, Outro), 25,8 s Adam aus vorhandenen #29-Sätzen (`npm run audio:demo-voice`, 0 Credits); Legacy = bisheriger Klang, V1 = Audio Engine V1; Workflow „Audio-Bibliothek“ `aktion: demo` |
 
 ## Formate (dauerhaft)
@@ -446,6 +477,7 @@ src/
   lib/          Animation, Farben, Format, Skript-Timing, Szenenplan
   formats/      Formatsysteme (z. B. frankfurt-erklaert = Format B „in 60 Sekunden“: Rahmen, Branding, Karten, Visuals)
   theme/        Design-Tokens, Schriften
+  world/        Frankfurt World 2.0: Welt, Wahrzeichen-Register, Modelle, Licht, WebGL-Renderer, Camera Engine 2.0 + Presets
   videos/<id>/  ein Ordner pro Video: script.json, voiceover.json, content.ts, scenes/, Komposition
   showcase/     Vorschau aller Bausteine (Platzhalter)
   Root.tsx      Registrierung aller Kompositionen
@@ -454,6 +486,7 @@ voices/         Stimmvorlagen für Chatterbox (nur mit Lizenz, siehe voices/READ
 src/data/maps/  Stadtpläne aus OpenStreetMap (ODbL)
 voice-input/    hochgeladene Roh-Sprecherdateien (<video-id>.mp3|wav|m4a)
 audio-jobs/     Aufträge für den Workflow „Audio-Bibliothek (Audio Engine V1)“
+world-jobs/     Aufträge für den Workflow „Frankfurt World 2.0 (Qualitätskontrolle)“
 tests/          Unit-Tests (node --test)
 scripts/        Node-Skripte: render, verify, still, voice/*, audio/*
 references/     Quellen, Recherche, Lizenznachweise
@@ -466,8 +499,9 @@ output/         Renderings (nicht versioniert)
 1. Recherche → `references/<id>/sources.md` (Quellen, Abrufdatum, „bewusst nicht verwendet“).
 2. `src/videos/<id>/script.json` (Segmente = Sätze) und `content.ts` (alle Fakten mit Quelle).
 3. Szenen in `scenes/` aus Bibliotheks-Bausteinen bauen; `SceneSpec`s den Segmenten zuordnen.
+   Frankfurt-Kulissen und ALLE Kamerafahrten mit Frankfurt World 2.0/Camera Engine 2.0 (`WeltVorlage` kopieren), Pfade im Folgentest mit `checkCamera` prüfen.
 4. Komposition in `src/Root.tsx` registrieren (mit `calculateMetadata`).
-5. Neues Video in `config/videos.json` und als Option im Workflow `video-produzieren.yml` eintragen.
+5. Neues Video in `config/videos.json` (mit `"welt": "v2"`, wenn die Frankfurt-Welt vorkommt) und als Option im Workflow `video-produzieren.yml` eintragen.
 6. `npm run check`, `npm run still -- --comp <Id> --every 30`, Bilder ansehen (auch Frame 0 = TikTok-Vorschau).
 5b. Sounddesign mit Audio Engine V1 im Storyboard planen (8–16 Akzente, `audio.sensitive` bei sensiblen Themen), vor dem Render `npm run sfx:verify` + `npm run audio:qa -- --comp <Id>`.
 5c. Erster Satz = feste Begrüßung `Ewa, Frankfurt!` (Brand Intro Lock, `config/brand-intro.json`), Aufnahme `f50850868202c0738f23` in den Cache der Folge kopieren, `node scripts/voice/check-intro.mjs --comp <Id>`.
@@ -488,6 +522,7 @@ npm run voice:setup-piper && npm run voice:piper -- --video frankfurt-2026-10-31
 node scripts/maps/build-osm-map.mjs --bbox 8.6700,50.1085,8.6915,50.1185 --out src/data/maps/frankfurt-innenstadt.json
 npm run voice:import -- --video frankfurt-2026-10-31 --file voice-input/sprecher.mp3
 npm run sfx:verify                            # Soundbibliothek V1 prüfen (Lizenzen, Pfade, Pegel, Altbestand)
+npm run world:bilder                          # Frankfurt World 2.0: Vergleichs-/Übersichtsbilder nach output/world
 npm run audio:qa -- --comp AudioDemo-V1       # Stimme ↔ Effekte, Akzente, Lautheit (nur Ton)
 npm run sfx:setup && npm run sfx:earshot      # nur zum Erzeugen neuer Sounds (Earshot, fester Commit)
 npm run sfx:openverse -- --search             # CC0-Kandidaten (Import nur nach Freigabe: --import)

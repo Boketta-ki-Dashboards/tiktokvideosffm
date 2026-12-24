@@ -28,6 +28,8 @@
     "sfx:verify": "node scripts/audio/verify-sfx.mjs",
     "audio:qa": "node scripts/audio/audio-qa.mjs",
     "audio:demo-voice": "node scripts/audio/build-demo-voice.mjs",
+    "world:bilder": "node scripts/world/stills.mjs",
+    "world:daten": "python3 -I scripts/world/pack_world.py",
     "voice:setup-chatterbox": "bash scripts/voice/setup-chatterbox.sh",
     "voice:chatterbox": "node scripts/voice/chatterbox-tts.mjs"
   },

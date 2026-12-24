@@ -85,7 +85,7 @@ export const LANDMARKEN = [
 	{id: 'nikolaikirche', name: 'Alte Nikolaikirche', art: 'altstadt', x: 9, z: 194, hoehe: 47, gebaut: 1290, modell: 'amtlich', stil: 'kirche', farbe: '#E2D8C6', flut: 0.7, zielHoehe: 22},
 	{id: 'paulskirche', name: 'Paulskirche', art: 'altstadt', x: -101, z: 328, hoehe: 58, gebaut: 1833, modell: 'amtlich', stil: 'oper', farbe: '#BC8672', flut: 0.55, zielHoehe: 28},
 	{id: 'neueAltstadt', name: 'Neue Altstadt', art: 'altstadt', x: 60, z: 260, hoehe: 22, gebaut: 2018, modell: 'zone', zielHoehe: 16},
-	{id: 'alteOper', name: 'Alte Oper', art: 'kultur', x: -725, z: 883, hoehe: 37, gebaut: 1880, modell: 'eigen', stil: 'oper', farbe: '#D8C3A2', flut: 0.9, zielHoehe: 24},
+	{id: 'alteOper', name: 'Alte Oper', art: 'kultur', x: -725, z: 883, hoehe: 37, gebaut: 1880, modell: 'eigen', stil: 'oper', farbe: '#D8C3A2', flut: 0.6, zielHoehe: 24},
 	{id: 'hauptwache', name: 'Hauptwache', art: 'platz', x: -245, z: 604, hoehe: 14, gebaut: 1730, modell: 'eigen', stil: 'altstadt', farbe: '#DCC8A6', flut: 0.7, zielHoehe: 12},
 	{id: 'konstablerwache', name: 'Konstablerwache', art: 'platz', x: 320, z: 725, hoehe: 0, gebaut: 1886, modell: 'zone', zielHoehe: 10},
 	{id: 'zeil', name: 'Zeil', art: 'platz', x: 60, z: 695, hoehe: 0, gebaut: 1330, modell: 'zone', zielHoehe: 12},

@@ -12,7 +12,7 @@ const args = parseArgs(process.argv.slice(2));
 const out = ensureDir(path.resolve(ROOT, args.out ?? 'output/world'));
 const liste = (args.nur ?? 'BeforeAfter,Skyline,Mainufer,Landmarks,Lighting').split(',').filter((n) => n && n !== 'keine');
 const zahlen = (v) => (v ? String(v).split(',').map(Number) : []);
-const chromiumOptions = {gl: 'angle'};
+const chromiumOptions = {gl: 'swangle'};
 const serveUrl = await makeBundle();
 const browserExecutable = findBrowserExecutable();
 const puppeteerInstance = await openBrowser('chrome', {browserExecutable, chromiumOptions});

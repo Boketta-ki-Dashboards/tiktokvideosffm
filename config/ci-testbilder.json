@@ -94,6 +94,19 @@
     0,
     450
    ]
+  },
+  {
+   "comp": "FrankfurtWorld-Showcase",
+   "frames": [
+    60,
+    1290
+   ]
+  },
+  {
+   "comp": "WeltVorlage",
+   "frames": [
+    90
+   ]
   }
  ],
  "alle": [
@@ -2051,6 +2064,58 @@
    "comp": "FrankfurtErklaertGenZZukunftsforum2026-Infografik",
    "frames": [
     0
+   ]
+  },
+  {
+   "comp": "FrankfurtWorld-Showcase",
+   "frames": [
+    60,
+    300,
+    420,
+    520,
+    700,
+    820,
+    1000,
+    1120,
+    1290,
+    1380,
+    1480,
+    1600,
+    1720,
+    1850,
+    2000,
+    2200
+   ]
+  },
+  {
+   "comp": "FrankfurtWorld-CameraTest",
+   "frames": [
+    61,
+    306
+   ]
+  },
+  {
+   "comp": "FrankfurtWorld-BeforeAfter"
+  },
+  {
+   "comp": "FrankfurtWorld-Skyline"
+  },
+  {
+   "comp": "FrankfurtWorld-Mainufer"
+  },
+  {
+   "comp": "FrankfurtWorld-Landmarks"
+  },
+  {
+   "comp": "FrankfurtWorld-Lighting"
+  },
+  {
+   "comp": "WeltVorlage",
+   "frames": [
+    20,
+    90,
+    150,
+    280
    ]
   }
  ]

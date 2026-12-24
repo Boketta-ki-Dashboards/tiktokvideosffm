@@ -8,6 +8,7 @@
 import path from 'node:path';
 import {renderStill, selectComposition} from '@remotion/renderer';
 import {ensureDir, parseArgs, ROOT} from './lib/project.mjs';
+import {brauchtWelt} from './lib/gl.mjs';
 import {findBrowserExecutable, makeBundle} from './lib/remotion.mjs';
 
 const args = parseArgs(process.argv.slice(2));
@@ -18,7 +19,9 @@ const inputProps = args.props ? JSON.parse(args.props) : {};
 
 const serveUrl = await makeBundle();
 const browserExecutable = findBrowserExecutable();
-const composition = await selectComposition({serveUrl, id: compId, inputProps, browserExecutable});
+// Frankfurt World 2.0 braucht WebGL (swangle), ältere Kompositionen laufen unverändert ohne GL-Option
+const chromiumOptions = brauchtWelt(compId, ROOT) ? {gl: 'swangle'} : {};
+const composition = await selectComposition({serveUrl, id: compId, inputProps, browserExecutable, chromiumOptions});
 
 let frames;
 if (args.frames) {
@@ -38,6 +41,6 @@ console.log(`${compId}: ${composition.durationInFrames} Frames (${(composition.d
 for (const frame of frames) {
 	const clamped = Math.min(frame, composition.durationInFrames - 1);
 	const output = path.join(outDir, `${compId}-${String(clamped).padStart(4, '0')}.png`);
-	await renderStill({composition, serveUrl, output, frame: clamped, inputProps, scale, browserExecutable, imageFormat: 'png'});
+	await renderStill({composition, serveUrl, output, frame: clamped, inputProps, scale, browserExecutable, chromiumOptions, imageFormat: 'png'});
 	console.log(`✔ ${path.relative(ROOT, output)}`);
 }

@@ -15,6 +15,7 @@ import {FrankfurtWorldCameraTest} from './showcase/world/FrankfurtWorldCameraTes
 import {FrankfurtWorldShowcase} from './showcase/world/FrankfurtWorldShowcase';
 import {LICHT_SIZE, SKYLINE_SIZE, UFER_SIZE, VORHER_NACHHER_SIZE, WAHR_SIZE, WorldBeforeAfter, WorldLandmarks, WorldLighting, WorldMainufer, WorldSkyline} from './showcase/world/FrankfurtWorldVergleich';
 import {SHOWCASE_FRAMES} from './showcase/world/plan.ts';
+import {VORLAGE_FRAMES, WeltVorlage} from './showcase/world/WeltVorlage';
 import {
 	calculateFrankfurtMetadata,
 	FrankfurtHeadlines,
@@ -1381,6 +1382,8 @@ export const RemotionRoot: React.FC = () => {
 			<Folder name="FrankfurtWorld">
 				<Composition id="FrankfurtWorld-Showcase" component={FrankfurtWorldShowcase} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={SHOWCASE_FRAMES} />
 				<Composition id="FrankfurtWorld-CameraTest" component={FrankfurtWorldCameraTest} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={TEIL_1 + TEIL_2} />
+				{/* Kopiervorlage für neue Folgen: Einstieg, durchgehende Fahrt über einen Schnitt, Abschluss (mit Sicherheitszonen) */}
+				<Composition id="WeltVorlage" component={WeltVorlage} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={VORLAGE_FRAMES} />
 				<Still id="FrankfurtWorld-BeforeAfter" component={WorldBeforeAfter} {...VORHER_NACHHER_SIZE} />
 				<Still id="FrankfurtWorld-Skyline" component={WorldSkyline} {...SKYLINE_SIZE} />
 				<Still id="FrankfurtWorld-Mainufer" component={WorldMainufer} {...UFER_SIZE} />
