@@ -8,7 +8,8 @@ Recherche und Abruf: 24.12.2026. Alle Produktionsdaten liegen im Repository (`pu
 |---|---|---|---|---|
 | 3D-Gebäudemodelle LoD2, Kreisfreie Stadt Frankfurt (Bezirke 1, 9–33, Bockenheim, Main; CityGML) | Hessische Verwaltung für Bodenmanagement und Geoinformation (HVBG), „Geodaten online“ (gds.hessen.de) | Lieferdatum 26.06.2026 | 18.303 Gebäude mit echten Grundrissen, Dachformen und Höhen; Baukörper der Hochhäuser, des Doms, der Alten Oper, der Paulskirche … | Open Data nach § 18 HVGG |
 | ALKIS Bestandsdatenausgabe Grundriss, Frankfurt am Main (NAS/XML) | HVBG | 03.12.2026 | Mainverlauf, Maininsel, Straßen, Wege, Plätze, Grünflächen, Bahnflächen, Sockel von FOUR und ONE | Open Data nach § 18 HVGG |
-| Digitales Geländemodell DGM1, Frankfurt | HVBG | 28.07.2026 | nur gemessen, nicht enthalten: Wasserspiegel 92,2 m NHN, Tiefkai ≈ 94,2 m, Stadtebene ≈ 97–99 m | Open Data nach § 18 HVGG |
+| 3D-Bauwerke (Brücken) aus ALKIS, Frankfurt | HVBG | 18.01.2022 | nur gemessen, nicht enthalten: Lage und Deckhöhen der Mainbrücken; die Modelle sind selbst gebaut | Open Data nach § 18 HVGG |
+| Digitales Geländemodell DGM1, Frankfurt | HVBG | 05.08.2026 | nur gemessen, nicht enthalten: Wasserspiegel 92,2 m NHN, Tiefkai ≈ 94,2 m, Stadtebene ≈ 97–99 m | Open Data nach § 18 HVGG |
 
 Wortlaut der Nutzungsbedingungen (gds.hessen.de, Abruf 24.12.2026): Die Geobasisdaten der HVBG werden „unter OpenData-Grundsätzen bereitgestellt. Damit ist jede Nutzung
 dieser Daten ohne Einschränkung oder Bedingung erlaubt.“ → **Kein Quellenhinweis im Video nötig.** (Anders als bei den OSM-Karten `src/data/maps/`, die weiterhin
