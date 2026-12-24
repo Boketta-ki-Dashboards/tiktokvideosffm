@@ -105,7 +105,7 @@ void main(){
     vec3 R=reflect(-V,N);float fr=pow(1.-max(dot(N,V),0.),4.);
     vec3 glassBase=pow(s2.rgb,vec3(1.6))*(amb+uSunCol*ndl*sh*.35);
     float wob=.75+.5*vn(id*vec2(.31,.23)+seed);
-    vec3 refl=skyCol(normalize(vec3(R.x,abs(R.y)*.85+.06*wob,R.z)))*(R.y<-.12?.4:1.);
+    vec3 refl=skyCol(normalize(vec3(R.x,abs(R.y)*.85+.06*wob,R.z)))*mix(.42,1.,smoothstep(-.3,.06,R.y));
     // Spiegelbild der Nachbarschaft: dunkle Silhouetten im unteren Bereich
     refl*=mix(.5,1.,smoothstep(.25,.95,vPos.y/70.+.45*vn(vec2(atan(R.x,R.z)*9.,seed))));
     vec3 glass=mix(glassBase,refl,clamp(s1.w*(.34+.6*fr),0.,1.));
@@ -118,7 +118,7 @@ void main(){
     float far=smoothstep(.55,1.5,max(wu,wv));
     float onF=mix(on,lit*.9,far);
     float br=mix(.42+.75*r1*r1+.2*fl,.72,far)*s2.a;
-    vec3 warm=mix(vec3(.72,.86,1.),mix(vec3(1.,.74,.42),vec3(1.,.86,.62),h21(id+seed)),step(h21(id.yx+seed*.7),s1.z));
+    vec3 warm=mix(vec3(.82,.9,1.),mix(vec3(1.,.7,.37),vec3(1.,.84,.57),h21(id+seed)),step(h21(id.yx+seed*.7),s1.z*.62+.38));
     if(shop){onF=mix(step(.12,r1),.85,far);warm=vec3(1.,.8,.52);br=1.05;}
     float inner=1.;
     if(detail>.02){ // Innenraum: Decke heller, Vorhaenge, Sprossen
@@ -128,8 +128,8 @@ void main(){
       float spr=1.-pulse(q.x*2.,.06,.94,wu*2./(a1-a0));spr=max(spr,(1.-pulse(q.y*1.5+.02,.05,.95,wv*1.5/(b1-b0))));
       inner*=1.-.62*spr*sprw*detail;glass*=1.-.35*spr*sprw*detail;
     }
-    vec3 lw=warm*br*inner;
-    vec3 dayLit=mix(glass,glass*.6+lw*.9,onF*uWin);
+    vec3 lw=warm*br*inner*mix(1.,1.16,uFlood);
+    glass*=mix(1.,.72,uFlood);vec3 dayLit=mix(glass,glass*.4+lw*.92,onF*uWin);
     vec3 wc=wall*(amb*ao+uSunCol*ndl*sh);
     // Anstrahlung (Wahrzeichen) von unten, nach oben auslaufend
     wc+=wall*vec3(1.,.72,.44)*flood*uFlood*(.95-.4*smoothstep(0.,1.,vUV.y/max(H,1.)))*1.15;
@@ -149,13 +149,13 @@ void main(){
       if(N.y>.97){c*=.92+.16*vn(vPos.xz*.09+seed*.3);}
     }else if(mat==4){ // Strasse: Asphalt + Lichtpfuetzen
       c*=.9+.2*vn(vPos.xz*.08);{vec2 q=vPos.xz*3.;float fd=1.-smoothstep(.2,.9,max(fwidth(q.x),fwidth(q.y)));c*=1.+(.16*h21(floor(q))-.08)*fd;}
-      emi+=vec3(1.,.66,.34)*uLamp*(.030+.05*vn(vPos.xz*.035+4.));
+      emi+=vec3(1.,.66,.36)*uLamp*(.045+.075*vn(vPos.xz*.035+4.));
     }else if(mat==5){
       c=uGrass*(.78+.44*vn(vPos.xz*.07))*(.9+.2*vn(vPos.xz*.6));
     }else if(mat==6){ // Uferpromenade: Pflaster
       vec2 q=vPos.xz/vec2(1.6);vec2 w=fwidth(q);float g=1.-pulse(q.x,.04,1.,max(w.x,1e-3))*pulse(q.y,.04,1.,max(w.y,1e-3));
       c*=(.9+.2*vn(vPos.xz*.12))*(1.-.22*g*(1.-smoothstep(.2,.7,max(w.x,w.y))));
-      emi+=vec3(1.,.68,.38)*uLamp*.022;
+      emi+=vec3(1.,.68,.38)*uLamp*.05;
     }else if(mat==7){ // Quadermauerwerk
       float row=vUV.y/.62;float odd=mod(floor(row),2.);vec2 q=vec2(vUV.x/1.3+odd*.5,row);vec2 w=fwidth(q);
       float g=1.-pulse(q.x,.035,1.,max(w.x,1e-3))*pulse(q.y,.07,1.,max(w.y,1e-3));float fd=1.-smoothstep(.25,.9,max(w.x,w.y));
@@ -169,7 +169,7 @@ void main(){
       float gn=smoothstep(.52,.74,vn(vPos.xz*.045+9.));c=mix(c,uGrass*1.25,gn*.5);
       vec2 q=mat2(.93,.36,-.36,.93)*vPos.xz/vec2(1.05,.7);float od=mod(floor(q.y),2.);q.x+=od*.5;vec2 w=fwidth(q);float fd=1.-smoothstep(.16,.62,max(w.x,w.y));
       float g=1.-pulse(q.x,.05,1.,max(w.x,1e-3))*pulse(q.y,.07,1.,max(w.y,1e-3));c*=(1.+(.22*h21(floor(q))-.11)*fd)*(1.-.24*g*fd);
-      emi+=vec3(1.,.66,.36)*uLamp*.018*vn(vPos.xz*.013);
+      emi+=vec3(1.,.66,.36)*uLamp*(.012+.034*vn(vPos.xz*.013));
     }
     float a2=(mat==0||mat==8||mat==2)?mix(.8,1.,smoothstep(2.,12.,vPos.y)):1.;
     o.rgb=c*(amb*a2+uSunCol*ndl*sh)+emi;
@@ -236,7 +236,7 @@ void main(){
   vec2 fw=normalize(vec2(V.x,V.z)+1e-5);
   // Wellenlaenge waechst mit der Entfernung (weich ueberblendete Oktaven): im Bild ueberall gleich fein, kein Flimmern in der Ferne
   vec2 p=vPos.xz;float lod=smoothstep(60.,900.,d);
-  float L=log2(max(d,14.)*(.052));float L0=floor(L),Lf=smoothstep(0.,1.,L-L0);float s0=exp2(-L0)*.62,s1=s0*.5;
+  float L=log2(max(d,14.)*(.052));float L0=floor(L),Lf=smoothstep(0.,1.,L-L0);float s0=exp2(-L0)*.92,s1=s0*.5;
   float w=mix(W(p*s0,t*sqrt(s0)*1.7),W(p*s1,t*sqrt(s1)*1.7),Lf);float w2=mix(W(p.yx*s0*2.3+11.,t*sqrt(s0)*2.4),W(p.yx*s1*2.3+11.,t*sqrt(s1)*2.4),Lf);
   vec2 uv=gl_FragCoord.xy/uSize;
   float graz=clamp(1.-V.y,0.,1.);
@@ -252,7 +252,7 @@ void main(){
   body*=.97+.06*vn(p*.012+t*.02);
   vec3 c=mix(body,r,F);
   // feine helle/dunkle Wellenlinien
-  float line=smoothstep(.24,.62,w+w2*.35);c+=mix(uSide,uHor,.45)*line*.085*(1.-lod*.5);c*=1.-.16*smoothstep(.1,.5,-w)*(1.-lod*.4);
+  float line=smoothstep(.24,.62,w+w2*.35);c+=mix(uSide,uHor,.45)*line*.085*(1.-lod*.5);c*=1.-.1*smoothstep(.1,.5,-w)*(1.-lod*.4);
   // Sonnen-/Mondglitzern
   vec3 N=normalize(vec3(w*.16*fw.x+w2*.07,1.,w*.16*fw.y+w*.05));vec3 Hs=normalize(V+uSun);float sg=pow(max(dot(N,Hs),0.),mix(260.,90.,lod));c+=uSunCol*sg*uWat.y*1.2;
   c=fogged(c,vPos,.25);
@@ -306,7 +306,7 @@ export const POOL_FS = `#version 300 es
 ${COMMON}
 in vec2 vQ;in vec3 vPos;flat in vec4 vK;
 ${LIGHT_UNIFORMS}
-out vec4 o;void main(){float r=dot(vQ,vQ);if(r>1.)discard;float d=length(uEye-vPos);float g=(1.-r)*(1.-r);o=vec4(vK.rgb*vec3(1.,.82,.62)*g*uLamp*.16*exp(-d*uFog.x*1.1),0.);}`;
+out vec4 o;void main(){float r=dot(vQ,vQ);if(r>1.)discard;float d=length(uEye-vPos);float g=(1.-r)*(1.-r);o=vec4(vK.rgb*vec3(1.,.82,.62)*g*uLamp*.2*exp(-d*uFog.x*1.1),0.);}`;
 
 /** Endfassung: Bloom hinzufügen, Sättigung, sanfte Kurve. */
 export const POST_FS = `#version 300 es

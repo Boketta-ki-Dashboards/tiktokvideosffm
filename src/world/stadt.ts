@@ -49,7 +49,7 @@ export type Kachel = {mesh: MeshData; spiegelt: boolean};
 /** Albedo-Paletten (Tageslichtfarben; Nachtstimmung entsteht durch das Licht). */
 const PUTZ = ['#D9CDB8', '#CDBFA8', '#D8D2C6', '#C9B7A0', '#D6C2A6', '#C7C4BC', '#CBB3A0', '#DAD6CC', '#BFB4A4', '#D3BFB0', '#C5CACC', '#CDB99A'];
 const ALTSTADT = ['#D8C3A4', '#C99F86', '#D9CDB4', '#B98C78', '#C9B48C', '#D2B9A8', '#BFA58E', '#DCD2C0'];
-const SANDSTEIN = '#A8604E';
+const SANDSTEIN = '#B07C6A';
 const BUERO = ['#B9BDC2', '#C9C7C0', '#9FA7B0', '#ADA79C', '#8E969F', '#C2BBB0', '#A7ADB6'];
 const SCHIEFER = ['#474C58', '#50525C', '#3F4550', '#565560', '#4A4448'];
 const ZIEGEL = ['#8A4A38', '#7A4436', '#93553F', '#6E4238'];
@@ -369,12 +369,37 @@ export const baueGelaender = (d: StadtDaten): MeshData => {
 };
 
 export type Punkte = {n: number; x: Float32Array; z: Float32Array; y: Float32Array; h?: Float32Array};
+/** Freihaltezonen für Bäume und Laternen: Brückenachsen, Fahrtor, Römerberg, Opernplatz [x0, z0, x1, z1, Radius]. */
+const FREI: [number, number, number, number, number][] = [
+	[-32, 92, 20, -130, 13],
+	[396, 185, 396, -150, 15],
+	[-480, -60, -310, -325, 14],
+	[-795, -280, -612, -540, 12],
+	[-1245, -625, -1005, -940, 20],
+	[772, 110, 722, -180, 16],
+	[860, 100, 930, -200, 17],
+	[1712, 190, 1620, -330, 13],
+	[-14, 100, -12, 205, 9],
+	[-20, 238, 14, 242, 24],
+	[-752, 800, -748, 822, 16],
+];
 export const lesePunkte = (d: StadtDaten, name: 'lampen' | 'baeume'): Punkte => {
 	const a = d.sek(name);
 	const k = name === 'lampen' ? 3 : 4;
-	const n = a.length / k;
-	const f = (j: number) => Float32Array.from({length: n}, (_, i) => a[j * n + i] / 10);
-	return {n, x: f(0), z: f(1), y: f(2), h: k === 4 ? f(3) : undefined};
+	const m = a.length / k;
+	const ids: number[] = [];
+	for (let i = 0; i < m; i++) {
+		const x = a[i] / 10;
+		const z = a[m + i] / 10;
+		const frei = FREI.every(([x0, z0, x1, z1, r]) => {
+			const l = (x1 - x0) ** 2 + (z1 - z0) ** 2;
+			const t = Math.max(0, Math.min(1, ((x - x0) * (x1 - x0) + (z - z0) * (z1 - z0)) / l));
+			return Math.hypot(x - x0 - (x1 - x0) * t, z - z0 - (z1 - z0) * t) > r;
+		});
+		if (frei) ids.push(i);
+	}
+	const f = (j: number) => Float32Array.from(ids, (i) => a[j * m + i] / 10);
+	return {n: ids.length, x: f(0), z: f(1), y: f(2), h: k === 4 ? f(3) : undefined};
 };
 
 export const kupferton = (t: number) => mixRgb(KUPFER, '#4C6A60', t);

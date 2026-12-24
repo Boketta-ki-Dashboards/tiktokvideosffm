@@ -10,6 +10,11 @@ import {
 	calculateAudioDemoV1Metadata,
 } from './videos/audio-demo/AudioDemo';
 import {ComponentShowcase, SHOWCASE_DURATION} from './showcase/ComponentShowcase';
+import {TEIL_1, TEIL_2} from './showcase/world/camera-test.ts';
+import {FrankfurtWorldCameraTest} from './showcase/world/FrankfurtWorldCameraTest';
+import {FrankfurtWorldShowcase} from './showcase/world/FrankfurtWorldShowcase';
+import {LICHT_SIZE, SKYLINE_SIZE, UFER_SIZE, VORHER_NACHHER_SIZE, WAHR_SIZE, WorldBeforeAfter, WorldLandmarks, WorldLighting, WorldMainufer, WorldSkyline} from './showcase/world/FrankfurtWorldVergleich';
+import {SHOWCASE_FRAMES} from './showcase/world/plan.ts';
 import {
 	calculateFrankfurtMetadata,
 	FrankfurtHeadlines,
@@ -1371,6 +1376,16 @@ export const RemotionRoot: React.FC = () => {
 					fps={VIDEO.fps}
 					durationInFrames={SHOWCASE_DURATION}
 				/>
+			</Folder>
+			{/* Frankfurt World 2.0 – Qualitätskontrolle (Showcase, Kameratest, Vergleichsbilder), nicht zur Veröffentlichung */}
+			<Folder name="FrankfurtWorld">
+				<Composition id="FrankfurtWorld-Showcase" component={FrankfurtWorldShowcase} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={SHOWCASE_FRAMES} />
+				<Composition id="FrankfurtWorld-CameraTest" component={FrankfurtWorldCameraTest} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={TEIL_1 + TEIL_2} />
+				<Still id="FrankfurtWorld-BeforeAfter" component={WorldBeforeAfter} {...VORHER_NACHHER_SIZE} />
+				<Still id="FrankfurtWorld-Skyline" component={WorldSkyline} {...SKYLINE_SIZE} />
+				<Still id="FrankfurtWorld-Mainufer" component={WorldMainufer} {...UFER_SIZE} />
+				<Still id="FrankfurtWorld-Landmarks" component={WorldLandmarks} {...WAHR_SIZE} />
+				<Still id="FrankfurtWorld-Lighting" component={WorldLighting} {...LICHT_SIZE} />
 			</Folder>
 			{/* FrankfurtRedNews Audio Engine V1 – Vergleichs-Demo (gleiche Bilder aus #29, Sprachausschnitte aus #29, nicht zur Veröffentlichung) */}
 			<Folder name="AudioEngine">

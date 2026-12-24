@@ -189,10 +189,10 @@ const roemer: Bau = (b, p) => {
 const domturm: Bau = (b, p) => {
 	const c: V2 = [195.8, 267.9];
 	const rot = -0.137;
-	const stein = (k = 1): Look => ({farbe: tint('#B06A56', k), flut: 0.85, mat: MAT.mauer, seed: 12, ohneKante: true});
+	const stein = (k = 1): Look => ({farbe: tint('#B98472', k), flut: 0.5, mat: MAT.mauer, seed: 12, ohneKante: true});
 	const geschoss = (h: number, y0: number, y1: number, k: number) => {
 		const foot = rechteck(c, h, h, rot);
-		b.prism(foot, G + y0, G + y1, {farbe: tint('#A8604E', k), flut: 0.8}, {farbe: '#7B4A40'});
+		b.prism(foot, G + y0, G + y1, {farbe: tint('#B07A68', k), flut: 0.45}, {farbe: '#7B4A40'});
 		for (let i = 0; i < 4; i++) {
 			const F = flaeche(foot[i], foot[(i + 1) % 4]);
 			// Eckstrebepfeiler mit Fialen
@@ -216,7 +216,7 @@ const domturm: Bau = (b, p) => {
 	geschoss(8.1, 27, 47, 1);
 	// Achteckgeschoss
 	const okt = vieleck(c, 7.7, 8, Math.PI / 8 + rot);
-	b.prism(okt, G + 47, G + 70, {farbe: '#AE6855', flut: 0.9}, {farbe: '#7B4A40'});
+	b.prism(okt, G + 47, G + 70, {farbe: '#B57F6D', flut: 0.5}, {farbe: '#7B4A40'});
 	for (let i = 0; i < 8; i++) {
 		const F = flaeche(okt[i], okt[(i + 1) % 8]);
 		bogenfeld(b, F, F.l / 2, F.l - 1.7, G + 50, G + 68, 0.12, stein(1.25), true);
@@ -230,7 +230,7 @@ const domturm: Bau = (b, p) => {
 	// Kuppelhaube: acht Rippen, steil gewölbt, Laterne
 	const ring = (r: number, y: number) => vieleck(c, r, 8, Math.PI / 8 + rot).map((q) => [q[0], G + y, q[1]] as V3);
 	const prof: [number, number][] = [[7.1, 70], [6.7, 74], [5.8, 78], [4.4, 81.6], [2.7, 84.6], [1.7, 86.2]];
-	b.ringe(prof.map(([r, y]) => ring(r, y)), {farbe: '#8A5548', flut: 0.8, ohneKante: true});
+	b.ringe(prof.map(([r, y]) => ring(r, y)), {farbe: '#96685B', flut: 0.45, ohneKante: true});
 	for (let i = 0; i < 8; i++) for (let k = 0; k < prof.length - 1; k++) b.balken(ring(prof[k][0] * 1.02, prof[k][1])[i], ring(prof[k + 1][0] * 1.02, prof[k + 1][1])[i], 0.42, 0.42, stein(1.3), 4);
 	b.prism(vieleck(c, 1.5, 8, 0.39), G + 86, G + 90.4, stein(1.15), null);
 	b.spitze(vieleck(c, 1.7, 8, 0.39), G + 90.4, [c[0], G + 95, c[1]], stein(1.1));
@@ -279,10 +279,10 @@ const kirchtuerme: Bau = (b, p) => {
 const alteOper: Bau = (b, p) => {
 	const stein: Look = {farbe: '#DCC9AC', flut: 0.95, ohneKante: true};
 	// Südfront zum Opernplatz: Loggia mit fünf Bögen, Säulenpaaren, Balustrade
-	const V = flaeche([-754.4, 832.4], [-732.4, 824.3]);
+	const V = flaeche([-756.6, 830.6], [-731.4, 821.4]);
 	b.quad(V.P(0, G, 1.2), V.P(V.l, G, 1.2), V.P(V.l, G + 20.6, 1.2), V.P(0, G + 20.6, 1.2), stein);
-	b.quad(V.P(0, G + 20.6, 1.2), V.P(V.l, G + 20.6, 1.2), V.P(V.l, G + 20.6, -6), V.P(0, G + 20.6, -6), stein);
-	for (const u of [0, V.l]) b.quad(V.P(u, G, u ? 1.2 : -6), V.P(u, G, u ? -6 : 1.2), V.P(u, G + 20.6, u ? -6 : 1.2), V.P(u, G + 20.6, u ? 1.2 : -6), stein);
+	b.quad(V.P(0, G + 20.6, 1.2), V.P(V.l, G + 20.6, 1.2), V.P(V.l, G + 20.6, -13), V.P(0, G + 20.6, -13), stein);
+	for (const u of [0, V.l]) b.quad(V.P(u, G, u ? 1.2 : -13), V.P(u, G, u ? -13 : 1.2), V.P(u, G + 20.6, u ? -13 : 1.2), V.P(u, G + 20.6, u ? 1.2 : -13), stein);
 	for (let i = 0; i < 5; i++) {
 		const u = (V.l * (i + 0.5)) / 5;
 		bogenfeld(b, V, u, 4.2, G + 0.4, G + 7.6, 1.32, licht('#FFC98A', 0.7), false);
@@ -449,7 +449,7 @@ const myzeil: Bau = (b, p) => {
 	for (let i = 0; i < nU; i++)
 		for (let j = 0; j < nY; j++) {
 			const farbe = j > 6 ? '#8FC4E8' : j > 3 ? '#BFE3D8' : '#FFE2AE';
-			const L = (k: number): Look => ({farbe, mat: MAT.licht, extra: 0.2 + 0.24 * k, ohneKante: true});
+			const L = (k: number): Look => ({farbe, mat: MAT.licht, extra: 0.08 + 0.2 * k, ohneKante: true});
 			b.poly([P(i, j), P(i + 1, j), P(i + 1, j + 1)], L((i * 7 + j * 3) % 3 === 0 ? 1 : 0.4));
 			b.poly([P(i, j), P(i + 1, j + 1), P(i, j + 1)], L((i * 5 + j) % 4 === 0 ? 1 : 0.5));
 			const s: Look = {farbe: '#D8DEE2', mat: MAT.metall, flut: 0.2};

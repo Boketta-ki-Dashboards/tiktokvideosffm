@@ -83,7 +83,7 @@ export const STILE = {
 	one: {achse: 1.9, geschoss: 3.7, breite: 0.68, hoehe: 0.72, licht: 0.44, warm: 0.55, glas: [70, 88, 108], spiegel: 0.6, lisene: 0.4, gruppe: 0.5},
 	marienturm: {achse: 1.5, geschoss: 3.8, breite: 0.86, hoehe: 0.9, licht: 0.44, warm: 0.5, glas: [38, 48, 66], spiegel: 0.8, lisene: 0.65, gruppe: 0.6},
 	beton: {achse: 1.5, geschoss: 3.5, breite: 0.5, hoehe: 0.9, licht: 0.36, warm: 0.6, glas: [52, 54, 58], spiegel: 0.35, lisene: 0.85, gruppe: 0.5},
-	ezb: {achse: 1.75, geschoss: 4.1, breite: 0.95, hoehe: 0.95, licht: 0.42, warm: 0.45, glas: [112, 158, 182], spiegel: 0.95, gruppe: 0.55},
+	ezb: {achse: 1.6, geschoss: 3.9, breite: 0.94, hoehe: 0.9, licht: 0.36, warm: 0.55, glas: [112, 158, 182], spiegel: 0.95, gruppe: 0.35},
 	markthalle: {achse: 3.35, geschoss: 3.6, breite: 0.8, hoehe: 0.82, sockel: 1.2, licht: 0.75, warm: 0.95, glas: [70, 74, 80], spiegel: 0.25, sprossen: 1, kraft: 0.9},
 	backstein: {achse: 3.1, geschoss: 3.5, breite: 0.5, hoehe: 0.44, sockel: 1, licht: 0.4, warm: 0.9, glas: G.dunkel, spiegel: 0.2, band: 0.25},
 	roemer: {achse: 2.35, geschoss: 4.4, breite: 0.56, hoehe: 0.62, sockel: 0.4, licht: 0.85, warm: 1, glas: G.dunkel, spiegel: 0.2, sprossen: 1, band: 0.4, bogen: 0},

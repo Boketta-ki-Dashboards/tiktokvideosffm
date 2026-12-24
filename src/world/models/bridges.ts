@@ -28,7 +28,7 @@ const strom = (b: MeshBuilder, A: Achse, s: number, halbS: number, halbQ: number
 };
 
 /** Fahrbahnplatte mit Gesimsband; `h(s)` = Oberkante. */
-const platte = (b: MeshBuilder, A: Achse, s0: number, s1: number, halb: number, h: (s: number) => number, dicke: number, o: {n?: number; belag?: string; seite?: Look; gehweg?: number} = {}) => {
+const platte = (b: MeshBuilder, A: Achse, s0: number, s1: number, halb: number, h: (s: number) => number, dicke: number, o: {n?: number; belag?: string; seite?: Look; gehweg?: number; bohlen?: boolean} = {}) => {
 	const n = o.n ?? Math.max(2, Math.ceil((s1 - s0) / 9));
 	const seite = o.seite ?? {farbe: '#B9B2A6'};
 	for (let i = 0; i < n; i++) {
@@ -40,7 +40,7 @@ const platte = (b: MeshBuilder, A: Achse, s0: number, s1: number, halb: number, 
 		if (g > 0) {
 			b.quad(A.P(a, halb - g, ha), A.P(c, halb - g, hc), A.P(c, -halb + g, hc), A.P(a, -halb + g, ha), {farbe: o.belag ?? '#5F6268', mat: MAT.strasse, ohneKante: true});
 			for (const q of [-1, 1]) b.quad(A.P(a, q > 0 ? halb : -halb + g, ha + 0.15), A.P(c, q > 0 ? halb : -halb + g, hc + 0.15), A.P(c, q > 0 ? halb - g : -halb, hc + 0.15), A.P(a, q > 0 ? halb - g : -halb, ha + 0.15), {farbe: '#A9A296', mat: MAT.promenade, ohneKante: true});
-		} else b.quad(A.P(a, halb, ha), A.P(c, halb, hc), A.P(c, -halb, hc), A.P(a, -halb, ha), {farbe: o.belag ?? '#8C8478', mat: MAT.promenade, ohneKante: true});
+		} else b.quad(A.P(a, halb, ha), A.P(c, halb, hc), A.P(c, -halb, hc), A.P(a, -halb, ha), {farbe: o.belag ?? '#8C8478', mat: o.bohlen ? MAT.dach : MAT.promenade, extra: 1, ohneKante: true});
 		for (const q of [-1, 1]) b.quad(A.P(q > 0 ? a : c, q * halb, (q > 0 ? ha : hc) - dicke), A.P(q > 0 ? c : a, q * halb, (q > 0 ? hc : ha) - dicke), A.P(q > 0 ? c : a, q * halb, (q > 0 ? hc : ha) + 0.2), A.P(q > 0 ? a : c, q * halb, (q > 0 ? ha : hc) + 0.2), {...seite, ohneKante: true});
 		b.quad(A.P(a, -halb, ha - dicke), A.P(c, -halb, hc - dicke), A.P(c, halb, hc - dicke), A.P(a, halb, ha - dicke), {farbe: tint(seite.farbe, 0.55), ohneKante: true});
 	}
@@ -118,7 +118,7 @@ const eisernerSteg: Bau = (b, p) => {
 		if (s >= p2) return f(s - p2, L - p2);
 		return s < (p1 + p2) / 2 ? f(s - p1, (p2 - p1) / 2) : f(p2 - s, (p2 - p1) / 2);
 	};
-	platte(b, A, 0, L, halb, deck, 0.45, {n: 48, belag: '#7D6A55', seite: st2});
+	platte(b, A, 0, L, halb, deck, 0.45, {n: 48, belag: '#8A7660', bohlen: true, seite: st2});
 	const n = 56;
 	const S = Array.from({length: n + 1}, (_, i) => (L * i) / n);
 	for (const q of [-halb, halb]) {

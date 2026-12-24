@@ -81,9 +81,9 @@ export const LANDMARKEN = [
 	/* ---- Altstadt und Innenstadt ---- */
 	{id: 'roemer', name: 'Römer', art: 'altstadt', x: -34, z: 252, hoehe: 24, gebaut: 1405, modell: 'eigen', zielHoehe: 18},
 	{id: 'roemerberg', name: 'Römerberg', art: 'platz', x: -4, z: 240, hoehe: 0, gebaut: 1200, modell: 'zone', zielHoehe: 8},
-	{id: 'dom', name: 'Kaiserdom St. Bartholomäus', art: 'altstadt', x: 200, z: 270, hoehe: 95, gebaut: 1415, modell: 'eigen', stil: 'kirche', farbe: '#B06A56', flut: 0.7, zielHoehe: 60},
+	{id: 'dom', name: 'Kaiserdom St. Bartholomäus', art: 'altstadt', x: 200, z: 270, hoehe: 95, gebaut: 1415, modell: 'eigen', stil: 'kirche', farbe: '#B98472', flut: 0.4, zielHoehe: 60},
 	{id: 'nikolaikirche', name: 'Alte Nikolaikirche', art: 'altstadt', x: 9, z: 194, hoehe: 47, gebaut: 1290, modell: 'amtlich', stil: 'kirche', farbe: '#E2D8C6', flut: 0.7, zielHoehe: 22},
-	{id: 'paulskirche', name: 'Paulskirche', art: 'altstadt', x: -101, z: 328, hoehe: 58, gebaut: 1833, modell: 'amtlich', stil: 'oper', farbe: '#B4705C', flut: 0.75, zielHoehe: 28},
+	{id: 'paulskirche', name: 'Paulskirche', art: 'altstadt', x: -101, z: 328, hoehe: 58, gebaut: 1833, modell: 'amtlich', stil: 'oper', farbe: '#BC8672', flut: 0.55, zielHoehe: 28},
 	{id: 'neueAltstadt', name: 'Neue Altstadt', art: 'altstadt', x: 60, z: 260, hoehe: 22, gebaut: 2018, modell: 'zone', zielHoehe: 16},
 	{id: 'alteOper', name: 'Alte Oper', art: 'kultur', x: -725, z: 883, hoehe: 37, gebaut: 1880, modell: 'eigen', stil: 'oper', farbe: '#D8C3A2', flut: 0.9, zielHoehe: 24},
 	{id: 'hauptwache', name: 'Hauptwache', art: 'platz', x: -245, z: 604, hoehe: 14, gebaut: 1730, modell: 'eigen', stil: 'altstadt', farbe: '#DCC8A6', flut: 0.7, zielHoehe: 12},
@@ -93,7 +93,7 @@ export const LANDMARKEN = [
 	{id: 'hauptbahnhof', name: 'Hauptbahnhof', art: 'verkehr', x: -1345, z: -130, hoehe: 33, gebaut: 1888, modell: 'eigen', stil: 'bahnhof', farbe: '#CDB694', flut: 0.6, zielHoehe: 20},
 	{id: 'museumsufer', name: 'Museumsufer', art: 'kultur', x: -420, z: -330, hoehe: 0, gebaut: 1984, modell: 'zone', zielHoehe: 12},
 	{id: 'sachsenhausen', name: 'Alt-Sachsenhausen', art: 'altstadt', x: 330, z: -220, hoehe: 0, gebaut: 1200, modell: 'zone', zielHoehe: 12},
-	{id: 'dreikoenigskirche', name: 'Dreikönigskirche', art: 'altstadt', x: 190, z: -118, hoehe: 81, gebaut: 1881, modell: 'amtlich', stil: 'kirche', farbe: '#A8604E', flut: 0.75, zielHoehe: 40},
+	{id: 'dreikoenigskirche', name: 'Dreikönigskirche', art: 'altstadt', x: 190, z: -118, hoehe: 81, gebaut: 1881, modell: 'amtlich', stil: 'kirche', farbe: '#B07C6A', flut: 0.45, zielHoehe: 40},
 	{id: 'katharinenkirche', name: 'Katharinenkirche', art: 'altstadt', x: -189, z: 559, hoehe: 54, gebaut: 1681, modell: 'eigen', stil: 'kirche', farbe: '#C9A48E', flut: 0.6, zielHoehe: 28},
 	{id: 'leonhardskirche', name: 'Leonhardskirche', art: 'altstadt', x: -150, z: 76, hoehe: 30, gebaut: 1219, modell: 'amtlich', stil: 'kirche', farbe: '#C98E78', flut: 0.6, zielHoehe: 18},
 	{id: 'markthalle', name: 'Großmarkthalle', art: 'kultur', x: 1535, z: 160, hoehe: 36, gebaut: 1928, modell: 'eigen', zielHoehe: 18},
@@ -110,7 +110,9 @@ export const ziel = (id: LandmarkId, hoehe?: number): V3 => {
 /** Spitze einer Landmarke (für Beschriftungen). */
 export const spitze = (id: LandmarkId): V3 => {
 	const l = landmarke(id);
-	return [l.x, 5.6 + (l.spitze ?? l.hoehe) + 6, l.z];
+	// Antenne des Commerzbank Towers steht auf dem Südwestkern, nicht in der Grundrissmitte
+	const [x, z] = id === 'commerzbank' ? [-583.6, 318] : [l.x, l.z];
+	return [x, 5.6 + (l.spitze ?? l.hoehe) + 6, z];
 };
 /** Landmarken, die im Jahr `jahr` noch nicht (oder nicht mehr) standen – für historische Folgen. */
 export const nichtIm = (jahr: number): LandmarkId[] => LANDMARKEN.filter((l) => l.gebaut > jahr || ('abriss' in l && (l as Landmarke).abriss !== undefined && ((l as Landmarke).abriss as number) <= jahr)).map((l) => l.id);

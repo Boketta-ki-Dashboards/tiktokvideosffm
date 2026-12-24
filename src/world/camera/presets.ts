@@ -45,11 +45,11 @@ const bahn = (punkte: FlightPoint[], o: PresetOptions, std: {anfahren?: number; 
 export const signatureFlyIn = (o: PresetOptions): CameraPath =>
 	bahn(
 		[
-			{pos: [1010, 58, -78], ziel: SKYLINE, f: 1980, cy: 1090},
-			{pos: [780, 46, -40], ziel: SKYLINE, f: 1860, cy: 1090},
-			{pos: [560, 38, 4], ziel: SKYLINE, f: 1660, cy: 1085},
-			{pos: [330, 36, 34], ziel: [-660, 124, 330], f: 1420, cy: 1080},
-			{pos: [130, 40, 26], ziel: [-650, 128, 330], f: 1220, cy: 1075},
+			{pos: [1010, 58, -78], ziel: SKYLINE, f: 1960, cy: 1090},
+			{pos: [780, 46, -40], ziel: SKYLINE, f: 1920, cy: 1090},
+			{pos: [560, 38, 4], ziel: SKYLINE, f: 1840, cy: 1085},
+			{pos: [330, 36, 34], ziel: [-660, 124, 330], f: 1730, cy: 1080},
+			{pos: [130, 40, 26], ziel: [-650, 128, 330], f: 1600, cy: 1075},
 		],
 		o,
 	);
@@ -201,10 +201,10 @@ export const zeilFlythrough = (o: PresetOptions): CameraPath =>
 export const museumsuferTracking = (o: PresetOptions): CameraPath =>
 	bahn(
 		[
-			{pos: [-150, 38, -330], ziel: [-470, 92, 260], f: 940, cy: 1070},
-			{pos: [-290, 40, -430], ziel: [-600, 96, 270], f: 940, cy: 1070},
-			{pos: [-430, 42, -530], ziel: [-730, 98, 280], f: 950, cy: 1070},
-			{pos: [-570, 46, -640], ziel: [-850, 100, 290], f: 960, cy: 1070},
+			{pos: [-140, 31, -262], ziel: [-470, 92, 260], f: 940, cy: 1070},
+			{pos: [-280, 32, -356], ziel: [-600, 96, 270], f: 940, cy: 1070},
+			{pos: [-420, 33, -452], ziel: [-730, 98, 280], f: 950, cy: 1070},
+			{pos: [-560, 36, -556], ziel: [-850, 100, 290], f: 960, cy: 1070},
 		],
 		o,
 	);
@@ -213,10 +213,10 @@ export const museumsuferTracking = (o: PresetOptions): CameraPath =>
 export const signatureOutro = (o: PresetOptions): CameraPath =>
 	bahn(
 		[
-			{pos: [360, 46, 32], ziel: SKYLINE, f: 1420, cy: 1080},
-			{pos: [520, 56, 8], ziel: SKYLINE, f: 1450, cy: 1085},
-			{pos: [700, 70, -26], ziel: [-680, 118, 330], f: 1500, cy: 1090},
-			{pos: [880, 88, -58], ziel: [-700, 112, 330], f: 1540, cy: 1095},
+			{pos: [360, 46, 32], ziel: SKYLINE, f: 1620, cy: 1080},
+			{pos: [520, 56, 8], ziel: SKYLINE, f: 1680, cy: 1085},
+			{pos: [700, 70, -26], ziel: [-680, 118, 330], f: 1760, cy: 1090},
+			{pos: [880, 88, -58], ziel: [-700, 112, 330], f: 1820, cy: 1095},
 		],
 		o,
 		{anfahren: 0.25, ausrollen: 0.35},
