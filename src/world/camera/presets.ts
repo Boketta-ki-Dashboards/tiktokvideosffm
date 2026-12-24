@@ -201,10 +201,10 @@ export const zeilFlythrough = (o: PresetOptions): CameraPath =>
 export const museumsuferTracking = (o: PresetOptions): CameraPath =>
 	bahn(
 		[
-			{pos: [-140, 40, -262], ziel: [-470, 92, 260], f: 940, cy: 1070},
-			{pos: [-280, 42, -356], ziel: [-600, 96, 270], f: 940, cy: 1070},
-			{pos: [-420, 44, -452], ziel: [-730, 98, 280], f: 950, cy: 1070},
-			{pos: [-560, 47, -556], ziel: [-850, 100, 290], f: 960, cy: 1070},
+			{pos: [-96, 25, -128], ziel: [-520, 74, 300], f: 960, cy: 1060},
+			{pos: [-262, 25, -214], ziel: [-600, 76, 320], f: 960, cy: 1060},
+			{pos: [-420, 25.5, -318], ziel: [-690, 78, 330], f: 965, cy: 1060},
+			{pos: [-570, 26, -434], ziel: [-790, 80, 330], f: 970, cy: 1060},
 		],
 		o,
 	);

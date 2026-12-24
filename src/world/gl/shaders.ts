@@ -226,18 +226,24 @@ precision highp sampler2D;
 in vec3 vPos;uniform sampler2D uRefl;uniform vec2 uSize;uniform vec3 uDeep;uniform vec3 uShallow;uniform vec2 uWat;uniform float uPxF;
 ${LIGHT_UNIFORMS}
 out vec4 o;
-// Wellenfeld: drei gegeneinander laufende Rauschlagen (keine sichtbare Wiederholung)
+// Wellenfeld: lang gezogene Wellenkaemme (Laufrichtung = erste Koordinate), drei gegeneinander laufende Lagen, leicht verbogen
 float W(vec2 p,float t){
-  float a=vn(p*vec2(.9,1.1)+vec2(t*.55,t*.35)),b=vn(p*vec2(1.9,1.6)+vec2(-t*.7,t*.5)+7.3),c=vn(p*vec2(3.7,4.1)+vec2(t*.4,-t*1.1)+3.1);
-  return (1.-abs(2.*a-1.))*.95+(b-.5)*.75+(c-.5)*.45-.52;
+  p.x+=(vn(p*vec2(.35,.3)+vec2(t*.15,4.7))-.5)*2.4;
+  float a=vn(p*vec2(1.7,.52)+vec2(t*.62,t*.16)),b=vn(p*vec2(3.5,1.05)+vec2(-t*.8,t*.3)+7.3),c=vn(p*vec2(6.7,2.3)+vec2(t*.5,-t*.7)+3.1);
+  return (1.-abs(2.*a-1.))*.7+(b-.5)*.95+(c-.5)*.6-.4;
 }
+// zwei Oktaven weich ueberblendet; Kaemme quer zur Blickrichtung: je Himmelsrichtung ein eigenes, weltfestes Feld (kein Mitschwimmen beim Schwenk)
+vec2 wellen(vec2 p,float s0,float s1,float f,float t){float t0=t*sqrt(s0),t1=t*sqrt(s1);
+  return vec2(mix(W(p*s0,t0*1.7),W(p*s1,t1*1.7),f),mix(W(p*s0*2.2+11.,t0*2.4),W(p*s1*2.2+11.,t1*2.4),f));}
 void main(){
   vec3 V=uEye-vPos;float d=length(V);V/=d;float t=uT*.034;
   vec2 fw=normalize(vec2(V.x,V.z)+1e-5);
   // Wellenlaenge waechst mit der Entfernung (weich ueberblendete Oktaven): im Bild ueberall gleich fein, kein Flimmern in der Ferne
   vec2 p=vPos.xz;float lod=smoothstep(60.,900.,d);
   float L=log2(max(d,14.)*(.052));float L0=floor(L),Lf=smoothstep(0.,1.,L-L0);float s0=exp2(-L0)*.92,s1=s0*.5;
-  float w=mix(W(p*s0,t*sqrt(s0)*1.7),W(p*s1,t*sqrt(s1)*1.7),Lf);float w2=mix(W(p.yx*s0*2.3+11.,t*sqrt(s0)*2.4),W(p.yx*s1*2.3+11.,t*sqrt(s1)*2.4),Lf);
+  float ew=smoothstep(.06,.94,fw.x*fw.x);vec2 ww=vec2(0.);
+  if(ew>.01)ww+=wellen(p,s0,s1,Lf,t)*ew;if(ew<.99)ww+=wellen(p.yx+31.,s0,s1,Lf,t)*(1.-ew);
+  float w=ww.x,w2=ww.y;
   vec2 uv=gl_FragCoord.xy/uSize;
   float graz=clamp(1.-V.y,0.,1.);
   float sl=.014+.012*(1.-lod);
@@ -252,7 +258,7 @@ void main(){
   body*=.97+.06*vn(p*.012+t*.02);
   vec3 c=mix(body,r,F);
   // feine helle/dunkle Wellenlinien
-  float line=smoothstep(.24,.62,w+w2*.35);c+=mix(uSide,uHor,.45)*line*.085*(1.-lod*.5);c*=1.-.1*smoothstep(.1,.5,-w)*(1.-lod*.4);
+  float line=smoothstep(.16,.62,w+w2*.45);c+=mix(uSide,uHor,.45)*line*.062*(1.-lod*.4);c*=1.-.09*smoothstep(.0,.5,-w-w2*.3)*(1.-lod*.4);
   // Sonnen-/Mondglitzern
   vec3 N=normalize(vec3(w*.16*fw.x+w2*.07,1.,w*.16*fw.y+w*.05));vec3 Hs=normalize(V+uSun);float sg=pow(max(dot(N,Hs),0.),mix(260.,90.,lod));c+=uSunCol*sg*uWat.y*1.2;
   c=fogged(c,vPos,.25);

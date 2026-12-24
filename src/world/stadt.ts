@@ -336,7 +336,7 @@ export const baueBoden = (d: StadtDaten): {schichten: {mesh: MeshData; ebene: nu
 	for (let i = 0; i < m; i++) {
 		const g = (k: number) => q[k * m + i] / 10;
 		const [ax, az, bx, bz, y0, y1] = [g(0), g(1), g(2), g(3), g(4), g(5)];
-		const stein: Look = {farbe: y0 < 1 ? '#9A6A58' : '#A07A66', mat: MAT.mauer, seed: i % 200};
+		const stein: Look = {farbe: y0 < 1 ? '#9A6A58' : '#A07A66', mat: MAT.mauer, seed: i % 200, ohneKante: true}; // ohne Lichtkante: Segmente schließen nahtlos an
 		// Vorder- und Rückseite, damit die Laufrichtung keine Rolle spielt; Abdeckstein als heller Streifen
 		mb.wall([ax, az], [bx, bz], y0 - 0.5, y1, y1, stein);
 		mb.wall([bx, bz], [ax, az], y0 - 0.5, y1, y1, stein);

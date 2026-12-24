@@ -434,7 +434,8 @@ export class WeltRenderer {
 		gl.uniform3f(s.u.uU, Math.sin(y) * Math.sin(p), Math.cos(p), Math.cos(y) * Math.sin(p));
 		gl.uniform3f(s.u.uF, Math.sin(y) * Math.cos(p), -Math.sin(p), Math.cos(y) * Math.cos(p));
 		gl.uniform1f(s.u.uMirror, mirror);
-		gl.uniform1f(s.u.uStars, a.licht.sterne);
+		// Sterne spiegeln sich nicht (die senkrechte Streckung würde Punktketten im Wasser erzeugen)
+		gl.uniform1f(s.u.uStars, mirror < 0 ? 0 : a.licht.sterne);
 		gl.uniform1f(s.u.uClouds, a.licht.wolken);
 		gl.uniform3f(s.u.uCloudCol, ...a.licht.wolkenfarbe);
 		gl.uniform1f(s.u.uDisc, a.licht.schatten);

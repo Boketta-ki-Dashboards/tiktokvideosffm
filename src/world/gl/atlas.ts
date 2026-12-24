@@ -17,28 +17,36 @@ export const baumAtlas = (saison: Jahreszeit): HTMLCanvasElement => {
 		g.clip();
 		g.translate(v * S + S / 2, S - 2);
 		const ast = (x: number, y: number, a: number, l: number, w: number, d: number) => {
-			const x1 = x + Math.cos(a) * l;
-			const y1 = y - Math.sin(a) * l;
+			let x1 = x + Math.cos(a) * l;
+			let y1 = y - Math.sin(a) * l;
+			// Krone als leicht unregelmäßige Ellipse: Zweige enden vor dem Zellenrand (sonst wirkt der Baum rechteckig beschnitten)
+			let ende = false;
+			if (saison === 'winter' && Math.hypot(x1 / (S * 0.45), (y1 + S * 0.6) / (S * 0.36)) > 0.9 + 0.12 * r()) {
+				const kurz = d > 2 ? 0.45 : 0.75;
+				x1 = Math.max(-S * 0.47, Math.min(S * 0.47, x + Math.cos(a) * l * kurz));
+				y1 = Math.max(-S * 0.97, y - Math.sin(a) * l * kurz);
+				ende = d > 0;
+			}
 			g.lineWidth = w;
 			g.strokeStyle = saison === 'winter' ? (d > 4 ? '#6b625c' : '#574c46') : '#4a3d33';
 			g.beginPath();
 			g.moveTo(x, y);
 			g.quadraticCurveTo(x + Math.cos(a + 0.18 * (r() - 0.5)) * l * 0.55, y - Math.sin(a) * l * 0.55, x1, y1);
 			g.stroke();
-			if (d >= (saison === 'winter' ? 7 : 4) || l < 3.5) return;
+			if (ende || d >= (saison === 'winter' ? 7 : 4) || l < 3.5) return;
 			const n = d < 2 ? 3 : r() < 0.65 ? 2 : 3;
 			for (let i = 0; i < n; i++) ast(x1, y1, a + (i - (n - 1) / 2) * (0.62 + 0.25 * r()) + (r() - 0.5) * 0.3 + (Math.PI / 2 - a) * 0.08, l * (0.7 + 0.14 * r()), Math.max(0.9, w * 0.62), d + 1);
 		};
 		g.lineCap = 'round';
 		if (saison === 'winter') {
 			// zarte Zweigmasse, damit die Krone in der Ferne nicht verschwindet
-			const gr = g.createRadialGradient(0, -S * 0.6, 8, 0, -S * 0.6, S * 0.4);
+			const gr = g.createRadialGradient(0, -S * 0.57, 8, 0, -S * 0.57, S * 0.34);
 			gr.addColorStop(0, 'rgba(112,102,96,0.42)');
 			gr.addColorStop(0.7, 'rgba(112,102,96,0.3)');
 			gr.addColorStop(1, 'rgba(112,102,96,0)');
 			g.fillStyle = gr;
 			g.beginPath();
-			g.ellipse(0, -S * 0.6, S * 0.4, S * 0.38, 0, 0, 7);
+			g.ellipse(0, -S * 0.57, S * 0.36, S * 0.36, 0, 0, 7);
 			g.fill();
 			ast(0, 0, Math.PI / 2 + (r() - 0.5) * 0.08, S * 0.25, 9, 0);
 		} else {

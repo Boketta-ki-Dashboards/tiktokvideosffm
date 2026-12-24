@@ -17,7 +17,7 @@ gehalten. Haben zwei Schlüsselbilder verschiedene `cy`, springt das ganze Bild 
 | #42 | 0 · 34 · 191 | 985 → 1010 | 25 px |
 | #42 | 0 · 30 · 44 · 98 … | 1010 → 1000 → 985 | 10 px, 15 px |
 | #42 | 0 · 34 · 212 | 1040 → 730 | **310 px** |
-| #41 Waldstadion | 0 · 46 · 123 · 286 | 1000 → 960 → 945 | 40 px, 15 px |
+| #41 Waldstadion | 0 · 46 · 123 · 286 | 1000 → 960 → 945 (und `cx` 540 → 566) | 40 px, 30 px |
 | #40 Schüler/Smart City | 0 · 29 · 73 · 239 | 1210 → 1180 → 1150 | 30 px |
 | #39 Silvester/16. Januar | 0 · 29 · 69 · 266 | 1210 → 1180 → 1100 | 30 px |
 
