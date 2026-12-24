@@ -1,6 +1,6 @@
 # Quellen – #43 „Halloween-Update: zweiter Tatverdächtiger abgeschoben und bis zu 600.000 Euro für Geschäfte“
 
-**Recherchestand: 24.12.2026, 15:04 Uhr MEZ** · Abrufe um 13:28, 14:29–14:30 und 15:04 Uhr (keine Änderungen zwischen den Abrufen)
+**Recherchestand: 24.12.2026, 15:04 Uhr MEZ** · Abrufe um 13:28, 14:29–14:30 und 15:04 Uhr (keine Änderungen zwischen den Abrufen) · letzte Kontrolle vor der Übergabe 16:09 Uhr, unverändert
 
 ## Belegte Aussagen
 

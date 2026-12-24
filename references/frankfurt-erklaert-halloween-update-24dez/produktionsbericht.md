@@ -46,7 +46,12 @@
 
 - Vor dem Render: Typecheck, ESLint, alle Unit-Tests, `sfx:verify`, `check-intro`, `check-pauses`, Audio-QA, Kameraprüfung; über 120 Einzelbilder aller zwölf Szenen und
   Übergänge mit echten Adam-Zeiten, Titelbild, Cover-Vorschau, Overlay- und Quellenzeilen-Prüfung sowie Hilfeübersicht angesehen
-- Finaler Render: Workflow „Video produzieren“, `stimme: vorhanden` (0 Credits); Messwerte siehe technischer Bericht im selben Artefakt
+- Finaler Render: **Lauf #210: 69,10 s = 2.073 Frames, 41,85 MB, −14,8 LUFS / −1,9 dBTP** (`stimme: vorhanden`, 0 Credits); Audio-QA 11 Akzente je 70 s, Abstand ≥ 16,1 dB;
+  Renderzeit 35 min 34 s (WebGL, Frankfurt World 2.0)
+  - Prüfung am fertigen MP4: H.264 High, 1080 × 1920, 30 fps, yuv420p, BT.709, AAC 48 kHz; keine schwarzen oder eingefrorenen Stellen; Untertitel ↔ Stimme geprüft
+    (`check-sync`); Kontaktbogen (1 Bild je Sekunde) angesehen; Whisper-Gegenprobe abschnittsweise ohne inhaltliche Abweichung („Antragsstart“ als „Antragsstaat“ notiert)
+  - Bewegungsmessung Bild für Bild über alle 2.073 Bilder: zwei auffällige Stellen geprüft (Flug über einen Kiosk, Ausblenden des Titels) – beide flüssig, kein Kamerasprung
+- Letzte Quellenkontrolle vor der Übergabe: 24.12.2026, 16:09 Uhr MEZ – beide Ministeriumsmitteilungen unverändert, keine dritte Abschiebung, kein Antragstag gefunden
 
 - Einschränkungen: frankfurt.de HTTP 403 (Bot-Schutz) – nicht umgangen; Angaben der Stadt über die Mitteilung des Hessischen Wirtschaftsministeriums belegt. Ladenzeile,
   Akte, Schaufenster und Unterlagen sind Illustrationen.
