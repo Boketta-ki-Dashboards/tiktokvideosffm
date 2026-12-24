@@ -25,77 +25,82 @@
     {
       "id": "a1",
       "text": "Nach den Halloween-Krawallen auf der Zeil wurde ein zweiter Tatverdächtiger abgeschoben.",
-      "pauseAfterMs": 100
+      "pauseAfterMs": 120
     },
     {
       "id": "a2",
       "text": "Und für geschädigte Geschäfte steht jetzt eine wichtige Frist fest.",
-      "pauseAfterMs": 280
+      "pauseAfterMs": 120
     },
     {
       "id": "b1",
       "text": "Am {4. Dezember|vierten Dezember} wurde bereits ein Mann nach Tunesien abgeschoben.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 120
     },
     {
       "id": "c1",
       "text": "Am {21. Dezember|einundzwanzigsten Dezember} folgte eine weitere Abschiebung in die Schweiz.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 120
     },
     {
       "id": "c2",
       "text": "Dort lief laut Hessens Innenministerium noch ein Asylverfahren.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 120
     },
     {
       "id": "c3",
       "text": "Dem {33-Jährigen|Dreiunddreißigjährigen} werden gefährliche Körperverletzung und Körperverletzung vorgeworfen.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 120
     },
     {
       "id": "d1",
       "text": "Wichtig dabei: Eine Abschiebung ist kein Strafurteil.",
-      "pauseAfterMs": 300
+      "pauseAfterMs": 120
     },
     {
       "id": "e1",
       "text": "Und die Geschäfte?",
-      "pauseAfterMs": 180
+      "pauseAfterMs": 120
     },
     {
       "id": "e2",
       "text": "Für den gemeinsamen Hilfefonds von Stadt und Land sind insgesamt bis zu {600.000 Euro|sechshunderttausend Euro} vorgesehen.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 120
     },
     {
       "id": "e3",
       "text": "Die Summe gilt für alle Betriebe zusammen.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 120
     },
     {
       "id": "f1",
       "text": "Anfang {2027|zweitausendsiebenundzwanzig} sollen Betriebe anteilige Hilfe für Sachschäden und Selbstbeteiligungen beantragen können.",
-      "pauseAfterMs": 160
+      "pauseAfterMs": 120
     },
     {
       "id": "g1",
       "text": "Dafür sollten sie Schadensfotos, Reparaturbelege und den Schriftverkehr mit ihrer Versicherung vorbereiten.",
-      "pauseAfterMs": 240
+      "pauseAfterMs": 120
     },
     {
       "id": "h1",
       "text": "Entscheidend ist der {31. Januar|einunddreißigste Januar}.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 120
     },
     {
       "id": "h2",
       "text": "Bis dahin muss die Strafanzeige bei der Polizei erfolgt sein.",
-      "pauseAfterMs": 140
+      "pauseAfterMs": 120
     },
     {
       "id": "h3",
       "text": "Das ist keine Antragsfrist.",
-      "pauseAfterMs": 240
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "i0",
+      "text": "Wann genau die Anträge starten, ist noch offen.",
+      "pauseAfterMs": 120
     },
     {
       "id": "i1",
@@ -105,7 +110,7 @@
     {
       "id": "i2",
       "text": "Die Registrierung ersetzt den Antrag nicht.",
-      "pauseAfterMs": 240
+      "pauseAfterMs": 120
     },
     {
       "id": "q1",
