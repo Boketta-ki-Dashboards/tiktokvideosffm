@@ -4,8 +4,10 @@ import path from 'node:path';
 import {test} from 'node:test';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync} from 'node:zlib';
+import {erklaertTimelineFor} from '../src/formats/frankfurt-erklaert/timeline.ts';
 import {ABSCHNITTE, BLENDE, showcasePlan} from '../src/showcase/world/plan.ts';
 import {bildTempo, KAMERATEST, legacyUebergabe, neueUebergabe, UEBERGABE, uebergabePfad} from '../src/showcase/world/camera-test.ts';
+import {FORUM_SCENES} from '../src/videos/frankfurt-erklaert-genz-zukunftsforum-23dez/plan.ts';
 import {type CameraPath, cameraPath, checkCamera, cruise, flight, joinPaths} from '../src/world/camera/engine.ts';
 import {PRESETS, type PresetName} from '../src/world/camera/presets.ts';
 import {LANDMARKEN} from '../src/world/landmarks.ts';
@@ -293,4 +295,25 @@ test('WebGL-Matrix und projectPoint bilden denselben Bildpunkt ab (2D-Beschriftu
 		}
 	}
 	assert.ok(existsSync(DATEI));
+});
+
+test('Episodenuhr im Folgenrahmen: Szenenbeginn der Timeline = tatsächliche Lage in der TransitionSeries (echte Folge #42)', () => {
+	const ordner = new URL('../src/videos/frankfurt-erklaert-genz-zukunftsforum-23dez/', import.meta.url);
+	const lies = (f: string) => JSON.parse(readFileSync(new URL(f, ordner), 'utf8'));
+	const tl = erklaertTimelineFor(FORUM_SCENES, lies('script.json'), lies('voiceover.json'), 30, 75);
+	let lage = 0;
+	tl.scenes.forEach((s, i) => {
+		// TransitionSeries legt jede Szene um die Blendendauer vor das Ende der vorigen
+		if (i > 0) lage += tl.scenes[i - 1].durationInFrames - s.transitionInFrames;
+		assert.equal(s.from, lage, `Szene ${s.id}`);
+	});
+	// Eine Fahrt über Szene 1–3 in Episodenzeit: beide Szenen einer Blende sehen in jedem gemeinsamen Frame dieselbe Kamera
+	const [a, b, c] = tl.scenes;
+	const p = cameraPath([
+		{frame: a.from, cam: {x: 700, y: 44, z: -20, pitch: 1, yaw: -75, f: 1600}},
+		{frame: b.from, cam: {x: 420, y: 40, z: 20, pitch: 1.5, yaw: -73, f: 1560, cy: 1000}},
+		{frame: c.from + c.durationInFrames, cam: {x: 60, y: 70, z: 10, pitch: 3, yaw: -68, f: 1480, cy: 1060}},
+	]);
+	for (let lokal = 0; lokal < b.transitionInFrames; lokal++) assert.deepEqual(p.at(b.from + lokal), p.at(a.from + (a.durationInFrames - b.transitionInFrames) + lokal));
+	assert.deepEqual(checkCamera(p, PUNKTE).befunde, []);
 });

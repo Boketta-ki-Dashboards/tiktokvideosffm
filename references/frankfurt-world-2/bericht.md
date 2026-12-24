@@ -50,8 +50,9 @@ zeilFlythrough · museumsuferTracking · signatureOutro (Standard-Abschluss) · 
 Night (Standard), Blue Hour, Golden Hour, Day, Sunrise, Winter, Summer – stufenlos mischbar. Baumbild Winter/Sommer/Herbst getrennt wählbar. Der Weihnachtsmarkt ist vorhanden, aber ausgeschaltet; Schnee und Regen gibt es nicht automatisch.
 
 ## 10. Welche automatisierten Tests laufen?
-- `tests/camera-engine.test.ts` (14): alle 17 Fahrten Bild für Bild auf Sprünge, Halte, Rückwärtsfahrt, Kollision mit Gebäuden, Projektionszentrum, Übergaben; dazu ein Test, der den alten Fehler nachweist.
+- `tests/camera-engine.test.ts` (15): alle 17 Fahrten Bild für Bild auf Sprünge, Halte, Rückwärtsfahrt, Kollision mit Gebäuden, Projektionszentrum, Übergaben; dazu ein Test, der den alten Fehler nachweist, und einer, der die Episodenuhr an der echten Folge #42 prüft.
 - `tests/frankfurt-world.test.ts` (13): Datei, Modelle, Lage und Höhe der Wahrzeichen, Brückenreihenfolge, historische Skyline, Licht, Schiffe, keine externen Adressen, eingefrorene Altnutzung.
+- Fertiges Video: Im Kameratest wurde die Bildverschiebung zwischen allen Bildern gemessen – alte Kamera vier Sprünge (50, 110, 40, 80 Pixel), neue Kamera keiner.
 - Fertige Folgen: zehn Vergleichsbilder aus #41 und #42 gegen den Stand vor dem Umbau – pixelgleich.
 
 ## 11. Wie hat sich die Renderzeit verändert?
