@@ -260,6 +260,8 @@ Quellen/Lizenzen `references/frankfurt-world-2/sources.md`, Bericht `references/
   (Bäume/Wiesen) passend zum Veröffentlichungsdatum. Weihnachtsmarkt, Schnee, Regen nie automatisch (`weihnachtsmarkt` nur auf Wunsch).
 - **Zeitlich korrekt:** Folgen über frühere Jahre mit `jahr={2002}` (nur Gebäude, die damals standen). Neue Hochhäuser erst nach Fertigstellung ins Register, keine Zukunftsprojekte.
 - **Eigene 3D-Modelle** in der Welt über `zusatz` (MeshBuilder, richtig verdeckt und gespiegelt), Beschriftungen als 2D-Ebene über `worldPoint(cam, spitze('dom'))`.
+- **Renderzeit:** auf GitHub rund 1,0 s je Bild mit Frankfurt-Welt (alte Welt 0,2 s) – 20 s Welt ≈ 10 min länger; Überblendungen derselben Fahrt kosten nichts extra. Neue Materialien nur als
+  eigenes Shader-Programm (`mainFs`), nie als weiterer Zweig in einem Universal-Shader (SwiftShader rechnet immer alle Zweige).
 - **Qualitätskontrolle:** `tests/camera-engine.test.ts` (alle Presets Frame für Frame: Sprünge, Halte, Rückwärtsfahrt, Kollision mit Gebäuden, Übergaben),
   `tests/frankfurt-world.test.ts`; Bilder `npm run world:bilder`; Workflow „Frankfurt World 2.0 (Qualitätskontrolle)“ über `world-jobs/auftrag.json`
   (`probe` · `bilder` · `kamera` · `showcase` · `alles`). Nach jeder Änderung an `src/world` Vergleichsbilder ansehen – sie wirkt auf alle Folgen mit `welt: v2`.
