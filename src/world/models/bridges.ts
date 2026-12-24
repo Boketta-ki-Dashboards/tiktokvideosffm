@@ -149,7 +149,7 @@ const eisernerSteg: Bau = (b, p) => {
 		for (const q of [-halb, halb]) b.balken(A.P(s, q, deck(s) - 0.8), A.P(s, q, y + 0.9), 0.62, 0.62, st);
 		b.balken(A.P(s, -halb, y + 0.5), A.P(s, halb, y + 0.5), 0.5, 0.7, st);
 		b.balken(A.P(s, -halb, y - 1.3), A.P(s, halb, y - 1.3), 0.35, 0.4, st);
-		b.balken(A.P(s, -halb * 0.8, y - 0.4), A.P(s, halb * 0.8, y - 0.4), 0.16, 1.2, {farbe: '#D9DCD6', flut: 0.5});
+		b.balken(A.P(s, -halb * 0.8, y - 0.4), A.P(s, halb * 0.8, y - 0.4), 0.16, 1.2, {farbe: '#4F5E5B', ohneKante: true}); // Inschrifttafel bewusst dunkel und ohne Text
 		for (const q of [-1, 1]) b.balken(A.P(s, q * halb, y - 2.6), A.P(s, q * halb * 0.2, y - 1.4), 0.2, 0.26, st);
 		for (const q of [-halb, halb]) p.push({p: A.P(s, q, y + 1.5), farbe: WARM, groesse: 2.6, staerke: 0.8});
 		// Sandsteinpfeiler mit Eisbrecher, Sockel und Abdeckplatte

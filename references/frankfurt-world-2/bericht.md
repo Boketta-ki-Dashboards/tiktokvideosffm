@@ -55,8 +55,8 @@ Night (Standard), Blue Hour, Golden Hour, Day, Sunrise, Winter, Summer – stufe
 - Fertige Folgen: zehn Vergleichsbilder aus #41 und #42 gegen den Stand vor dem Umbau – pixelgleich.
 
 ## 11. Wie hat sich die Renderzeit verändert?
-Gemessen auf GitHub (Standard-Runner, 1080 × 1920): neue Welt rund **1,0 s je Bild**; Folge #42 mit der alten Welt lag im Schnitt bei 0,13 s. Die erste Fassung brauchte 3 s; getrennte Shader je Material haben das auf ein Drittel gesenkt.
-Eine Folge mit etwa 20 s Frankfurt-Welt rendert damit rund 8 bis 10 Minuten länger. Die Zeitgrenze des Produktions-Workflows wurde deshalb von 45 auf 90 Minuten erhöht. Es entstehen keine Kosten.
+Gemessen auf GitHub (Standard-Runner, 1080 × 1920): neue Welt je nach Runner **1,0 bis 1,6 s je Bild**; Folge #42 mit der alten Welt lag im Schnitt bei 0,13 s. Die erste Fassung brauchte 3 s; getrennte Shader je Material haben das
+etwa halbiert. Eine Folge mit etwa 20 s Frankfurt-Welt rendert damit rund 10 bis 16 Minuten länger. Die Zeitgrenze des Produktions-Workflows wurde deshalb von 45 auf 90 Minuten erhöht. Es entstehen keine Kosten.
 
 ## 12. Welche Einschränkungen bestehen?
 - Das Gelände ist eben; die Hänge in Bornheim und am Sachsenhäuser Berg fehlen.
