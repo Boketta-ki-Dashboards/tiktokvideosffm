@@ -39,6 +39,8 @@ const cliArgs = [
 if (args.concurrency) cliArgs.push(`--concurrency=${args.concurrency}`);
 if (args.props) cliArgs.push(`--props=${args.props}`);
 if (args.frames) cliArgs.push(`--frames=${args.frames}`);
+if (args.muted) cliArgs.push('--muted');
+if (args.gl) cliArgs.push(`--gl=${args.gl}`);
 const browser = findBrowserExecutable();
 if (browser) cliArgs.push(`--browser-executable=${browser}`);
 

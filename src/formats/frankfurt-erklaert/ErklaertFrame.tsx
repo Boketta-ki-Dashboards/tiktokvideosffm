@@ -12,6 +12,7 @@ import type {VoiceoverManifest} from '../../lib/script-timing';
 import {type SfxV1Id, thinCuts} from '../../lib/sfx-v1';
 import type {SceneSpec, Timeline} from '../../lib/timeline';
 import type {Cues} from '../../videos/frankfurt-2026-10-31/cues';
+import {EpisodeClock} from '../../world/camera/EpisodeClock';
 import {type BadgePlacement, FormatBadge} from './Branding';
 import {cuesForScene} from './cues';
 import {resolveSourceLine, type SourceCue, SourceLine} from './SourceLine';
@@ -124,7 +125,10 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 
 						items.push(
 							<TransitionSeries.Sequence key={scene.id} name={`Szene: ${scene.id}`} durationInFrames={scene.durationInFrames}>
-								<Scene cues={sceneCues[i]} durationInFrames={scene.durationInFrames} />
+								{/* Episodenzeit für durchgehende Kamerafahrten (Camera Engine 2.0); verändert bestehende Szenen nicht */}
+								<EpisodeClock from={scene.from}>
+									<Scene cues={sceneCues[i]} durationInFrames={scene.durationInFrames} />
+								</EpisodeClock>
 							</TransitionSeries.Sequence>,
 						);
 						return items;
