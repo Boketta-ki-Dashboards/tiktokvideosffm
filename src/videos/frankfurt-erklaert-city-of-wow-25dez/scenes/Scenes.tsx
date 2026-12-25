@@ -269,7 +269,7 @@ export const GradScene: React.FC<SceneProps> = ({cues}) => {
 				{phase === 3 ? <Pill text={STATIONEN.sub} color="#FFFFFF" size={34} /> : null}
 			</Mitte>
 			{([90, 180, 270] as const).map((g) => (
-				<Marke key={g} cam={cam} p={bogenPunkt(g, 8.9, 0.3)} on={ease(bogen * 270, g - 14, 12) * (bogen > 0.05 ? 1 : 0)}>
+				<Marke key={g} cam={cam} p={bogenPunkt(g, 8.9, 0.3)} dx={g === 270 ? 42 : 0} dy={g === 270 ? -48 : 0} on={ease(bogen * 270, g - 14, 12) * (bogen > 0.05 ? 1 : 0)}>
 					<div style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: g === 270 ? 58 : 40, color: g === 270 ? '#FF8A9C' : '#FFFFFF', textShadow: '0 3px 0 #0A1230, 0 6px 20px #000'}}>{g}°</div>
 				</Marke>
 			))}
