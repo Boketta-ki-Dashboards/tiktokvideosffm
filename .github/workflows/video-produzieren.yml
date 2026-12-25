@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertCityOfWow2026
           - FrankfurtErklaertHalloweenUpdate2026
           - FrankfurtErklaertGenZZukunftsforum2026
           - FrankfurtErklaertWaldstadion2026

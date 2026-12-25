@@ -1,0 +1,121 @@
+{
+  "videoId": "frankfurt-erklaert-city-of-wow-25dez",
+  "language": "de-DE",
+  "format": "frankfurt-erklaert-60",
+  "leadInMs": 120,
+  "tailMs": 1500,
+  "maxDurationMs": 75000,
+  "maxPauseMs": 400,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "#44 „800 Jahre Frankfurt in einem alten Bankarchiv – Frankfurt: City of WOW!“ (Veröffentlichung Fr 25.12.2026): exakt 60 s reine Informationszeit von a1 bis zur Kommentarfrage q1, danach Kommentarfrage + Abo-Aufruf als Outro. Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json) – Tempo nur einmal bei ElevenLabs. Feste Begrüßung sichtbar ohne Komma „Ewa Frankfurt!“ (config/brand-intro.json → anzeigeOhneKomma), gesprochen „Eywa, Frankfurt!“ = geprüfte Referenzaufnahme f50850868202c0738f23 (SHA-256 220af927…) aus dem Cache; Abo-Aufruf aus dem Cache von #43."
+  },
+  "sampleText": "Heute steckt darin die Ausstellung Frankfurt, City of Wow! In der Gutleutstraße dreihundertvierundzwanzig. Tickets gibt's über Fiewer.",
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "{Ewa|Eywa,} Frankfurt!",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "a1",
+      "text": "Wusstest du, dass du in einem alten Frankfurter Bankarchiv durch {800 Jahre|achthundert Jahre} Stadtgeschichte reisen kannst?",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "b1",
+      "text": "Im Gutleutviertel, in der Gutleutstraße {324,|dreihundertvierundzwanzig,} lagerte die Dresdner Bank früher ihre Akten.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "b2",
+      "text": "Heute steckt darin die Ausstellung {„Frankfurt: City of WOW!“|Frankfurt, City of Wow!}",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "c1",
+      "text": "Auf {1.200 Quadratmetern|zwölfhundert Quadratmetern} umgeben dich laut Veranstalter rund zehn Meter hohe Projektionen auf {270 Grad.|zweihundertsiebzig Grad.}",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "c2",
+      "text": "Dazu kommen interaktive Stationen, an denen ihr die Stadtgeschichte entdecken könnt.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "d1",
+      "text": "Die Reise führt zurück ins mittelalterliche Frankfurt, als Handel und Messen die Stadt prägten.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "d2",
+      "text": "Dann geht's weiter bis zur modernen Finanzmetropole.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "e1",
+      "text": "Auch der Flughafen gehört dazu.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "e2",
+      "text": "Genauso die Geschichte der Eintracht.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "e3",
+      "text": "Und sogar die Frankfurter Techno-Kultur.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "f1",
+      "text": "Für den gesamten Besuch solltest du ungefähr eine Stunde einplanen.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "f2",
+      "text": "Die große Hauptshow selbst dauert rund {20 Minuten.|zwanzig Minuten.}",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "f3",
+      "text": "Über {18.000 Menschen|achtzehntausend Menschen} waren laut Frankfurt Live bereits dort.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "g1",
+      "text": "Eigentlich sollte die Ausstellung zum Jahresende schließen.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "g2",
+      "text": "Jetzt wurde sie bis zum {12. Januar 2027|zwölften Januar zweitausendsiebenundzwanzig} verlängert.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "h1",
+      "text": "Tickets gibt's mit Zeitfenster über {Fever.|Fiewer.}",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "h2",
+      "text": "Und zieht euch warm an, das Gebäude ist nur teilweise beheizt.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "q1",
+      "text": "Welche Zeit in Frankfurt würdet ihr gerne selbst erleben? Schreibt's in die Kommentare!",
+      "pauseAfterMs": 95
+    },
+    {
+      "id": "cta",
+      "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+      "pauseAfterMs": 0
+    }
+  ]
+}
