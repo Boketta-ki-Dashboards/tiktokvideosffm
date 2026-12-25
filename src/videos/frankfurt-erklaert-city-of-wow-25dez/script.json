@@ -25,87 +25,87 @@
     {
       "id": "a1",
       "text": "Wusstest du, dass du in einem alten Frankfurter Bankarchiv durch {800 Jahre|achthundert Jahre} Stadtgeschichte reisen kannst?",
-      "pauseAfterMs": 45
+      "pauseAfterMs": 95
     },
     {
       "id": "b1",
       "text": "Im Gutleutviertel, in der Gutleutstraße {324,|dreihundertvierundzwanzig,} lagerte die Dresdner Bank früher ihre Akten.",
-      "pauseAfterMs": 102
+      "pauseAfterMs": 95
     },
     {
       "id": "b2",
       "text": "Heute steckt darin die Ausstellung {„Frankfurt: City of WOW!“|Frankfurt, City of Wow!}",
-      "pauseAfterMs": 143
+      "pauseAfterMs": 130
     },
     {
       "id": "c1",
       "text": "Auf {1.200 Quadratmetern|zwölfhundert Quadratmetern} umgeben dich laut Veranstalter rund zehn Meter hohe Projektionen auf {270 Grad.|zweihundertsiebzig Grad.}",
-      "pauseAfterMs": 144
+      "pauseAfterMs": 95
     },
     {
       "id": "c2",
       "text": "Dazu kommen interaktive Stationen, an denen ihr die Stadtgeschichte entdecken könnt.",
-      "pauseAfterMs": 302
+      "pauseAfterMs": 210
     },
     {
       "id": "d1",
       "text": "Die Reise führt zurück ins mittelalterliche Frankfurt, als Handel und Messen die Stadt prägten.",
-      "pauseAfterMs": 106
+      "pauseAfterMs": 95
     },
     {
       "id": "d2",
       "text": "Dann geht's weiter bis zur modernen Finanzmetropole.",
-      "pauseAfterMs": 142
+      "pauseAfterMs": 130
     },
     {
       "id": "e1",
       "text": "Auch der Flughafen gehört dazu.",
-      "pauseAfterMs": 337
+      "pauseAfterMs": 235
     },
     {
       "id": "e2",
       "text": "Genauso die Geschichte der Eintracht.",
-      "pauseAfterMs": 312
+      "pauseAfterMs": 220
     },
     {
       "id": "e3",
       "text": "Und sogar die Frankfurter Techno-Kultur.",
-      "pauseAfterMs": 289
+      "pauseAfterMs": 210
     },
     {
       "id": "f1",
       "text": "Für den gesamten Besuch solltest du ungefähr eine Stunde einplanen.",
-      "pauseAfterMs": 37
+      "pauseAfterMs": 95
     },
     {
       "id": "f2",
       "text": "Die große Hauptshow selbst dauert rund {20 Minuten.|zwanzig Minuten.}",
-      "pauseAfterMs": 64
+      "pauseAfterMs": 95
     },
     {
       "id": "f3",
       "text": "Über {18.000 Menschen|achtzehntausend Menschen} waren laut Frankfurt Live bereits dort.",
-      "pauseAfterMs": 350
+      "pauseAfterMs": 200
     },
     {
       "id": "g1",
       "text": "Eigentlich sollte die Ausstellung zum Jahresende schließen.",
-      "pauseAfterMs": 96
+      "pauseAfterMs": 95
     },
     {
       "id": "g2",
       "text": "Jetzt wurde sie bis zum {12. Januar 2027|zwölften Januar zweitausendsiebenundzwanzig} verlängert.",
-      "pauseAfterMs": 316
+      "pauseAfterMs": 205
     },
     {
       "id": "h1",
       "text": "Tickets mit Zeitfenster bekommt ihr beim Anbieter {Fever.|Fiewer.}",
-      "pauseAfterMs": 48
+      "pauseAfterMs": 95
     },
     {
       "id": "h2",
       "text": "Und zieht euch warm an, das Gebäude ist nur teilweise beheizt.",
-      "pauseAfterMs": 160
+      "pauseAfterMs": 124
     },
     {
       "id": "q1",

@@ -53,7 +53,7 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertHalloweenUpdate2026",
+   "comp": "FrankfurtErklaertCityOfWow2026",
    "frames": [
     0,
     600,
@@ -62,10 +62,10 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertHalloweenUpdate2026-Cover"
+   "comp": "FrankfurtErklaertCityOfWow2026-Cover"
   },
   {
-   "comp": "FrankfurtErklaertHalloweenUpdate2026-OverlayCheck",
+   "comp": "FrankfurtErklaertCityOfWow2026-OverlayCheck",
    "frames": [
     0
    ]
@@ -2123,6 +2123,61 @@
    "comp": "FrankfurtErklaertHalloweenUpdate2026-Infografik",
    "frames": [
     0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCityOfWow2026",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2000
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCityOfWow2026-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertCityOfWow2026-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCityOfWow2026-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCityOfWow2026-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertCityOfWow2026-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
    ]
   },
   {

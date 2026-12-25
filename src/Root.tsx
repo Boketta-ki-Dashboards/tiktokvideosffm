@@ -570,6 +570,21 @@ import {
 	SZENENBILDER as WALD_SZENENBILDER,
 } from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026OverlayCheck';
 import {
+	calculateErklaertWowMetadata,
+	erklaertWowDefaultProps,
+	erklaertWowSchema,
+	FrankfurtErklaertCityOfWow2026,
+} from './videos/frankfurt-erklaert-city-of-wow-25dez/FrankfurtErklaertCityOfWow2026';
+import {FrankfurtErklaertCityOfWow2026Cover} from './videos/frankfurt-erklaert-city-of-wow-25dez/FrankfurtErklaertCityOfWow2026Cover';
+import {FrankfurtErklaertCityOfWow2026CoverVorschau} from './videos/frankfurt-erklaert-city-of-wow-25dez/FrankfurtErklaertCityOfWow2026CoverVorschau';
+import {
+	FrankfurtErklaertCityOfWow2026OverlayCheck,
+	FrankfurtErklaertCityOfWow2026SourceCheck,
+	FrankfurtErklaertCityOfWow2026Szenenbilder,
+	WOW_SOURCE_CHECK_SIZE,
+	SZENENBILDER as WOW_SZENENBILDER,
+} from './videos/frankfurt-erklaert-city-of-wow-25dez/FrankfurtErklaertCityOfWow2026OverlayCheck';
+import {
 	calculateErklaertHalloweenMetadata,
 	erklaertHalloweenDefaultProps,
 	erklaertHalloweenSchema,
@@ -606,6 +621,22 @@ export const RemotionRoot: React.FC = () => {
 		<>
 			<Folder name="Videos">
 				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertCityOfWow2026"
+					component={FrankfurtErklaertCityOfWow2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertWowSchema}
+					defaultProps={erklaertWowDefaultProps}
+					calculateMetadata={calculateErklaertWowMetadata}
+				/>
+				<Still id="FrankfurtErklaertCityOfWow2026-Cover" component={FrankfurtErklaertCityOfWow2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertCityOfWow2026-CoverVorschau" component={FrankfurtErklaertCityOfWow2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertCityOfWow2026-OverlayCheck" component={FrankfurtErklaertCityOfWow2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertCityOfWow2026-QuellenCheck" component={FrankfurtErklaertCityOfWow2026SourceCheck} width={WOW_SOURCE_CHECK_SIZE.width} height={WOW_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertCityOfWow2026-Szenenbilder" component={FrankfurtErklaertCityOfWow2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={WOW_SZENENBILDER.length} />
 				<Composition
 					id="FrankfurtErklaertHalloweenUpdate2026"
 					component={FrankfurtErklaertHalloweenUpdate2026}
