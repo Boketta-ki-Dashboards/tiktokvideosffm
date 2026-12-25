@@ -39,7 +39,16 @@
 
 ## Finaler Render
 
-- Lauf #213 (`stimme: vorhanden`, 0 Credits) – Messwerte folgen nach Abschluss und Prüfung
+- **Lauf #213** (https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/51838810073, `stimme: vorhanden`, 0 Credits): **68,65 s = 2.059 Frames, 66,53 MB,
+  −14,8 LUFS / −1,6 dBTP**; ein einziger Render, 35 min 20 s reine Renderzeit, 41 min 51 s gesamt
+- Fertiges MP4 geprüft: H.264 High, 1080 × 1920, 30 fps, yuv420p, BT.709, AAC 48 kHz (189 kbit/s); keine schwarzen oder eingefrorenen Stellen; Untertitel ↔ Stimme
+  (`check-sync`) in Ordnung; Kontaktbogen (1 Bild je Sekunde) angesehen
+- Audio-QA des Laufs: 11 Akzente (11,2 je 70 s), kleinster Abstand Stimme ↔ Effekt 17,3 dB, Clipping 0
+- Bewegungsmessung über alle 2.059 Bilder: keine identischen Nachbarbilder; sieben Spitzen geprüft – ausschließlich Titel- und Untertitelwechsel, Hintergrund läuft durch;
+  Schwenk an der Fassade (Frames 910–940) ohne Helligkeitssprung
+- Whisper-Gegenprobe der Sprecherspur in drei Abschnitten: Text inhaltlich korrekt („Fever“ als „Fewer“ notiert)
+- Letzte Quellenkontrolle vor der Übergabe: 25.12.2026, 21:31 Uhr MEZ – Banner „bis zum 12.01.2027“, Frankfurt Live (18.000, 12. Januar 2027) und Preis 21,00 €
+  bei ErlebnisRaum Frankfurt unverändert
 
 ## Einschränkungen
 

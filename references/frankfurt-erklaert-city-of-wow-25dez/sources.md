@@ -2,6 +2,7 @@
 
 **Recherchestand im Video: 25.12.2026, 20:05 Uhr MEZ** (Abrufe 20:01–20:06 Uhr). Nachrichtenanlass ist die **Verlängerung**, keine Neueröffnung (Ausstellung läuft
 seit 07.03.2026).
+Letzte Kontrolle vor der Übergabe: 25.12.2026, 21:31 Uhr MEZ – Quellen 1, 2 und 4 unverändert (HTTP 200).
 
 | Nr. | Quelle | URL | Abruf | Verwendet für |
 |---|---|---|---|---|
