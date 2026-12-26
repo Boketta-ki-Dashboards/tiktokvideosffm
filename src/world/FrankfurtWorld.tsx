@@ -57,6 +57,8 @@ export type FrankfurtWorldProps = {
 	ausblenden?: readonly LandmarkId[];
 	zusatz?: readonly ZusatzModell[];
 	lichter?: readonly LichtPunkt[];
+	/** Bäume zeichnen (Standard: ja). `false` nur, wenn kahle Kronen dicht vor der Kamera das Motiv verdecken. */
+	baeume?: boolean;
 	/** 0–1 Schiffe bzw. Verkehrslichter. */
 	boote?: number;
 	verkehr?: number;
@@ -81,7 +83,7 @@ const nurTon = () => typeof process !== 'undefined' && process.env?.REMOTION_NUR
 
 export const FrankfurtWorld: React.FC<FrankfurtWorldProps> = (props) => (nurTon() ? null : <WeltBild {...props} />);
 
-const WeltBild: React.FC<FrankfurtWorldProps> = ({camera, t = 0, licht = 'night', jahreszeit, jahr, ausblenden, zusatz = KEIN, lichter, boote = 1, verkehr = 0.7, weihnachtsmarkt: markt = false, reflexe = 1, bloom = 1, qualitaet = 'final', width = 1080, height = 1920, style}) => {
+const WeltBild: React.FC<FrankfurtWorldProps> = ({camera, t = 0, licht = 'night', jahreszeit, jahr, ausblenden, zusatz = KEIN, lichter, baeume = true, boote = 1, verkehr = 0.7, weihnachtsmarkt: markt = false, reflexe = 1, bloom = 1, qualitaet = 'final', width = 1080, height = 1920, style}) => {
 	const ref = useRef<HTMLCanvasElement>(null);
 	const [renderer, setRenderer] = useState<WeltRenderer | null>(fertig);
 	const [handle] = useState(() => (fertig ? null : delayRender('Frankfurt World 2.0 wird aufgebaut', {timeoutInMilliseconds: 90000})));
@@ -125,7 +127,7 @@ const WeltBild: React.FC<FrankfurtWorldProps> = ({camera, t = 0, licht = 'night'
 			zusatz: [...modelle.map((m, i) => ({...m, matrix: zusatz[i].matrix})), ...(markt3d ? [{id: 'weihnachtsmarkt', mesh: markt3d.mesh, spiegelt: false}] : [])],
 			dynamisch: lebendig.dynamisch,
 			lichter: [...lebendig.lichter, ...(markt3d?.punkte ?? []), ...(lichter ?? [])],
-			baeume: 1,
+			baeume: baeume ? 1 : 0,
 			reflexe: q.spiegelung ? reflexe : 0,
 			bloom,
 			msaa: q.msaa,
@@ -137,7 +139,7 @@ const WeltBild: React.FC<FrankfurtWorldProps> = ({camera, t = 0, licht = 'night'
 		const g = c.getContext('2d');
 		if (!g) throw new Error('Frankfurt World 2.0: 2D-Kontext fehlt');
 		g.drawImage(renderer.canvas, 0, 0);
-	}, [renderer, camera, t, licht, jahreszeit, jahr, ausblenden, zusatz, modelle, markt3d, lichter, boote, verkehr, reflexe, bloom, qualitaet, width, height]);
+	}, [renderer, camera, t, licht, jahreszeit, jahr, ausblenden, zusatz, modelle, markt3d, lichter, baeume, boote, verkehr, reflexe, bloom, qualitaet, width, height]);
 	useLayoutEffect(() => {
 		if (!renderer) return;
 		try {

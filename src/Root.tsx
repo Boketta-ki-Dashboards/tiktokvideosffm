@@ -570,6 +570,21 @@ import {
 	SZENENBILDER as WALD_SZENENBILDER,
 } from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026OverlayCheck';
 import {
+	calculateErklaertFondsMetadata,
+	erklaertFondsDefaultProps,
+	erklaertFondsSchema,
+	FrankfurtErklaertInnenstadtfonds2026,
+} from './videos/frankfurt-erklaert-innenstadtfonds-26dez/FrankfurtErklaertInnenstadtfonds2026';
+import {FrankfurtErklaertInnenstadtfonds2026Cover} from './videos/frankfurt-erklaert-innenstadtfonds-26dez/FrankfurtErklaertInnenstadtfonds2026Cover';
+import {FrankfurtErklaertInnenstadtfonds2026CoverVorschau} from './videos/frankfurt-erklaert-innenstadtfonds-26dez/FrankfurtErklaertInnenstadtfonds2026CoverVorschau';
+import {
+	FrankfurtErklaertInnenstadtfonds2026OverlayCheck,
+	FrankfurtErklaertInnenstadtfonds2026SourceCheck,
+	FrankfurtErklaertInnenstadtfonds2026Szenenbilder,
+	FONDS_SOURCE_CHECK_SIZE,
+	SZENENBILDER as FONDS_SZENENBILDER,
+} from './videos/frankfurt-erklaert-innenstadtfonds-26dez/FrankfurtErklaertInnenstadtfonds2026OverlayCheck';
+import {
 	calculateErklaertWowMetadata,
 	erklaertWowDefaultProps,
 	erklaertWowSchema,
@@ -621,6 +636,22 @@ export const RemotionRoot: React.FC = () => {
 		<>
 			<Folder name="Videos">
 				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertInnenstadtfonds2026"
+					component={FrankfurtErklaertInnenstadtfonds2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertFondsSchema}
+					defaultProps={erklaertFondsDefaultProps}
+					calculateMetadata={calculateErklaertFondsMetadata}
+				/>
+				<Still id="FrankfurtErklaertInnenstadtfonds2026-Cover" component={FrankfurtErklaertInnenstadtfonds2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertInnenstadtfonds2026-CoverVorschau" component={FrankfurtErklaertInnenstadtfonds2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertInnenstadtfonds2026-OverlayCheck" component={FrankfurtErklaertInnenstadtfonds2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertInnenstadtfonds2026-QuellenCheck" component={FrankfurtErklaertInnenstadtfonds2026SourceCheck} width={FONDS_SOURCE_CHECK_SIZE.width} height={FONDS_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertInnenstadtfonds2026-Szenenbilder" component={FrankfurtErklaertInnenstadtfonds2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={FONDS_SZENENBILDER.length} />
 				<Composition
 					id="FrankfurtErklaertCityOfWow2026"
 					component={FrankfurtErklaertCityOfWow2026}
