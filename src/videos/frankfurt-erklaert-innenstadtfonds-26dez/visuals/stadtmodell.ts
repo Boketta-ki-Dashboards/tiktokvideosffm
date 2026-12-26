@@ -27,17 +27,23 @@ export const ORT = {hauptwache: [-245, 560], anlage: [60, 1138], bruecke: [396, 
 
 const ZIEL: Record<number, number> = {[MAT.matt]: RM.matt, [MAT.fassade]: RM.matt, [MAT.dach]: RM.matt, [MAT.licht]: RM.licht, [MAT.strasse]: RM.asphalt, [MAT.gruen]: RM.matt, [MAT.promenade]: RM.matt, [MAT.mauer]: RM.matt, [MAT.metall]: RM.matt, [MAT.glas]: RM.metall, [MAT.boden]: RM.matt, [MAT.wasser]: RM.wasser};
 
+/**
+ * Höhenstaffelung der Bodenschichten im Modell. In der Stadtdatei liegen Land, Wiese, Straße, Platz und Weg auf EXAKT derselben Höhe; der Welt-Renderer trennt
+ * sie per Polygon-Offset je `ebene`, der Raum-Renderer nicht. Ohne diese Staffelung flackerten die Uferwiesen am Main (Z-Fighting, Video vom 26.12.2026).
+ */
+export const STAFFEL = 0.016;
+
 /** Baut aus der Stadtdatei das Modell (nur der Ausschnitt um die Innenstadt). */
 export const baueStadtmodell = (buf: ArrayBuffer): MeshData[] => {
 	const w = baueWelt(buf);
-	const stadt: {m: MeshData; art: 'haus' | 'wahr' | 'boden' | 'wasser'}[] = [
+	const stadt: {m: MeshData; art: 'haus' | 'wahr' | 'boden' | 'wasser'; ebene?: number}[] = [
 		...w.kacheln.map((k) => ({m: k.mesh, art: 'haus' as const})),
 		...[...w.wahrzeichen.values()].map((m) => ({m, art: 'wahr' as const})),
-		...w.schichten.map((s) => ({m: s.mesh, art: s.wasser ? ('wasser' as const) : ('boden' as const)})),
+		...w.schichten.map((s) => ({m: s.mesh, art: s.wasser ? ('wasser' as const) : ('boden' as const), ebene: s.ebene})),
 	];
 	const innen = (x: number, z: number, r = 0) => x > -1300 - r && x < 1400 + r && z > -430 - r && z < 1500 + r;
 	const aus: MeshData[] = [];
-	for (const {m, art} of stadt) {
+	for (const {m, art, ebene = 0} of stadt) {
 		if (art === 'wasser') continue;
 		const f = new Float32Array(m.vert.buffer, m.vert.byteOffset, (m.n * STRIDE) >> 2);
 		const neu = new Int32Array(m.n).fill(-1);
@@ -66,7 +72,7 @@ export const baueStadtmodell = (buf: ArrayBuffer): MeshData[] => {
 			const z = f[q * 8 + 2];
 			const y = f[q * 8 + 1];
 			g[o] = (x - O[0]) * MASS;
-			g[o + 1] = (y - 5.6) * MASS;
+			g[o + 1] = (y - 5.6) * MASS + ebene * STAFFEL;
 			g[o + 2] = (z - O[1]) * MASS;
 			const k = i * STRIDE;
 			const alt = vert[k + 19];

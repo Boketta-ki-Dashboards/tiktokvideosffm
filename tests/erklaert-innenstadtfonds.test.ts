@@ -24,7 +24,8 @@ import {FONDS_KEYWORDS, FONDS_SCENES} from '../src/videos/frankfurt-erklaert-inn
 import {checkCamera} from '../src/world/camera/engine.ts';
 import {dekodiere} from '../src/world/stadt.ts';
 import {ENTWUERFE, MODULE} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/visuals/module.ts';
-import {imGebiet, ORT} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/visuals/stadtmodell.ts';
+import {baueWelt} from '../src/world/welt.ts';
+import {imGebiet, ORT, STAFFEL} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/visuals/stadtmodell.ts';
 import {landmarke} from '../src/world/landmarks.ts';
 
 const dir = '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/';
@@ -127,6 +128,16 @@ test('Brückenschnitt: richtige Brücke, Nordufer, gleiche Kamera innen und auß
 	assert.match(HINWEIS.schnitt, /SCHEMATISCHE SCHNITTANSICHT/);
 	for (const s of ['EinstiegScene', 'BrueckeScene']) assert.match(szene(s), /<Hinweis text=\{HINWEIS\.schnitt\}/, s);
 	assert.match(HINWEIS.kino, /KEIN ORIGINALFILM/);
+});
+
+test('Stadtmodell ohne Z-Fighting: deckungsgleiche Bodenschichten der Stadtdatei liegen im Modell auf getrennten Höhen', () => {
+	const raw = gunzipSync(readFileSync(new URL('../public/world/frankfurt-stadt.bin', import.meta.url)));
+	const buf = raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength) as ArrayBuffer;
+	const boden = baueWelt(buf).schichten.filter((s) => !s.wasser);
+	const hoehen = (ebene: number) => new Set(boden.filter((s) => s.ebene === ebene).flatMap((s) => [...new Float32Array(s.mesh.vert.buffer, s.mesh.vert.byteOffset, 8)].slice(1, 2).map((y) => Math.round(y * 10) / 10)));
+	assert.ok([...hoehen(1)].some((y) => hoehen(0).has(y)), 'Stadtdatei: Wiese und Land gleich hoch – deshalb ist die Staffelung nötig');
+	assert.ok(STAFFEL >= 0.015, 'mindestens 0,015 Einheiten je Ebene');
+	assert.match(visualsSrc, /\* MASS \+ ebene \* STAFFEL/);
 });
 
 test('Stadtmodell: Projektorte passen zum Register und liegen im Fördergebiet', () => {

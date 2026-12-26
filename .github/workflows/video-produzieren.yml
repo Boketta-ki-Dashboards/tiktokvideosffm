@@ -291,6 +291,11 @@ jobs:
         if: steps.job.outputs.aktion == 'video'
         run: node scripts/voice/check-intro.mjs --comp "${{ steps.job.outputs.video }}"
 
+      # Z-Fighting (flackernde Flächen, z. B. Wiese/Wasser am Main) vor dem langen Render erkennen; nur Folgen mit "welt": "v2".
+      - name: Flimmer-Prüfung (3D-Flächen auf gleicher Höhe)
+        if: steps.job.outputs.aktion == 'video'
+        run: node scripts/world/flimmer-check.mjs --comp "${{ steps.job.outputs.video }}"
+
       - name: Video rendern (H.264, 1080×1920, 30 fps)
         if: steps.job.outputs.aktion == 'video'
         run: |

@@ -54,6 +54,13 @@
 - Auf Wunsch des Kanalbetreibers im klassischen Stil der Folgen bis #43: ohne Rahmen, größere Schrift, dunkleres Motiv mit mehr Skyline (`TitelKlassisch`, `FONDS_THUMB_LAYOUT`)
 - Lokal erzeugt (1080 × 1920) und im Profilraster-Prüfbogen angesehen; das MP4 aus Lauf #216 ist unverändert, sein Einstieg zeigt weiterhin den Titel mit Rahmen
 
+## Nachträglich gefundener Bildfehler (Hinweis des Kanalbetreibers, 26.12.2026)
+
+- Im MP4 aus Lauf #216 flackern die grünen Uferflächen am Main in allen Szenen mit dem Innenstadtmodell (Frames 86–213, 349–873, 1602–1835): Z-Fighting zwischen
+  deckungsgleichen Bodenschichten. Die Prüfung am MP4 (Schwarzbild, Standbild, Bilddifferenz) hat das nicht erkannt.
+- Ursache behoben (`STAFFEL` in `visuals/stadtmodell.ts`), Messung mit der neuen Flimmer-Prüfung: vorher 0,19–0,59 % der Bildfläche, nachher 0,000 %. #43 und #44 stichprobenartig
+  geprüft: unauffällig (höchstens 0,027 %). Das bereits ausgelieferte MP4 wurde auf Wunsch nicht neu gerendert.
+
 ## Einschränkungen
 
 - frankfurt.de HTTP 403 (Bot-Schutz), nicht umgangen: Die Zwischenbilanz vom 22.12.2026 (sechs umgesetzte Projekte, Ausblick, Fortführung) stammt aus der Übergabe des

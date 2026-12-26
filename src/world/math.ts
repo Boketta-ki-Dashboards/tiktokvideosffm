@@ -87,6 +87,12 @@ export const unwrapAngle = (a: number, ref: number) => {
 	return ref + d;
 };
 
+/**
+ * Flimmer-Probe (`npm run world:flimmer`): verschiebt nur die nahe Ebene minimal. Der Bildausschnitt bleibt exakt gleich, saubere Flächen liefern
+ * identische Pixel – liegen zwei Flächen (fast) auf gleicher Höhe, gewinnt mal die eine, mal die andere und das Bild ändert sich (Z-Fighting).
+ */
+const tiefenProbe = () => (typeof process !== 'undefined' && process.env?.REMOTION_FLIMMER_PROBE === '1' ? 1.07 : 1);
+
 /** Spaltenweise 4×4-Matrix Welt → Clip-Raum (WebGL) für ein Bild der Größe w × h; exakt dieselbe Projektion wie `projectPoint`. */
 export const viewProjection = (cam: WorldCam, w: number, h: number, near: number, far: number): Float32Array => {
 	const c = normalizeCam(cam);
@@ -110,8 +116,9 @@ export const viewProjection = (cam: WorldCam, w: number, h: number, near: number
 	const ay = (2 * c.f) / h;
 	const ox = (2 * c.cx) / w - 1;
 	const oy = 1 - (2 * c.cy) / h;
-	const zz = (far + near) / (far - near);
-	const zw = (-2 * far * near) / (far - near);
+	const nah = near * tiefenProbe();
+	const zz = (far + nah) / (far - nah);
+	const zw = (-2 * far * nah) / (far - nah);
 	const m = new Float32Array(16);
 	for (let k = 0; k < 4; k++) {
 		const rx = r[k] * cr + u[k] * sr;

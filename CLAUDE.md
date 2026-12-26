@@ -262,6 +262,13 @@ Quellen/Lizenzen `references/frankfurt-world-2/sources.md`, Bericht `references/
   (Bäume/Wiesen) passend zum Veröffentlichungsdatum. Weihnachtsmarkt, Schnee, Regen nie automatisch (`weihnachtsmarkt` nur auf Wunsch).
 - **Zeitlich korrekt:** Folgen über frühere Jahre mit `jahr={2002}` (nur Gebäude, die damals standen). Neue Hochhäuser erst nach Fertigstellung ins Register, keine Zukunftsprojekte.
 - **Eigene 3D-Modelle** in der Welt über `zusatz` (MeshBuilder, richtig verdeckt und gespiegelt), Beschriftungen als 2D-Ebene über `worldPoint(cam, spitze('dom'))`.
+- **Kein Flimmern (dauerhaft, Kanalbetreiber 26.12.2026):** Im Video #45 flackerten die Uferwiesen am Main von Bild zu Bild. Ursache = **Z-Fighting**: Land, Wiese, Straße, Platz
+  und Weg liegen in der Stadtdatei auf EXAKT derselben Höhe; der Welt-Renderer trennt sie per Polygon-Offset je `ebene`, das daraus abgeleitete Innenstadtmodell hatte `ebene`
+  beim Umfärben verworfen. Regeln: (1) nie zwei Flächen auf (fast) gleicher Höhe – in eigenen Modellen/Räumen mindestens 0,015 Einheiten Abstand je Schicht (`STAFFEL` in
+  `stadtmodell.ts`), auch bei Bändern, Teppichen, Plakaten, Schildern; (2) wer `baueWelt(...).schichten` weiterverwendet, übernimmt `ebene`; (3) **vor jedem finalen Render
+  `npm run world:flimmer -- --comp <Name>`** (rechnet jedes Prüfbild zweimal mit minimal anderer Tiefenrechnung; Grenze 0,05 % der Fläche, markierte Bilder in
+  `output/flimmer/`), im Workflow automatisch VOR dem Render und mit Abbruch; (4) in der Bildkontrolle zusätzlich 3 aufeinanderfolgende Bilder je 3D-Schauplatz ansehen –
+  Einzelbilder und Bilddifferenzen allein zeigen das Flackern nicht. Nie mit Unschärfe oder Abdunkeln kaschieren.
 - **Renderzeit:** auf GitHub 1,0–1,6 s je Bild mit Frankfurt-Welt (Folgen mit der alten Welt: 0,13 s) – 20 s Welt ≈ 10–16 min länger; Überblendungen derselben Fahrt kosten nichts extra. Neue Materialien nur als
   eigenes Shader-Programm (`mainFs`), nie als weiterer Zweig in einem Universal-Shader (SwiftShader rechnet immer alle Zweige).
 - **Qualitätskontrolle:** `tests/camera-engine.test.ts` (alle Presets Frame für Frame: Sprünge, Halte, Rückwärtsfahrt, Kollision mit Gebäuden, Übergaben),
@@ -517,7 +524,7 @@ output/         Renderings (nicht versioniert)
 4. Komposition in `src/Root.tsx` registrieren (mit `calculateMetadata`).
 5. Neues Video in `config/videos.json` (mit `"welt": "v2"`, wenn die Frankfurt-Welt vorkommt) und als Option im Workflow `video-produzieren.yml` eintragen.
 6. `npm run check`, `npm run still -- --comp <Id> --every 30`, Bilder ansehen (auch Frame 0 = TikTok-Vorschau).
-5b. Sounddesign mit Audio Engine V1 im Storyboard planen (8–16 Akzente, `audio.sensitive` bei sensiblen Themen), vor dem Render `npm run sfx:verify` + `npm run audio:qa -- --comp <Id>`.
+5b. Sounddesign mit Audio Engine V1 im Storyboard planen (8–16 Akzente, `audio.sensitive` bei sensiblen Themen), vor dem Render `npm run sfx:verify` + `npm run audio:qa -- --comp <Id>` + `npm run world:flimmer -- --comp <Id>` (3D-Folgen).
 5c. Erster Satz = feste Begrüßung `Ewa, Frankfurt!` (Brand Intro Lock, `config/brand-intro.json`), Aufnahme `f50850868202c0738f23` in den Cache der Folge kopieren, `node scripts/voice/check-intro.mjs --comp <Id>`.
 5a. Stimme immer mit Adam: Auftrag `{"video": "<Komposition>", "aktion": "hoerprobe"}` → anhören → `"aktion": "video"`.
 7. `npm run render -- <Id>` → Prüfbericht muss grün sein → GitHub-Workflow „Video produzieren (ElevenLabs Adam)“ (Artefakt `FrankfurtRed3_Folge<N>_…`).
@@ -537,6 +544,7 @@ node scripts/maps/build-osm-map.mjs --bbox 8.6700,50.1085,8.6915,50.1185 --out s
 npm run voice:import -- --video frankfurt-2026-10-31 --file voice-input/sprecher.mp3
 npm run sfx:verify                            # Soundbibliothek V1 prüfen (Lizenzen, Pfade, Pegel, Altbestand)
 npm run world:bilder                          # Frankfurt World 2.0: Vergleichs-/Übersichtsbilder nach output/world
+npm run world:flimmer -- --comp <Name>        # Flimmer-Prüfung (Z-Fighting) vor dem finalen Render, Bericht in output/flimmer
 npm run audio:qa -- --comp AudioDemo-V1       # Stimme ↔ Effekte, Akzente, Lautheit (nur Ton)
 npm run sfx:setup && npm run sfx:earshot      # nur zum Erzeugen neuer Sounds (Earshot, fester Commit)
 npm run sfx:openverse -- --search             # CC0-Kandidaten (Import nur nach Freigabe: --import)

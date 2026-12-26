@@ -22,6 +22,7 @@ Kopiervorlage mit Sicherheitszonen: `src/showcase/world/WeltVorlage.tsx` (Kompos
 **Pflicht:** in `config/videos.json` bei der Folge `"welt": "v2"` eintragen (schaltet WebGL im Render ein, Test prüft es).
 
 ## Regeln
+0. **Vor dem finalen Render `npm run world:flimmer -- --comp <Name>`** – keine zwei Flächen auf gleicher Höhe (Z-Fighting), `ebene` der Bodenschichten übernehmen (CLAUDE.md „Kein Flimmern“).
 1. Skyline = Rahmen (Einstieg/Abschluss). Mittelteil: eigene Schauplätze, Themenwelten, Infografiken – nicht jede Szene vor derselben Skyline.
 2. Zusammenhängende Fahrt = EIN `CameraPath` in Episodenzeit (Modulebene), alle beteiligten Szenen lesen ihn über `WeltSzene` (`zeit="episode"`). Nie je Szene neu anfahren.
 3. Szene beginnt/endet am Schnitt in Bewegung: `anfahren: 0` / `ausrollen: 0`. Bewusster Stopp: `halt: true`. Harter Schnitt im Pfad: `schnitt: true`.
