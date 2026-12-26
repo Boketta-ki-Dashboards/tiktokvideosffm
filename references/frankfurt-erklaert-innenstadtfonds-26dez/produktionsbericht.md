@@ -41,7 +41,13 @@
 
 ## Finaler Render
 
-- Lauf #216 (`stimme: vorhanden`, 0 Credits) – Messwerte folgen nach Abschluss und Prüfung
+- Lauf #216 (`stimme: vorhanden`, 0 Credits), einziger Render: https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/51952528622
+- Renderdauer 39 min 41 s, gesamter Lauf 46 min 29 s
+- 2.046 Frames = 68,20 s, 1080 × 1920, 30 fps, H.264 High, yuv420p, BT.709, 73,22 MB; AAC-LC 48 kHz, 189 kbit/s
+- Gemessen am MP4: **−15,1 LUFS** (ebur128; Audio-QA im Workflow −15,0), True Peak **−1,7 dBTP**, 13 Akzente (13,3 je 70 s), kleinster Abstand zur Stimme 16,1 dB
+- Prüfung am MP4: kein Schwarzbild, kein Standbild, keine identischen Nachbarbilder; zwei Differenzspitzen (Frame 459, 2012) angesehen = Textwechsel, Kamera ruhig;
+  Untertitel und Ton synchron (`check-sync`); Whisper-Gegenprobe des fertigen Tons ohne inhaltliche Abweichung
+- Szenenübersicht (18 Motive) aus dem fertigen MP4 erzeugt
 
 ## Einschränkungen
 

@@ -2,6 +2,8 @@
 
 **Recherchestand im Video: 26.12.2026, 13:45 Uhr MEZ** (Abrufe 13:29–13:45 Uhr).
 
+Nachkontrolle nach dem Render: **15:00 Uhr MEZ** – Frankfurt Live und Projektseite des Kinderkinos unverändert, frankfurt.de weiterhin HTTP 403, Vorsprung Frankfurt zu diesem Zeitpunkt nicht erreichbar (Weiterleitung ohne Antwort; Inhalt um 13:35 Uhr gelesen).
+
 ## Zugriff auf frankfurt.de
 
 Alle 14 im Auftrag genannten Seiten von frankfurt.de antworten automatischen Abrufen mit **HTTP 403** (Bot-Schutz) und wurden nicht umgangen. Verwendet wurden:
