@@ -196,8 +196,9 @@ test('Kameraprüfung: alle Fahrten ohne Befund, kein Flug durch Gebäude; in die
 	for (const k of ['hook', 'ruf', 'main'] as const) {
 		for (let f = P[k].from; f <= P[k].to; f += 3) {
 			const c = P[k].at(f);
+			if (k === 'main' && c.x > 405.3) assert.ok(c.y >= 5.7, `Frame ${f}: ${c.y.toFixed(2)} m – unter der Stadtebene (5,6 m) sähe die Kamera die Straße von unten`);
 			if (k === 'main' && c.x < 407) {
-				assert.ok(c.x > 393.5 && Math.abs(c.z - 147.5) < 1.2 && c.y > 2 && c.y < 6, `Frame ${f}: im Kinoraum`);
+				assert.ok(c.x > 393.5 && Math.abs(c.z - 147.5) < 1.2 && c.y > 2 && c.y < 6.1, `Frame ${f}: im Kinoraum`);
 				continue;
 			}
 			assert.equal(dach(c.x, c.z), 0, `${k} Frame ${f}: über einem Gebäude`);

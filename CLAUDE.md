@@ -269,6 +269,8 @@ Quellen/Lizenzen `references/frankfurt-world-2/sources.md`, Bericht `references/
   `npm run world:flimmer -- --comp <Name>`** (rechnet jedes Prüfbild zweimal mit minimal anderer Tiefenrechnung; Grenze 0,05 % der Fläche, markierte Bilder in
   `output/flimmer/`), im Workflow automatisch VOR dem Render und mit Abbruch; (4) in der Bildkontrolle zusätzlich 3 aufeinanderfolgende Bilder je 3D-Schauplatz ansehen –
   Einzelbilder und Bilddifferenzen allein zeigen das Flackern nicht. Nie mit Unschärfe oder Abdunkeln kaschieren.
+  (5) **Kamera nie unter die Bodenhöhe** (Stadtebene 5,6 m, Kai 2 m) und nie mit Flächen näher als die nahe Ebene (Welt 0,35 m, Räume 0,12): In #45 tauchte der Einflug ins
+  Brückenkino für 5 Bilder unter die Straße, eine harte Kante wischte durchs Bild – die Flimmer-Prüfung meldet auch das.
 - **Renderzeit:** auf GitHub 1,0–1,6 s je Bild mit Frankfurt-Welt (Folgen mit der alten Welt: 0,13 s) – 20 s Welt ≈ 10–16 min länger; Überblendungen derselben Fahrt kosten nichts extra. Neue Materialien nur als
   eigenes Shader-Programm (`mainFs`), nie als weiterer Zweig in einem Universal-Shader (SwiftShader rechnet immer alle Zweige).
 - **Qualitätskontrolle:** `tests/camera-engine.test.ts` (alle Presets Frame für Frame: Sprünge, Halte, Rückwärtsfahrt, Kollision mit Gebäuden, Übergaben),

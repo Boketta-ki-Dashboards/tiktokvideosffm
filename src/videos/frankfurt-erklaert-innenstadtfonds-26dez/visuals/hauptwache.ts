@@ -26,13 +26,13 @@ const buehne = einmal(() =>
 			const x = -2.9 + i * 2.9;
 			bogen(x, 1.18, 2.85, L('#D9A98C', RM.putz, 0, i), 0.03);
 			bogen(x, 0.95, 2.85, LEUCHT('#FFC87E', 0.2), 0.06);
-			quader(b, x - 0.04, x + 0.04, 0.5, 3.7, z - 0.1, z - 0.06, L('#7A4A34'));
-			quader(b, x - 0.95, x + 0.95, 2.8, 2.88, z - 0.1, z - 0.06, L('#7A4A34'));
+			quader(b, x - 0.04, x + 0.04, 0.5, 3.7, z - 0.1, z - 0.04, L('#7A4A34'));
+			quader(b, x - 0.95, x + 0.95, 2.8, 2.88, z - 0.1, z - 0.04, L('#7A4A34'));
 		}
 		for (const s of [-1, 1]) for (const x of [6.4, 8.9]) {
 			quader(b, s * x - 0.85, s * x + 0.85, 1.1, 4.2, z - 0.08, z, L('#D9A98C', RM.putz));
-			quader(b, s * x - 0.65, s * x + 0.65, 1.3, 4.0, z - 0.1, z - 0.08, LEUCHT('#FFD79A', 0.14));
-			quader(b, s * x - 0.03, s * x + 0.03, 1.3, 4.0, z - 0.13, z - 0.1, L('#F0E8DA'));
+			quader(b, s * x - 0.65, s * x + 0.65, 1.3, 4.0, z - 0.11, z - 0.05, LEUCHT('#FFD79A', 0.14));
+			quader(b, s * x - 0.03, s * x + 0.03, 1.3, 4.0, z - 0.14, z - 0.08, L('#F0E8DA'));
 		}
 		// Mansarddach mit Gauben und Dreiecksgiebel
 		const dach = L('#4B5268', RM.ziegel, 0, 3);
@@ -51,10 +51,10 @@ const buehne = einmal(() =>
 			b.quad([s * 4.9, 6.15, z - 0.45], [0, 9.2, z - 0.45], [0, 9.2, z + 2.6], [s * 4.9, 6.15, z + 0.6], dach);
 		}
 		rohr(b, [0, 7.5, z - 0.5], [0, 7.5, z - 0.62], 0.72, 0.72, L('#F6EEDC'), 28);
-		rohr(b, [0, 7.5, z - 0.62], [0, 7.5, z - 0.66], 0.5, 0.5, L(ROT), 24);
+		rohr(b, [0, 7.5, z - 0.6], [0, 7.5, z - 0.66], 0.5, 0.5, L(ROT), 24);
 		for (const x of [-8, 8]) {
 			quader(b, x - 0.8, x + 0.8, 6.9, 8.7, z - 0.1, z + 1.6, L('#E8D6B4', RM.putz));
-			quader(b, x - 0.5, x + 0.5, 7.2, 8.4, z - 0.14, z - 0.1, LEUCHT('#FFD79A', 0.16));
+			quader(b, x - 0.5, x + 0.5, 7.2, 8.4, z - 0.14, z - 0.06, LEUCHT('#FFD79A', 0.16));
 			b.quad([x - 1, 8.7, z - 0.2], [x + 1, 8.7, z - 0.2], [x, 9.5, z - 0.2], [x, 9.5, z - 0.2], L(ROT));
 		}
 		for (const x of [-6, 6]) quader(b, x - 0.5, x + 0.5, 9.8, 12.2, z + 4, z + 5, L('#8E4838', RM.ziegel));
@@ -69,7 +69,7 @@ const buehne = einmal(() =>
 		for (let i = 0; i < 44; i++) kugel(b, [1.9 + Math.cos((i / 44) * 6.283) * 3.98, 0.12, 5.4 + Math.sin((i / 44) * 6.283) * 3.98], 0.055, LEUCHT(i % 3 ? '#FF5C8A' : '#FFD27A', 0.8), 7);
 		// DJ-Pult
 		quader(b, -5.4, -2.2, 0, 1.02, 6.4, 7.3, L('#20263E'));
-		quader(b, -5.3, -2.3, 0.1, 0.92, 6.37, 6.4, LEUCHT('#B14BE0', 0.12));
+		quader(b, -5.3, -2.3, 0.1, 0.92, 6.36, 6.45, LEUCHT('#B14BE0', 0.12));
 		quader(b, -5.5, -2.1, 1.02, 1.08, 6.3, 7.4, L('#3B435E', RM.metall));
 		quader(b, -4.1, -3.5, 1.08, 1.22, 6.5, 7.2, L('#12151F', RM.metall));
 		for (let i = 0; i < 6; i++) rohr(b, [-4.0 + (i % 3) * 0.2, 1.22, 6.65 + Math.floor(i / 3) * 0.3], [-4.0 + (i % 3) * 0.2, 1.27, 6.65 + Math.floor(i / 3) * 0.3], 0.03, 0.03, LEUCHT('#7FE0FF', 0.4), 8);
@@ -77,8 +77,8 @@ const buehne = einmal(() =>
 		for (const [x, zz] of [[-6.6, 7.0], [-1.1, 8.6]]) {
 			quader(b, x - 0.45, x + 0.45, 0, 2.3, zz, zz + 0.7, L('#171B2A'));
 			for (const [y, r] of [[0.55, 0.34], [1.25, 0.34], [1.92, 0.17]]) {
-				rohr(b, [x, y, zz], [x, y, zz - 0.04], r, r, L('#4A5470', RM.metall), 22);
-				rohr(b, [x, y, zz - 0.04], [x, y, zz - 0.02], r * 0.8, r * 0.3, L('#22283C', RM.matt), 20);
+				rohr(b, [x, y, zz + 0.03], [x, y, zz - 0.04], r, r, L('#4A5470', RM.metall), 22);
+				rohr(b, [x, y, zz - 0.01], [x, y, zz - 0.065], r * 0.8, r * 0.62, L('#22283C', RM.matt), 20);
 			}
 		}
 		let p: V3 = [-6.2, 0.03, 6.9];

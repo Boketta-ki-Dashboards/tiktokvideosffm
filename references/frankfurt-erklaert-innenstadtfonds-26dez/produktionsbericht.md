@@ -59,7 +59,10 @@
 - Im MP4 aus Lauf #216 flackern die grünen Uferflächen am Main in allen Szenen mit dem Innenstadtmodell (Frames 86–213, 349–873, 1602–1835): Z-Fighting zwischen
   deckungsgleichen Bodenschichten. Die Prüfung am MP4 (Schwarzbild, Standbild, Bilddifferenz) hat das nicht erkannt.
 - Ursache behoben (`STAFFEL` in `visuals/stadtmodell.ts`), Messung mit der neuen Flimmer-Prüfung: vorher 0,19–0,59 % der Bildfläche, nachher 0,000 %. #43 und #44 stichprobenartig
-  geprüft: unauffällig (höchstens 0,027 %). Das bereits ausgelieferte MP4 wurde auf Wunsch nicht neu gerendert.
+  geprüft: unauffällig (höchstens 0,027 %).
+- Dieselbe Prüfung über die ganze Folge fand zwei weitere Stellen: sich berührende Flächen an Lautsprecher, Pult und Fenstern der Hauptwache (0,10 % → 0,009 %) und die Kamera, die beim
+  Einflug ins Kino (Frames 1234–1238) unter die Stadtebene tauchte. Beides im Code behoben (`visuals/hauptwache.ts`, `fahrten.ts`).
+- Das ausgelieferte MP4 aus Lauf #216 enthält diese Fehler weiterhin; der Kanalbetreiber hatte zuvor entschieden, die heutige Fassung nicht neu zu rendern.
 
 ## Einschränkungen
 

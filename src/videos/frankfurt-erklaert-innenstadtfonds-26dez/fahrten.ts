@@ -74,9 +74,10 @@ export const pfade = (szenen: SzeneZeit[]) => {
 			{frame: b0, cam: blick([556, 3.4, 52], [398, 9.5, 118], 1180, 1010)},
 			{frame: zw(b0, k0, 0.3), cam: blick([493, 5.0, 88], [402, 8.0, 138], 1160, 1010)},
 			{frame: zw(b0, k0, 0.58), cam: blick([447, 7.6, 129], [404, 5.6, 146.6], 1110, 1010)},
-			{frame: zw(b0, k0, 0.8), cam: blick([426, 5.9, 143.6], [398, 4.7, 147.5], 1030, 1010)},
-			{frame: k0 + 6, cam: blick([406.4, 4.3, 147.4], [392, 4.0, 147.5], 930, 1010)},
-			{frame: zw(k0, k1, 0.55), cam: blick([402.2, 3.15, 147.35], [392, 3.95, 147.5], 900, 1010)},
+			// Bis zur Schnittfläche (x 405,3) über der Stadtebene (5,6 m) bleiben – darunter sähe die Kamera die Straße von unten
+			{frame: zw(b0, k0, 0.8), cam: blick([426, 6.7, 143.6], [398, 4.9, 147.5], 1030, 1010)},
+			{frame: k0 + 6, cam: blick([406.4, 6.02, 147.4], [392, 4.3, 147.5], 930, 1010)},
+			{frame: zw(k0, k1, 0.55), cam: blick([402.2, 3.6, 147.35], [392, 3.95, 147.5], 900, 1010)},
 			{frame: k1, cam: blick([398.4, 3.35, 147.45], [392, 4.0, 147.5], 900, 1000)},
 		],
 		{start: 'fahrt', ende: 'fahrt'},
