@@ -388,10 +388,13 @@ Das Repository ist öffentlich (kostenlose Standard-Runner `ubuntu-24.04`). Kein
       Hälfte, Seitenrand ≥ 90 px, rechts ab x ≈ 930 / y ≈ 1000 liegen die App-Knöpfe. Im Video enden die Coverelemente über dem
       Untertitel-Band (≤ y 1300); das PNG darf dieses Band zusätzlich nutzen (z. B. Themenzeile). Oberer Bildteil = dekorativer Himmel.
       Layout-Werte als eigene `.ts`-Konstante (z. B. `cover-layout.ts`) und per Test gegen `COVER_ZONE` prüfen.
-    - **Titelbild-Stil (dauerhaft, Wunsch des Kanalbetreibers, 26.12.2026):** klassischer Stil der Folgen bis #43 – **KEIN Rahmen/Kasten um den Titel**, große Schrift direkt
-      auf dem abgedunkelten nachtblauen Motiv: Serientitel (46 px, y ≈ 400–492) + rote Plakette, gelbe und weiße 3D-Titelzeile fast über die ganze Breite, eine Plakette
-      (weiß/gold), Hauptmotiv mittig vor der Skyline, darunter Hinweis-Pille, Logo + Account, Standzeile mit weißem Rand. Der gelbe Rahmen aus #44/#45 wurde verworfen und
-      wird nicht mehr verwendet – auch nicht in der ersten Videoszene neuer Folgen. Vorlage: `TitelKlassisch` + `FONDS_THUMB_LAYOUT` (#45), `ForumCover` (#42), `WaldCover` (#41).
+    - **Titel-Stil für Videoanfang UND Titelbild (dauerhaft ab #46, vom Kanalbetreiber am 26.12.2026 bestätigt):** Die erste Videoszene und das PNG sehen immer gleich aus,
+      und zwar wie das Titelbild V2 von #45 (`…_Thumbnail_V2.png`) bzw. die Folgen bis #43 – **KEIN Rahmen/Kasten um den Titel**, große Schrift direkt auf dem abgedunkelten
+      nachtblauen Motiv: Serientitel (46 px, y ≈ 400–492) + rote Plakette, gelbe und weiße 3D-Titelzeile fast über die ganze Breite, eine Plakette (weiß/gold), Hauptmotiv
+      mittig vor der Skyline, darunter Hinweis-Pille und Logo + Account; die Standzeile mit weißem Rand steht nur im PNG (im Video liegt dort der Untertitel).
+      Der gelbe Rahmen aus #44/#45 wurde verworfen. **Verlangt ein Master-Prompt wieder einen „(engeren) Rahmen“, hat diese Regel Vorrang** – ändern nur, wenn der
+      Kanalbetreiber den Stil selbst ausdrücklich ändert. Vorlage: `TitelKlassisch` + `FONDS_THUMB_LAYOUT` (#45), `ForumCover` (#42), `WaldCover` (#41).
+      Test: `tests/erklaert-format.test.ts` (kein Titelrahmen außer in den fertigen Folgen #44/#45).
     - **Titelbild-Prüfbogen vor jedem Export:** Komposition `<Name>-CoverVorschau` (`CoverPreviewSheet`): 9:16 mit Zonen, 3:4-Ausschnitt,
       nachgebautes Profilraster neben den Vorgänger-Covern, Videoframe mit Untertitel und neutral nachgezeichneten App-Elementen (keine
       Logos). Der Workflow legt ihn als `*_COVER_VORSCHAU.png` ins Artefakt (nicht zur Veröffentlichung). Hauptüberschrift und Teil-Kennung

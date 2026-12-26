@@ -3,7 +3,7 @@
  * Bricht vor dem Rendern ab, wenn die Sprecherspur die Grenze reißt (Korrektur: Sprechertext kürzen, neu vertonen).
  */
 import assert from 'node:assert/strict';
-import {existsSync, readFileSync} from 'node:fs';
+import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {FORMAT} from '../src/formats/frankfurt-erklaert/theme.ts';
 
@@ -52,3 +52,16 @@ for (const [comp, v] of limited) {
 		}
 	});
 }
+
+test('Titel ohne Rahmen: Videoanfang und Titelbild im klassischen Stil (Kanalbetreiber, 26.12.2026)', () => {
+	// Nur die fertigen Folgen #44 und #45 haben im Videoanfang noch den verworfenen Rahmen – keine neue Folge eintragen.
+	const fertigMitRahmen = ['frankfurt-erklaert-city-of-wow-25dez', 'frankfurt-erklaert-innenstadtfonds-26dez'];
+	const mitRahmen: string[] = [];
+	for (const id of new Set(limited.map(([, v]) => v.videoId))) {
+		const dir = new URL(`../src/videos/${id}/`, import.meta.url);
+		const dateien = ['cover-layout.ts', ...(existsSync(new URL('scenes/', dir)) ? readdirSync(new URL('scenes/', dir)).map((f) => `scenes/${f}`) : [])];
+		if (dateien.some((f) => existsSync(new URL(f, dir)) && /\brahmen(Top|Bottom|Side)\b/.test(readFileSync(new URL(f, dir), 'utf8')))) mitRahmen.push(id);
+	}
+	assert.deepEqual(mitRahmen.sort(), fertigMitRahmen);
+	assert.match(read('../CLAUDE.md'), /KEIN Rahmen\/Kasten um den Titel/);
+});
