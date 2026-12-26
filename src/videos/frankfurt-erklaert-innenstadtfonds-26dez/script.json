@@ -29,7 +29,7 @@
     },
     {
       "id": "a2",
-      "text": "Und das war nur eine von sechs Ideen, die dieses Jahr in der Innenstadt umgesetzt wurden.",
+      "text": "Und das war nur eine von sechs Ideen, die dieses Jahr umgesetzt wurden.",
       "pauseAfterMs": 120
     },
     {
@@ -61,11 +61,6 @@
       "id": "d3",
       "text": "Für alle elf Projekte zusammen stehen {17.000 Euro|siebzehntausend Euro} bereit.",
       "pauseAfterMs": 60
-    },
-    {
-      "id": "d4",
-      "text": "Pro Projekt sind das zwischen {500|fünfhundert} und {2.000 Euro.|zweitausend Euro.}",
-      "pauseAfterMs": 120
     },
     {
       "id": "e1",
