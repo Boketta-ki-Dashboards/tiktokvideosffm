@@ -17,7 +17,7 @@ import {audioEngineForEpisode, LEGACY_ERKLAERT_EPISODES} from '../src/lib/audio-
 import {type VoiceoverManifest} from '../src/lib/script-timing.ts';
 import {handleWithAt} from '../src/theme/brand.ts';
 import {COVER, SOURCE_LINE, TIKTOK_TITEL, TITEL, VORSCHAU} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/content.ts';
-import {FONDS_COVER_LAYOUT as L} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/cover-layout.ts';
+import {FONDS_COVER_LAYOUT as L, FONDS_THUMB_LAYOUT as T} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/cover-layout.ts';
 import {AUSBLICK, FONDS, GELD, GEPLANT, HINWEIS, QUELLEN, STAND, UMGESETZT, ZAHLEN} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/data/fakten.ts';
 import {pfade, PRUEFPUNKTE} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/fahrten.ts';
 import {FONDS_KEYWORDS, FONDS_SCENES} from '../src/videos/frankfurt-erklaert-innenstadtfonds-26dez/plan.ts';
@@ -250,7 +250,13 @@ test('FrankfurtRedNews, keine Folgennummer, Export-Namen, Titelbild nach COVER_Z
 	for (let i = 1; i < order.length; i++) assert.ok(order[i] >= order[i - 1], `Cover-Reihenfolge an Position ${i}`);
 	assert.ok(L.brandTop >= COVER_ZONE.coreTop + 50 && L.brandTop <= 400);
 	assert.ok(L.metaBottom <= COVER_ZONE.videoBottom && L.thumbBottom <= COVER_ZONE.coreBottom && L.sideMin >= COVER_ZONE.side);
-	assert.ok(L.rahmenTop <= L.brandTop && L.rahmenBottom - L.subBottom <= 30, 'enger Rahmen ohne Leerfläche');
+	// PNG-Titelbild: klassischer Stil ohne Rahmen (Wunsch des Kanalbetreibers, 26.12.2026)
+	const png = [T.brandTop, T.brandBottom, T.line1Top, T.line1Bottom, T.line2Top, T.line2Bottom, T.subTop, T.subBottom, T.motivTop, T.motivBottom, T.hinweisTop, T.hinweisBottom, T.metaTop, T.metaBottom, T.thumbTop, T.thumbBottom];
+	for (let i = 1; i < png.length; i++) assert.ok(png[i] >= png[i - 1], `Titelbild-Reihenfolge an Position ${i}`);
+	assert.ok(T.brandTop === 400 && T.metaBottom <= COVER_ZONE.videoBottom && T.thumbBottom <= COVER_ZONE.coreBottom && T.sideMin >= COVER_ZONE.side);
+	const klassisch = scenesSrc.slice(scenesSrc.indexOf('const TitelKlassisch'), scenesSrc.indexOf('export const FondsCover'));
+	assert.ok(klassisch.length > 500 && !/rahmen/i.test(klassisch.replace(/\/\*[\s\S]*?\*\//g, '')), 'Titelbild ohne Rahmen');
+	assert.match(COVER.hinweis, /SEPTEMBER 2026/, 'vergangenes Pop-up erkennbar');
 	const tl = timeline();
 	for (const s of SOURCE_LINE) {
 		assert.ok(s.text.length <= 112, `Quellenzeile zu lang (${s.text.length}): ${s.text}`);

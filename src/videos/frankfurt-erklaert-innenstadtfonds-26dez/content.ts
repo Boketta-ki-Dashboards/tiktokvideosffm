@@ -6,7 +6,7 @@ import {QUELLEN, STAND, STAND_KURZ} from './data/fakten.ts';
 
 export {STAND, STAND_KURZ};
 
-export const COVER = {zeilen: ['EIN KINO', 'IN DER BRÜCKE?'] as const, sub: 'FRANKFURTS INNENSTADT', thumb: 'POP-UP SEPT. 2026 · ILLUSTRATION'} as const;
+export const COVER = {zeilen: ['EIN KINO', 'IN DER BRÜCKE?'] as const, sub: 'FRANKFURTS INNENSTADT', hinweis: 'POP-UP · SEPTEMBER 2026', thumb: 'ALTE BRÜCKE · ILLUSTRATION · STAND 26.12.2026'} as const;
 export const TITEL = 'EIN KINO IN DER ALTEN BRÜCKE? – SO BELEBT FRANKFURT SEINE INNENSTADT';
 export const VORSCHAU = 'Ein Kino mitten in der Alten Brücke? In Frankfurt gab es das tatsächlich – dank eines neuen Fonds für Ideen aus der Stadt.';
 

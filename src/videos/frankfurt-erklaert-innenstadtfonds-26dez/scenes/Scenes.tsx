@@ -16,7 +16,7 @@ import {P2Icon, useSpring} from '../../frankfurt-erklaert-genz-phase2-2026-11-14
 import {ease, Zeile} from '../../frankfurt-erklaert-waldstadion-22dez/scenes/Teile';
 import {Raum3D} from '../../frankfurt-erklaert-city-of-wow-25dez/visuals/Raum3D';
 import {COVER, FRAGE, OUTRO, STAND} from '../content';
-import {FONDS_COVER_LAYOUT as L} from '../cover-layout';
+import {FONDS_COVER_LAYOUT as L, FONDS_THUMB_LAYOUT as T} from '../cover-layout';
 import {AUSBLICK, FARBE, FONDS, GELD, GEPLANT, HINWEIS, UMGESETZT, ZAHLEN} from '../data/fakten';
 import {WORT} from '../plan';
 import {Bruecke} from '../visuals/Bruecke';
@@ -43,9 +43,10 @@ const Buehne: React.FC<{children: React.ReactNode; grund?: string}> = ({children
 
 /* ------------------------------------------------------------------ Titelbild */
 
-const COVER_CAM: WorldCam = {x: 453, y: 8.8, z: 139.4, ...lookAt([453, 8.8, 139.4], [405.3, 6.2, 147]), f: 2320, cy: 912};
+const COVER_CAM: WorldCam = {x: 462, y: 9.6, z: 141.5, ...lookAt([462, 9.6, 141.5], [405.3, 6.0, 147.2]), f: 2620, cy: 927};
 
-const TitelText: React.FC<{thumbnail?: boolean; an?: number; meta?: number}> = ({thumbnail = false, an = 1, meta = 1}) => (
+/** Titel im Videoeinstieg (Stand des gerenderten Videos, Lauf #216). */
+const TitelText: React.FC<{an?: number; meta?: number}> = ({an = 1, meta = 1}) => (
 	<div style={{opacity: an, translate: `0 ${(1 - an) * -36}px`}}>
 		<div style={{position: 'absolute', left: L.rahmenSide, right: L.rahmenSide, top: L.rahmenTop, height: L.rahmenBottom - L.rahmenTop, borderRadius: 34, border: `4px solid ${withAlpha(YELLOW, 0.9)}`, background: 'linear-gradient(rgba(5,9,28,0.7), rgba(5,9,28,0.42))', boxShadow: `0 22px 60px rgba(0,0,0,0.5), inset 0 0 40px ${withAlpha(YELLOW, 0.07)}`}} />
 		<div style={{position: 'absolute', left: 0, right: 0, top: L.brandTop, height: L.brandBottom - L.brandTop, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 16}}>
@@ -71,23 +72,56 @@ const TitelText: React.FC<{thumbnail?: boolean; an?: number; meta?: number}> = (
 			<BrandLogo size={42} />
 			<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 28, color: COLORS.text, textShadow: '0 2px 10px #000'}}>{handleWithAt(NEWS)}</span>
 		</div>
-		{thumbnail ? (
-			<div style={{position: 'absolute', left: L.sideMin - 60, right: L.sideMin - 60, top: L.thumbTop, display: 'flex', justifyContent: 'center'}}>
-				<div style={{display: 'flex', alignItems: 'center', gap: 10, padding: '10px 20px', borderRadius: 16, background: 'rgba(6,12,28,0.92)', border: '2.5px solid #FFFFFF'}}>
-					<P2Icon name="clock" size={26} color="#FFFFFF" />
-					<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 24, color: COLORS.text, whiteSpace: 'nowrap'}}>{COVER.thumb}</span>
-				</div>
-			</div>
-		) : null}
 	</div>
 );
 
-/** PNG-Titelbild: Schnitt durch den Brückenpfeiler mit beleuchtetem Kinoraum vor der Skyline – eigenes Motiv, etwas näher als der Videoeinstieg. */
-export const FondsCover: React.FC<{thumbnail?: boolean}> = () => (
+/** Titelgrafik des PNG im klassischen Stil (bis #43): ohne Rahmen, Schrift direkt auf dem abgedunkelten Motiv. */
+const TitelKlassisch: React.FC = () => (
+	<>
+		<div style={{position: 'absolute', left: 0, right: 0, top: T.brandTop, height: T.brandBottom - T.brandTop, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 16}}>
+			<div style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 46, lineHeight: 0.98, color: COLORS.text, textAlign: 'right', textShadow: '0 6px 24px rgba(0,0,0,0.8)'}}>
+				FRANKFURT
+				<br />
+				ERKLÄRT
+			</div>
+			<div style={{padding: '9px 16px', borderRadius: 10, background: RED, boxShadow: '0 10px 26px rgba(255,59,78,0.4)', fontFamily: FONTS.heading, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: '#FFFFFF'}}>{FORMAT.sub}</div>
+		</div>
+		{[
+			{t: COVER.zeilen[0], top: T.line1Top, bottom: T.line1Bottom, size: T.line1Size, color: YELLOW, side: Z.goldSeite, d: 15},
+			{t: COVER.zeilen[1], top: T.line2Top, bottom: T.line2Bottom, size: T.line2Size, color: '#FFFFFF', side: Z.stahlSeite, d: 12},
+		].map((z) => (
+			<div key={z.t} style={{position: 'absolute', left: 36, right: 36, top: z.top, height: z.bottom - z.top, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+				<Raum text={z.t} size={z.size} color={z.color} side={z.side} depth={z.d} glow={0.35} />
+			</div>
+		))}
+		<div style={{position: 'absolute', left: 56, right: 56, top: T.subTop, height: T.subBottom - T.subTop, display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
+			<span style={{padding: '5px 24px', borderRadius: 14, background: '#FFFFFF', fontFamily: FONTS.heading, fontWeight: 900, fontSize: 42, letterSpacing: 1, color: '#0B1236', boxShadow: '0 12px 30px rgba(0,0,0,0.55)', whiteSpace: 'nowrap'}}>{COVER.sub}</span>
+		</div>
+		<div style={{position: 'absolute', left: 56, right: 56, top: T.hinweisTop, height: T.hinweisBottom - T.hinweisTop, display: 'flex', justifyContent: 'center'}}>
+			<div style={{display: 'flex', alignItems: 'center', gap: 10, padding: '0 22px', borderRadius: 27, background: 'rgba(6,12,28,0.94)', border: `3px solid ${FARBE.gold}`}}>
+				<P2Icon name="pin" size={28} color={FARBE.gold} stroke={3} />
+				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 28, color: COLORS.text, whiteSpace: 'nowrap'}}>{COVER.hinweis}</span>
+			</div>
+		</div>
+		<div style={{position: 'absolute', left: T.sideMin, right: T.sideMin, top: T.metaTop, height: T.metaBottom - T.metaTop, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 12}}>
+			<BrandLogo size={38} />
+			<span style={{fontFamily: FONTS.heading, fontWeight: 800, fontSize: 26, color: COLORS.text, textShadow: '0 2px 10px #000'}}>{handleWithAt(NEWS)}</span>
+		</div>
+		<div style={{position: 'absolute', left: 36, right: 36, top: T.thumbTop, display: 'flex', justifyContent: 'center'}}>
+			<div style={{display: 'flex', alignItems: 'center', gap: 10, padding: '10px 20px', borderRadius: 16, background: 'rgba(6,12,28,0.92)', border: '2.5px solid #FFFFFF'}}>
+				<P2Icon name="clock" size={26} color="#FFFFFF" />
+				<span style={{fontFamily: FONTS.heading, fontWeight: 900, fontSize: 24, color: COLORS.text, whiteSpace: 'nowrap'}}>{COVER.thumb}</span>
+			</div>
+		</div>
+	</>
+);
+
+/** PNG-Titelbild: Schnitt durch den Brückenpfeiler mit beleuchtetem Kinoraum vor der Skyline, klassischer Stil ohne Rahmen. */
+export const FondsCover: React.FC = () => (
 	<Buehne>
-		<Bruecke cam={COVER_CAM} t={64} auf={1} linie={1} licht={0.25} />
-		<AbsoluteFill style={{background: 'linear-gradient(rgba(4,7,22,0.5) 0%, rgba(4,7,22,0.24) 30%, rgba(4,7,22,0) 46%, rgba(4,7,22,0) 66%, rgba(4,7,22,0.5) 78%, rgba(4,7,22,0.8) 100%)'}} />
-		<TitelText thumbnail />
+		<Bruecke cam={COVER_CAM} t={64} auf={1} linie={1} licht={0.25} innenlicht={1.15} />
+		<AbsoluteFill style={{background: 'linear-gradient(rgba(4,7,22,0.72) 0%, rgba(4,7,22,0.62) 16%, rgba(4,7,22,0.76) 26%, rgba(4,7,22,0.6) 40%, rgba(4,7,22,0.12) 44.5%, rgba(4,7,22,0) 50%, rgba(4,7,22,0) 59%, rgba(4,7,22,0.62) 65%, rgba(4,7,22,0.9) 78%, rgba(4,7,22,0.95) 100%)'}} />
+		<TitelKlassisch />
 	</Buehne>
 );
 

@@ -49,6 +49,11 @@
   Untertitel und Ton synchron (`check-sync`); Whisper-Gegenprobe des fertigen Tons ohne inhaltliche Abweichung
 - Szenenübersicht (18 Motive) aus dem fertigen MP4 erzeugt
 
+## Titelbild V2 (26.12.2026, nach dem Render)
+
+- Auf Wunsch des Kanalbetreibers im klassischen Stil der Folgen bis #43: ohne Rahmen, größere Schrift, dunkleres Motiv mit mehr Skyline (`TitelKlassisch`, `FONDS_THUMB_LAYOUT`)
+- Lokal erzeugt (1080 × 1920) und im Profilraster-Prüfbogen angesehen; das MP4 aus Lauf #216 ist unverändert, sein Einstieg zeigt weiterhin den Titel mit Rahmen
+
 ## Einschränkungen
 
 - frankfurt.de HTTP 403 (Bot-Schutz), nicht umgangen: Die Zwischenbilanz vom 22.12.2026 (sechs umgesetzte Projekte, Ausblick, Fortführung) stammt aus der Übergabe des

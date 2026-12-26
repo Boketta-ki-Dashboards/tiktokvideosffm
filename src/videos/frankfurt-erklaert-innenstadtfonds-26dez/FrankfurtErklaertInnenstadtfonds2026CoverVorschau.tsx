@@ -22,7 +22,7 @@ export const FrankfurtErklaertInnenstadtfonds2026CoverVorschau: React.FC = () =>
 	<CoverPreviewSheet
 		title={TIKTOK_TITEL}
 		caption={`${VORSCHAU} … mehr`}
-		cover={<FondsCover thumbnail />}
+		cover={<FondsCover />}
 		avatar={(s) => <BrandLogo size={s} border={false} />}
 		handle={handleWithAt('news')}
 		videoFrame={
