@@ -1,0 +1,38 @@
+{
+	"videoId": "frankfurt-erklaert-genz-silvester-16dez",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 75000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "#36 Gen Z regelt an Silvester? (Veröffentlichung Mi 16.12.2026): Ziel exakt 60 s reine Informationszeit nach der Begrüßung + Intro + Follow-Outro. Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#35) – Tempo nur einmal bei ElevenLabs. Feste Begrüßung „Ewa, Frankfurt!“ (gesprochen „Eywa“, Brand Intro Lock, Aufnahme aus dem Cache). „Gen Z regelt“ nur am Satzanfang (Lautschrift wie #26/#33). Keine Teilnahmeaufforderung, keine Prognose; Fakten in data/fakten.ts, Belege in references/frankfurt-erklaert-genz-silvester-16dez/sources.md."
+	},
+	"sampleText": "Ewa, Frankfurt! {Gen Z regelt|Dschen Zett regelt} an Silvester? Am {13.|dreizehnten} berichtete {t-online|T-Online} über einen Aufruf. Am {14.|vierzehnten} kündigte der bundesweite Instagram-Account eine {Phase 3|Phase drei} an. Auf der zentralen Aktionsseite steht dagegen bis heute: „Datum folgt“. Von {20|zwanzig} bis {6 Uhr|sechs Uhr} sind dort Raketen und Böller verboten.",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 110},
+		{"id": "a1", "text": "{Gen Z regelt|Dschen Zett regelt} an Silvester?", "pauseAfterMs": 100},
+		{"id": "a2", "text": "Neue Beiträge nennen den {31. Dezember|einunddreißigsten Dezember}.", "pauseAfterMs": 370},
+		{"id": "b1", "text": "Seit dem {7. Dezember|siebten Dezember} steht ein Termineintrag der Frankfurter Gruppe online.", "pauseAfterMs": 40},
+		{"id": "b2", "text": "Am {13.|dreizehnten} berichtete {t-online|T-Online} über einen Aufruf.", "pauseAfterMs": 40},
+		{"id": "b3", "text": "Am {14.|vierzehnten} kündigte der bundesweite Instagram-Account eine {Phase 3|Phase drei} an.", "pauseAfterMs": 40},
+		{"id": "b4", "text": "Am {15.|fünfzehnten} nannte auch der Frankfurter Account den {31|einunddreißigsten}.", "pauseAfterMs": 290},
+		{"id": "c1", "text": "Auf der zentralen Aktionsseite steht dagegen bis heute: „Datum folgt“.", "pauseAfterMs": 40},
+		{"id": "c2", "text": "Eine Absage ist das aber nicht.", "pauseAfterMs": 115},
+		{"id": "d1", "text": "Am {12.|zwölften} rechnete das Ordnungsamt mit rund {800|achthundert} – laut Medienberichten kamen deutlich weniger.", "pauseAfterMs": 105},
+		{"id": "e1", "text": "Für Silvester sind Treffpunkt, Uhrzeit und Route bisher nicht veröffentlicht.", "pauseAfterMs": 40},
+		{"id": "e2", "text": "Eine Bestätigung der Behörden fanden wir nicht – das heißt aber nicht, dass nichts angemeldet ist.", "pauseAfterMs": 370},
+		{"id": "f1", "text": "Davon unabhängig gilt ein Feuerwerksverbot – festgelegt schon im September.", "pauseAfterMs": 40},
+		{"id": "f2", "text": "Auf der Zeil mit Haupt- und Konstablerwache und an beiden Mainufern vom Holbeinsteg bis zur Alten Brücke.", "pauseAfterMs": 80},
+		{"id": "f3", "text": "Von {20|zwanzig} bis {6 Uhr|sechs Uhr} sind dort Raketen und Böller verboten – auch das offene Bereithalten.", "pauseAfterMs": 100},
+		{"id": "g1", "text": "Was an Silvester geplant ist, bleibt offen. Wie bewertet ihr die Informationslage?", "pauseAfterMs": 120},
+		{"id": "cta", "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

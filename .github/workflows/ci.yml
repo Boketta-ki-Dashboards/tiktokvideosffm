@@ -1,0 +1,71 @@
+name: CI
+
+# Schnelle Qualitätsprüfung bei jedem Push/PR: Typen, Lint, Unit-Tests, Soundbibliothek, Bundle + Testbilder (Smoke-Test).
+# Testbilder kommen aus config/ci-testbilder.json und werden mit EINEM Bundle gerendert (scripts/ci-stills.mjs).
+# Vollständige Bild-Regression aller Folgen nur manuell: „Run workflow“ mit testbilder = alle.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      testbilder:
+        description: "Testbilder: smoke = Vertreter je Format + aktuelle Folge · alle = vollständige Bild-Regression aller Folgen (≈ 670 Bilder)"
+        required: true
+        default: smoke
+        type: choice
+        options:
+          - smoke
+          - alle
+
+permissions:
+  contents: read
+
+# Bei schnell aufeinanderfolgenden Pushes in einen PR nur den neuesten Stand prüfen (ältere Läufe werden abgebrochen);
+# auf main läuft jeder Push vollständig durch.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: ${{ inputs.testbilder == 'alle' && 90 || 20 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Abhängigkeiten installieren
+        run: npm ci
+
+      - name: TypeScript
+        run: npm run typecheck
+
+      - name: ESLint
+        run: npm run lint
+
+      - name: Unit-Tests (Timing Stimme ↔ Szenen)
+        run: npm test
+
+      - name: FFmpeg (für die Prüfung der Soundbibliothek)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+
+      - name: Soundbibliothek prüfen (Audio Engine V1)
+        run: node scripts/audio/verify-sfx.mjs
+
+      - name: Chrome Headless Shell
+        run: npx remotion browser ensure
+
+      - name: Testbilder rendern (${{ inputs.testbilder || 'smoke' }})
+        run: node scripts/ci-stills.mjs --liste "${{ inputs.testbilder || 'smoke' }}" --scale 0.5
+
+      - name: Testbilder hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-stills
+          path: output/stills/*.png
+          retention-days: 7
