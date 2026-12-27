@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertSilvesterKraefte2026
           - FrankfurtErklaertInnenstadtfonds2026
           - FrankfurtErklaertCityOfWow2026
           - FrankfurtErklaertHalloweenUpdate2026
