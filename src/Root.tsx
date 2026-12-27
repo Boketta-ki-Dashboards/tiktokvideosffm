@@ -570,6 +570,21 @@ import {
 	SZENENBILDER as WALD_SZENENBILDER,
 } from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026OverlayCheck';
 import {
+	calculateErklaertKraefteMetadata,
+	erklaertKraefteDefaultProps,
+	erklaertKraefteSchema,
+	FrankfurtErklaertSilvesterKraefte2026,
+} from './videos/frankfurt-erklaert-silvester-kraefte-27dez/FrankfurtErklaertSilvesterKraefte2026';
+import {FrankfurtErklaertSilvesterKraefte2026Cover} from './videos/frankfurt-erklaert-silvester-kraefte-27dez/FrankfurtErklaertSilvesterKraefte2026Cover';
+import {FrankfurtErklaertSilvesterKraefte2026CoverVorschau} from './videos/frankfurt-erklaert-silvester-kraefte-27dez/FrankfurtErklaertSilvesterKraefte2026CoverVorschau';
+import {
+	FrankfurtErklaertSilvesterKraefte2026OverlayCheck,
+	FrankfurtErklaertSilvesterKraefte2026SourceCheck,
+	FrankfurtErklaertSilvesterKraefte2026Szenenbilder,
+	SILV_SOURCE_CHECK_SIZE,
+	SZENENBILDER as SILV_SZENENBILDER,
+} from './videos/frankfurt-erklaert-silvester-kraefte-27dez/FrankfurtErklaertSilvesterKraefte2026OverlayCheck';
+import {
 	calculateErklaertFondsMetadata,
 	erklaertFondsDefaultProps,
 	erklaertFondsSchema,
@@ -636,6 +651,22 @@ export const RemotionRoot: React.FC = () => {
 		<>
 			<Folder name="Videos">
 				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertSilvesterKraefte2026"
+					component={FrankfurtErklaertSilvesterKraefte2026}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertKraefteSchema}
+					defaultProps={erklaertKraefteDefaultProps}
+					calculateMetadata={calculateErklaertKraefteMetadata}
+				/>
+				<Still id="FrankfurtErklaertSilvesterKraefte2026-Cover" component={FrankfurtErklaertSilvesterKraefte2026Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertSilvesterKraefte2026-CoverVorschau" component={FrankfurtErklaertSilvesterKraefte2026CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvesterKraefte2026-OverlayCheck" component={FrankfurtErklaertSilvesterKraefte2026OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvesterKraefte2026-QuellenCheck" component={FrankfurtErklaertSilvesterKraefte2026SourceCheck} width={SILV_SOURCE_CHECK_SIZE.width} height={SILV_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvesterKraefte2026-Szenenbilder" component={FrankfurtErklaertSilvesterKraefte2026Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={SILV_SZENENBILDER.length} />
 				<Composition
 					id="FrankfurtErklaertInnenstadtfonds2026"
 					component={FrankfurtErklaertInnenstadtfonds2026}

@@ -215,10 +215,10 @@ export const rettungswagen = (b: MeshBuilder, S: Oberflaeche, o: {blau?: number;
 		const X = s * (K + 0.012);
 		for (const z of [-0.56, 0.4]) b.balken([X, 0.66, z], [X, 2.62, z], 0.02, 0.03, alu, 4);
 		if (beschriftung) schrift(b, 'RETTUNGSDIENST', s * K, 2.42, 1.44, 0.235, rot);
-		radkasten(b, S, s * (K + 0.024), 2.05, 0.6, 0.5);
-		radkasten(b, S, s * 1.012, -2.1, 0.56, 0.47);
-		rad(b, S, s * 1.0, 2.05, 0.4, 0.26, 0.3);
-		rad(b, S, s * 0.9, -2.1, 0.4, 0.26, 0.7);
+		radkasten(b, S, s * (K + 0.066), 2.05, 0.6, 0.5);
+		radkasten(b, S, s * 1.045, -2.1, 0.56, 0.47);
+		rad(b, S, s * 1.06, 2.05, 0.4, 0.26, 0.3);
+		rad(b, S, s * 0.94, -2.1, 0.4, 0.26, 0.7);
 		box(b, s > 0 ? 0.84 : -1.06, s > 0 ? 1.06 : -0.84, 0.74, 1.3, 3.12, 3.2, S('#FF3B3B', 'licht', 0.3));
 	}
 };
