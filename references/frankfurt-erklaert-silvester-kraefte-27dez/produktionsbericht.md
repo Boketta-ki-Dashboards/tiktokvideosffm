@@ -42,4 +42,11 @@
 
 ## Finaler Render
 
-(wird nach dem Lauf ergänzt)
+- Lauf #219 (`stimme: vorhanden`, 0 Credits), einziger Render: https://github.com/Boketta-ki-Dashboards/tiktokvideosffm/actions/runs/52151564860
+- Renderdauer 34 min 49 s, gesamter Lauf 43 min 43 s
+- Flimmer-Prüfung erstmals im Workflow vor dem Render: 46 Bilder in 224 s, höchster Wert 0,020 % (Grenze 0,05 %) – bestanden
+- 2.048 Frames = 68,27 s, 1080 × 1920, 30 fps, H.264 High, yuv420p, BT.709, 62,16 MB; AAC-LC 48 kHz stereo, 189 kbit/s
+- Gemessen am MP4: **−15,0 LUFS**, True Peak **−2,1 dBTP**, 10 Akzente (10,3 je 70 s), kleinster Abstand zur Stimme 14,6 dB
+- Prüfung am MP4: kein Schwarzbild, kein Standbild, keine identischen Nachbarbilder; größte Differenzspitze (Frame 1248) angesehen = Überblendung Straße → Karte;
+  Untertitel und Ton synchron (`check-sync`); Whisper-Gegenprobe des fertigen Tons ohne inhaltliche Abweichung, einschließlich des ergänzten Satzes
+- Szenenübersicht (18 Motive) aus dem fertigen MP4 erzeugt
