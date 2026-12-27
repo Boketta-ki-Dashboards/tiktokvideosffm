@@ -53,7 +53,7 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertInnenstadtfonds2026",
+   "comp": "FrankfurtErklaertSilvesterKraefte2026",
    "frames": [
     0,
     600,
@@ -62,10 +62,10 @@
    ]
   },
   {
-   "comp": "FrankfurtErklaertInnenstadtfonds2026-Cover"
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-Cover"
   },
   {
-   "comp": "FrankfurtErklaertInnenstadtfonds2026-OverlayCheck",
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-OverlayCheck",
    "frames": [
     0
    ]
@@ -2286,6 +2286,62 @@
     90,
     150,
     280
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterKraefte2026",
+   "frames": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2000
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterKraefte2026-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
    ]
   }
  ]
