@@ -25,67 +25,72 @@
     {
       "id": "a1",
       "text": "{490|Vierhundertneunzig} statt {230|zweihundertdreißig} – so bereitet sich Frankfurt auf Silvester vor!",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "a2",
       "text": "Damit plant die Stadt für die Nacht mehr als doppelt so viele Feuerwehr- und Rettungskräfte ein wie sonst.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "b1",
       "text": "Darunter sind rund {180 Ehrenamtliche|hundertachtzig Ehrenamtliche} der Freiwilligen Feuerwehr und {120 Kräfte|hundertzwanzig Kräfte} des Rettungsdienstes.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "c1",
       "text": "Warum dieser Aufwand?",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "c2",
       "text": "Ein Blick auf die letzte Silvesternacht zeigt es.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "d1",
       "text": "Damals verzeichnete die Frankfurter Branddirektion innerhalb von elf Stunden insgesamt {555 Einsätze|fünfhundertfünfundfünfzig Einsätze}.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "d2",
       "text": "Darunter waren {166 Brände|hundertsechsundsechzig Brände} und {269|zweihundertneunundsechzig} Rettungsdiensteinsätze.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
+    },
+    {
+      "id": "d2b",
+      "text": "Häufig brannten Papierkörbe, Müllbehälter oder Hecken.",
+      "pauseAfterMs": 130
     },
     {
       "id": "d3",
       "text": "Allein zwischen Mitternacht und {2 Uhr|zwei Uhr} gab es {135 Brandeinsätze|hundertfünfunddreißig Brandeinsätze}.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "e1",
       "text": "Haltet deshalb Rettungswege frei und beachtet die Feuerwerksverbote auf der Zeil und in den ausgewiesenen Bereichen am Main.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "f1",
       "text": "Aber auch nach der Party geht die Arbeit weiter.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "f2",
       "text": "Am vergangenen Neujahrstag wurden in Frankfurt rund {44 Tonnen|vierundvierzig Tonnen} Müll eingesammelt, vor allem in der Innenstadt.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "g1",
       "text": "Nehmt eure Flaschen und Verpackungen deshalb wieder mit.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "g2",
       "text": "Wie die kommende Silvesternacht tatsächlich verläuft, zeigt sich erst im neuen Jahr.",
-      "pauseAfterMs": 200
+      "pauseAfterMs": 130
     },
     {
       "id": "q1",
