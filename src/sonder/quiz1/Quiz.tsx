@@ -122,7 +122,7 @@ const Frage: React.FC<{i: number; frame: number}> = ({i, frame}) => {
 	);
 };
 
-export const Quiz: React.FC = () => {
+export const Quiz: React.FC<{thumb?: boolean}> = ({thumb = false}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const boss = interpolate(frame, [seg.e1.von - 8, seg.e1.von + 8, seg.o1.von - 8, seg.o1.von + 8], [0, 1, 1, 0], clamp);
@@ -174,7 +174,7 @@ export const Quiz: React.FC = () => {
 					</div>
 				) : null}
 				<Titel op={loop} />
-				<TikTokSubtitles captions={ohneFrage} bottom={480} />
+				{thumb ? null : <TikTokSubtitles captions={ohneFrage} bottom={480} />}
 				<Audio src={staticFile(manifest.audioFile)} volume={0.95} />
 				<Sfx name="reveal.accent" at={2} />
 				<Sfx name="whoosh.reverse" at={seg.e1.von} />
