@@ -1,0 +1,107 @@
+{
+  "videoId": "frankfurt-quiz-folge-1",
+  "language": "de-DE",
+  "leadInMs": 120,
+  "tailMs": 900,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "Sonderproduktion Quiz Folge 1 (separat vom Standard): Adam kurzformat-60, Denkpausen 4,3 s vor jeder Auflösung."
+  },
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "Ewa, Frankfurt!",
+      "pauseAfterMs": 0
+    },
+    {
+      "id": "h2",
+      "text": "Denkt ihr wirklich, ihr kennt eure Stadt?",
+      "pauseAfterMs": 60
+    },
+    {
+      "id": "h3",
+      "text": "Dann beantwortet diese fünf Fragen.",
+      "pauseAfterMs": 40
+    },
+    {
+      "id": "h4",
+      "text": "Aber ich sag euch jetzt schon, die letzte wird verdammt schwer!",
+      "pauseAfterMs": 300
+    },
+    {
+      "id": "q1",
+      "text": "Auf wessen Album „Unzensiert“ erschien der Track {069|null sechs neun}?",
+      "pauseAfterMs": 4300
+    },
+    {
+      "id": "r1",
+      "text": "Haftbefehl!",
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "q2",
+      "text": "Wie heißt der Park mit dem großen Skatepark neben der {EZB|E Z B}?",
+      "pauseAfterMs": 4300
+    },
+    {
+      "id": "r2",
+      "text": "Der Hafenpark!",
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "q3",
+      "text": "Wer versenkte {2022|zweitausendzweiundzwanzig} den entscheidenden Elfmeter für die Eintracht?",
+      "pauseAfterMs": 4300
+    },
+    {
+      "id": "r3",
+      "text": "Rafael Borré!",
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "q4",
+      "text": "Welche U-Bahn hält an der Konsti und am Hauptbahnhof?",
+      "pauseAfterMs": 4300
+    },
+    {
+      "id": "r4",
+      "text": "Die {U4|U vier}!",
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "e1",
+      "text": "Okay, Frankfurt. Jetzt kommt der Endgegner.",
+      "pauseAfterMs": 300
+    },
+    {
+      "id": "q5",
+      "text": "In welchem Stadtteil steht der Ginnheimer Spargel wirklich?",
+      "pauseAfterMs": 4300
+    },
+    {
+      "id": "r5",
+      "text": "Bockenheim! Nicht Ginnheim.",
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "o1",
+      "text": "Und jetzt mal ehrlich, Frankfurt. Wie viele von fünf hattet ihr richtig?",
+      "pauseAfterMs": 150
+    },
+    {
+      "id": "o2",
+      "text": "Schreibt eure Punktzahl in die Kommentare.",
+      "pauseAfterMs": 100
+    },
+    {
+      "id": "o3",
+      "text": "Bei Teil zwei wird's noch schwerer!",
+      "pauseAfterMs": 0
+    }
+  ]
+}
