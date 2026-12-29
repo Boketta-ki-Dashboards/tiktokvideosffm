@@ -1,0 +1,62 @@
+{
+	"segmentId": "r1",
+	"text": "Haftbefehl!",
+	"voice": {
+		"id": "pNInz6obpgDQGcFmaJgB",
+		"name": "Adam - Dominant, Firm",
+		"category": "premade"
+	},
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"outputFormat": "mp3_44100_128",
+	"requestId": "5cnfyXdRuYetVnfsJENf",
+	"createdAt": "2026-12-29T17:06:01.732Z",
+	"alignment": {
+		"characters": [
+			"H",
+			"a",
+			"f",
+			"t",
+			"b",
+			"e",
+			"f",
+			"e",
+			"h",
+			"l",
+			"!"
+		],
+		"character_start_times_seconds": [
+			0,
+			0.058,
+			0.151,
+			0.209,
+			0.302,
+			0.36,
+			0.441,
+			0.511,
+			0.592,
+			0.639,
+			0.766
+		],
+		"character_end_times_seconds": [
+			0.058,
+			0.151,
+			0.209,
+			0.302,
+			0.36,
+			0.441,
+			0.511,
+			0.592,
+			0.639,
+			0.766,
+			1.254
+		]
+	}
+}

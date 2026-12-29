@@ -1,0 +1,68 @@
+{
+	"segmentId": "r3",
+	"text": "Rafael Borré!",
+	"voice": {
+		"id": "pNInz6obpgDQGcFmaJgB",
+		"name": "Adam - Dominant, Firm",
+		"category": "premade"
+	},
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"outputFormat": "mp3_44100_128",
+	"requestId": "2Pl6vFxtcXD1wRnogPAu",
+	"createdAt": "2026-12-29T17:06:03.813Z",
+	"alignment": {
+		"characters": [
+			"R",
+			"a",
+			"f",
+			"a",
+			"e",
+			"l",
+			" ",
+			"B",
+			"o",
+			"r",
+			"r",
+			"é",
+			"!"
+		],
+		"character_start_times_seconds": [
+			0,
+			0.104,
+			0.197,
+			0.267,
+			0.372,
+			0.453,
+			0.476,
+			0.511,
+			0.546,
+			0.639,
+			0.662,
+			0.708,
+			0.848
+		],
+		"character_end_times_seconds": [
+			0.104,
+			0.197,
+			0.267,
+			0.372,
+			0.453,
+			0.476,
+			0.511,
+			0.546,
+			0.639,
+			0.662,
+			0.708,
+			0.848,
+			1.115
+		]
+	}
+}
