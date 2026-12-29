@@ -69,6 +69,22 @@ const Titel: React.FC<{op: number; wachsen?: number}> = ({op, wachsen = 1}) =>
 		</div>
 	);
 
+/** Nur im Titelbild: Quiz-Grafik unter dem Titel (Fragezeichen, Antwortkarten A/B/C, Countdown). */
+const QuizGrafik: React.FC = () => (
+	<div style={{position: 'absolute', left: 110, width: 860, top: 1030, height: 440}}>
+		<div style={{position: 'absolute', left: 290, top: -18, width: 280, height: 280, borderRadius: 140, background: 'radial-gradient(circle at 35% 30%, #FF7784, #D81F33)', border: '9px solid #FFF', boxShadow: '0 0 90px rgba(255,59,78,0.75), 0 24px 44px rgba(0,0,0,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONTS.heading, fontWeight: 900, fontSize: 210, color: '#FFF', textShadow: '0 8px 0 rgba(0,0,0,0.35)', zIndex: 2}}>?</div>
+		{[{k: 'A', x: 0, y: 70, r: -9}, {k: 'B', x: 205, y: 300, r: 0}, {k: 'C', x: 590, y: 70, r: 9}].map((c) => (
+			<div key={c.k} style={{position: 'absolute', left: c.x, top: c.y, width: c.k === 'B' ? 450 : 270, height: 112, rotate: `${c.r}deg`, borderRadius: 30, background: c.k === 'B' ? GRUEN : 'rgba(9,16,42,0.95)', border: `4px solid ${c.k === 'B' ? '#B9FFD6' : '#FFFFFF88'}`, boxShadow: c.k === 'B' ? `0 0 56px ${GRUEN}99` : '0 18px 36px rgba(0,0,0,0.6)', display: 'flex', alignItems: 'center', gap: 20, padding: '0 20px', boxSizing: 'border-box', zIndex: c.k === 'B' ? 3 : 1}}>
+				<span style={{flexShrink: 0, width: 72, height: 72, borderRadius: 20, background: c.k === 'B' ? '#FFF' : GELB, color: c.k === 'B' ? '#0E7A3C' : '#0B1236', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONTS.heading, fontWeight: 900, fontSize: 44}}>{c.k}</span>
+				<span style={{fontFamily: FONTS.heading, fontWeight: 900, whiteSpace: 'nowrap', fontSize: 50, color: c.k === 'B' ? '#05250F' : '#FFF', letterSpacing: 3}}>{c.k === 'B' ? 'RICHTIG?' : '???'}</span>
+			</div>
+		))}
+		<div style={{position: 'absolute', left: 150, top: 444, width: 560, display: 'flex', justifyContent: 'center'}}>
+			<span style={{padding: '12px 30px', borderRadius: 40, background: GELB, fontFamily: FONTS.heading, fontWeight: 900, fontSize: 36, color: '#0B1236', whiteSpace: 'nowrap', boxShadow: '0 14px 30px rgba(0,0,0,0.55)'}}>5 FRAGEN · 1 ENDGEGNER</span>
+		</div>
+	</div>
+);
+
 const Frage: React.FC<{i: number; frame: number}> = ({i, frame}) => {
 	const q = FRAGEN[i];
 	const von = seg[q.id].von;
@@ -174,6 +190,7 @@ export const Quiz: React.FC<{thumb?: boolean}> = ({thumb = false}) => {
 					</div>
 				) : null}
 				<Titel op={loop} />
+				{thumb ? <QuizGrafik /> : null}
 				{thumb ? null : <TikTokSubtitles captions={ohneFrage} bottom={480} />}
 				<Audio src={staticFile(manifest.audioFile)} volume={0.95} />
 				<Sfx name="reveal.accent" at={2} />
