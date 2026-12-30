@@ -53,19 +53,17 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertSilvesterKraefte2026",
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30",
    "frames": [
     0,
-    600,
-    1200,
-    1700
+    600
    ]
   },
   {
-   "comp": "FrankfurtErklaertSilvesterKraefte2026-Cover"
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-Cover"
   },
   {
-   "comp": "FrankfurtErklaertSilvesterKraefte2026-OverlayCheck",
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-OverlayCheck",
    "frames": [
     0
    ]
@@ -2324,6 +2322,58 @@
   },
   {
    "comp": "FrankfurtErklaertSilvesterKraefte2026-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30",
+   "frames": [
+    0,
+    300,
+    600,
+    900
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-Szenenbilder",
    "frames": [
     0,
     1,
