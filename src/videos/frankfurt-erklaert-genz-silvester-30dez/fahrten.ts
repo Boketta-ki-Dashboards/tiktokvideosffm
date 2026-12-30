@@ -16,9 +16,9 @@ export const pfade = (szenen: SzeneZeit[]) => {
 	const ende = (id: string) => s(id).from + s(id).durationInFrames;
 	const zahl = cameraPath(
 		[
-			{frame: s('einstieg').from, cam: blick([-128, 70, -424], zahlPunkt(0, 36, 0), 1640, 1010)},
-			{frame: s('zahl').from + 30, cam: blick([-118, 68, -404], zahlPunkt(0, 36, 0), 1720, 990)},
-			{frame: ende('zahl'), cam: blick([-96, 66, -376], zahlPunkt(0, 34, 0), 1780, 960)},
+			{frame: s('einstieg').from, cam: blick([-128, 70, -424], zahlPunkt(0, 36, 0), 1540, 935)},
+			{frame: s('zahl').from + 30, cam: blick([-118, 68, -404], zahlPunkt(0, 36, 0), 1640, 885)},
+			{frame: ende('zahl'), cam: blick([-96, 66, -376], zahlPunkt(0, 34, 0), 1720, 870)},
 		],
 		{start: 'fahrt', ende: 'fahrt'},
 	);

@@ -23,37 +23,37 @@
     {
       "id": "a1",
       "text": "{200|Zweihundert} angemeldet – jetzt gibt's ein offizielles Update zur {Gen-Z-Demo|Dschen Zett Demo} an Silvester in Frankfurt!",
-      "pauseAfterMs": 120
+      "pauseAfterMs": 58
     },
     {
       "id": "a2",
       "text": "Die Polizei bestätigt die Anmeldung für den {31. Dezember|einunddreißigsten Dezember}.",
-      "pauseAfterMs": 120
+      "pauseAfterMs": 291
     },
     {
       "id": "a3",
       "text": "Wie viele tatsächlich kommen, ist noch offen.",
-      "pauseAfterMs": 120
+      "pauseAfterMs": 101
     },
     {
       "id": "a4",
       "text": "Die bundesweite Initiative hat sich von den Silvesteraufrufen distanziert.",
-      "pauseAfterMs": 80
+      "pauseAfterMs": 20
     },
     {
       "id": "a5",
       "text": "Ihr nächster Protesttag ist für den {16. Januar|sechzehnten Januar} geplant.",
-      "pauseAfterMs": 120
+      "pauseAfterMs": 315
     },
     {
       "id": "a6",
       "text": "Die {VGF|Fau Geh Eff} erwartet außerdem Einschränkungen auf den Straßenbahnlinien {11|elf}, {12|zwölf} und {14|vierzehn}.",
-      "pauseAfterMs": 80
+      "pauseAfterMs": 232
     },
     {
       "id": "a7",
       "text": "Als Alternative nennt sie die {U4|U vier}. Prüft vor der Fahrt die aktuellen Verbindungen.",
-      "pauseAfterMs": 150
+      "pauseAfterMs": 101
     },
     {
       "id": "q1",

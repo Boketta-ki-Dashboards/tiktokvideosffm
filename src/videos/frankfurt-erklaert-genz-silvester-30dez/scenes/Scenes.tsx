@@ -107,10 +107,10 @@ export const ZahlScene: React.FC<SceneProps> = () => {
 			<SceneTag text="OFFIZIELLES UPDATE" color={FARBE.gold} icon="info" />
 			<Zeile text="GEN Z DEMO" size={96} top={378} on={ease(frame, 2, 8)} />
 			<Zeile text="AN SILVESTER" size={96} top={478} on={ease(frame, 6, 8)} color={YELLOW} side={Z.goldSeite} />
-			<Mitte top={1116} opacity={ease(frame, 14, 8)}>
+			<Mitte top={1095} opacity={ease(frame, 14, 8)}>
 				<Plakette text="ANGEMELDET" farbe="#FFFFFF" size={48} />
 			</Mitte>
-			<Mitte top={1204} opacity={ease(frame, 24, 8)}>
+			<Mitte top={1182} opacity={ease(frame, 24, 8)}>
 				<Pill text="31.12.2026" color={FARBE.gold} icon="clock" size={32} />
 			</Mitte>
 			<Sfx name="reveal.accent" at={4} volume={0.8} />
@@ -137,7 +137,6 @@ const Blatt: React.FC<{kopf: string; datum: string; sub: string; farbe: string; 
 );
 
 export const PolizeiScene: React.FC<SceneProps> = ({cues}) => {
-	const frame = useCurrentFrame();
 	const a2 = cue(cues, 'a2', 8);
 	const atV = wordFrame(cues, 'Anmeldung', a2.from + 45) - 10;
 	const s1 = useSpring(2, 14, 160);
@@ -190,7 +189,7 @@ export const InitiativeScene: React.FC<SceneProps> = ({cues}) => {
 			<SceneTag text="ZWEI ABSENDER" color={FARBE.eis} icon="users" />
 			<div style={{opacity: 1 - weg, translate: `${-weg * 220}px 0`}}>
 				<Blatt kopf="FRANKFURT" datum="31.12." sub="VERSAMMLUNG ANGEZEIGT" farbe="#C81E2B" top={372} on={s1} kippe={8} />
-				<Blatt kopf="BUNDESINITIATIVE" datum="NEIN" sub="SIE DISTANZIERT SICH" farbe="#1F3E73" top={720} on={s2} kippe={-8} />
+				<Blatt kopf="BUNDESINITIATIVE" datum="DISTANZ" sub="ZU DEN SILVESTERAUFRUFEN" farbe="#1F3E73" top={720} on={s2} kippe={-8} />
 				<Mitte top={1070} opacity={ease(frame, 34, 8)}>
 					<Pill text="Grund: Sicherheitsbedenken (laut Initiative)" color="#FFFFFF" size={32} />
 				</Mitte>
@@ -219,7 +218,7 @@ export const VgfScene: React.FC<SceneProps> = ({cues}) => {
 	const l3 = wordFrame(cues, '14', a6.from + 108) - 6;
 	const atU = wordFrame(cues, 'U4', a7.from + 40) - 8;
 	const atP = wordFrame(cues, 'Prüft', a7.from + 60) - 6;
-	const fahr = interpolate(frame, [0, 200], [-260, 190], clamp);
+	const fahr = interpolate(frame, [0, 200], [-80, 90], clamp);
 	return (
 		<Mittelteil>
 			<SceneTag text="VGF · SILVESTER" color={FARBE.gruen} icon="info" />
