@@ -93,6 +93,8 @@ export type ErklaertEpisode = {
 	audio?: ErklaertAudio;
 	/** Ab #37 (Auftrag „keine sichtbare Folgennummer“): Serien-Badge ohne „· #NN“; `episode` bleibt intern (Audio Engine, Tests). Ohne Angabe wie bisher. */
 	hideEpisodeNumber?: boolean;
+	/** Abweichender Serientitel und Ring-Sekunden nur für eine Sonderfolge (Standard: „IN 60 SEKUNDEN“). */
+	series?: {sub: string; seconds: number};
 };
 
 /** Engine einer Folge (für Tests, Prüfbögen und das Audio-QA-Skript). */
@@ -135,7 +137,7 @@ export const ErklaertFrame: React.FC<ErklaertProps & {ep: ErklaertEpisode}> = ({
 					})}
 				</TransitionSeries>
 
-				<FormatBadge episode={ep.episode} totalFrames={tl.durationInFrames} hideFrom={outro ? outro.cutFrame - 4 : undefined} showFrom={ep.badgeFrom} placement={ep.badgePlacement} hideNumber={ep.hideEpisodeNumber} />
+				<FormatBadge episode={ep.episode} totalFrames={tl.durationInFrames} hideFrom={outro ? outro.cutFrame - 4 : undefined} showFrom={ep.badgeFrom} placement={ep.badgePlacement} hideNumber={ep.hideEpisodeNumber} series={ep.series} />
 				<GrainOverlay opacity={0.04} vignette={0.38} />
 				{subtitles ? <TikTokSubtitles captions={voiceover.captions} bottom={LAYOUT.subtitleBottomPad} fitLongWords={ep.subtitleFit ?? false} /> : null}
 				{ep.sourceLine ? <SourceLine entries={resolveSourceLine(ep.sourceLine, voiceover, fps, {start: ep.badgeFrom ?? 0, end: tl.durationInFrames})} /> : null}
