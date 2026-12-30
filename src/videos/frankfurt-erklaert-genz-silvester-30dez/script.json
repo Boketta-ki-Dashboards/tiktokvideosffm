@@ -1,0 +1,69 @@
+{
+  "videoId": "frankfurt-erklaert-genz-silvester-30dez",
+  "language": "de-DE",
+  "format": "frankfurt-erklaert-60",
+  "leadInMs": 120,
+  "tailMs": 900,
+  "maxPauseMs": 400,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "30-Sekunden-Sonderfolge 30.12.2026: Adam kurzformat-60 (1,20 einmal); Information exakt 30 s von a1 bis q1."
+  },
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "{Ewa|Eywa,} Frankfurt!",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "a1",
+      "text": "{200|Zweihundert} angemeldet – jetzt gibt's ein offizielles Update zur {Gen-Z-Demo|Dschen Zett Demo} an Silvester in Frankfurt!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "a2",
+      "text": "Laut Polizei wurde für den {31. Dezember|einunddreißigsten Dezember} eine Versammlung mit {200|zweihundert} Teilnehmenden angezeigt.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "a3",
+      "text": "Wie viele tatsächlich kommen, ist noch offen.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "a4",
+      "text": "Die bundesweite Initiative hat sich von den Silvesteraufrufen distanziert.",
+      "pauseAfterMs": 80
+    },
+    {
+      "id": "a5",
+      "text": "Ihr nächster Protesttag ist für den {16. Januar|sechzehnten Januar} geplant.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "a6",
+      "text": "Die {VGF|Fau Geh Eff} erwartet außerdem Einschränkungen auf den Straßenbahnlinien {11|elf}, {12|zwölf} und {14|vierzehn}.",
+      "pauseAfterMs": 80
+    },
+    {
+      "id": "a7",
+      "text": "Als Alternative nennt sie die {U4|U vier}. Prüft vor der Fahrt die aktuellen Verbindungen.",
+      "pauseAfterMs": 150
+    },
+    {
+      "id": "q1",
+      "text": "Wie verbringt ihr Silvester? Schreibt's in die Kommentare!",
+      "pauseAfterMs": 150
+    },
+    {
+      "id": "cta",
+      "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+      "pauseAfterMs": 0
+    }
+  ]
+}
