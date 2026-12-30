@@ -59,9 +59,9 @@ export const SILV_EPISODE: ErklaertEpisode = {
 	},
 };
 
-export const erklaertKraefteSchema = erklaertSchema;
+export const erklaertSil30Schema = erklaertSchema;
 
-export const erklaertKraefteDefaultProps: ErklaertProps = {
+export const erklaertSil30DefaultProps: ErklaertProps = {
 	subtitles: true,
 	sfx: true,
 	music: true,
@@ -72,7 +72,7 @@ export const erklaertKraefteDefaultProps: ErklaertProps = {
 	voiceover: voiceoverManifest as VoiceoverManifest,
 };
 
-export const calculateErklaertKraefteMetadata: CalculateMetadataFunction<ErklaertProps> = ({props}) => {
+export const calculateErklaertSil30Metadata: CalculateMetadataFunction<ErklaertProps> = ({props}) => {
 	const timeline = erklaertTimeline(SILV_EPISODE, props.voiceover, VIDEO.fps);
 	return {durationInFrames: timeline.durationInFrames, props: {...props, timeline}};
 };

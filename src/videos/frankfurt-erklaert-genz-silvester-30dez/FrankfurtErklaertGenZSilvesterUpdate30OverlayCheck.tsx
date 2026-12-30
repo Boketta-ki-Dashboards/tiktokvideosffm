@@ -7,11 +7,11 @@ import {handleWithAt} from '../../theme/brand';
 import {ensureFontsLoaded} from '../../theme/fonts';
 import {VIDEO} from '../../theme/tokens';
 import {TIKTOK_TITEL, VORSCHAU} from './content';
-import {erklaertKraefteDefaultProps, FrankfurtErklaertGenZSilvesterUpdate30, SILV_EPISODE} from './FrankfurtErklaertGenZSilvesterUpdate30';
+import {erklaertSil30DefaultProps, FrankfurtErklaertGenZSilvesterUpdate30, SILV_EPISODE} from './FrankfurtErklaertGenZSilvesterUpdate30';
 
 ensureFontsLoaded();
 
-const timeline = erklaertTimeline(SILV_EPISODE, erklaertKraefteDefaultProps.voiceover, VIDEO.fps);
+const timeline = erklaertTimeline(SILV_EPISODE, erklaertSil30DefaultProps.voiceover, VIDEO.fps);
 const scene = (id: string) => timeline.scenes.find((x) => x.id === id);
 /** Frame `back` Frames vor dem Szenenende – liegt vor der Überblendung in die nächste Szene. */
 const sceneEnd = (id: string, back = 14) => {
@@ -20,7 +20,7 @@ const sceneEnd = (id: string, back = 14) => {
 };
 
 /** Untertitel-Seiten wie im Video (TikTokSubtitles: 700 ms / 90 ms) – kürzeste (1 Zeile) und längste (2 Zeilen) Seite im Informationsteil. */
-const pages = createTikTokStyleCaptions({captions: erklaertKraefteDefaultProps.voiceover.captions, combineTokensWithinMilliseconds: 700, breakOnSilenceAfterMilliseconds: 90}).pages
+const pages = createTikTokStyleCaptions({captions: erklaertSil30DefaultProps.voiceover.captions, combineTokensWithinMilliseconds: 700, breakOnSilenceAfterMilliseconds: 90}).pages
 	.map((p) => ({text: p.text.trim(), frame: Math.round((p.startMs / 1000) * VIDEO.fps) + 6}))
 	.filter((p) => p.frame > 60 && p.frame < (scene('outro')?.from ?? 0));
 const longest = pages.reduce((a, b) => (b.text.length > a.text.length ? b : a), pages[0] ?? {text: '', frame: 0});
@@ -47,7 +47,7 @@ export const SUBTITLE_SAMPLES = {oneLine: shortest.text, twoLines: longest.text}
 
 const Frame: React.FC<{at: number}> = ({at}) => (
 	<Sequence from={-at}>
-		<FrankfurtErklaertGenZSilvesterUpdate30 {...erklaertKraefteDefaultProps} timeline={timeline} />
+		<FrankfurtErklaertGenZSilvesterUpdate30 {...erklaertSil30DefaultProps} timeline={timeline} />
 	</Sequence>
 );
 
@@ -68,7 +68,7 @@ export const FrankfurtErklaertGenZSilvesterUpdate30OverlayCheck: React.FC = () =
 );
 
 /** Größe des Quellen-Prüfbogens (vier Ansichten). */
-export const SILV_SOURCE_CHECK_SIZE = {width: 2280, height: 1180} as const;
+export const SIL30_SOURCE_CHECK_SIZE = {width: 2280, height: 1180} as const;
 
 /** Quellenzeilen-Prüfung (Export …_QUELLEN_PRUEFUNG.png). */
 export const FrankfurtErklaertGenZSilvesterUpdate30SourceCheck: React.FC = () => (
@@ -92,7 +92,7 @@ export const FrankfurtErklaertGenZSilvesterUpdate30Szenenbilder: React.FC = () =
 	const target = SZENENBILDER[Math.min(i, SZENENBILDER.length - 1)].frame;
 	return (
 		<Sequence from={i - target}>
-			<FrankfurtErklaertGenZSilvesterUpdate30 {...erklaertKraefteDefaultProps} timeline={timeline} />
+			<FrankfurtErklaertGenZSilvesterUpdate30 {...erklaertSil30DefaultProps} timeline={timeline} />
 		</Sequence>
 	);
 };

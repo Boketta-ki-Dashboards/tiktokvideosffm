@@ -9,7 +9,7 @@ import {VIDEO} from '../../theme/tokens';
 import {WowCover} from '../frankfurt-erklaert-city-of-wow-25dez/scenes/Scenes';
 import {FondsCover} from '../frankfurt-erklaert-innenstadtfonds-26dez/scenes/Scenes';
 import {TIKTOK_TITEL, VORSCHAU} from './content';
-import {erklaertKraefteDefaultProps, FrankfurtErklaertGenZSilvesterUpdate30, SILV_EPISODE} from './FrankfurtErklaertGenZSilvesterUpdate30';
+import {erklaertSil30DefaultProps, FrankfurtErklaertGenZSilvesterUpdate30, SILV_EPISODE} from './FrankfurtErklaertGenZSilvesterUpdate30';
 import {SilvesterCover} from './scenes/Scenes';
 
 ensureFontsLoaded();
@@ -27,7 +27,7 @@ export const FrankfurtErklaertGenZSilvesterUpdate30CoverVorschau: React.FC = () 
 		handle={handleWithAt('news')}
 		videoFrame={
 			<Sequence from={-15}>
-				<FrankfurtErklaertGenZSilvesterUpdate30 {...erklaertKraefteDefaultProps} timeline={erklaertTimeline(SILV_EPISODE, erklaertKraefteDefaultProps.voiceover, VIDEO.fps)} />
+				<FrankfurtErklaertGenZSilvesterUpdate30 {...erklaertSil30DefaultProps} timeline={erklaertTimeline(SILV_EPISODE, erklaertSil30DefaultProps.voiceover, VIDEO.fps)} />
 			</Sequence>
 		}
 		previous={[
