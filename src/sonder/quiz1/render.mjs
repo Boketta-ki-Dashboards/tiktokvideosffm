@@ -1,3 +1,4 @@
+/* global process, console */
 // Sonderproduktion Quiz Folge 1: node src/sonder/quiz1/render.mjs [--stills 0,300,…]
 import {bundle} from '@remotion/bundler';
 import {renderMedia, renderStill, selectComposition} from '@remotion/renderer';
