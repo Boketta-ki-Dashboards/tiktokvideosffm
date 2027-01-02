@@ -21,6 +21,7 @@ on:
         default: FrankfurtNov20Forecast
         type: choice
         options:
+          - FrankfurtErklaertSilvesterBilanz2027
           - FrankfurtErklaertGenZSilvesterUpdate30
           - FrankfurtErklaertSilvesterKraefte2026
           - FrankfurtErklaertInnenstadtfonds2026
