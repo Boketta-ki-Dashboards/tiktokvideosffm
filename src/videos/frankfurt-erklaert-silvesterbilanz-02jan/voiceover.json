@@ -1,0 +1,739 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-silvesterbilanz-02jan",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-silvesterbilanz-02jan/voiceover-adam.mp3",
+	"durationMs": 38644,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "a1",
+			"startMs": 1062,
+			"endMs": 4668,
+			"hash": "ebf1ff1771838bf04c69"
+		},
+		{
+			"id": "b1",
+			"startMs": 4728,
+			"endMs": 8937,
+			"hash": "2a948305df016e578acd"
+		},
+		{
+			"id": "b2",
+			"startMs": 8997,
+			"endMs": 11673,
+			"hash": "473218812934f0e2a47a"
+		},
+		{
+			"id": "c1",
+			"startMs": 11733,
+			"endMs": 15245,
+			"hash": "52c9c03fc75988282657"
+		},
+		{
+			"id": "c2",
+			"startMs": 15305,
+			"endMs": 17494,
+			"hash": "e76464df364c97fddad9"
+		},
+		{
+			"id": "d1",
+			"startMs": 17554,
+			"endMs": 21345,
+			"hash": "92cce805afb153ea3fd4"
+		},
+		{
+			"id": "e1",
+			"startMs": 21405,
+			"endMs": 25242,
+			"hash": "177ab0d5d7485d30be88"
+		},
+		{
+			"id": "f1",
+			"startMs": 25302,
+			"endMs": 31289,
+			"hash": "50d7f59db63ebdddda2a"
+		},
+		{
+			"id": "b1x",
+			"startMs": 31349,
+			"endMs": 33950,
+			"hash": "6e9164e1ad41297450c4"
+		},
+		{
+			"id": "c1x",
+			"startMs": 34010,
+			"endMs": 35908,
+			"hash": "101ce72bc1ae081c431d"
+		},
+		{
+			"id": "cta",
+			"startMs": 35968,
+			"endMs": 38644,
+			"hash": "f7a67b3208185b801db0"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Mehr",
+			"startMs": 1062,
+			"endMs": 1271,
+			"timestampMs": 1167,
+			"confidence": 1
+		},
+		{
+			"text": " Einsätze,",
+			"startMs": 1317,
+			"endMs": 1875,
+			"timestampMs": 1596,
+			"confidence": 1
+		},
+		{
+			"text": " weniger",
+			"startMs": 1898,
+			"endMs": 2246,
+			"timestampMs": 2072,
+			"confidence": 1
+		},
+		{
+			"text": " Brände!",
+			"startMs": 2281,
+			"endMs": 2769,
+			"timestampMs": 2525,
+			"confidence": 1
+		},
+		{
+			"text": " So",
+			"startMs": 2967,
+			"endMs": 3083,
+			"timestampMs": 3025,
+			"confidence": 1
+		},
+		{
+			"text": " lief",
+			"startMs": 3130,
+			"endMs": 3234,
+			"timestampMs": 3182,
+			"confidence": 1
+		},
+		{
+			"text": " Silvester",
+			"startMs": 3269,
+			"endMs": 3617,
+			"timestampMs": 3443,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 3641,
+			"endMs": 3687,
+			"timestampMs": 3664,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 3745,
+			"endMs": 4047,
+			"timestampMs": 3896,
+			"confidence": 1
+		},
+		{
+			"text": " wirklich.",
+			"startMs": 4082,
+			"endMs": 4668,
+			"timestampMs": 4430,
+			"confidence": 1
+		},
+		{
+			"text": " Laut",
+			"startMs": 4728,
+			"endMs": 4925,
+			"timestampMs": 4827,
+			"confidence": 1
+		},
+		{
+			"text": " aktueller",
+			"startMs": 4972,
+			"endMs": 5401,
+			"timestampMs": 5187,
+			"confidence": 1
+		},
+		{
+			"text": " Feuerwehrbilanz",
+			"startMs": 5448,
+			"endMs": 6214,
+			"timestampMs": 5831,
+			"confidence": 1
+		},
+		{
+			"text": " gab",
+			"startMs": 6261,
+			"endMs": 6435,
+			"timestampMs": 6348,
+			"confidence": 1
+		},
+		{
+			"text": " es",
+			"startMs": 6504,
+			"endMs": 6609,
+			"timestampMs": 6557,
+			"confidence": 1
+		},
+		{
+			"text": " 484",
+			"startMs": 6690,
+			"endMs": 8118,
+			"timestampMs": 7404,
+			"confidence": 1
+		},
+		{
+			"text": " Einsätze.",
+			"startMs": 8165,
+			"endMs": 8937,
+			"timestampMs": 8653,
+			"confidence": 1
+		},
+		{
+			"text": " Das",
+			"startMs": 8997,
+			"endMs": 9183,
+			"timestampMs": 9090,
+			"confidence": 1
+		},
+		{
+			"text": " sind",
+			"startMs": 9206,
+			"endMs": 9322,
+			"timestampMs": 9264,
+			"confidence": 1
+		},
+		{
+			"text": " 8,5 Prozent",
+			"startMs": 9392,
+			"endMs": 10437,
+			"timestampMs": 9915,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 10495,
+			"endMs": 10692,
+			"timestampMs": 10594,
+			"confidence": 1
+		},
+		{
+			"text": " als",
+			"startMs": 10750,
+			"endMs": 10866,
+			"timestampMs": 10808,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 10901,
+			"endMs": 10947,
+			"timestampMs": 10924,
+			"confidence": 1
+		},
+		{
+			"text": " Vorjahr.",
+			"startMs": 11006,
+			"endMs": 11673,
+			"timestampMs": 11441,
+			"confidence": 1
+		},
+		{
+			"text": " Dabei",
+			"startMs": 11733,
+			"endMs": 12000,
+			"timestampMs": 11867,
+			"confidence": 1
+		},
+		{
+			"text": " sank",
+			"startMs": 12035,
+			"endMs": 12163,
+			"timestampMs": 12099,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 12186,
+			"endMs": 12255,
+			"timestampMs": 12221,
+			"confidence": 1
+		},
+		{
+			"text": " Zahl",
+			"startMs": 12302,
+			"endMs": 12476,
+			"timestampMs": 12389,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 12511,
+			"endMs": 12592,
+			"timestampMs": 12552,
+			"confidence": 1
+		},
+		{
+			"text": " Brände",
+			"startMs": 12627,
+			"endMs": 12836,
+			"timestampMs": 12732,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 12871,
+			"endMs": 12975,
+			"timestampMs": 12923,
+			"confidence": 1
+		},
+		{
+			"text": " 166",
+			"startMs": 12998,
+			"endMs": 13962,
+			"timestampMs": 13480,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 14136,
+			"endMs": 14276,
+			"timestampMs": 14206,
+			"confidence": 1
+		},
+		{
+			"text": " 160.",
+			"startMs": 14310,
+			"endMs": 15245,
+			"timestampMs": 14856,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 15305,
+			"endMs": 15468,
+			"timestampMs": 15387,
+			"confidence": 1
+		},
+		{
+			"text": " Rettungsdienst",
+			"startMs": 15502,
+			"endMs": 16141,
+			"timestampMs": 15822,
+			"confidence": 1
+		},
+		{
+			"text": " hatte",
+			"startMs": 16176,
+			"endMs": 16303,
+			"timestampMs": 16240,
+			"confidence": 1
+		},
+		{
+			"text": " dagegen",
+			"startMs": 16338,
+			"endMs": 16675,
+			"timestampMs": 16507,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 16698,
+			"endMs": 16826,
+			"timestampMs": 16762,
+			"confidence": 1
+		},
+		{
+			"text": " zu",
+			"startMs": 16872,
+			"endMs": 16965,
+			"timestampMs": 16919,
+			"confidence": 1
+		},
+		{
+			"text": " tun.",
+			"startMs": 17012,
+			"endMs": 17494,
+			"timestampMs": 17320,
+			"confidence": 1
+		},
+		{
+			"text": " Insgesamt",
+			"startMs": 17554,
+			"endMs": 18158,
+			"timestampMs": 17856,
+			"confidence": 1
+		},
+		{
+			"text": " standen",
+			"startMs": 18181,
+			"endMs": 18518,
+			"timestampMs": 18350,
+			"confidence": 1
+		},
+		{
+			"text": " 490",
+			"startMs": 18576,
+			"endMs": 19481,
+			"timestampMs": 19029,
+			"confidence": 1
+		},
+		{
+			"text": " Feuerwehr-",
+			"startMs": 19504,
+			"endMs": 20039,
+			"timestampMs": 19772,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 20062,
+			"endMs": 20143,
+			"timestampMs": 20103,
+			"confidence": 1
+		},
+		{
+			"text": " Rettungskräfte",
+			"startMs": 20201,
+			"endMs": 20747,
+			"timestampMs": 20474,
+			"confidence": 1
+		},
+		{
+			"text": " bereit.",
+			"startMs": 20793,
+			"endMs": 21345,
+			"timestampMs": 21078,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 21405,
+			"endMs": 21544,
+			"timestampMs": 21475,
+			"confidence": 1
+		},
+		{
+			"text": " Polizei",
+			"startMs": 21568,
+			"endMs": 21951,
+			"timestampMs": 21760,
+			"confidence": 1
+		},
+		{
+			"text": " spricht",
+			"startMs": 21974,
+			"endMs": 22241,
+			"timestampMs": 22108,
+			"confidence": 1
+		},
+		{
+			"text": " trotz",
+			"startMs": 22264,
+			"endMs": 22485,
+			"timestampMs": 22375,
+			"confidence": 1
+		},
+		{
+			"text": " einzelner",
+			"startMs": 22543,
+			"endMs": 22903,
+			"timestampMs": 22723,
+			"confidence": 1
+		},
+		{
+			"text": " Angriffe",
+			"startMs": 22961,
+			"endMs": 23321,
+			"timestampMs": 23141,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 23355,
+			"endMs": 23472,
+			"timestampMs": 23414,
+			"confidence": 1
+		},
+		{
+			"text": " einer",
+			"startMs": 23506,
+			"endMs": 23669,
+			"timestampMs": 23588,
+			"confidence": 1
+		},
+		{
+			"text": " weitgehend",
+			"startMs": 23715,
+			"endMs": 24203,
+			"timestampMs": 23959,
+			"confidence": 1
+		},
+		{
+			"text": " friedlichen",
+			"startMs": 24261,
+			"endMs": 24737,
+			"timestampMs": 24499,
+			"confidence": 1
+		},
+		{
+			"text": " Nacht.",
+			"startMs": 24772,
+			"endMs": 25242,
+			"timestampMs": 25109,
+			"confidence": 1
+		},
+		{
+			"text": " Und",
+			"startMs": 25302,
+			"endMs": 25453,
+			"timestampMs": 25378,
+			"confidence": 1
+		},
+		{
+			"text": " aufgepasst:",
+			"startMs": 25511,
+			"endMs": 26150,
+			"timestampMs": 25831,
+			"confidence": 1
+		},
+		{
+			"text": " Laut",
+			"startMs": 26337,
+			"endMs": 26488,
+			"timestampMs": 26413,
+			"confidence": 1
+		},
+		{
+			"text": " Polizei",
+			"startMs": 26511,
+			"endMs": 26987,
+			"timestampMs": 26749,
+			"confidence": 1
+		},
+		{
+			"text": " wurden",
+			"startMs": 27045,
+			"endMs": 27254,
+			"timestampMs": 27150,
+			"confidence": 1
+		},
+		{
+			"text": " sogar",
+			"startMs": 27289,
+			"endMs": 27533,
+			"timestampMs": 27411,
+			"confidence": 1
+		},
+		{
+			"text": " alte",
+			"startMs": 27591,
+			"endMs": 27823,
+			"timestampMs": 27707,
+			"confidence": 1
+		},
+		{
+			"text": " Halloween-Videos",
+			"startMs": 27870,
+			"endMs": 28822,
+			"timestampMs": 28346,
+			"confidence": 1
+		},
+		{
+			"text": " als",
+			"startMs": 28996,
+			"endMs": 29205,
+			"timestampMs": 29101,
+			"confidence": 1
+		},
+		{
+			"text": " aktuelle",
+			"startMs": 29251,
+			"endMs": 29646,
+			"timestampMs": 29449,
+			"confidence": 1
+		},
+		{
+			"text": " Silvesteraufnahmen",
+			"startMs": 29681,
+			"endMs": 30493,
+			"timestampMs": 30087,
+			"confidence": 1
+		},
+		{
+			"text": " verbreitet.",
+			"startMs": 30540,
+			"endMs": 31289,
+			"timestampMs": 31010,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 31349,
+			"endMs": 31488,
+			"timestampMs": 31419,
+			"confidence": 1
+		},
+		{
+			"text": " Feuerwehr",
+			"startMs": 31535,
+			"endMs": 31941,
+			"timestampMs": 31738,
+			"confidence": 1
+		},
+		{
+			"text": " meldet",
+			"startMs": 31988,
+			"endMs": 32301,
+			"timestampMs": 32145,
+			"confidence": 1
+		},
+		{
+			"text": " 484",
+			"startMs": 32347,
+			"endMs": 33207,
+			"timestampMs": 32777,
+			"confidence": 1
+		},
+		{
+			"text": " Einsätze.",
+			"startMs": 33253,
+			"endMs": 33950,
+			"timestampMs": 33602,
+			"confidence": 1
+		},
+		{
+			"text": " Trotzdem",
+			"startMs": 34010,
+			"endMs": 34463,
+			"timestampMs": 34237,
+			"confidence": 1
+		},
+		{
+			"text": " gab",
+			"startMs": 34509,
+			"endMs": 34672,
+			"timestampMs": 34591,
+			"confidence": 1
+		},
+		{
+			"text": " es",
+			"startMs": 34730,
+			"endMs": 34776,
+			"timestampMs": 34753,
+			"confidence": 1
+		},
+		{
+			"text": " sechs",
+			"startMs": 34799,
+			"endMs": 34962,
+			"timestampMs": 34881,
+			"confidence": 1
+		},
+		{
+			"text": " Brände",
+			"startMs": 35008,
+			"endMs": 35264,
+			"timestampMs": 35136,
+			"confidence": 1
+		},
+		{
+			"text": " weniger.",
+			"startMs": 35310,
+			"endMs": 35908,
+			"timestampMs": 35659,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 35968,
+			"endMs": 36107,
+			"timestampMs": 36038,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 36131,
+			"endMs": 36235,
+			"timestampMs": 36183,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 36270,
+			"endMs": 36665,
+			"timestampMs": 36468,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 36699,
+			"endMs": 36769,
+			"timestampMs": 36734,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 36816,
+			"endMs": 37129,
+			"timestampMs": 36973,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 37164,
+			"endMs": 37350,
+			"timestampMs": 37257,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 37373,
+			"endMs": 38644,
+			"timestampMs": 38041,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2027-01-02T19:13:22.503Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 754
+	},
+	"measuredLufsBeforeMaster": -14
+}
