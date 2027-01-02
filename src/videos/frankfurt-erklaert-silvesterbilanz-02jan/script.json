@@ -18,57 +18,47 @@
     {
       "id": "hook1",
       "text": "{Ewa|Eywa,} Frankfurt!",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 110
     },
     {
       "id": "a1",
       "text": "Mehr Einsätze, weniger Brände! So lief Silvester in Frankfurt wirklich.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 40
     },
     {
       "id": "b1",
       "text": "Laut aktueller Feuerwehrbilanz gab es {484|vierhundertvierundachtzig} Einsätze.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 8
     },
     {
       "id": "b2",
       "text": "Das sind {8,5 Prozent|acht Komma fünf Prozent} mehr als im Vorjahr.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 32
     },
     {
       "id": "c1",
       "text": "Dabei sank die Zahl der Brände von {166|hundertsechsundsechzig} auf {160|hundertsechzig}.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 5
     },
     {
       "id": "c2",
       "text": "Der Rettungsdienst hatte dagegen mehr zu tun.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 32
     },
     {
       "id": "d1",
       "text": "Insgesamt standen {490|vierhundertneunzig} Feuerwehr- und Rettungskräfte bereit.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 26
     },
     {
       "id": "e1",
       "text": "Die Polizei spricht trotz einzelner Angriffe von einer weitgehend friedlichen Nacht.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 30
     },
     {
       "id": "f1",
       "text": "Und aufgepasst: Laut Polizei wurden sogar alte Halloween-Videos als aktuelle Silvesteraufnahmen verbreitet.",
-      "pauseAfterMs": 60
-    },
-    {
-      "id": "b1x",
-      "text": "Die Feuerwehr meldet {484|vierhundertvierundachtzig} Einsätze.",
-      "pauseAfterMs": 60
-    },
-    {
-      "id": "c1x",
-      "text": "Trotzdem gab es sechs Brände weniger.",
-      "pauseAfterMs": 60
+      "pauseAfterMs": 20
     },
     {
       "id": "cta",

@@ -53,17 +53,17 @@
    "comp": "FrankfurtErklaertGenZBundesbilanz-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZSilvesterUpdate30",
+   "comp": "FrankfurtErklaertSilvesterBilanz2027",
    "frames": [
     0,
     600
    ]
   },
   {
-   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-Cover"
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-Cover"
   },
   {
-   "comp": "FrankfurtErklaertGenZSilvesterUpdate30-OverlayCheck",
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-OverlayCheck",
    "frames": [
     0
    ]
@@ -2392,6 +2392,52 @@
     14,
     15,
     16
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterBilanz2027",
+   "frames": [
+    0,
+    300,
+    600,
+    900
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-Cover"
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-CoverVorschau",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-OverlayCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-QuellenCheck",
+   "frames": [
+    0
+   ]
+  },
+  {
+   "comp": "FrankfurtErklaertSilvesterBilanz2027-Szenenbilder",
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   }
  ]

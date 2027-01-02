@@ -570,6 +570,21 @@ import {
 	SZENENBILDER as WALD_SZENENBILDER,
 } from './videos/frankfurt-erklaert-waldstadion-22dez/FrankfurtErklaertWaldstadion2026OverlayCheck';
 import {
+	calculateErklaertBilanz27Metadata,
+	erklaertBilanz27DefaultProps,
+	erklaertBilanz27Schema,
+	FrankfurtErklaertSilvesterBilanz2027,
+} from './videos/frankfurt-erklaert-silvesterbilanz-02jan/FrankfurtErklaertSilvesterBilanz2027';
+import {FrankfurtErklaertSilvesterBilanz2027Cover} from './videos/frankfurt-erklaert-silvesterbilanz-02jan/FrankfurtErklaertSilvesterBilanz2027Cover';
+import {FrankfurtErklaertSilvesterBilanz2027CoverVorschau} from './videos/frankfurt-erklaert-silvesterbilanz-02jan/FrankfurtErklaertSilvesterBilanz2027CoverVorschau';
+import {
+	FrankfurtErklaertSilvesterBilanz2027OverlayCheck,
+	FrankfurtErklaertSilvesterBilanz2027SourceCheck,
+	FrankfurtErklaertSilvesterBilanz2027Szenenbilder,
+	BILANZ27_SOURCE_CHECK_SIZE,
+	SZENENBILDER as BILANZ27_SZENENBILDER,
+} from './videos/frankfurt-erklaert-silvesterbilanz-02jan/FrankfurtErklaertSilvesterBilanz2027OverlayCheck';
+import {
 	calculateErklaertSil30Metadata,
 	erklaertSil30DefaultProps,
 	erklaertSil30Schema,
@@ -666,6 +681,22 @@ export const RemotionRoot: React.FC = () => {
 		<>
 			<Folder name="Videos">
 				{/* Format B #40 – Schüler planen Frankfurts Zukunft (Veröffentlichung 21.12.2026), FrankfurtRedNews; Sonderausnahme ≤ 75 s (Information exakt 60 s von a1 bis zur Kommentarfrage), Audio Engine V1 */}
+				<Composition
+					id="FrankfurtErklaertSilvesterBilanz2027"
+					component={FrankfurtErklaertSilvesterBilanz2027}
+					width={VIDEO.width}
+					height={VIDEO.height}
+					fps={VIDEO.fps}
+					durationInFrames={1800}
+					schema={erklaertBilanz27Schema}
+					defaultProps={erklaertBilanz27DefaultProps}
+					calculateMetadata={calculateErklaertBilanz27Metadata}
+				/>
+				<Still id="FrankfurtErklaertSilvesterBilanz2027-Cover" component={FrankfurtErklaertSilvesterBilanz2027Cover} width={VIDEO.width} height={VIDEO.height} />
+				<Composition id="FrankfurtErklaertSilvesterBilanz2027-CoverVorschau" component={FrankfurtErklaertSilvesterBilanz2027CoverVorschau} width={COVER_PREVIEW_SIZE.width} height={COVER_PREVIEW_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvesterBilanz2027-OverlayCheck" component={FrankfurtErklaertSilvesterBilanz2027OverlayCheck} width={OVERLAY_CHECK_SIZE.width} height={OVERLAY_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvesterBilanz2027-QuellenCheck" component={FrankfurtErklaertSilvesterBilanz2027SourceCheck} width={BILANZ27_SOURCE_CHECK_SIZE.width} height={BILANZ27_SOURCE_CHECK_SIZE.height} fps={VIDEO.fps} durationInFrames={1} />
+				<Composition id="FrankfurtErklaertSilvesterBilanz2027-Szenenbilder" component={FrankfurtErklaertSilvesterBilanz2027Szenenbilder} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={BILANZ27_SZENENBILDER.length} />
 				<Composition
 					id="FrankfurtErklaertGenZSilvesterUpdate30"
 					component={FrankfurtErklaertGenZSilvesterUpdate30}
