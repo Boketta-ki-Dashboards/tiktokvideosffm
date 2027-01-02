@@ -1,0 +1,713 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-genz-silvester-30dez",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-genz-silvester-30dez/voiceover-adam.mp3",
+	"durationMs": 36568,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "a1",
+			"startMs": 1112,
+			"endMs": 7051,
+			"hash": "6538dee961e888aed53c"
+		},
+		{
+			"id": "a2",
+			"startMs": 7109,
+			"endMs": 10633,
+			"hash": "9f98a6a4e1ec86345080"
+		},
+		{
+			"id": "a3",
+			"startMs": 10924,
+			"endMs": 12857,
+			"hash": "a1a1a63c70e828e12d27"
+		},
+		{
+			"id": "a4",
+			"startMs": 12958,
+			"endMs": 16540,
+			"hash": "185198fc93f34a3fa112"
+		},
+		{
+			"id": "a5",
+			"startMs": 16560,
+			"endMs": 20269,
+			"hash": "18480e9c16094d8dae20"
+		},
+		{
+			"id": "a6",
+			"startMs": 20584,
+			"endMs": 26163,
+			"hash": "0c8db7f49c8b52bf5f3f"
+		},
+		{
+			"id": "a7",
+			"startMs": 26395,
+			"endMs": 31011,
+			"hash": "44e91769b0e91fc48a9f"
+		},
+		{
+			"id": "q1",
+			"startMs": 31112,
+			"endMs": 33742,
+			"hash": "35077a0ccafd236c8272"
+		},
+		{
+			"id": "cta",
+			"startMs": 33892,
+			"endMs": 36568,
+			"hash": "f7a67b3208185b801db0"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " 200",
+			"startMs": 1112,
+			"endMs": 1588,
+			"timestampMs": 1350,
+			"confidence": 1
+		},
+		{
+			"text": " angemeldet –",
+			"startMs": 1634,
+			"endMs": 2343,
+			"timestampMs": 1989,
+			"confidence": 1
+		},
+		{
+			"text": " jetzt",
+			"startMs": 2424,
+			"endMs": 2586,
+			"timestampMs": 2505,
+			"confidence": 1
+		},
+		{
+			"text": " gibt's",
+			"startMs": 2610,
+			"endMs": 2795,
+			"timestampMs": 2703,
+			"confidence": 1
+		},
+		{
+			"text": " ein",
+			"startMs": 2842,
+			"endMs": 2946,
+			"timestampMs": 2894,
+			"confidence": 1
+		},
+		{
+			"text": " offizielles",
+			"startMs": 3016,
+			"endMs": 3573,
+			"timestampMs": 3295,
+			"confidence": 1
+		},
+		{
+			"text": " Update",
+			"startMs": 3631,
+			"endMs": 4177,
+			"timestampMs": 3904,
+			"confidence": 1
+		},
+		{
+			"text": " zur",
+			"startMs": 4258,
+			"endMs": 4421,
+			"timestampMs": 4340,
+			"confidence": 1
+		},
+		{
+			"text": " Gen-Z-Demo",
+			"startMs": 4456,
+			"endMs": 5431,
+			"timestampMs": 4944,
+			"confidence": 1
+		},
+		{
+			"text": " an",
+			"startMs": 5570,
+			"endMs": 5710,
+			"timestampMs": 5640,
+			"confidence": 1
+		},
+		{
+			"text": " Silvester",
+			"startMs": 5744,
+			"endMs": 6116,
+			"timestampMs": 5930,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 6162,
+			"endMs": 6220,
+			"timestampMs": 6191,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 6278,
+			"endMs": 7051,
+			"timestampMs": 6784,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 7109,
+			"endMs": 7237,
+			"timestampMs": 7173,
+			"confidence": 1
+		},
+		{
+			"text": " Polizei",
+			"startMs": 7260,
+			"endMs": 7643,
+			"timestampMs": 7452,
+			"confidence": 1
+		},
+		{
+			"text": " bestätigt",
+			"startMs": 7678,
+			"endMs": 8177,
+			"timestampMs": 7928,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 8200,
+			"endMs": 8270,
+			"timestampMs": 8235,
+			"confidence": 1
+		},
+		{
+			"text": " Anmeldung",
+			"startMs": 8328,
+			"endMs": 8839,
+			"timestampMs": 8584,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 8874,
+			"endMs": 8978,
+			"timestampMs": 8926,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 9001,
+			"endMs": 9106,
+			"timestampMs": 9054,
+			"confidence": 1
+		},
+		{
+			"text": " 31.",
+			"startMs": 9176,
+			"endMs": 9884,
+			"timestampMs": 9530,
+			"confidence": 1
+		},
+		{
+			"text": " Dezember.",
+			"startMs": 9930,
+			"endMs": 10633,
+			"timestampMs": 10424,
+			"confidence": 1
+		},
+		{
+			"text": " Wie",
+			"startMs": 10924,
+			"endMs": 11075,
+			"timestampMs": 11000,
+			"confidence": 1
+		},
+		{
+			"text": " viele",
+			"startMs": 11110,
+			"endMs": 11319,
+			"timestampMs": 11215,
+			"confidence": 1
+		},
+		{
+			"text": " tatsächlich",
+			"startMs": 11354,
+			"endMs": 11760,
+			"timestampMs": 11557,
+			"confidence": 1
+		},
+		{
+			"text": " kommen,",
+			"startMs": 11783,
+			"endMs": 12050,
+			"timestampMs": 11917,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 12073,
+			"endMs": 12213,
+			"timestampMs": 12143,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 12248,
+			"endMs": 12364,
+			"timestampMs": 12306,
+			"confidence": 1
+		},
+		{
+			"text": " offen.",
+			"startMs": 12398,
+			"endMs": 12857,
+			"timestampMs": 12706,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 12958,
+			"endMs": 13074,
+			"timestampMs": 13016,
+			"confidence": 1
+		},
+		{
+			"text": " bundesweite",
+			"startMs": 13097,
+			"endMs": 13527,
+			"timestampMs": 13312,
+			"confidence": 1
+		},
+		{
+			"text": " Initiative",
+			"startMs": 13573,
+			"endMs": 14131,
+			"timestampMs": 13852,
+			"confidence": 1
+		},
+		{
+			"text": " hat",
+			"startMs": 14165,
+			"endMs": 14247,
+			"timestampMs": 14206,
+			"confidence": 1
+		},
+		{
+			"text": " sich",
+			"startMs": 14270,
+			"endMs": 14374,
+			"timestampMs": 14322,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 14398,
+			"endMs": 14502,
+			"timestampMs": 14450,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 14525,
+			"endMs": 14641,
+			"timestampMs": 14583,
+			"confidence": 1
+		},
+		{
+			"text": " Silvesteraufrufen",
+			"startMs": 14676,
+			"endMs": 15675,
+			"timestampMs": 15176,
+			"confidence": 1
+		},
+		{
+			"text": " distanziert.",
+			"startMs": 15710,
+			"endMs": 16540,
+			"timestampMs": 16262,
+			"confidence": 1
+		},
+		{
+			"text": " Ihr",
+			"startMs": 16560,
+			"endMs": 16723,
+			"timestampMs": 16642,
+			"confidence": 1
+		},
+		{
+			"text": " nächster",
+			"startMs": 16746,
+			"endMs": 16978,
+			"timestampMs": 16862,
+			"confidence": 1
+		},
+		{
+			"text": " Protesttag",
+			"startMs": 17013,
+			"endMs": 17791,
+			"timestampMs": 17402,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 18058,
+			"endMs": 18220,
+			"timestampMs": 18139,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 18243,
+			"endMs": 18336,
+			"timestampMs": 18290,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 18360,
+			"endMs": 18476,
+			"timestampMs": 18418,
+			"confidence": 1
+		},
+		{
+			"text": " 16.",
+			"startMs": 18522,
+			"endMs": 19079,
+			"timestampMs": 18801,
+			"confidence": 1
+		},
+		{
+			"text": " Januar",
+			"startMs": 19161,
+			"endMs": 19544,
+			"timestampMs": 19353,
+			"confidence": 1
+		},
+		{
+			"text": " geplant.",
+			"startMs": 19590,
+			"endMs": 20269,
+			"timestampMs": 20049,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 20584,
+			"endMs": 20723,
+			"timestampMs": 20654,
+			"confidence": 1
+		},
+		{
+			"text": " VGF",
+			"startMs": 20770,
+			"endMs": 21501,
+			"timestampMs": 21136,
+			"confidence": 1
+		},
+		{
+			"text": " erwartet",
+			"startMs": 21675,
+			"endMs": 22082,
+			"timestampMs": 21879,
+			"confidence": 1
+		},
+		{
+			"text": " außerdem",
+			"startMs": 22128,
+			"endMs": 22465,
+			"timestampMs": 22297,
+			"confidence": 1
+		},
+		{
+			"text": " Einschränkungen",
+			"startMs": 22534,
+			"endMs": 23208,
+			"timestampMs": 22871,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 23289,
+			"endMs": 23394,
+			"timestampMs": 23342,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 23440,
+			"endMs": 23568,
+			"timestampMs": 23504,
+			"confidence": 1
+		},
+		{
+			"text": " Straßenbahnlinien",
+			"startMs": 23603,
+			"endMs": 24589,
+			"timestampMs": 24096,
+			"confidence": 1
+		},
+		{
+			"text": " 11,",
+			"startMs": 24682,
+			"endMs": 24973,
+			"timestampMs": 24828,
+			"confidence": 1
+		},
+		{
+			"text": " 12",
+			"startMs": 24996,
+			"endMs": 25321,
+			"timestampMs": 25159,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 25379,
+			"endMs": 25449,
+			"timestampMs": 25414,
+			"confidence": 1
+		},
+		{
+			"text": " 14.",
+			"startMs": 25495,
+			"endMs": 26163,
+			"timestampMs": 25919,
+			"confidence": 1
+		},
+		{
+			"text": " Als",
+			"startMs": 26395,
+			"endMs": 26581,
+			"timestampMs": 26488,
+			"confidence": 1
+		},
+		{
+			"text": " Alternative",
+			"startMs": 26639,
+			"endMs": 27196,
+			"timestampMs": 26918,
+			"confidence": 1
+		},
+		{
+			"text": " nennt",
+			"startMs": 27219,
+			"endMs": 27382,
+			"timestampMs": 27301,
+			"confidence": 1
+		},
+		{
+			"text": " sie",
+			"startMs": 27405,
+			"endMs": 27510,
+			"timestampMs": 27458,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 27544,
+			"endMs": 27660,
+			"timestampMs": 27602,
+			"confidence": 1
+		},
+		{
+			"text": " U4.",
+			"startMs": 27788,
+			"endMs": 28601,
+			"timestampMs": 28195,
+			"confidence": 1
+		},
+		{
+			"text": " Prüft",
+			"startMs": 28776,
+			"endMs": 29078,
+			"timestampMs": 28927,
+			"confidence": 1
+		},
+		{
+			"text": " vor",
+			"startMs": 29101,
+			"endMs": 29194,
+			"timestampMs": 29148,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 29217,
+			"endMs": 29310,
+			"timestampMs": 29264,
+			"confidence": 1
+		},
+		{
+			"text": " Fahrt",
+			"startMs": 29368,
+			"endMs": 29600,
+			"timestampMs": 29484,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 29635,
+			"endMs": 29705,
+			"timestampMs": 29670,
+			"confidence": 1
+		},
+		{
+			"text": " aktuellen",
+			"startMs": 29740,
+			"endMs": 30216,
+			"timestampMs": 29978,
+			"confidence": 1
+		},
+		{
+			"text": " Verbindungen.",
+			"startMs": 30274,
+			"endMs": 31011,
+			"timestampMs": 30704,
+			"confidence": 1
+		},
+		{
+			"text": " Wie",
+			"startMs": 31112,
+			"endMs": 31286,
+			"timestampMs": 31199,
+			"confidence": 1
+		},
+		{
+			"text": " verbringt",
+			"startMs": 31333,
+			"endMs": 31646,
+			"timestampMs": 31490,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 31669,
+			"endMs": 31739,
+			"timestampMs": 31704,
+			"confidence": 1
+		},
+		{
+			"text": " Silvester?",
+			"startMs": 31762,
+			"endMs": 32250,
+			"timestampMs": 32006,
+			"confidence": 1
+		},
+		{
+			"text": " Schreibt's",
+			"startMs": 32354,
+			"endMs": 32691,
+			"timestampMs": 32523,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 32737,
+			"endMs": 32795,
+			"timestampMs": 32766,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 32830,
+			"endMs": 32900,
+			"timestampMs": 32865,
+			"confidence": 1
+		},
+		{
+			"text": " Kommentare!",
+			"startMs": 32935,
+			"endMs": 33742,
+			"timestampMs": 33347,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 33892,
+			"endMs": 34031,
+			"timestampMs": 33962,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 34055,
+			"endMs": 34159,
+			"timestampMs": 34107,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 34194,
+			"endMs": 34589,
+			"timestampMs": 34392,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 34623,
+			"endMs": 34693,
+			"timestampMs": 34658,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 34740,
+			"endMs": 35053,
+			"timestampMs": 34897,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 35088,
+			"endMs": 35274,
+			"timestampMs": 35181,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 35297,
+			"endMs": 36568,
+			"timestampMs": 35965,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-30T12:07:13.171Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 681
+	},
+	"measuredLufsBeforeMaster": -13.3
+}

@@ -1,0 +1,1520 @@
+{
+	"$comment": "Automatisch geschrieben von import-openverse.mjs --search. Nur Kandidaten – importiert wird erst nach Freigabe (config/sfx-openverse.json → approved).",
+	"generated": "2026-12-09T10:18:09.499Z",
+	"policy": {
+		"licenses": [
+			"cc0"
+		],
+		"sources": [
+			"freesound",
+			"wikimedia_audio"
+		],
+		"minDurationSec": 20,
+		"maxDurationSec": 900,
+		"excludeWords": [
+			"scream",
+			"screaming",
+			"shout",
+			"shouting",
+			"yell",
+			"riot",
+			"protest",
+			"demonstration",
+			"demo ",
+			"chant",
+			"chanting",
+			"police",
+			"siren",
+			"ambulance",
+			"fire engine",
+			"gun",
+			"gunshot",
+			"shot",
+			"explosion",
+			"bomb",
+			"fight",
+			"fighting",
+			"crash",
+			"accident",
+			"alarm",
+			"panic",
+			"cry",
+			"crying",
+			"war",
+			"stadium",
+			"football",
+			"soccer",
+			"cheer",
+			"cheering",
+			"applause",
+			"music",
+			"song",
+			"singing",
+			"radio",
+			"tv ",
+			"television",
+			"voice over",
+			"speech",
+			"announcement",
+			"dialogue",
+			"conversation",
+			"interview",
+			"argument",
+			"horror",
+			"creepy",
+			"scary",
+			"drone music",
+			"synth"
+		]
+	},
+	"targets": {
+		"atmo.station": {
+			"candidates": [
+				{
+					"openverseId": "c44da603-025e-4584-9b0d-7c92cf452042",
+					"title": "trainride inside recording",
+					"creator": "gecop",
+					"source": "freesound",
+					"durationSec": 717.8,
+					"tags": [
+						"ambience",
+						"atmosphere",
+						"interior",
+						"passenger-train",
+						"rail",
+						"railroad",
+						"rail-road",
+						"railway",
+						"rail-way",
+						"station",
+						"tracks",
+						"train",
+						"trains",
+						"trembling",
+						"wagon"
+					],
+					"landing": "https://freesound.org/people/gecop/sounds/525057",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/gecop/sounds/525057",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:14.567Z"
+					},
+					"query": "train station interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "72f8de2f-118b-40b9-a5da-b94012788e2f",
+					"title": "Waiting room in Guilin North railway station",
+					"creator": "lastraindrop",
+					"source": "freesound",
+					"durationSec": 333.9,
+					"tags": [
+						"China",
+						"ambience",
+						"atmosphere",
+						"background-noise",
+						"city",
+						"crowd",
+						"field-recording",
+						"hall",
+						"indoor",
+						"people",
+						"railway",
+						"station",
+						"talking",
+						"train",
+						"transport"
+					],
+					"landing": "https://freesound.org/people/lastraindrop/sounds/713441",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/lastraindrop/sounds/713441",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:16.299Z"
+					},
+					"query": "railway station hall",
+					"score": 3.5
+				},
+				{
+					"openverseId": "168f6ed6-6fa3-4626-92ad-1ee706a5150b",
+					"title": "ambience winter train station outdoor quiet distant construction.wav",
+					"creator": "lwdickens",
+					"source": "freesound",
+					"durationSec": 219.5,
+					"tags": [
+						"ambience",
+						"construction",
+						"field-recording",
+						"train-station",
+						"winter"
+					],
+					"landing": "https://freesound.org/people/lwdickens/sounds/263496",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/lwdickens/sounds/263496",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:17.649Z"
+					},
+					"query": "train station ambience",
+					"score": 3.5
+				},
+				{
+					"openverseId": "278b7b7a-6391-42c5-af52-8a34b6604bf8",
+					"title": "130406_london_bakerstreettubestation_traininterior.wav",
+					"creator": "blaukreuz",
+					"source": "freesound",
+					"durationSec": 193.5,
+					"tags": [
+						"commuter",
+						"field-recording",
+						"london",
+						"public",
+						"station",
+						"train",
+						"transport",
+						"tube",
+						"underground"
+					],
+					"landing": "https://freesound.org/people/blaukreuz/sounds/184638",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/blaukreuz/sounds/184638",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:18.774Z"
+					},
+					"query": "train station interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "19828133-4241-4c81-a8b1-3cb5980d3f65",
+					"title": "Train Interior.m4a",
+					"creator": "albertomielgo",
+					"source": "freesound",
+					"durationSec": 185.2,
+					"tags": [
+						"London",
+						"Underground",
+						"station",
+						"tracks",
+						"train",
+						"transport"
+					],
+					"landing": "https://freesound.org/people/albertomielgo/sounds/479884",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/albertomielgo/sounds/479884",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:19.872Z"
+					},
+					"query": "train station interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "392da7e7-fc73-41b2-a8fe-5cbae2812bec",
+					"title": "Underground Station in Germany",
+					"creator": "florianreichelt",
+					"source": "freesound",
+					"durationSec": 174.2,
+					"tags": [
+						"Ambience",
+						"berlin",
+						"frankfurt",
+						"locomotive",
+						"london",
+						"Metro",
+						"new",
+						"platform",
+						"s-bahn",
+						"shanghai",
+						"Station",
+						"stuttgart",
+						"Subway",
+						"Train",
+						"travel"
+					],
+					"landing": "https://freesound.org/people/florianreichelt/sounds/451721",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/florianreichelt/sounds/451721",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:20.965Z"
+					},
+					"query": "train station ambience",
+					"score": 3.5
+				},
+				{
+					"openverseId": "301e1ab2-f1dd-4065-8704-6eadd0183ccf",
+					"title": "Railway station ticket hall Helsinki.wav",
+					"creator": "susipekka",
+					"source": "freesound",
+					"durationSec": 162,
+					"tags": [
+						"atmo",
+						"atmosphere",
+						"background",
+						"railway",
+						"station"
+					],
+					"landing": "https://freesound.org/people/susipekka/sounds/545157",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/susipekka/sounds/545157",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:22.058Z"
+					},
+					"query": "railway station hall",
+					"score": 3.5
+				},
+				{
+					"openverseId": "198fdbf7-48d1-4026-a02a-cb7eaec48ae9",
+					"title": "Atmo_Train-Station_Night.wav",
+					"creator": "LamaMakesMusic",
+					"source": "freesound",
+					"durationSec": 156.9,
+					"tags": [
+						"Ambience",
+						"Atmo",
+						"Atmosphere",
+						"Engine",
+						"Interior",
+						"Night",
+						"Public",
+						"Station",
+						"Train",
+						"Trains"
+					],
+					"landing": "https://freesound.org/people/LamaMakesMusic/sounds/420659",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/LamaMakesMusic/sounds/420659",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:23.181Z"
+					},
+					"query": "train station interior",
+					"score": 3.5
+				}
+			],
+			"rejected": [
+				{
+					"openverseId": "d23577bb-d688-4137-b7f6-5b3d01ec4a8f",
+					"title": "Train Station ambience",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "33487257-e41f-4c2f-946b-c501c844dfd1",
+					"title": "Train Station ambience",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "81363e6b-8184-4775-8a65-3e4ef0328d44",
+					"title": "Paddington train station ambience",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "f8040949-5fb0-47e8-a8ff-4b9d5e0a064d",
+					"title": "Train station, ambience, annoucements, VIA rail, TORONTO, 2011.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "041c4ee2-295e-42c5-bcf2-ada51b6694a6",
+					"title": "Nationaltheatret Train Station Ambience",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "3f8cf2f7-8206-48f1-b219-6f0b56998fb9",
+					"title": "Steam Train In Motion 1.wav",
+					"reasons": [
+						"Länge 15.1 s"
+					]
+				},
+				{
+					"openverseId": "d21b5dbe-8728-4ad1-a397-ad9af8237836",
+					"title": "Victoria Train Station Announcement and Ambience",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "9294aeec-0afb-4629-8c32-1b097e5e66be",
+					"title": "nakano_station_bad_trip.wav",
+					"reasons": [
+						"Ausschlusswort „war“"
+					]
+				},
+				{
+					"openverseId": "29c4824e-1c01-4551-8616-1397f766c8e8",
+					"title": "ambience noises of a metro train in tokyo while driving",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "53e1a6bc-9c52-4d21-ad0d-e4418e2085e8",
+					"title": "Helsinki railway station hall echo, distant chatter and faint announcements",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "4cb8fb8c-4518-4b31-9bfb-c2498be01438",
+					"title": "Leningradsky railway station hall, echoes. Moscow",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "00cda088-c7dd-4fb5-9484-e6e239b731de",
+					"title": "People waiting for train departure in a big hall. Vladivostok station",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "2b418d6a-ff50-4b0e-afda-6cead40d509d",
+					"title": "Vokzal Tula",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "d6595844-b140-471c-ae90-3e8a9c431144",
+					"title": "140802_London_TubeWestminsterVictoriaIn_R.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "c7a8dc0f-dbd5-442c-8ec7-c48cb71df33d",
+					"title": "Train-1_Arrival_Outside_Screech_Steam.wav",
+					"reasons": [
+						"Länge 14.9 s"
+					]
+				},
+				{
+					"openverseId": "4e69b3cd-71be-42b6-950e-b250910e4aa6",
+					"title": "London Underground_Boarding and Interior.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "2a4b9532-32e9-4272-b678-eb6c336c0d4e",
+					"title": "Tokyo - Subway platform and train.",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "c2216d79-919f-4c23-bdaa-9789b1041e3c",
+					"title": "Moscow subway ride - Orange line - Novye Cheremushki to Leninskiy Prospekt OMNI mics.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "8eaff2ab-59df-4fab-ad5b-538d7a2eb71d",
+					"title": "trainstation Brussels Central",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "456a7276-72e9-4edf-8a37-622d9c5c6fef",
+					"title": "Delhi Metro Interior Sparse",
+					"reasons": [
+						"Länge 922.5 s",
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "439ea523-8fa5-4172-9812-c680a32dd9c8",
+					"title": "Moscow subway ride - Orange line - Leninskiy prospekt through Shabolovskaya towards Oktyabrskaya station XY mics.wav",
+					"reasons": [
+						"Ausschlusswort „war“"
+					]
+				},
+				{
+					"openverseId": "13cbe43d-51ec-4140-9443-c31cbc1121f8",
+					"title": "Moscow subway ride - Orange line - Leninskiy prospekt through Shabolovskaya towards Oktyabrskaya station OMNI mics.wav",
+					"reasons": [
+						"Ausschlusswort „war“"
+					]
+				}
+			]
+		},
+		"atmo.subway": {
+			"candidates": [
+				{
+					"openverseId": "c44da603-025e-4584-9b0d-7c92cf452042",
+					"title": "trainride inside recording",
+					"creator": "gecop",
+					"source": "freesound",
+					"durationSec": 717.8,
+					"tags": [
+						"ambience",
+						"atmosphere",
+						"interior",
+						"passenger-train",
+						"rail",
+						"railroad",
+						"rail-road",
+						"railway",
+						"rail-way",
+						"station",
+						"tracks",
+						"train",
+						"trains",
+						"trembling",
+						"wagon"
+					],
+					"landing": "https://freesound.org/people/gecop/sounds/525057",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/gecop/sounds/525057",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:29.642Z"
+					},
+					"query": "underground train interior ambience",
+					"score": 3.5
+				},
+				{
+					"openverseId": "56e6c860-5bc8-4471-a43f-5e767739432f",
+					"title": "Subway ride interior, quiet walla, NYC M train to Middle Village.wav",
+					"creator": "SpliceSound",
+					"source": "freesound",
+					"durationSec": 430.4,
+					"tags": [
+						"city",
+						"elevated",
+						"interior",
+						"new-york",
+						"new-york-city",
+						"nyc",
+						"subway",
+						"train",
+						"voices",
+						"walla"
+					],
+					"landing": "https://freesound.org/people/SpliceSound/sounds/260189",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/SpliceSound/sounds/260189",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:31.376Z"
+					},
+					"query": "subway train interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "b4f6717f-265b-4ab6-8822-a7be5e7750d7",
+					"title": "DC Metro - Interior 1",
+					"creator": "crashoverride6",
+					"source": "freesound",
+					"durationSec": 218.5,
+					"tags": [
+						"DC",
+						"Metro",
+						"amb",
+						"ambience",
+						"city",
+						"field-recording",
+						"interior",
+						"subway",
+						"train",
+						"washington"
+					],
+					"landing": "https://freesound.org/people/crashoverride6/sounds/219233",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/crashoverride6/sounds/219233",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:32.478Z"
+					},
+					"query": "subway train interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "f78cec14-d151-4489-b0f3-1cabd7b18088",
+					"title": "10_Atmosphere_inside_the_train.wav",
+					"creator": "14G_Panska_Hoskovcova_Eliska",
+					"source": "freesound",
+					"durationSec": 196.9,
+					"tags": [
+						"ambient",
+						"CZ",
+						"Czech",
+						"metro",
+						"Pansk",
+						"Panska",
+						"subway",
+						"train",
+						"underground"
+					],
+					"landing": "https://freesound.org/people/14G_Panska_Hoskovcova_Eliska/sounds/419478",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/14G_Panska_Hoskovcova_Eliska/sounds/419478",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:33.576Z"
+					},
+					"query": "metro train inside ride",
+					"score": 3.5
+				},
+				{
+					"openverseId": "480995b8-a6cc-488e-b83e-13617b1b968a",
+					"title": "Tokyo - Train Interior 2",
+					"creator": "manuke",
+					"source": "freesound",
+					"durationSec": 186.5,
+					"tags": [
+						"ambience",
+						"field-recording",
+						"h4",
+						"hiroo",
+						"interior",
+						"japan",
+						"roppongi",
+						"subway",
+						"tokyo",
+						"train",
+						"zoom"
+					],
+					"landing": "https://freesound.org/people/manuke/sounds/315900",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/manuke/sounds/315900",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:34.920Z"
+					},
+					"query": "subway train interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "eb8f69ec-b236-40e1-aa1a-aa531ea935b7",
+					"title": "170721_StockholmMetro_Slussen_INride_R.wav",
+					"creator": "blaukreuz",
+					"source": "freesound",
+					"durationSec": 132.7,
+					"tags": [
+						"Europe",
+						"Stockholm",
+						"Sweden",
+						"ambience",
+						"city",
+						"field-recording",
+						"interior",
+						"metro",
+						"people",
+						"riding",
+						"subway",
+						"surround",
+						"traffic",
+						"train",
+						"tunelbahnen"
+					],
+					"landing": "https://freesound.org/people/blaukreuz/sounds/398863",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/blaukreuz/sounds/398863",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:36.019Z"
+					},
+					"query": "subway train interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "0e786a11-22de-4907-bf37-244bdf202c9a",
+					"title": "DC Metro - Interior 2",
+					"creator": "crashoverride6",
+					"source": "freesound",
+					"durationSec": 119.5,
+					"tags": [
+						"DC",
+						"Metro",
+						"amb",
+						"ambience",
+						"city",
+						"field-recording",
+						"interior",
+						"subway",
+						"train",
+						"washington"
+					],
+					"landing": "https://freesound.org/people/crashoverride6/sounds/219232",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/crashoverride6/sounds/219232",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:37.117Z"
+					},
+					"query": "subway train interior",
+					"score": 3.5
+				},
+				{
+					"openverseId": "41bcde4b-18ad-4df2-bd11-3999879bc70e",
+					"title": "170721_StockholmMetro_Aspudden_INrideEX_F.wav",
+					"creator": "blaukreuz",
+					"source": "freesound",
+					"durationSec": 78.3,
+					"tags": [
+						"Europe",
+						"Stockholm",
+						"Sweden",
+						"ambience",
+						"city",
+						"field-recording",
+						"interior",
+						"metro",
+						"people",
+						"riding",
+						"subway",
+						"surround",
+						"traffic",
+						"train",
+						"tunelbahnen"
+					],
+					"landing": "https://freesound.org/people/blaukreuz/sounds/398866",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/blaukreuz/sounds/398866",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:38.243Z"
+					},
+					"query": "metro train inside ride",
+					"score": 3.5
+				}
+			],
+			"rejected": [
+				{
+					"openverseId": "d6595844-b140-471c-ae90-3e8a9c431144",
+					"title": "140802_London_TubeWestminsterVictoriaIn_R.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "c399ea76-6d31-4169-9e25-2781f57cd4e6",
+					"title": "Moscow subway train ride - interior ambience - Kaluzhsko-Rizhskaya subway line OMNI mics.flac",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "7d79c4d2-48fb-4251-b120-b7970298a33a",
+					"title": "Moscow subway train ride - interior ambience - Kaluzhsko-Rizhskaya subway line XY mics.flac",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "4e69b3cd-71be-42b6-950e-b250910e4aa6",
+					"title": "London Underground_Boarding and Interior.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "2a4b9532-32e9-4272-b678-eb6c336c0d4e",
+					"title": "Tokyo - Subway platform and train.",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "c2216d79-919f-4c23-bdaa-9789b1041e3c",
+					"title": "Moscow subway ride - Orange line - Novye Cheremushki to Leninskiy Prospekt OMNI mics.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "7f749ccd-e78d-45ad-ba80-6af912723b68",
+					"title": "Subway Riding in Vienna",
+					"reasons": [
+						"Ausschlusswort „alarm“"
+					]
+				},
+				{
+					"openverseId": "5c6d9715-62dc-450b-9b8f-60543b3da34d",
+					"title": "Delhi Metro Interior Dense",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "2e129d9b-c97f-4ed9-8360-55a9302b0e5d",
+					"title": "metro_train_interior.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "456a7276-72e9-4edf-8a37-622d9c5c6fef",
+					"title": "Delhi Metro Interior Sparse",
+					"reasons": [
+						"Länge 922.5 s",
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "439ea523-8fa5-4172-9812-c680a32dd9c8",
+					"title": "Moscow subway ride - Orange line - Leninskiy prospekt through Shabolovskaya towards Oktyabrskaya station XY mics.wav",
+					"reasons": [
+						"Ausschlusswort „war“"
+					]
+				},
+				{
+					"openverseId": "a7f93241-a1dc-40fe-909c-7f45ec92dc5e",
+					"title": "NYC_Subway_Train.wav",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "ec7c2254-06a3-475c-b064-0d5e273b594e",
+					"title": "Inside London Tube",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				},
+				{
+					"openverseId": "1719c5f7-5ef1-4ea1-8f4b-f4d454c946aa",
+					"title": "12_Button - int.wav",
+					"reasons": [
+						"Länge 1.9 s"
+					]
+				}
+			]
+		},
+		"atmo.murmur": {
+			"candidates": [
+				{
+					"openverseId": "72f8de2f-118b-40b9-a5da-b94012788e2f",
+					"title": "Waiting room in Guilin North railway station",
+					"creator": "lastraindrop",
+					"source": "freesound",
+					"durationSec": 333.9,
+					"tags": [
+						"China",
+						"ambience",
+						"atmosphere",
+						"background-noise",
+						"city",
+						"crowd",
+						"field-recording",
+						"hall",
+						"indoor",
+						"people",
+						"railway",
+						"station",
+						"talking",
+						"train",
+						"transport"
+					],
+					"landing": "https://freesound.org/people/lastraindrop/sounds/713441",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/lastraindrop/sounds/713441",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:44.349Z"
+					},
+					"query": "people talking indoor hall ambience",
+					"score": 5.5
+				},
+				{
+					"openverseId": "b3fe5285-7a66-4d08-9902-8a0dcf8875df",
+					"title": "Large_crowd_from_above_stereo.wav",
+					"creator": "eguobyte",
+					"source": "freesound",
+					"durationSec": 90.7,
+					"tags": [
+						"Crowd",
+						"ambiance",
+						"ambience",
+						"auditorium",
+						"field-recording",
+						"hall",
+						"indoor",
+						"indoors",
+						"inside",
+						"people",
+						"stereo",
+						"talking",
+						"theatre",
+						"voices"
+					],
+					"landing": "https://freesound.org/people/eguobyte/sounds/360699",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/eguobyte/sounds/360699",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:46.093Z"
+					},
+					"query": "people talking indoor hall ambience",
+					"score": 5.5
+				},
+				{
+					"openverseId": "e3e5e0c5-1e45-41de-b66d-202438e0c3ca",
+					"title": "Hall Full of People - Ambience .wav",
+					"creator": "ross_sinc",
+					"source": "freesound",
+					"durationSec": 45.4,
+					"tags": [
+						"Tone",
+						"Room",
+						"people",
+						"large",
+						"talking",
+						"little-reverb",
+						"Indoors",
+						"church",
+						"Ambience",
+						"owi",
+						"hall"
+					],
+					"landing": "https://freesound.org/people/ross_sinc/sounds/444792",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/ross_sinc/sounds/444792",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:47.188Z"
+					},
+					"query": "people talking indoor hall ambience",
+					"score": 5.5
+				},
+				{
+					"openverseId": "b72ae47f-9d5a-4842-aa67-c295d27c1135",
+					"title": "people ambience large hall 02.wav",
+					"creator": "klankbeeld",
+					"source": "freesound",
+					"durationSec": 174.9,
+					"tags": [
+						"In-doors",
+						"acoustic",
+						"acoustics",
+						"ambiance",
+						"ambience",
+						"ambient",
+						"atmo",
+						"atmos",
+						"atmosphere",
+						"atmospheric",
+						"audience",
+						"background",
+						"background-sound",
+						"church",
+						"concert-hall"
+					],
+					"landing": "https://freesound.org/people/klankbeeld/sounds/171462",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/klankbeeld/sounds/171462",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:48.570Z"
+					},
+					"query": "people talking indoor hall ambience",
+					"score": 4.5
+				},
+				{
+					"openverseId": "5d01b603-3fa5-42e6-8506-2327ea4b75ab",
+					"title": "Evening reception crowd.mp3",
+					"creator": "brigitte.perchiste",
+					"source": "freesound",
+					"durationSec": 104.4,
+					"tags": [
+						"ambience",
+						"atmosphere",
+						"crowd",
+						"field-recording",
+						"German",
+						"hall",
+						"indoors",
+						"people",
+						"reverb",
+						"voices"
+					],
+					"landing": "https://freesound.org/people/brigitte.perchiste/sounds/529801",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": false,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/brigitte.perchiste/sounds/529801",
+						"found": "https://creativecommons.org/licenses/by/4.0/",
+						"checkedAt": "2026-12-09T10:18:50.027Z"
+					},
+					"query": "people talking indoor hall ambience",
+					"score": 4.5
+				},
+				{
+					"openverseId": "1f64e325-097e-47aa-88e3-d85147f67491",
+					"title": "crowd_male.wav",
+					"creator": "sagetyrtle",
+					"source": "freesound",
+					"durationSec": 139.9,
+					"tags": [
+						"ambiance",
+						"background",
+						"chatting",
+						"crowd",
+						"male",
+						"murmur",
+						"mutter",
+						"talking",
+						"walla"
+					],
+					"landing": "https://freesound.org/people/sagetyrtle/sounds/76366",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/sagetyrtle/sounds/76366",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:51.125Z"
+					},
+					"query": "walla crowd background",
+					"score": 3.5
+				},
+				{
+					"openverseId": "0c901885-b6dc-4241-a720-89d95b1191e6",
+					"title": "geroezemoes.wav",
+					"creator": "gecop",
+					"source": "freesound",
+					"durationSec": 120.8,
+					"tags": [
+						"ambience",
+						"chatter",
+						"crowd",
+						"distant",
+						"indistinct",
+						"murmur",
+						"murmuring",
+						"people",
+						"talking",
+						"voices"
+					],
+					"landing": "https://freesound.org/people/gecop/sounds/640254",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/gecop/sounds/640254",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:52.359Z"
+					},
+					"query": "distant crowd murmur",
+					"score": 3.5
+				},
+				{
+					"openverseId": "b7e83aaf-7bb3-49b8-a892-4f747c6fd408",
+					"title": "Bar Crowd in Belgrade",
+					"creator": "EpicWizard",
+					"source": "freesound",
+					"durationSec": 60.1,
+					"tags": [
+						"audiodramahub",
+						"background",
+						"bar",
+						"belgrade",
+						"chat",
+						"chatter",
+						"club",
+						"crowd",
+						"europe",
+						"european",
+						"event",
+						"field-recording",
+						"group",
+						"m10",
+						"murmur"
+					],
+					"landing": "https://freesound.org/people/EpicWizard/sounds/394290",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/EpicWizard/sounds/394290",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:53.454Z"
+					},
+					"query": "walla crowd background",
+					"score": 3.5
+				}
+			],
+			"rejected": [
+				{
+					"openverseId": "7e64902d-a8b3-42ad-beb5-774d362fb7ae",
+					"title": "crowd ext small walla murmur arabic children and preteens at Friday fence border protest some close voices and some english words +distant motorcycle pass Gaza 2016.wav",
+					"reasons": [
+						"Ausschlusswort „protest“"
+					]
+				},
+				{
+					"openverseId": "67b8bcb4-6560-4a2e-b853-b237f7f3ab91",
+					"title": "Art Gallery Crowd Noise",
+					"reasons": [
+						"Ausschlusswort „conversation“"
+					]
+				},
+				{
+					"openverseId": "15f39281-0e3c-4a95-b78c-1e15d8d2dd5c",
+					"title": "Large_crowd_far_away_stereo.wav",
+					"reasons": [
+						"Länge 11.4 s"
+					]
+				},
+				{
+					"openverseId": "3b762356-ec05-41f9-b50d-a04b9b689d6e",
+					"title": "Party-People outdoor 01 (german)",
+					"reasons": [
+						"Ausschlusswort „conversation“"
+					]
+				},
+				{
+					"openverseId": "a7d535e5-6543-45d0-9c3d-0defb50dad40",
+					"title": "Dutch restaurant ambience",
+					"reasons": [
+						"Ausschlusswort „conversation“"
+					]
+				},
+				{
+					"openverseId": "5b6d6db0-bf15-439b-83a8-9ef071ea5b1d",
+					"title": "R07-43-Amusement Park Screams.wav",
+					"reasons": [
+						"Länge 12.7 s",
+						"Ausschlusswort „scream“"
+					]
+				},
+				{
+					"openverseId": "3991ebc0-507b-405e-acff-8d37ed510540",
+					"title": "Crowd talking in Restaurant Eye, Amsterdam",
+					"reasons": [
+						"Ausschlusswort „conversation“"
+					]
+				},
+				{
+					"openverseId": "f493ad09-ebec-4f58-bdd2-c14e9ff8259d",
+					"title": "walla dutch intern dinner very busy talking kitchenware.wav",
+					"reasons": [
+						"Ausschlusswort „war“"
+					]
+				},
+				{
+					"openverseId": "22094b27-88f9-4047-a06c-6b35433a2417",
+					"title": "walla nike headquarters large hall dutch english.wav",
+					"reasons": [
+						"Ausschlusswort „conversation“"
+					]
+				},
+				{
+					"openverseId": "5c6d9715-62dc-450b-9b8f-60543b3da34d",
+					"title": "Delhi Metro Interior Dense",
+					"reasons": [
+						"Ausschlusswort „announcement“"
+					]
+				}
+			]
+		},
+		"atmo.city": {
+			"candidates": [
+				{
+					"openverseId": "85e2469d-221b-4cf3-98a9-d4e71cfa3cbf",
+					"title": "Light traffic passing by.",
+					"creator": "Tom_Kaszuba",
+					"source": "freesound",
+					"durationSec": 657.4,
+					"tags": [
+						"AT943",
+						"Audio",
+						"MixPre3ii",
+						"Moderate",
+						"Technica",
+						"ambiance",
+						"ambience",
+						"ambient",
+						"atmosphere",
+						"background-sound",
+						"car",
+						"cars",
+						"city",
+						"field-recording",
+						"general-noise"
+					],
+					"landing": "https://freesound.org/people/Tom_Kaszuba/sounds/669415",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/Tom_Kaszuba/sounds/669415",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:18:59.574Z"
+					},
+					"query": "urban ambience light traffic",
+					"score": 4.5
+				},
+				{
+					"openverseId": "db206654-5a3f-4f29-acb6-5361fe628761",
+					"title": "Urban afternoon ambient with construction work",
+					"creator": "khenshom",
+					"source": "freesound",
+					"durationSec": 229.5,
+					"tags": [
+						"ambiance",
+						"ambience",
+						"ambient",
+						"atmosphere",
+						"aviv",
+						"backyard",
+						"birds",
+						"cars",
+						"city",
+						"construction",
+						"day",
+						"exterior",
+						"field",
+						"israel",
+						"light"
+					],
+					"landing": "https://freesound.org/people/khenshom/sounds/565783",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/khenshom/sounds/565783",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:01.313Z"
+					},
+					"query": "urban ambience light traffic",
+					"score": 4.5
+				},
+				{
+					"openverseId": "3a426c11-3a09-4adf-8d27-271dd97b7959",
+					"title": "Rainy day in Tel Aviv, Israel - street sounds",
+					"creator": "khenshom",
+					"source": "freesound",
+					"durationSec": 213.5,
+					"tags": [
+						"ambience",
+						"cars",
+						"cement",
+						"city",
+						"day",
+						"daytime",
+						"drops",
+						"light",
+						"outdoor",
+						"people",
+						"rain",
+						"rainy",
+						"road",
+						"room",
+						"sounds"
+					],
+					"landing": "https://freesound.org/people/khenshom/sounds/500804",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/khenshom/sounds/500804",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:02.766Z"
+					},
+					"query": "city street ambience daytime",
+					"score": 4.5
+				},
+				{
+					"openverseId": "649a17ea-9ab0-4a3a-81ab-f1629680129b",
+					"title": "Apartment Building Entrance Ambience",
+					"creator": "Artem_Zaitsev",
+					"source": "freesound",
+					"durationSec": 139.9,
+					"tags": [
+						"ambience",
+						"ambient",
+						"apartment",
+						"atmosphere",
+						"building",
+						"city",
+						"complex",
+						"construction",
+						"daytime",
+						"elevator",
+						"entrance",
+						"environment",
+						"hallway",
+						"noise",
+						"people"
+					],
+					"landing": "https://freesound.org/people/Artem_Zaitsev/sounds/762775",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/Artem_Zaitsev/sounds/762775",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:03.865Z"
+					},
+					"query": "city street ambience daytime",
+					"score": 4.5
+				},
+				{
+					"openverseId": "d81d1272-463c-49ed-81df-aab46f1f1f0e",
+					"title": "Small Town at night.wav",
+					"creator": "nathanaellentz",
+					"source": "freesound",
+					"durationSec": 115.5,
+					"tags": [
+						"California",
+						"ambiance",
+						"ambience",
+						"ambient",
+						"atmo",
+						"atmos",
+						"atmosphere",
+						"atmospheric",
+						"background",
+						"background-sound",
+						"birds",
+						"calm",
+						"cars",
+						"city",
+						"field-recording"
+					],
+					"landing": "https://freesound.org/people/nathanaellentz/sounds/636576",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/nathanaellentz/sounds/636576",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:04.957Z"
+					},
+					"query": "urban ambience light traffic",
+					"score": 4.5
+				},
+				{
+					"openverseId": "d5417a6e-89cf-46c5-9fc8-61d5f37e720f",
+					"title": "Rainy day in city of Tel Aviv, Israel - light traffic",
+					"creator": "khenshom",
+					"source": "freesound",
+					"durationSec": 107.5,
+					"tags": [
+						"ambience",
+						"cars",
+						"cement",
+						"city",
+						"day",
+						"daytime",
+						"drops",
+						"light",
+						"outdoor",
+						"people",
+						"rain",
+						"rainy",
+						"road",
+						"room",
+						"sounds"
+					],
+					"landing": "https://freesound.org/people/khenshom/sounds/500805",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/khenshom/sounds/500805",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:06.065Z"
+					},
+					"query": "city street ambience daytime",
+					"score": 4.5
+				},
+				{
+					"openverseId": "db2f8e01-74b1-404c-b36a-7ca1dca02bba",
+					"title": "Traffic_Intersection_Light_2.wav",
+					"creator": "Duesenbert",
+					"source": "freesound",
+					"durationSec": 48.3,
+					"tags": [
+						"ambience",
+						"car",
+						"cars",
+						"city",
+						"field-recording",
+						"intersection",
+						"road",
+						"street",
+						"suburban",
+						"traffic",
+						"truck",
+						"urban"
+					],
+					"landing": "https://freesound.org/people/Duesenbert/sounds/404432",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/Duesenbert/sounds/404432",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:07.158Z"
+					},
+					"query": "urban ambience light traffic",
+					"score": 4.5
+				},
+				{
+					"openverseId": "9570b6ac-3227-42fe-b2ed-2bed968d8b51",
+					"title": "Traffic_Intersection_Light_1.wav",
+					"creator": "Duesenbert",
+					"source": "freesound",
+					"durationSec": 47.2,
+					"tags": [
+						"ambience",
+						"car",
+						"cars",
+						"city",
+						"field-recording",
+						"intersection",
+						"road",
+						"street",
+						"suburban",
+						"traffic",
+						"truck",
+						"urban"
+					],
+					"landing": "https://freesound.org/people/Duesenbert/sounds/404433",
+					"license": "cc0 1.0",
+					"licenseCheck": {
+						"verified": true,
+						"method": "Freesound-Sound-Seite: Lizenz-Link der Lizenzbox (title=\"Go to the full license text\")",
+						"page": "https://freesound.org/people/Duesenbert/sounds/404433",
+						"found": "http://creativecommons.org/publicdomain/zero/1.0/",
+						"checkedAt": "2026-12-09T10:19:08.298Z"
+					},
+					"query": "urban ambience light traffic",
+					"score": 4.5
+				}
+			],
+			"rejected": [
+				{
+					"openverseId": "c48bf4cb-d882-4ab9-9413-0cda9f79b2a9",
+					"title": "City Street Ambience Daytime w/ Ambulance Siren Doppler [Florence - Italy] 02",
+					"reasons": [
+						"Länge 16.3 s",
+						"Ausschlusswort „siren“"
+					]
+				},
+				{
+					"openverseId": "ab553b6d-1c8b-41a3-b099-433887ba92b3",
+					"title": "distant music festival",
+					"reasons": [
+						"Ausschlusswort „music“"
+					]
+				},
+				{
+					"openverseId": "8aa0005d-5b2c-4af2-831d-0dbebcafcaf9",
+					"title": "Union_Square.wav",
+					"reasons": [
+						"Ausschlusswort „conversation“"
+					]
+				},
+				{
+					"openverseId": "6926f10f-fe6b-4ba4-88c5-719f966dc914",
+					"title": "VILLAGE SQUARE",
+					"reasons": [
+						"Ausschlusswort „music“"
+					]
+				},
+				{
+					"openverseId": "e93795a8-2257-484c-9faa-4f0e6ea8615b",
+					"title": "Medium City Square Summer Sunday Afternoon 2",
+					"reasons": [
+						"Ausschlusswort „music“"
+					]
+				},
+				{
+					"openverseId": "4f0651f3-6893-47e4-8f14-3680b8ee2ef1",
+					"title": "Medium City Square Summer Sunday Afternoon 1",
+					"reasons": [
+						"Ausschlusswort „music“"
+					]
+				},
+				{
+					"openverseId": "03dfcdeb-a92c-442e-91b4-cd402ea1cc6b",
+					"title": "KidsTrafficBugsBird20220820.wav",
+					"reasons": [
+						"Ausschlusswort „yell“"
+					]
+				},
+				{
+					"openverseId": "c5103997-ddc1-42ea-ab20-6d72eb4fba03",
+					"title": "London Street Drummers",
+					"reasons": [
+						"Ausschlusswort „music“"
+					]
+				},
+				{
+					"openverseId": "f70ace6f-a38f-4092-8b9e-864b4f0584a1",
+					"title": "Stereo Street Soundscape + Thunderstorm",
+					"reasons": [
+						"Länge 1210.6 s"
+					]
+				},
+				{
+					"openverseId": "d9e7baf1-43c1-4e13-83e0-24258372138b",
+					"title": "Stereo Street Soundscape + Stormy Weather",
+					"reasons": [
+						"Länge 1187.3 s"
+					]
+				}
+			]
+		}
+	}
+}

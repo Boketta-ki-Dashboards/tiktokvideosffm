@@ -1,0 +1,39 @@
+{
+	"videoId": "frankfurt-erklaert-20euro-schein-15dez",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 75000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {
+			"mode": "letters",
+			"maxInnerGapMs": 280
+		},
+		"$comment": "Hörprobe Nr. 171: „auf den neuen Zwanzig-Euro-Schein“ hörte Whisper als „29-Euro-Schein“ → „künftigen“; Vollvertonung Nr. 172 = 65,9 s Information → d3 ohne „auf Basis von Aquarellen“ (bleibt im Bild), Nr. 173; „E-Zett-Be-Rat“ hörte Whisper als „AZ-Berat“ → „Rat der EZB“, Nr. 174. Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#34) – Tempo wird nur einmal bei ElevenLabs gesetzt, keine Nachbearbeitung. Feste Begrüßung „Ewa, Frankfurt!“ (gesprochen „Eywa“, Brand Intro Lock, Aufnahme aus dem Cache). #35 20-Euro-Schein (Veröffentlichung Di 15.12.2026): ≈ 63 s reine Informationszeit nach der Begrüßung (höchstens 65 s) + Intro + Follow-Outro. Alle Fakten laut EZB (Pressemitteilung 14.12.2026, FAQ) bzw. hessenschau."
+	},
+	"sampleText": "Ewa, Frankfurt! Krass: Frankfurt kommt auf den künftigen {20-Euro-Schein|Zwanzig-Euro-Schein}! Auf der Rückseite: das {EZB-Hochhaus|E-Zett-Be-Hochhaus} im Frankfurter Ostend. Vorne: drei Bienenfresser auf einem Ast. Auf den anderen Scheinen: etwa der EU-Gerichtshof in Luxemburg. Entschieden hat der {EZB-Rat|E-Zett-Be-Rat}: für Entwurf {H|Ha}. Die ersten neuen Scheine kommen voraussichtlich Anfang der {2030er-Jahre|zwanzig-dreißiger Jahre}.",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 110},
+		{"id": "a1", "text": "Krass: Frankfurt kommt auf den künftigen {20-Euro-Schein|Zwanzig-Euro-Schein}!", "pauseAfterMs": 40},
+		{"id": "a2", "text": "Die Europäische Zentralbank hat gestern das Design der nächsten Euro-Scheine ausgewählt.", "pauseAfterMs": 90},
+		{"id": "b1", "text": "Auf der Rückseite: das {EZB-Hochhaus|E-Zett-Be-Hochhaus} im Frankfurter Ostend.", "pauseAfterMs": 60},
+		{"id": "b2", "text": "So sieht der ausgewählte Entwurf aus – fertige Scheine gibt es noch nicht.", "pauseAfterMs": 90},
+		{"id": "c1", "text": "Vorne: drei Bienenfresser auf einem Ast – wärmeliebende Zugvögel.", "pauseAfterMs": 40},
+		{"id": "c2", "text": "Das Motto der Serie: Flüsse und Vögel – stark durch Vielfalt.", "pauseAfterMs": 40},
+		{"id": "c3", "text": "Vorne Natur, hinten Gebäude europäischer Institutionen.", "pauseAfterMs": 90},
+		{"id": "d1", "text": "Zur Wahl standen zehn Entwürfe aus einem EU-weiten Wettbewerb.", "pauseAfterMs": 40},
+		{"id": "d2", "text": "Bei der Online-Umfrage gab es fast zehn Millionen Antworten.", "pauseAfterMs": 40},
+		{"id": "d3", "text": "Entschieden hat der Rat der {EZB|E-Zett-Be}: für Entwurf {H|Ha} von einem Atelier aus Regensburg.", "pauseAfterMs": 90},
+		{"id": "e1", "text": "Auf den anderen Scheinen: etwa die EU-Kommission in Brüssel oder der EU-Gerichtshof in Luxemburg.", "pauseAfterMs": 40},
+		{"id": "e2", "text": "Größe und Hauptfarben sollen gleich bleiben – der Zwanziger bleibt also blau.", "pauseAfterMs": 90},
+		{"id": "f1", "text": "Aber Geduld: Die ersten neuen Scheine kommen voraussichtlich Anfang der {2030er-Jahre|zwanzig-dreißiger Jahre}.", "pauseAfterMs": 40},
+		{"id": "f2", "text": "Vorher müssen Sicherheitsmerkmale entwickelt und Automaten angepasst werden.", "pauseAfterMs": 40},
+		{"id": "f3", "text": "Und keine Sorge: Eure jetzigen Scheine behalten ihren Wert.", "pauseAfterMs": 90},
+		{"id": "g1", "text": "Wie findet ihr Frankfurt auf dem Zwanziger? Ab in die Kommentare!", "pauseAfterMs": 70},
+		{"id": "cta", "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

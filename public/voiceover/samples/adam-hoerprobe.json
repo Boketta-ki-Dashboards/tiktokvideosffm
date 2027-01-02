@@ -1,0 +1,20 @@
+{
+	"text": "Dem Dreiunddreißigjährigen wird gefährliche Körperverletzung vorgeworfen. Für den Hilfefonds sind insgesamt bis zu sechshunderttausend Euro vorgesehen. Entscheidend ist der einunddreißigste Januar.",
+	"sampleFrom": "frankfurt-erklaert-halloween-update-24dez",
+	"provider": "elevenlabs",
+	"name": "Adam - Dominant, Firm",
+	"voiceId": "pNInz6obpgDQGcFmaJgB",
+	"category": "premade",
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"characters": 197,
+	"cacheKey": "80e2b9ba93c6914f8866",
+	"durationSeconds": 10.944
+}

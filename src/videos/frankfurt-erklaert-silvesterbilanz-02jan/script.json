@@ -1,0 +1,70 @@
+{
+  "videoId": "frankfurt-erklaert-silvesterbilanz-02jan",
+  "language": "de-DE",
+  "format": "frankfurt-erklaert-60",
+  "leadInMs": 120,
+  "tailMs": 1000,
+  "maxPauseMs": 400,
+  "voice": {
+    "engine": "elevenlabs",
+    "profile": "kurzformat-60",
+    "trim": {
+      "mode": "letters",
+      "maxInnerGapMs": 280
+    },
+    "$comment": "30-Sekunden-Sonderfolge Silvesterbilanz 02.01.2027: Adam kurzformat-60 (1,20 einmal); Information exakt 30 s von a1 bis cta, gesamt höchstens 35 s."
+  },
+  "segments": [
+    {
+      "id": "hook1",
+      "text": "{Ewa|Eywa,} Frankfurt!",
+      "pauseAfterMs": 110
+    },
+    {
+      "id": "a1",
+      "text": "Mehr Einsätze, weniger Brände! So lief Silvester in Frankfurt wirklich.",
+      "pauseAfterMs": 40
+    },
+    {
+      "id": "b1",
+      "text": "Laut aktueller Feuerwehrbilanz gab es {484|vierhundertvierundachtzig} Einsätze.",
+      "pauseAfterMs": 8
+    },
+    {
+      "id": "b2",
+      "text": "Das sind {8,5 Prozent|acht Komma fünf Prozent} mehr als im Vorjahr.",
+      "pauseAfterMs": 32
+    },
+    {
+      "id": "c1",
+      "text": "Dabei sank die Zahl der Brände von {166|hundertsechsundsechzig} auf {160|hundertsechzig}.",
+      "pauseAfterMs": 5
+    },
+    {
+      "id": "c2",
+      "text": "Der Rettungsdienst hatte dagegen mehr zu tun.",
+      "pauseAfterMs": 32
+    },
+    {
+      "id": "d1",
+      "text": "Insgesamt standen {490|vierhundertneunzig} Feuerwehr- und Rettungskräfte bereit.",
+      "pauseAfterMs": 26
+    },
+    {
+      "id": "e1",
+      "text": "Die Polizei spricht trotz einzelner Angriffe von einer weitgehend friedlichen Nacht.",
+      "pauseAfterMs": 30
+    },
+    {
+      "id": "f1",
+      "text": "Und aufgepasst: Laut Polizei wurden sogar alte Halloween-Videos als aktuelle Silvesteraufnahmen verbreitet.",
+      "pauseAfterMs": 20
+    },
+    {
+      "id": "cta",
+      "text": "Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+      "pauseAfterMs": 0
+    }
+  ],
+  "maxDurationMs": 35000
+}

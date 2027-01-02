@@ -1,0 +1,34 @@
+{
+	"videoId": "frankfurt-erklaert-mosyd-jugend",
+	"language": "de-DE",
+	"format": "frankfurt-erklaert-60",
+	"leadInMs": 120,
+	"tailMs": 1500,
+	"maxDurationMs": 80000,
+	"maxPauseMs": 400,
+	"voice": {
+		"engine": "elevenlabs",
+		"profile": "kurzformat-60",
+		"trim": {"mode": "letters", "maxInnerGapMs": 280},
+		"$comment": "Adam unverändert mit Kurzformat-Profil speed 1.20 (config/voice-regeln.json, wie #16–#27). „Ewa“ automatisch „Eywa“; Begrüßung aus dem Cache (#27). Auftrag 07.12.2026: ≈ 70 s reine Informationszeit (verlängerte Sonderausgabe) + Intro + Outro mit Kommentarfrage und Abo-Aufruf (cta). „MoSyD“ nur im Bild (gesprochen „Drogentrendstudie“), Zahlen ausgeschrieben, Untertitel zeigen Ziffern. Recherchestand 07.12.2026."
+	},
+	"sampleText": "Ewa, Frankfurt! Zweitausendzwei hatten nur vier Prozent noch nie Alkohol, Tabak oder andere Drogen konsumiert. Das zeigt die Frankfurter Drogentrendstudie mit eintausendeinhundertvierundvierzig ausgewerteten Schülern. Mögliche Gründe laut Studienleiter Bernd Werse: mehr Akzeptanz für Abstinenz. E-Produkte wie Vapes nutzen zehn Prozent täglich. Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!",
+	"segments": [
+		{"id": "hook1", "text": "Ewa, Frankfurt!", "pauseAfterMs": 300},
+		{"id": "j1", "text": "{2002|Zweitausendzwei} hatten nur vier Prozent der befragten Frankfurter Jugendlichen noch nie Alkohol, Tabak oder andere Drogen konsumiert.", "pauseAfterMs": 40},
+		{"id": "j2", "text": "Heute sind es {28|achtundzwanzig} Prozent.", "pauseAfterMs": 80},
+		{"id": "m1", "text": "Das zeigt die Frankfurter Drogentrendstudie mit {1.144|eintausendeinhundertvierundvierzig} ausgewerteten Schülern von {15|fünfzehn} bis {18|achtzehn} an {16|sechzehn} Schulen.", "pauseAfterMs": 80},
+		{"id": "a1", "text": "Rechnerisch sind das siebenmal so viele.", "pauseAfterMs": 50},
+		{"id": "a2", "text": "Auch beim Alkohol: Im letzten Monat tranken damals {78|achtundsiebzig} Prozent, heute {40|vierzig}.", "pauseAfterMs": 40},
+		{"id": "a3", "text": "Mindestens zehnmal im Monat: früher {18|achtzehn}, heute drei Prozent.", "pauseAfterMs": 80},
+		{"id": "c1", "text": "Cannabis haben vier von fünf noch nie probiert, so viele wie nie zuvor.", "pauseAfterMs": 40},
+		{"id": "c2", "text": "Der Monatskonsum stieg seit {2024|zweitausendvierundzwanzig} aber leicht, von neun auf zehn Prozent.", "pauseAfterMs": 20},
+		{"id": "z1", "text": "Täglich geraucht haben damals {36|sechsunddreißig} Prozent, heute acht.", "pauseAfterMs": 40},
+		{"id": "z2", "text": "E-Produkte wie Vapes nutzen zehn Prozent täglich, etwas mehr als Zigaretten.", "pauseAfterMs": 80},
+		{"id": "w1", "text": "Mögliche Gründe laut Studienleiter Bernd Werse: verändertes Freizeitverhalten, mehr Akzeptanz für Abstinenz und mehr Gesundheitsbewusstsein.", "pauseAfterMs": 80},
+		{"id": "d1", "text": "Im Schnitt schauen die Befragten über {24|vierundzwanzig} Stunden pro Woche Videos, Serien und Fernsehen.", "pauseAfterMs": 60},
+		{"id": "p1", "text": "Und {21|einundzwanzig} Prozent berichten von psychischen Problemen in den letzten zwölf Monaten, nach {19|neunzehn} Prozent {2024|zweitausendvierundzwanzig}.", "pauseAfterMs": 40},
+		{"id": "p2", "text": "Weniger Rauschmittel heißt also nicht automatisch weniger Herausforderungen.", "pauseAfterMs": 20},
+		{"id": "cta", "text": "Was glaubt ihr: Warum hat sich so viel verändert? Für mehr Nachrichten aus Frankfurt folgt {FrankfurtRedNews|Frankfurt Rett News}!", "pauseAfterMs": 0}
+	]
+}

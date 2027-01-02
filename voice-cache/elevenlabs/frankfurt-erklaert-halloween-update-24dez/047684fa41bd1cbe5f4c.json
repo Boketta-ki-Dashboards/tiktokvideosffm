@@ -1,0 +1,83 @@
+{
+	"segmentId": "e1",
+	"text": "Und die Geschäfte?",
+	"voice": {
+		"id": "pNInz6obpgDQGcFmaJgB",
+		"name": "Adam - Dominant, Firm",
+		"category": "premade"
+	},
+	"modelId": "eleven_multilingual_v2",
+	"voiceSettings": {
+		"stability": 0.45,
+		"similarity_boost": 0.8,
+		"style": 0.2,
+		"use_speaker_boost": true,
+		"speed": 1.2
+	},
+	"seed": 20261104,
+	"outputFormat": "mp3_44100_128",
+	"requestId": "piqdgYuB4waEAdiM98DS",
+	"createdAt": "2026-12-24T13:36:13.452Z",
+	"alignment": {
+		"characters": [
+			"U",
+			"n",
+			"d",
+			" ",
+			"d",
+			"i",
+			"e",
+			" ",
+			"G",
+			"e",
+			"s",
+			"c",
+			"h",
+			"ä",
+			"f",
+			"t",
+			"e",
+			"?"
+		],
+		"character_start_times_seconds": [
+			0,
+			0.174,
+			0.244,
+			0.267,
+			0.29,
+			0.313,
+			0.337,
+			0.36,
+			0.406,
+			0.43,
+			0.499,
+			0.534,
+			0.557,
+			0.592,
+			0.662,
+			0.731,
+			0.801,
+			0.929
+		],
+		"character_end_times_seconds": [
+			0.174,
+			0.244,
+			0.267,
+			0.29,
+			0.313,
+			0.337,
+			0.36,
+			0.406,
+			0.43,
+			0.499,
+			0.534,
+			0.557,
+			0.592,
+			0.662,
+			0.731,
+			0.801,
+			0.929,
+			1.393
+		]
+	}
+}

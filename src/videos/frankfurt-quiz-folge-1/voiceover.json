@@ -1,0 +1,908 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-quiz-folge-1",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-quiz-folge-1/voiceover-adam.mp3",
+	"durationMs": 63402,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "h2",
+			"startMs": 1002,
+			"endMs": 2877,
+			"hash": "aec976172347d70b0bd6"
+		},
+		{
+			"id": "h3",
+			"startMs": 2937,
+			"endMs": 4731,
+			"hash": "7537f0ce2ed62a7e8252"
+		},
+		{
+			"id": "h4",
+			"startMs": 4771,
+			"endMs": 7970,
+			"hash": "efda1529f245643f6e9f"
+		},
+		{
+			"id": "q1",
+			"startMs": 8270,
+			"endMs": 11863,
+			"hash": "3c7d6bb634d2079e56eb"
+		},
+		{
+			"id": "r1",
+			"startMs": 16163,
+			"endMs": 17109,
+			"hash": "efc0485932aba15dc3cb"
+		},
+		{
+			"id": "q2",
+			"startMs": 17609,
+			"endMs": 20192,
+			"hash": "cfb0afc140ee1c3ccf89"
+		},
+		{
+			"id": "r2",
+			"startMs": 24492,
+			"endMs": 25821,
+			"hash": "87d0f3dbb535c6350b88"
+		},
+		{
+			"id": "q3",
+			"startMs": 26321,
+			"endMs": 30611,
+			"hash": "e1695d148589248f002e"
+		},
+		{
+			"id": "r3",
+			"startMs": 34911,
+			"endMs": 35939,
+			"hash": "69420911599beda74f91"
+		},
+		{
+			"id": "q4",
+			"startMs": 36439,
+			"endMs": 38807,
+			"hash": "aff94ff2d2a5d1f2c131"
+		},
+		{
+			"id": "r4",
+			"startMs": 43107,
+			"endMs": 43949,
+			"hash": "ac7ff32b51d7e505c69d"
+		},
+		{
+			"id": "e1",
+			"startMs": 44449,
+			"endMs": 47033,
+			"hash": "af999359fbdd896d9246"
+		},
+		{
+			"id": "q5",
+			"startMs": 47333,
+			"endMs": 49719,
+			"hash": "51af1248218712e40c3b"
+		},
+		{
+			"id": "r5",
+			"startMs": 54019,
+			"endMs": 55766,
+			"hash": "0b7a52ae1faaa148e13a"
+		},
+		{
+			"id": "o1",
+			"startMs": 56266,
+			"endMs": 59977,
+			"hash": "58fada9632bfe3a3d092"
+		},
+		{
+			"id": "o2",
+			"startMs": 60127,
+			"endMs": 61706,
+			"hash": "291f23d4ffc59de2f0a6"
+		},
+		{
+			"id": "o3",
+			"startMs": 61806,
+			"endMs": 63402,
+			"hash": "7f5205ffb5567f036b97"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa,",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Denkt",
+			"startMs": 1002,
+			"endMs": 1246,
+			"timestampMs": 1124,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 1269,
+			"endMs": 1339,
+			"timestampMs": 1304,
+			"confidence": 1
+		},
+		{
+			"text": " wirklich,",
+			"startMs": 1374,
+			"endMs": 1664,
+			"timestampMs": 1519,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 1687,
+			"endMs": 1768,
+			"timestampMs": 1728,
+			"confidence": 1
+		},
+		{
+			"text": " kennt",
+			"startMs": 1815,
+			"endMs": 2047,
+			"timestampMs": 1931,
+			"confidence": 1
+		},
+		{
+			"text": " eure",
+			"startMs": 2105,
+			"endMs": 2314,
+			"timestampMs": 2210,
+			"confidence": 1
+		},
+		{
+			"text": " Stadt?",
+			"startMs": 2372,
+			"endMs": 2877,
+			"timestampMs": 2755,
+			"confidence": 1
+		},
+		{
+			"text": " Dann",
+			"startMs": 2937,
+			"endMs": 3146,
+			"timestampMs": 3042,
+			"confidence": 1
+		},
+		{
+			"text": " beantwortet",
+			"startMs": 3181,
+			"endMs": 3703,
+			"timestampMs": 3442,
+			"confidence": 1
+		},
+		{
+			"text": " diese",
+			"startMs": 3726,
+			"endMs": 3877,
+			"timestampMs": 3802,
+			"confidence": 1
+		},
+		{
+			"text": " fünf",
+			"startMs": 3912,
+			"endMs": 4121,
+			"timestampMs": 4017,
+			"confidence": 1
+		},
+		{
+			"text": " Fragen.",
+			"startMs": 4144,
+			"endMs": 4731,
+			"timestampMs": 4470,
+			"confidence": 1
+		},
+		{
+			"text": " Aber",
+			"startMs": 4771,
+			"endMs": 5003,
+			"timestampMs": 4887,
+			"confidence": 1
+		},
+		{
+			"text": " ich",
+			"startMs": 5050,
+			"endMs": 5119,
+			"timestampMs": 5085,
+			"confidence": 1
+		},
+		{
+			"text": " sag",
+			"startMs": 5143,
+			"endMs": 5340,
+			"timestampMs": 5242,
+			"confidence": 1
+		},
+		{
+			"text": " euch",
+			"startMs": 5363,
+			"endMs": 5502,
+			"timestampMs": 5433,
+			"confidence": 1
+		},
+		{
+			"text": " jetzt",
+			"startMs": 5572,
+			"endMs": 5828,
+			"timestampMs": 5700,
+			"confidence": 1
+		},
+		{
+			"text": " schon,",
+			"startMs": 5851,
+			"endMs": 6269,
+			"timestampMs": 6060,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 6408,
+			"endMs": 6512,
+			"timestampMs": 6460,
+			"confidence": 1
+		},
+		{
+			"text": " letzte",
+			"startMs": 6559,
+			"endMs": 6838,
+			"timestampMs": 6699,
+			"confidence": 1
+		},
+		{
+			"text": " wird",
+			"startMs": 6872,
+			"endMs": 6989,
+			"timestampMs": 6931,
+			"confidence": 1
+		},
+		{
+			"text": " verdammt",
+			"startMs": 7023,
+			"endMs": 7348,
+			"timestampMs": 7186,
+			"confidence": 1
+		},
+		{
+			"text": " schwer!",
+			"startMs": 7383,
+			"endMs": 7970,
+			"timestampMs": 7796,
+			"confidence": 1
+		},
+		{
+			"text": " Auf",
+			"startMs": 8270,
+			"endMs": 8433,
+			"timestampMs": 8352,
+			"confidence": 1
+		},
+		{
+			"text": " wessen",
+			"startMs": 8479,
+			"endMs": 8688,
+			"timestampMs": 8584,
+			"confidence": 1
+		},
+		{
+			"text": " Album",
+			"startMs": 8769,
+			"endMs": 9094,
+			"timestampMs": 8932,
+			"confidence": 1
+		},
+		{
+			"text": " „Unzensiert“",
+			"startMs": 9141,
+			"endMs": 10104,
+			"timestampMs": 9623,
+			"confidence": 1
+		},
+		{
+			"text": " erschien",
+			"startMs": 10232,
+			"endMs": 10511,
+			"timestampMs": 10372,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 10557,
+			"endMs": 10662,
+			"timestampMs": 10610,
+			"confidence": 1
+		},
+		{
+			"text": " Track",
+			"startMs": 10708,
+			"endMs": 10905,
+			"timestampMs": 10807,
+			"confidence": 1
+		},
+		{
+			"text": " 069?",
+			"startMs": 10975,
+			"endMs": 11863,
+			"timestampMs": 11434,
+			"confidence": 1
+		},
+		{
+			"text": " Haftbefehl!",
+			"startMs": 16163,
+			"endMs": 17109,
+			"timestampMs": 16790,
+			"confidence": 1
+		},
+		{
+			"text": " Wie",
+			"startMs": 17609,
+			"endMs": 17748,
+			"timestampMs": 17679,
+			"confidence": 1
+		},
+		{
+			"text": " heißt",
+			"startMs": 17783,
+			"endMs": 17911,
+			"timestampMs": 17847,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 17934,
+			"endMs": 18015,
+			"timestampMs": 17975,
+			"confidence": 1
+		},
+		{
+			"text": " Park",
+			"startMs": 18073,
+			"endMs": 18236,
+			"timestampMs": 18155,
+			"confidence": 1
+		},
+		{
+			"text": " mit",
+			"startMs": 18282,
+			"endMs": 18364,
+			"timestampMs": 18323,
+			"confidence": 1
+		},
+		{
+			"text": " dem",
+			"startMs": 18387,
+			"endMs": 18480,
+			"timestampMs": 18434,
+			"confidence": 1
+		},
+		{
+			"text": " großen",
+			"startMs": 18538,
+			"endMs": 18793,
+			"timestampMs": 18666,
+			"confidence": 1
+		},
+		{
+			"text": " Skatepark",
+			"startMs": 18816,
+			"endMs": 19200,
+			"timestampMs": 19008,
+			"confidence": 1
+		},
+		{
+			"text": " neben",
+			"startMs": 19246,
+			"endMs": 19409,
+			"timestampMs": 19328,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 19432,
+			"endMs": 19513,
+			"timestampMs": 19473,
+			"confidence": 1
+		},
+		{
+			"text": " EZB?",
+			"startMs": 19559,
+			"endMs": 20192,
+			"timestampMs": 19977,
+			"confidence": 1
+		},
+		{
+			"text": " Der",
+			"startMs": 24492,
+			"endMs": 24724,
+			"timestampMs": 24608,
+			"confidence": 1
+		},
+		{
+			"text": " Hafenpark!",
+			"startMs": 24817,
+			"endMs": 25821,
+			"timestampMs": 25584,
+			"confidence": 1
+		},
+		{
+			"text": " Wer",
+			"startMs": 26321,
+			"endMs": 26542,
+			"timestampMs": 26432,
+			"confidence": 1
+		},
+		{
+			"text": " versenkte",
+			"startMs": 26588,
+			"endMs": 26971,
+			"timestampMs": 26780,
+			"confidence": 1
+		},
+		{
+			"text": " 2022",
+			"startMs": 27029,
+			"endMs": 28469,
+			"timestampMs": 27749,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 28492,
+			"endMs": 28608,
+			"timestampMs": 28550,
+			"confidence": 1
+		},
+		{
+			"text": " entscheidenden",
+			"startMs": 28666,
+			"endMs": 29223,
+			"timestampMs": 28945,
+			"confidence": 1
+		},
+		{
+			"text": " Elfmeter",
+			"startMs": 29293,
+			"endMs": 29688,
+			"timestampMs": 29491,
+			"confidence": 1
+		},
+		{
+			"text": " für",
+			"startMs": 29711,
+			"endMs": 29792,
+			"timestampMs": 29752,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 29816,
+			"endMs": 29885,
+			"timestampMs": 29851,
+			"confidence": 1
+		},
+		{
+			"text": " Eintracht?",
+			"startMs": 29943,
+			"endMs": 30611,
+			"timestampMs": 30315,
+			"confidence": 1
+		},
+		{
+			"text": " Rafael",
+			"startMs": 34911,
+			"endMs": 35387,
+			"timestampMs": 35149,
+			"confidence": 1
+		},
+		{
+			"text": " Borré!",
+			"startMs": 35422,
+			"endMs": 35939,
+			"timestampMs": 35724,
+			"confidence": 1
+		},
+		{
+			"text": " Welche",
+			"startMs": 36439,
+			"endMs": 36741,
+			"timestampMs": 36590,
+			"confidence": 1
+		},
+		{
+			"text": " U-Bahn",
+			"startMs": 36799,
+			"endMs": 37078,
+			"timestampMs": 36939,
+			"confidence": 1
+		},
+		{
+			"text": " hält",
+			"startMs": 37124,
+			"endMs": 37263,
+			"timestampMs": 37194,
+			"confidence": 1
+		},
+		{
+			"text": " an",
+			"startMs": 37298,
+			"endMs": 37345,
+			"timestampMs": 37322,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 37379,
+			"endMs": 37472,
+			"timestampMs": 37426,
+			"confidence": 1
+		},
+		{
+			"text": " Konsti",
+			"startMs": 37519,
+			"endMs": 37832,
+			"timestampMs": 37676,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 37902,
+			"endMs": 37983,
+			"timestampMs": 37943,
+			"confidence": 1
+		},
+		{
+			"text": " am",
+			"startMs": 38041,
+			"endMs": 38088,
+			"timestampMs": 38065,
+			"confidence": 1
+		},
+		{
+			"text": " Hauptbahnhof?",
+			"startMs": 38122,
+			"endMs": 38807,
+			"timestampMs": 38465,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 43107,
+			"endMs": 43258,
+			"timestampMs": 43183,
+			"confidence": 1
+		},
+		{
+			"text": " U4!",
+			"startMs": 43316,
+			"endMs": 43949,
+			"timestampMs": 43723,
+			"confidence": 1
+		},
+		{
+			"text": " Okay,",
+			"startMs": 44449,
+			"endMs": 44913,
+			"timestampMs": 44681,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt.",
+			"startMs": 44995,
+			"endMs": 45540,
+			"timestampMs": 45268,
+			"confidence": 1
+		},
+		{
+			"text": " Jetzt",
+			"startMs": 45727,
+			"endMs": 45924,
+			"timestampMs": 45826,
+			"confidence": 1
+		},
+		{
+			"text": " kommt",
+			"startMs": 45947,
+			"endMs": 46110,
+			"timestampMs": 46029,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 46133,
+			"endMs": 46226,
+			"timestampMs": 46180,
+			"confidence": 1
+		},
+		{
+			"text": " Endgegner.",
+			"startMs": 46273,
+			"endMs": 47033,
+			"timestampMs": 46871,
+			"confidence": 1
+		},
+		{
+			"text": " In",
+			"startMs": 47333,
+			"endMs": 47472,
+			"timestampMs": 47403,
+			"confidence": 1
+		},
+		{
+			"text": " welchem",
+			"startMs": 47507,
+			"endMs": 47670,
+			"timestampMs": 47589,
+			"confidence": 1
+		},
+		{
+			"text": " Stadtteil",
+			"startMs": 47716,
+			"endMs": 48053,
+			"timestampMs": 47885,
+			"confidence": 1
+		},
+		{
+			"text": " steht",
+			"startMs": 48088,
+			"endMs": 48250,
+			"timestampMs": 48169,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 48273,
+			"endMs": 48343,
+			"timestampMs": 48308,
+			"confidence": 1
+		},
+		{
+			"text": " Ginnheimer",
+			"startMs": 48390,
+			"endMs": 48715,
+			"timestampMs": 48553,
+			"confidence": 1
+		},
+		{
+			"text": " Spargel",
+			"startMs": 48749,
+			"endMs": 49063,
+			"timestampMs": 48906,
+			"confidence": 1
+		},
+		{
+			"text": " wirklich?",
+			"startMs": 49109,
+			"endMs": 49719,
+			"timestampMs": 49475,
+			"confidence": 1
+		},
+		{
+			"text": " Bockenheim!",
+			"startMs": 54019,
+			"endMs": 54762,
+			"timestampMs": 54391,
+			"confidence": 1
+		},
+		{
+			"text": " Nicht",
+			"startMs": 54867,
+			"endMs": 55087,
+			"timestampMs": 54977,
+			"confidence": 1
+		},
+		{
+			"text": " Ginnheim.",
+			"startMs": 55122,
+			"endMs": 55766,
+			"timestampMs": 55523,
+			"confidence": 1
+		},
+		{
+			"text": " Und",
+			"startMs": 56266,
+			"endMs": 56429,
+			"timestampMs": 56348,
+			"confidence": 1
+		},
+		{
+			"text": " jetzt",
+			"startMs": 56475,
+			"endMs": 56614,
+			"timestampMs": 56545,
+			"confidence": 1
+		},
+		{
+			"text": " mal",
+			"startMs": 56638,
+			"endMs": 56742,
+			"timestampMs": 56690,
+			"confidence": 1
+		},
+		{
+			"text": " ehrlich,",
+			"startMs": 56788,
+			"endMs": 57241,
+			"timestampMs": 57015,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt.",
+			"startMs": 57323,
+			"endMs": 57996,
+			"timestampMs": 57660,
+			"confidence": 1
+		},
+		{
+			"text": " Wie",
+			"startMs": 58137,
+			"endMs": 58288,
+			"timestampMs": 58213,
+			"confidence": 1
+		},
+		{
+			"text": " viele",
+			"startMs": 58323,
+			"endMs": 58520,
+			"timestampMs": 58422,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 58555,
+			"endMs": 58671,
+			"timestampMs": 58613,
+			"confidence": 1
+		},
+		{
+			"text": " fünf",
+			"startMs": 58717,
+			"endMs": 58938,
+			"timestampMs": 58828,
+			"confidence": 1
+		},
+		{
+			"text": " hattet",
+			"startMs": 58961,
+			"endMs": 59159,
+			"timestampMs": 59060,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 59217,
+			"endMs": 59344,
+			"timestampMs": 59281,
+			"confidence": 1
+		},
+		{
+			"text": " richtig?",
+			"startMs": 59391,
+			"endMs": 59977,
+			"timestampMs": 59757,
+			"confidence": 1
+		},
+		{
+			"text": " Schreibt",
+			"startMs": 60127,
+			"endMs": 60382,
+			"timestampMs": 60255,
+			"confidence": 1
+		},
+		{
+			"text": " eure",
+			"startMs": 60406,
+			"endMs": 60545,
+			"timestampMs": 60476,
+			"confidence": 1
+		},
+		{
+			"text": " Punktzahl",
+			"startMs": 60580,
+			"endMs": 60951,
+			"timestampMs": 60766,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 60998,
+			"endMs": 61044,
+			"timestampMs": 61021,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 61067,
+			"endMs": 61137,
+			"timestampMs": 61102,
+			"confidence": 1
+		},
+		{
+			"text": " Kommentare.",
+			"startMs": 61172,
+			"endMs": 61706,
+			"timestampMs": 61439,
+			"confidence": 1
+		},
+		{
+			"text": " Bei",
+			"startMs": 61806,
+			"endMs": 61945,
+			"timestampMs": 61876,
+			"confidence": 1
+		},
+		{
+			"text": " Teil",
+			"startMs": 61992,
+			"endMs": 62154,
+			"timestampMs": 62073,
+			"confidence": 1
+		},
+		{
+			"text": " zwei",
+			"startMs": 62201,
+			"endMs": 62375,
+			"timestampMs": 62288,
+			"confidence": 1
+		},
+		{
+			"text": " wird's",
+			"startMs": 62421,
+			"endMs": 62561,
+			"timestampMs": 62491,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 62595,
+			"endMs": 62746,
+			"timestampMs": 62671,
+			"confidence": 1
+		},
+		{
+			"text": " schwerer!",
+			"startMs": 62770,
+			"endMs": 63402,
+			"timestampMs": 63101,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-29T17:06:15.980Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 746
+	},
+	"measuredLufsBeforeMaster": -12.82
+}

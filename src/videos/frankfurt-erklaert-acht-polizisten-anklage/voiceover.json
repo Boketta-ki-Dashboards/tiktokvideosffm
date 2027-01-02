@@ -1,0 +1,1337 @@
+{
+	"version": 1,
+	"videoId": "frankfurt-erklaert-acht-polizisten-anklage",
+	"source": "elevenlabs:Adam - Dominant, Firm:pNInz6obpgDQGcFmaJgB:eleven_multilingual_v2",
+	"audioFile": "voiceover/frankfurt-erklaert-acht-polizisten-anklage/voiceover-adam.mp3",
+	"durationMs": 73938,
+	"segments": [
+		{
+			"id": "hook1",
+			"startMs": 120,
+			"endMs": 1002,
+			"hash": "f50850868202c0738f23"
+		},
+		{
+			"id": "e1",
+			"startMs": 1302,
+			"endMs": 7101,
+			"hash": "223bac6b5cf5523559ef"
+		},
+		{
+			"id": "h1",
+			"startMs": 7201,
+			"endMs": 10191,
+			"hash": "1eec9a54efd6025412a8"
+		},
+		{
+			"id": "h2",
+			"startMs": 10241,
+			"endMs": 15634,
+			"hash": "d6856d8416f48726916f"
+		},
+		{
+			"id": "a1",
+			"startMs": 15734,
+			"endMs": 21419,
+			"hash": "23e947cd6fa1e82395a9"
+		},
+		{
+			"id": "a2",
+			"startMs": 21469,
+			"endMs": 25329,
+			"hash": "f93a9a00fffc03925729"
+		},
+		{
+			"id": "b1",
+			"startMs": 25429,
+			"endMs": 29986,
+			"hash": "feb651ade7d5ed7ba4e1"
+		},
+		{
+			"id": "c1",
+			"startMs": 30086,
+			"endMs": 34550,
+			"hash": "0c795b06d7e882c1a24c"
+		},
+		{
+			"id": "d1",
+			"startMs": 34850,
+			"endMs": 38118,
+			"hash": "297ce9167091365ce529"
+		},
+		{
+			"id": "d2",
+			"startMs": 38168,
+			"endMs": 45327,
+			"hash": "16631aac9bd8f8636717"
+		},
+		{
+			"id": "k1",
+			"startMs": 45427,
+			"endMs": 52040,
+			"hash": "6fe61b04c40f817a0445"
+		},
+		{
+			"id": "k2",
+			"startMs": 52090,
+			"endMs": 58203,
+			"hash": "0a96267ee41d6daaf624"
+		},
+		{
+			"id": "k3",
+			"startMs": 58303,
+			"endMs": 63591,
+			"hash": "4ffb8ea8842318435702"
+		},
+		{
+			"id": "z1",
+			"startMs": 63691,
+			"endMs": 66681,
+			"hash": "23db57c6f66dbfe7b93e"
+		},
+		{
+			"id": "z2",
+			"startMs": 66731,
+			"endMs": 68873,
+			"hash": "94dd8d2949709d330063"
+		},
+		{
+			"id": "cta",
+			"startMs": 68973,
+			"endMs": 73938,
+			"hash": "47edb4a3ef31790021fd"
+		}
+	],
+	"captions": [
+		{
+			"text": "Ewa,",
+			"startMs": 120,
+			"endMs": 422,
+			"timestampMs": 271,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt!",
+			"startMs": 445,
+			"endMs": 1002,
+			"timestampMs": 724,
+			"confidence": 1
+		},
+		{
+			"text": " Gegen",
+			"startMs": 1302,
+			"endMs": 1557,
+			"timestampMs": 1430,
+			"confidence": 1
+		},
+		{
+			"text": " acht",
+			"startMs": 1615,
+			"endMs": 1778,
+			"timestampMs": 1697,
+			"confidence": 1
+		},
+		{
+			"text": " Beamte",
+			"startMs": 1824,
+			"endMs": 2208,
+			"timestampMs": 2016,
+			"confidence": 1
+		},
+		{
+			"text": " des",
+			"startMs": 2242,
+			"endMs": 2347,
+			"timestampMs": 2295,
+			"confidence": 1
+		},
+		{
+			"text": " ersten",
+			"startMs": 2417,
+			"endMs": 2672,
+			"timestampMs": 2545,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurter",
+			"startMs": 2707,
+			"endMs": 3055,
+			"timestampMs": 2881,
+			"confidence": 1
+		},
+		{
+			"text": " Polizeireviers",
+			"startMs": 3090,
+			"endMs": 3833,
+			"timestampMs": 3462,
+			"confidence": 1
+		},
+		{
+			"text": " auf",
+			"startMs": 3879,
+			"endMs": 3972,
+			"timestampMs": 3926,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 4019,
+			"endMs": 4112,
+			"timestampMs": 4066,
+			"confidence": 1
+		},
+		{
+			"text": " Zeil",
+			"startMs": 4170,
+			"endMs": 4448,
+			"timestampMs": 4309,
+			"confidence": 1
+		},
+		{
+			"text": " hat",
+			"startMs": 4495,
+			"endMs": 4564,
+			"timestampMs": 4530,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 4588,
+			"endMs": 4657,
+			"timestampMs": 4623,
+			"confidence": 1
+		},
+		{
+			"text": " Staatsanwaltschaft",
+			"startMs": 4692,
+			"endMs": 5482,
+			"timestampMs": 5087,
+			"confidence": 1
+		},
+		{
+			"text": " drei",
+			"startMs": 5563,
+			"endMs": 5807,
+			"timestampMs": 5685,
+			"confidence": 1
+		},
+		{
+			"text": " Anklagen",
+			"startMs": 5876,
+			"endMs": 6399,
+			"timestampMs": 6138,
+			"confidence": 1
+		},
+		{
+			"text": " erhoben.",
+			"startMs": 6445,
+			"endMs": 7101,
+			"timestampMs": 6892,
+			"confidence": 1
+		},
+		{
+			"text": " Den",
+			"startMs": 7201,
+			"endMs": 7398,
+			"timestampMs": 7300,
+			"confidence": 1
+		},
+		{
+			"text": " Anstoß",
+			"startMs": 7456,
+			"endMs": 7851,
+			"timestampMs": 7654,
+			"confidence": 1
+		},
+		{
+			"text": " gab",
+			"startMs": 7898,
+			"endMs": 8049,
+			"timestampMs": 7974,
+			"confidence": 1
+		},
+		{
+			"text": " ein",
+			"startMs": 8118,
+			"endMs": 8188,
+			"timestampMs": 8153,
+			"confidence": 1
+		},
+		{
+			"text": " internes",
+			"startMs": 8258,
+			"endMs": 8734,
+			"timestampMs": 8496,
+			"confidence": 1
+		},
+		{
+			"text": " Monitoring",
+			"startMs": 8792,
+			"endMs": 9279,
+			"timestampMs": 9036,
+			"confidence": 1
+		},
+		{
+			"text": " der",
+			"startMs": 9314,
+			"endMs": 9395,
+			"timestampMs": 9355,
+			"confidence": 1
+		},
+		{
+			"text": " Polizei.",
+			"startMs": 9430,
+			"endMs": 10191,
+			"timestampMs": 9918,
+			"confidence": 1
+		},
+		{
+			"text": " Untersucht",
+			"startMs": 10241,
+			"endMs": 10752,
+			"timestampMs": 10497,
+			"confidence": 1
+		},
+		{
+			"text": " wurden",
+			"startMs": 10775,
+			"endMs": 10984,
+			"timestampMs": 10880,
+			"confidence": 1
+		},
+		{
+			"text": " 15",
+			"startMs": 11030,
+			"endMs": 11460,
+			"timestampMs": 11245,
+			"confidence": 1
+		},
+		{
+			"text": " Tatkomplexe",
+			"startMs": 11518,
+			"endMs": 12273,
+			"timestampMs": 11896,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 12308,
+			"endMs": 12447,
+			"timestampMs": 12378,
+			"confidence": 1
+		},
+		{
+			"text": " Februar",
+			"startMs": 12505,
+			"endMs": 12935,
+			"timestampMs": 12720,
+			"confidence": 1
+		},
+		{
+			"text": " bis",
+			"startMs": 12969,
+			"endMs": 13074,
+			"timestampMs": 13022,
+			"confidence": 1
+		},
+		{
+			"text": " Ende",
+			"startMs": 13155,
+			"endMs": 13364,
+			"timestampMs": 13260,
+			"confidence": 1
+		},
+		{
+			"text": " April",
+			"startMs": 13411,
+			"endMs": 13770,
+			"timestampMs": 13591,
+			"confidence": 1
+		},
+		{
+			"text": " 2025.",
+			"startMs": 13828,
+			"endMs": 15634,
+			"timestampMs": 14798,
+			"confidence": 1
+		},
+		{
+			"text": " Die",
+			"startMs": 15734,
+			"endMs": 15885,
+			"timestampMs": 15810,
+			"confidence": 1
+		},
+		{
+			"text": " erste",
+			"startMs": 15931,
+			"endMs": 16106,
+			"timestampMs": 16019,
+			"confidence": 1
+		},
+		{
+			"text": " Anklage",
+			"startMs": 16152,
+			"endMs": 16558,
+			"timestampMs": 16355,
+			"confidence": 1
+		},
+		{
+			"text": " betrifft",
+			"startMs": 16582,
+			"endMs": 16918,
+			"timestampMs": 16750,
+			"confidence": 1
+		},
+		{
+			"text": " fünf",
+			"startMs": 16965,
+			"endMs": 17208,
+			"timestampMs": 17087,
+			"confidence": 1
+		},
+		{
+			"text": " Beamte:",
+			"startMs": 17267,
+			"endMs": 17835,
+			"timestampMs": 17551,
+			"confidence": 1
+		},
+		{
+			"text": " Vier",
+			"startMs": 18023,
+			"endMs": 18278,
+			"timestampMs": 18151,
+			"confidence": 1
+		},
+		{
+			"text": " sollen",
+			"startMs": 18325,
+			"endMs": 18557,
+			"timestampMs": 18441,
+			"confidence": 1
+		},
+		{
+			"text": " einen",
+			"startMs": 18627,
+			"endMs": 18882,
+			"timestampMs": 18755,
+			"confidence": 1
+		},
+		{
+			"text": " kontrollierten",
+			"startMs": 18952,
+			"endMs": 19509,
+			"timestampMs": 19231,
+			"confidence": 1
+		},
+		{
+			"text": " Mann",
+			"startMs": 19555,
+			"endMs": 19730,
+			"timestampMs": 19643,
+			"confidence": 1
+		},
+		{
+			"text": " grundlos",
+			"startMs": 19799,
+			"endMs": 20345,
+			"timestampMs": 20072,
+			"confidence": 1
+		},
+		{
+			"text": " geschlagen",
+			"startMs": 20380,
+			"endMs": 20833,
+			"timestampMs": 20607,
+			"confidence": 1
+		},
+		{
+			"text": " haben.",
+			"startMs": 20879,
+			"endMs": 21419,
+			"timestampMs": 21280,
+			"confidence": 1
+		},
+		{
+			"text": " Laut",
+			"startMs": 21469,
+			"endMs": 21690,
+			"timestampMs": 21580,
+			"confidence": 1
+		},
+		{
+			"text": " Staatsanwaltschaft",
+			"startMs": 21713,
+			"endMs": 22467,
+			"timestampMs": 22090,
+			"confidence": 1
+		},
+		{
+			"text": " sollen",
+			"startMs": 22491,
+			"endMs": 22688,
+			"timestampMs": 22590,
+			"confidence": 1
+		},
+		{
+			"text": " sie",
+			"startMs": 22711,
+			"endMs": 22781,
+			"timestampMs": 22746,
+			"confidence": 1
+		},
+		{
+			"text": " danach",
+			"startMs": 22816,
+			"endMs": 23106,
+			"timestampMs": 22961,
+			"confidence": 1
+		},
+		{
+			"text": " in",
+			"startMs": 23164,
+			"endMs": 23210,
+			"timestampMs": 23187,
+			"confidence": 1
+		},
+		{
+			"text": " Berichten",
+			"startMs": 23245,
+			"endMs": 23582,
+			"timestampMs": 23414,
+			"confidence": 1
+		},
+		{
+			"text": " eine",
+			"startMs": 23628,
+			"endMs": 23745,
+			"timestampMs": 23687,
+			"confidence": 1
+		},
+		{
+			"text": " Messerdrohung",
+			"startMs": 23779,
+			"endMs": 24348,
+			"timestampMs": 24064,
+			"confidence": 1
+		},
+		{
+			"text": " erfunden",
+			"startMs": 24418,
+			"endMs": 24801,
+			"timestampMs": 24610,
+			"confidence": 1
+		},
+		{
+			"text": " haben.",
+			"startMs": 24848,
+			"endMs": 25329,
+			"timestampMs": 25156,
+			"confidence": 1
+		},
+		{
+			"text": " Zwei",
+			"startMs": 25429,
+			"endMs": 25638,
+			"timestampMs": 25534,
+			"confidence": 1
+		},
+		{
+			"text": " weiteren",
+			"startMs": 25673,
+			"endMs": 26009,
+			"timestampMs": 25841,
+			"confidence": 1
+		},
+		{
+			"text": " Beamten",
+			"startMs": 26044,
+			"endMs": 26381,
+			"timestampMs": 26213,
+			"confidence": 1
+		},
+		{
+			"text": " wird",
+			"startMs": 26404,
+			"endMs": 26520,
+			"timestampMs": 26462,
+			"confidence": 1
+		},
+		{
+			"text": " ein",
+			"startMs": 26567,
+			"endMs": 26660,
+			"timestampMs": 26614,
+			"confidence": 1
+		},
+		{
+			"text": " Faustschlag,",
+			"startMs": 26718,
+			"endMs": 27287,
+			"timestampMs": 27003,
+			"confidence": 1
+		},
+		{
+			"text": " dessen",
+			"startMs": 27310,
+			"endMs": 27484,
+			"timestampMs": 27397,
+			"confidence": 1
+		},
+		{
+			"text": " Verschweigen",
+			"startMs": 27519,
+			"endMs": 27983,
+			"timestampMs": 27751,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 28030,
+			"endMs": 28111,
+			"timestampMs": 28071,
+			"confidence": 1
+		},
+		{
+			"text": " eine",
+			"startMs": 28181,
+			"endMs": 28331,
+			"timestampMs": 28256,
+			"confidence": 1
+		},
+		{
+			"text": " falsche",
+			"startMs": 28366,
+			"endMs": 28633,
+			"timestampMs": 28500,
+			"confidence": 1
+		},
+		{
+			"text": " Beschuldigung",
+			"startMs": 28657,
+			"endMs": 29133,
+			"timestampMs": 28895,
+			"confidence": 1
+		},
+		{
+			"text": " vorgeworfen.",
+			"startMs": 29179,
+			"endMs": 29986,
+			"timestampMs": 29649,
+			"confidence": 1
+		},
+		{
+			"text": " Im",
+			"startMs": 30086,
+			"endMs": 30237,
+			"timestampMs": 30162,
+			"confidence": 1
+		},
+		{
+			"text": " dritten",
+			"startMs": 30260,
+			"endMs": 30504,
+			"timestampMs": 30382,
+			"confidence": 1
+		},
+		{
+			"text": " Fall",
+			"startMs": 30562,
+			"endMs": 30736,
+			"timestampMs": 30649,
+			"confidence": 1
+		},
+		{
+			"text": " soll",
+			"startMs": 30783,
+			"endMs": 30934,
+			"timestampMs": 30859,
+			"confidence": 1
+		},
+		{
+			"text": " ein",
+			"startMs": 30992,
+			"endMs": 31096,
+			"timestampMs": 31044,
+			"confidence": 1
+		},
+		{
+			"text": " Beamter",
+			"startMs": 31143,
+			"endMs": 31595,
+			"timestampMs": 31369,
+			"confidence": 1
+		},
+		{
+			"text": " einen",
+			"startMs": 31653,
+			"endMs": 31874,
+			"timestampMs": 31764,
+			"confidence": 1
+		},
+		{
+			"text": " Festgenommenen",
+			"startMs": 31920,
+			"endMs": 32582,
+			"timestampMs": 32251,
+			"confidence": 1
+		},
+		{
+			"text": " im",
+			"startMs": 32640,
+			"endMs": 32710,
+			"timestampMs": 32675,
+			"confidence": 1
+		},
+		{
+			"text": " Streifenwagen",
+			"startMs": 32756,
+			"endMs": 33430,
+			"timestampMs": 33093,
+			"confidence": 1
+		},
+		{
+			"text": " geohrfeigt",
+			"startMs": 33453,
+			"endMs": 34033,
+			"timestampMs": 33743,
+			"confidence": 1
+		},
+		{
+			"text": " haben.",
+			"startMs": 34080,
+			"endMs": 34550,
+			"timestampMs": 34359,
+			"confidence": 1
+		},
+		{
+			"text": " Ermittelt",
+			"startMs": 34850,
+			"endMs": 35175,
+			"timestampMs": 35013,
+			"confidence": 1
+		},
+		{
+			"text": " wurde",
+			"startMs": 35198,
+			"endMs": 35372,
+			"timestampMs": 35285,
+			"confidence": 1
+		},
+		{
+			"text": " gegen",
+			"startMs": 35419,
+			"endMs": 35639,
+			"timestampMs": 35529,
+			"confidence": 1
+		},
+		{
+			"text": " insgesamt",
+			"startMs": 35709,
+			"endMs": 36197,
+			"timestampMs": 35953,
+			"confidence": 1
+		},
+		{
+			"text": " 18",
+			"startMs": 36266,
+			"endMs": 36742,
+			"timestampMs": 36504,
+			"confidence": 1
+		},
+		{
+			"text": " Polizeibedienstete.",
+			"startMs": 36789,
+			"endMs": 38118,
+			"timestampMs": 37538,
+			"confidence": 1
+		},
+		{
+			"text": " Gegen",
+			"startMs": 38168,
+			"endMs": 38423,
+			"timestampMs": 38296,
+			"confidence": 1
+		},
+		{
+			"text": " zehn",
+			"startMs": 38470,
+			"endMs": 38748,
+			"timestampMs": 38609,
+			"confidence": 1
+		},
+		{
+			"text": " wurden",
+			"startMs": 38807,
+			"endMs": 38992,
+			"timestampMs": 38900,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 39016,
+			"endMs": 39085,
+			"timestampMs": 39051,
+			"confidence": 1
+		},
+		{
+			"text": " Verfahren",
+			"startMs": 39120,
+			"endMs": 39561,
+			"timestampMs": 39341,
+			"confidence": 1
+		},
+		{
+			"text": " eingestellt –",
+			"startMs": 39631,
+			"endMs": 40281,
+			"timestampMs": 39956,
+			"confidence": 1
+		},
+		{
+			"text": " unter",
+			"startMs": 40374,
+			"endMs": 40594,
+			"timestampMs": 40484,
+			"confidence": 1
+		},
+		{
+			"text": " anderem",
+			"startMs": 40641,
+			"endMs": 41105,
+			"timestampMs": 40873,
+			"confidence": 1
+		},
+		{
+			"text": " mangels",
+			"startMs": 41314,
+			"endMs": 41651,
+			"timestampMs": 41483,
+			"confidence": 1
+		},
+		{
+			"text": " hinreichenden",
+			"startMs": 41697,
+			"endMs": 42417,
+			"timestampMs": 42057,
+			"confidence": 1
+		},
+		{
+			"text": " Tatverdachts,",
+			"startMs": 42487,
+			"endMs": 43441,
+			"timestampMs": 42964,
+			"confidence": 1
+		},
+		{
+			"text": " bei",
+			"startMs": 43580,
+			"endMs": 43708,
+			"timestampMs": 43644,
+			"confidence": 1
+		},
+		{
+			"text": " einem",
+			"startMs": 43743,
+			"endMs": 44021,
+			"timestampMs": 43882,
+			"confidence": 1
+		},
+		{
+			"text": " wegen",
+			"startMs": 44103,
+			"endMs": 44393,
+			"timestampMs": 44248,
+			"confidence": 1
+		},
+		{
+			"text": " geringer",
+			"startMs": 44428,
+			"endMs": 44718,
+			"timestampMs": 44573,
+			"confidence": 1
+		},
+		{
+			"text": " Schuld.",
+			"startMs": 44764,
+			"endMs": 45327,
+			"timestampMs": 45281,
+			"confidence": 1
+		},
+		{
+			"text": " Dienstrechtlich:",
+			"startMs": 45427,
+			"endMs": 46415,
+			"timestampMs": 45921,
+			"confidence": 1
+		},
+		{
+			"text": " Drei",
+			"startMs": 46555,
+			"endMs": 46845,
+			"timestampMs": 46700,
+			"confidence": 1
+		},
+		{
+			"text": " Probebeamte",
+			"startMs": 46926,
+			"endMs": 47669,
+			"timestampMs": 47298,
+			"confidence": 1
+		},
+		{
+			"text": " erhielten",
+			"startMs": 47727,
+			"endMs": 48110,
+			"timestampMs": 47919,
+			"confidence": 1
+		},
+		{
+			"text": " Entlassungsverfügungen –",
+			"startMs": 48145,
+			"endMs": 49213,
+			"timestampMs": 48679,
+			"confidence": 1
+		},
+		{
+			"text": " eine",
+			"startMs": 49353,
+			"endMs": 49620,
+			"timestampMs": 49487,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 49655,
+			"endMs": 49747,
+			"timestampMs": 49701,
+			"confidence": 1
+		},
+		{
+			"text": " bestandskräftig,",
+			"startMs": 49794,
+			"endMs": 50630,
+			"timestampMs": 50212,
+			"confidence": 1
+		},
+		{
+			"text": " zwei",
+			"startMs": 50723,
+			"endMs": 50990,
+			"timestampMs": 50857,
+			"confidence": 1
+		},
+		{
+			"text": " sind",
+			"startMs": 51036,
+			"endMs": 51175,
+			"timestampMs": 51106,
+			"confidence": 1
+		},
+		{
+			"text": " angefochten.",
+			"startMs": 51245,
+			"endMs": 52040,
+			"timestampMs": 51716,
+			"confidence": 1
+		},
+		{
+			"text": " Zwei",
+			"startMs": 52090,
+			"endMs": 52380,
+			"timestampMs": 52235,
+			"confidence": 1
+		},
+		{
+			"text": " Dienstgeschäftsverbote",
+			"startMs": 52438,
+			"endMs": 53321,
+			"timestampMs": 52880,
+			"confidence": 1
+		},
+		{
+			"text": " bleiben",
+			"startMs": 53344,
+			"endMs": 53576,
+			"timestampMs": 53460,
+			"confidence": 1
+		},
+		{
+			"text": " bestehen,",
+			"startMs": 53599,
+			"endMs": 54133,
+			"timestampMs": 53866,
+			"confidence": 1
+		},
+		{
+			"text": " acht",
+			"startMs": 54261,
+			"endMs": 54482,
+			"timestampMs": 54372,
+			"confidence": 1
+		},
+		{
+			"text": " Disziplinarverfahren",
+			"startMs": 54505,
+			"endMs": 55608,
+			"timestampMs": 55057,
+			"confidence": 1
+		},
+		{
+			"text": " laufen",
+			"startMs": 55666,
+			"endMs": 55956,
+			"timestampMs": 55811,
+			"confidence": 1
+		},
+		{
+			"text": " nach",
+			"startMs": 55979,
+			"endMs": 56130,
+			"timestampMs": 56055,
+			"confidence": 1
+		},
+		{
+			"text": " eingestellten",
+			"startMs": 56212,
+			"endMs": 56792,
+			"timestampMs": 56502,
+			"confidence": 1
+		},
+		{
+			"text": " Strafverfahren",
+			"startMs": 56827,
+			"endMs": 57582,
+			"timestampMs": 57205,
+			"confidence": 1
+		},
+		{
+			"text": " weiter.",
+			"startMs": 57628,
+			"endMs": 58203,
+			"timestampMs": 58064,
+			"confidence": 1
+		},
+		{
+			"text": " Leitung",
+			"startMs": 58303,
+			"endMs": 58698,
+			"timestampMs": 58501,
+			"confidence": 1
+		},
+		{
+			"text": " und",
+			"startMs": 58756,
+			"endMs": 58825,
+			"timestampMs": 58791,
+			"confidence": 1
+		},
+		{
+			"text": " Dienstgruppe",
+			"startMs": 58860,
+			"endMs": 59360,
+			"timestampMs": 59110,
+			"confidence": 1
+		},
+		{
+			"text": " des",
+			"startMs": 59394,
+			"endMs": 59487,
+			"timestampMs": 59441,
+			"confidence": 1
+		},
+		{
+			"text": " Reviers",
+			"startMs": 59534,
+			"endMs": 59824,
+			"timestampMs": 59679,
+			"confidence": 1
+		},
+		{
+			"text": " wurden",
+			"startMs": 59870,
+			"endMs": 60091,
+			"timestampMs": 59981,
+			"confidence": 1
+		},
+		{
+			"text": " neu",
+			"startMs": 60126,
+			"endMs": 60265,
+			"timestampMs": 60196,
+			"confidence": 1
+		},
+		{
+			"text": " aufgestellt,",
+			"startMs": 60312,
+			"endMs": 61020,
+			"timestampMs": 60666,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 61194,
+			"endMs": 61426,
+			"timestampMs": 61310,
+			"confidence": 1
+		},
+		{
+			"text": " erfahrene",
+			"startMs": 61484,
+			"endMs": 61960,
+			"timestampMs": 61722,
+			"confidence": 1
+		},
+		{
+			"text": " Kräfte",
+			"startMs": 61995,
+			"endMs": 62332,
+			"timestampMs": 62164,
+			"confidence": 1
+		},
+		{
+			"text": " sollen",
+			"startMs": 62378,
+			"endMs": 62610,
+			"timestampMs": 62494,
+			"confidence": 1
+		},
+		{
+			"text": " dort",
+			"startMs": 62645,
+			"endMs": 62796,
+			"timestampMs": 62721,
+			"confidence": 1
+		},
+		{
+			"text": " arbeiten.",
+			"startMs": 62854,
+			"endMs": 63591,
+			"timestampMs": 63365,
+			"confidence": 1
+		},
+		{
+			"text": " Jetzt",
+			"startMs": 63691,
+			"endMs": 63970,
+			"timestampMs": 63831,
+			"confidence": 1
+		},
+		{
+			"text": " entscheiden",
+			"startMs": 64028,
+			"endMs": 64457,
+			"timestampMs": 64243,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 64504,
+			"endMs": 64585,
+			"timestampMs": 64545,
+			"confidence": 1
+		},
+		{
+			"text": " Gerichte,",
+			"startMs": 64631,
+			"endMs": 65084,
+			"timestampMs": 64858,
+			"confidence": 1
+		},
+		{
+			"text": " ob",
+			"startMs": 65107,
+			"endMs": 65212,
+			"timestampMs": 65160,
+			"confidence": 1
+		},
+		{
+			"text": " sie",
+			"startMs": 65247,
+			"endMs": 65316,
+			"timestampMs": 65282,
+			"confidence": 1
+		},
+		{
+			"text": " die",
+			"startMs": 65340,
+			"endMs": 65409,
+			"timestampMs": 65375,
+			"confidence": 1
+		},
+		{
+			"text": " Anklagen",
+			"startMs": 65456,
+			"endMs": 65990,
+			"timestampMs": 65723,
+			"confidence": 1
+		},
+		{
+			"text": " zulassen.",
+			"startMs": 66025,
+			"endMs": 66681,
+			"timestampMs": 66484,
+			"confidence": 1
+		},
+		{
+			"text": " Eine",
+			"startMs": 66731,
+			"endMs": 66952,
+			"timestampMs": 66842,
+			"confidence": 1
+		},
+		{
+			"text": " Anklage",
+			"startMs": 66998,
+			"endMs": 67509,
+			"timestampMs": 67254,
+			"confidence": 1
+		},
+		{
+			"text": " ist",
+			"startMs": 67532,
+			"endMs": 67625,
+			"timestampMs": 67579,
+			"confidence": 1
+		},
+		{
+			"text": " noch",
+			"startMs": 67660,
+			"endMs": 67776,
+			"timestampMs": 67718,
+			"confidence": 1
+		},
+		{
+			"text": " keine",
+			"startMs": 67799,
+			"endMs": 67985,
+			"timestampMs": 67892,
+			"confidence": 1
+		},
+		{
+			"text": " Verurteilung.",
+			"startMs": 68020,
+			"endMs": 68873,
+			"timestampMs": 68537,
+			"confidence": 1
+		},
+		{
+			"text": " Was",
+			"startMs": 68973,
+			"endMs": 69159,
+			"timestampMs": 69066,
+			"confidence": 1
+		},
+		{
+			"text": " haltet",
+			"startMs": 69217,
+			"endMs": 69461,
+			"timestampMs": 69339,
+			"confidence": 1
+		},
+		{
+			"text": " ihr",
+			"startMs": 69519,
+			"endMs": 69600,
+			"timestampMs": 69560,
+			"confidence": 1
+		},
+		{
+			"text": " von",
+			"startMs": 69623,
+			"endMs": 69728,
+			"timestampMs": 69676,
+			"confidence": 1
+		},
+		{
+			"text": " den",
+			"startMs": 69751,
+			"endMs": 69867,
+			"timestampMs": 69809,
+			"confidence": 1
+		},
+		{
+			"text": " bisherigen",
+			"startMs": 69902,
+			"endMs": 70285,
+			"timestampMs": 70094,
+			"confidence": 1
+		},
+		{
+			"text": " Konsequenzen?",
+			"startMs": 70320,
+			"endMs": 70982,
+			"timestampMs": 70651,
+			"confidence": 1
+		},
+		{
+			"text": " Für",
+			"startMs": 71192,
+			"endMs": 71319,
+			"timestampMs": 71256,
+			"confidence": 1
+		},
+		{
+			"text": " mehr",
+			"startMs": 71343,
+			"endMs": 71470,
+			"timestampMs": 71407,
+			"confidence": 1
+		},
+		{
+			"text": " Nachrichten",
+			"startMs": 71517,
+			"endMs": 71888,
+			"timestampMs": 71703,
+			"confidence": 1
+		},
+		{
+			"text": " aus",
+			"startMs": 71923,
+			"endMs": 72004,
+			"timestampMs": 71964,
+			"confidence": 1
+		},
+		{
+			"text": " Frankfurt",
+			"startMs": 72051,
+			"endMs": 72411,
+			"timestampMs": 72231,
+			"confidence": 1
+		},
+		{
+			"text": " folgt",
+			"startMs": 72434,
+			"endMs": 72666,
+			"timestampMs": 72550,
+			"confidence": 1
+		},
+		{
+			"text": " FrankfurtRedNews!",
+			"startMs": 72713,
+			"endMs": 73938,
+			"timestampMs": 73386,
+			"confidence": 1
+		}
+	],
+	"captionsSource": "elevenlabs-alignment",
+	"generatedAt": "2026-12-02T11:56:03.623Z",
+	"voice": {
+		"provider": "elevenlabs",
+		"name": "Adam - Dominant, Firm",
+		"voiceId": "pNInz6obpgDQGcFmaJgB",
+		"category": "premade",
+		"modelId": "eleven_multilingual_v2",
+		"voiceSettings": {
+			"stability": 0.45,
+			"similarity_boost": 0.8,
+			"style": 0.2,
+			"use_speaker_boost": true,
+			"speed": 1.2
+		},
+		"seed": 20261104,
+		"characters": 1405
+	},
+	"measuredLufsBeforeMaster": -13.73
+}

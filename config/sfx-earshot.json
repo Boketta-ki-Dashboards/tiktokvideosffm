@@ -1,0 +1,61 @@
+{
+	"$comment": "Audio Engine V1 – Earshot-Bauplan. Jede Zeile erzeugt GENAU EINE Datei in public/sfx/earshot/ (deterministisch: feste Earshot-Version, feste Seeds). Erzeugen: bash scripts/audio/setup-earshot.sh && .cache/earshot-venv/bin/python -I scripts/audio/generate-earshot-sfx.py (nur fehlende Dateien; --force <id> erzeugt bewusst neu). Mischlautstärken stehen NICHT hier, sondern in src/lib/sfx-v1.ts. Herkunft/Prüfsummen schreibt das Skript nach references/audio-engine/manifest.json.",
+	"earshot": {
+		"repository": "https://github.com/Leonxlnx/earshot",
+		"version": "1.0.0",
+		"tag": "v1.0.0",
+		"commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+		"license": "MIT (Code); gerenderte Sounds gehören dem Renderer, frei auch kommerziell, ohne Namensnennung (README „Licence“). Gelernte Designs stammen aus gemeinfreien Aufnahmen (CC0/Public Domain), Nachweis je Design im Manifest."
+	},
+	"master": {
+		"sampleRate": 48000,
+		"oneshot": {"format": "wav", "bits": 16, "lufsMax": -16, "truePeakDb": -1.0},
+		"ambience": {"format": "mp3", "bitrate": "192k", "lufsIntegrated": -23, "truePeakDb": -1.0}
+	},
+	"sounds": [
+		{"id": "whoosh.soft", "category": "cinematic", "type": "oneshot", "tool": "make", "sound": "whoosh/sweep", "seed": 0, "description": "weicher, dunkler Luftzug (Besen-Schwung) – Standard-Übergang"},
+		{"id": "whoosh.cinematic", "category": "cinematic", "type": "oneshot", "tool": "sfx", "sound": "pro_whoosh_big/long", "description": "großer, langer Whoosh mit Höhepunkt – Kapitelwechsel, große Kamerafahrt (auf den Schnitt ausrichten: align peak)"},
+		{"id": "whoosh.reverse", "category": "cinematic", "type": "oneshot", "tool": "sfx", "sound": "whoosh_fast/reverse", "description": "rückwärts gesaugter Whoosh, endet auf dem Schnitt – Zoom-Through, Einsaugen"},
+		{"id": "whoosh.short", "category": "cinematic", "type": "oneshot", "tool": "sfx", "sound": "whoosh_fast/tight", "description": "kurzer, enger Whoosh – schnelle Karte/Panel fliegt ein"},
+		{"id": "impact.subtle", "category": "cinematic", "type": "oneshot", "tool": "sfx", "sound": "pro_impact/short", "description": "kurzer, dezenter Aufprall – Element rastet ein"},
+		{"id": "impact.deep", "category": "cinematic", "type": "oneshot", "tool": "sfx", "sound": "pro_impact/deep", "description": "tiefer Aufprall mit kurzem Nachhall – höchstens 1× pro Folge (Hauptzahl/Finale)"},
+		{"id": "riser.soft", "category": "cinematic", "type": "oneshot", "tool": "make", "sound": "rise/breath", "seed": 0, "auditCategory": "riser", "description": "Atemzug, der zu einem abrupten Stopp anwächst – Spannung vor einer Enthüllung"},
+		{"id": "transition.sweep", "category": "cinematic", "type": "oneshot", "tool": "sfx", "sound": "swipe/glide", "description": "gleitender Wisch – alternativer, hellerer Schnitt-Übergang (audio.cuts.variant „sweep“)"},
+		{"id": "reveal.accent", "category": "cinematic", "type": "oneshot", "tool": "make", "sound": "sting/reveal", "seed": 0, "description": "Luftschwall, der in einen kurzen tiefen Treffer mündet – Enthüllung/Titel"},
+
+		{"id": "paper.move", "category": "news", "type": "oneshot", "tool": "make", "sound": "slide/paper", "seed": 0, "description": "Blatt Papier gleitet über den Tisch – Nachrichtenkarte fliegt ein"},
+		{"id": "document.reveal", "category": "news", "type": "oneshot", "tool": "make", "sound": "flick/paper", "seed": 0, "description": "kurzes Papier-Schnippen – Dokument/Akte öffnet sich"},
+		{"id": "keyboard.typing", "category": "news", "type": "oneshot", "tool": "make", "sound": "keyboard/laptop", "seed": 0, "events": 8, "dur": 1.2, "description": "Laptop-Tastatur, acht Anschläge – Schlagzeile wird getippt"},
+		{"id": "headline.accent", "category": "news", "type": "oneshot", "tool": "make", "sound": "slam/title", "seed": 0, "description": "kurzer, tiefer Treffer in einem Luftstoß – Schlagzeile steht"},
+		{"id": "stamp.factcheck", "category": "news", "type": "oneshot", "tool": "make", "sound": "stamp/press", "seed": 0, "description": "Gummistempel auf Papier – Faktencheck/Status-Stempel"},
+		{"id": "page.turn", "category": "news", "type": "oneshot", "tool": "make", "sound": "paper/page", "seed": 0, "description": "Buchseite wird umgeblättert – Kalender, nächste Seite"},
+		{"id": "notify.soft", "category": "news", "type": "oneshot", "tool": "sfx", "sound": "pro_notify/ding_1930", "description": "kurzer, weicher Ding – Social-Karte, Hinweis"},
+
+		{"id": "data.click", "category": "data", "type": "oneshot", "tool": "sfx", "sound": "pro_click/soft", "description": "weicher UI-Klick – Chip, Tabellenzeile, Datenpunkt"},
+		{"id": "number.reveal", "category": "data", "type": "oneshot", "tool": "sfx", "sound": "pro_pop_in/round", "description": "runder Pop – Zahl erscheint"},
+		{"id": "counter.tick", "category": "data", "type": "oneshot", "tool": "make", "sound": "tick/key", "seed": 0, "description": "Oberseite einer mechanischen Taste – Zähler-/Zeitleisten-Tick"},
+		{"id": "graph.rise", "category": "data", "type": "oneshot", "tool": "sfx", "sound": "pro_riser/air_gate", "dur": 0.6, "auditCategory": "riser", "description": "kurzer Luft-Anstieg, endet auf dem Höhepunkt – Säule/Kurve wächst (align peak auf den Zielwert)"},
+		{"id": "graph.fall", "category": "data", "type": "oneshot", "tool": "sfx", "sound": "downlifter/air_fall", "dur": 0.6, "description": "kurzer, fallender Luftzug – Säule/Kurve sinkt"},
+		{"id": "compare.accent", "category": "data", "type": "oneshot", "tool": "sfx", "sound": "pro_tap/double", "description": "doppeltes Antippen – Vergleich A ↔ B, Gleichung"},
+		{"id": "impact.statistic", "category": "data", "type": "oneshot", "tool": "make", "sound": "thump/door", "seed": 0, "description": "weich zufallende Tür als Thump – Kennzahl rastet ein"},
+
+		{"id": "map.marker", "category": "map", "type": "oneshot", "tool": "sfx", "sound": "pro_pop/tink", "description": "heller, kurzer Tink – Kartenmarker erscheint"},
+		{"id": "map.zoom", "category": "map", "type": "oneshot", "tool": "sfx", "sound": "reverse_swell/short", "description": "kurzes Anschwellen – Kartenzoom/Kartenflug"},
+		{"id": "map.route", "category": "map", "type": "oneshot", "tool": "sfx", "sound": "swish/soft", "description": "weicher, langer Wisch – Linie/Verbindung wird gezogen"},
+		{"id": "map.region", "category": "map", "type": "oneshot", "tool": "sfx", "sound": "pro_shimmer/m2", "description": "weiches Schimmern – Region/Bundesland leuchtet auf"},
+		{"id": "map.location", "category": "map", "type": "oneshot", "tool": "sfx", "sound": "notify/mid_tine", "description": "weicher Zungen-Ton – Ort wird enthüllt/beschriftet"},
+
+		{"id": "atmo.street", "category": "atmosphere", "type": "ambience", "tool": "make", "sound": "city/street", "seed": 0, "description": "Stadtstraße mit vorbeifahrenden Autos und Schritten (Loop, gelernt aus „London Street“, BigSoundBank, CC0)"},
+		{"id": "atmo.traffic", "category": "atmosphere", "type": "ambience", "tool": "make", "sound": "city/distant", "seed": 0, "description": "entfernter Stadtverkehr (Loop)"},
+		{"id": "atmo.crowd", "category": "atmosphere", "type": "ambience", "tool": "make", "sound": "cafe/busy", "seed": 0, "energy": -0.6, "bright": -0.5, "space": 0.4, "description": "leises, entferntes Stimmengemurmel (ruhiger Restaurant-Loop, gedämpft) – nie bei Demo-/Gewaltthemen"},
+		{"id": "atmo.room", "category": "atmosphere", "type": "ambience", "tool": "make", "sound": "room_tone/quiet", "seed": 0, "description": "ruhige Raumatmo (Wohnung, Fenster zu) – Büro/Saal/Behörde"},
+		{"id": "foley.footsteps", "category": "atmosphere", "type": "oneshot", "tool": "make", "sound": "step/concrete", "seed": 0, "events": 6, "dur": 3.0, "description": "sechs Schritte auf Beton – Figur geht"},
+		{"id": "foley.door", "category": "atmosphere", "type": "oneshot", "tool": "make", "sound": "door/shut", "seed": 0, "description": "Wohnungstür fällt ins Schloss (ruhig, kein Knall)"},
+		{"id": "foley.train", "category": "atmosphere", "type": "oneshot", "tool": "make", "sound": "train/pass", "seed": 0, "format": "mp3", "description": "Zug fährt nah vorbei – Bahn-/Nahverkehrsthema (kein Ambient-Loop)"},
+		{"id": "foley.subway", "category": "atmosphere", "type": "oneshot", "tool": "make", "sound": "subway/arrive", "seed": 0, "format": "mp3", "description": "U-Bahn fährt ein – Station/U-Bahn-Thema"},
+
+		{"id": "brand.intro", "category": "branding", "type": "oneshot", "tool": "sfx", "sound": "pro_logo_sting/swell_sting", "description": "dezenter FrankfurtRedNews-Intro-Akzent (Anschwellen + kurzer Ton)"},
+		{"id": "brand.outro", "category": "branding", "type": "oneshot", "tool": "sfx", "sound": "logo_sting/soft_bloom", "description": "weiches Aufblühen – Outro/Logo"},
+		{"id": "brand.follow", "category": "branding", "type": "oneshot", "tool": "sfx", "sound": "pro_notify/ding_2045", "description": "freundlicher Ding – Abo-Aufruf (Follow-CTA)"}
+	]
+}

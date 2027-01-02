@@ -1,0 +1,93 @@
+{
+	"$comment": "Eingefrorener Altbestand der Soundbibliothek (Engine „legacy“) vom 09.12.2026: Dateien, Lautstärken und ElevenLabs-Premium-Manifest. verify-sfx.mjs und tests/audio-engine.test.ts prüfen, dass sich nichts davon ändert – fertige Folgen #01–#29 und Format-A-Folgen klingen bei jedem Render gleich.",
+	"frozen": "2026-12-09",
+	"files": {
+		"sfx/blip.wav": "0e7d1b423ae676cc9a1c571c3c007f6f6006907e19fa5e9f85fa3be0a6bcdd54",
+		"sfx/boom.wav": "be11e0575ed9ec8eee4c37756304eb70897f3bda98140ca06adc24d2c12b45cb",
+		"sfx/cash.wav": "eedaae47d0203ab4666f7f06a15ec0617d01e9c51901ac91acc30bfc5e2d1cd4",
+		"sfx/chime.wav": "2195b76c0ddcb006e1c7ff0fa96488fcb0ceb290570e5ef2a100e5a00b993fdb",
+		"sfx/click.wav": "e50b7e415bcb0124f724d516f3889fc6facbb8489877f6eb08f443a3298b2d26",
+		"sfx/impact.wav": "7f48a876e25f74ab386a40c86c47da87e79617b51e2ae34d78ce044bea748090",
+		"sfx/notify.wav": "9e48d0e6b56e76b93fca3e615291f0d683a1b820c58c336a857f76888feeada1",
+		"sfx/paper.wav": "e30f4c46a98f5c4e0c021d2ac34034bcf433e81dd1b491b7c54789bed9dfb5fa",
+		"sfx/pop.wav": "b694e38ead0a9e51d2c622b9c2f1cee9a8723dd36fb9bedea7ab99123210a2af",
+		"sfx/riser.wav": "4b1c3adb6a9e21870c2b5edde1c79ee77171236fbf2de34ecdf50e484930a40d",
+		"sfx/soft-impact.wav": "42d187626e913023fdafbc16e251f19a60541b687e981432b629cf3a7fb7f04f",
+		"sfx/sparkle.wav": "7c19547f6ab1031afbbba5ba36ff998c4dd528d3d953684a570bbef73dfb90f9",
+		"sfx/stamp.wav": "877d623ac7bfb58f84cd041f9b3c0428ff258ce823b51c6e1fb5ac25a2a75ec6",
+		"sfx/tick.wav": "f7a67b641430c061a406054907a09b507334901254b86dfde6e176c60b1fbe4f",
+		"sfx/typewriter.wav": "5e0aa5d6427dee9bdf4b2f1d8da7ad7377a988b52731669def15ed3d589e968f",
+		"sfx/whoosh.wav": "2a1df8a052e3cbc74143e021d65cb15573e256a104ddfaaa15e8c986ad8bc2b9",
+		"sfx/premium/blip.mp3": "b4299e79ebeda189d9bfc64fd9e23a917dd20fe9d2b4b5e4580e0ed1ac14877c",
+		"sfx/premium/boom.mp3": "93d8e44337a6527b43583d0cbed99c6054609e858719e4d6e12c2fa88a531bde",
+		"sfx/premium/notify.mp3": "8e1c787affde9a5ba2489f45cb688bc37bbe882b33841ebff425f476fdcc71fd",
+		"sfx/premium/typewriter.mp3": "b036e814662037c24aee555c930adca87883b3396d3bcfa654545400608cb47a"
+	},
+	"library": {
+		"whoosh": {
+			"file": "sfx/whoosh.wav",
+			"volume": 0.35
+		},
+		"impact": {
+			"file": "sfx/impact.wav",
+			"volume": 0.3
+		},
+		"pop": {
+			"file": "sfx/pop.wav",
+			"volume": 0.25
+		},
+		"click": {
+			"file": "sfx/click.wav",
+			"volume": 0.16
+		},
+		"notify": {
+			"file": "sfx/notify.wav",
+			"volume": 0.14
+		},
+		"blip": {
+			"file": "sfx/blip.wav",
+			"volume": 0.12
+		},
+		"typewriter": {
+			"file": "sfx/typewriter.wav",
+			"volume": 0.1
+		},
+		"paper": {
+			"file": "sfx/paper.wav",
+			"volume": 0.14
+		},
+		"softImpact": {
+			"file": "sfx/soft-impact.wav",
+			"volume": 0.2
+		},
+		"boom": {
+			"file": "sfx/boom.wav",
+			"volume": 0.32
+		},
+		"riser": {
+			"file": "sfx/riser.wav",
+			"volume": 0.14
+		},
+		"stamp": {
+			"file": "sfx/stamp.wav",
+			"volume": 0.22
+		},
+		"tick": {
+			"file": "sfx/tick.wav",
+			"volume": 0.14
+		},
+		"cash": {
+			"file": "sfx/cash.wav",
+			"volume": 0.18
+		},
+		"chime": {
+			"file": "sfx/chime.wav",
+			"volume": 0.14
+		},
+		"sparkle": {
+			"file": "sfx/sparkle.wav",
+			"volume": 0.1
+		}
+	},
+	"premiumManifestSha256": "e6b9b835a1e8778173b5bc4db565282e397ae2a05b32770421a39160e57bc779"
+}
