@@ -163,10 +163,10 @@ export const AuftaktScene: React.FC<SceneProps> = ({cues}) => {
 			<Mitte top={934} opacity={ease(frame, atM + 6, 8)}>
 				<Plakette text="EINSÄTZE" farbe="#FFFFFF" size={42} />
 			</Mitte>
-			<Mitte top={1186} gap={18}>
+			<div style={{position: 'absolute', left: 64, width: 866, top: 1186, display: 'flex', justifyContent: 'center', gap: 14}}>
 				<Trend text="MEHR EINSÄTZE" hoch farbe={FARBE.gold} on={ease(frame, atM + 12, 8)} />
 				<Trend text="WENIGER BRÄNDE" hoch={false} farbe={FARBE.blau} on={ease(frame, atW, 8)} />
-			</Mitte>
+			</div>
 			<Sfx name="impact.statistic" at={atM + 8} volume={0.9} />
 		</WeltSzene>
 	);
